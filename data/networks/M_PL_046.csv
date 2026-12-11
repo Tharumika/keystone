@@ -1,0 +1,279 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_046,Angelica archangelica,Asilus sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Bombus terrestris,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Coleoptera sp4 M_PL_046,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Diptera sp11 M_PL_046,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Diptera sp12 M_PL_046,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Diptera sp15 M_PL_046,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Diptera sp16 M_PL_046,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Diptera sp17 M_PL_046,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Diptera sp18 M_PL_046,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Diptera sp19 M_PL_046,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Diptera sp2 M_PL_046,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Diptera sp25 M_PL_046,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Diptera sp5 M_PL_046,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Diptera sp6 M_PL_046,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Diptera sp7 M_PL_046,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Diptera sp9 M_PL_046,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Lepidoptera sp14 M_PL_046,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Lucilia sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Meligethes sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Meligethes sp2 M_PL_046,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Musca sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Rhynconycha sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Unidentified sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Unidentified sp10 M_PL_046,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Unidentified sp20 M_PL_046,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Unidentified sp3 M_PL_046,Plant,Pollinator,1
+M_PL_046,Angelica archangelica,Unidentified sp8 M_PL_046,Plant,Pollinator,1
+M_PL_046,Anthriscus sylvestris,Coleoptera sp4 M_PL_046,Plant,Pollinator,1
+M_PL_046,Anthriscus sylvestris,Diptera sp11 M_PL_046,Plant,Pollinator,1
+M_PL_046,Anthriscus sylvestris,Diptera sp12 M_PL_046,Plant,Pollinator,1
+M_PL_046,Anthriscus sylvestris,Diptera sp15 M_PL_046,Plant,Pollinator,1
+M_PL_046,Anthriscus sylvestris,Diptera sp16 M_PL_046,Plant,Pollinator,1
+M_PL_046,Anthriscus sylvestris,Diptera sp17 M_PL_046,Plant,Pollinator,1
+M_PL_046,Anthriscus sylvestris,Diptera sp18 M_PL_046,Plant,Pollinator,1
+M_PL_046,Anthriscus sylvestris,Diptera sp2 M_PL_046,Plant,Pollinator,1
+M_PL_046,Anthriscus sylvestris,Diptera sp26 M_PL_046,Plant,Pollinator,1
+M_PL_046,Anthriscus sylvestris,Diptera sp5 M_PL_046,Plant,Pollinator,1
+M_PL_046,Anthriscus sylvestris,Diptera sp6 M_PL_046,Plant,Pollinator,1
+M_PL_046,Anthriscus sylvestris,Diptera sp7 M_PL_046,Plant,Pollinator,1
+M_PL_046,Anthriscus sylvestris,Diptera sp9 M_PL_046,Plant,Pollinator,1
+M_PL_046,Anthriscus sylvestris,Lepidoptera sp14 M_PL_046,Plant,Pollinator,1
+M_PL_046,Anthriscus sylvestris,Lucilia sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Anthriscus sylvestris,Meligethes sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Anthriscus sylvestris,Meligethes sp2 M_PL_046,Plant,Pollinator,1
+M_PL_046,Anthriscus sylvestris,Musca sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Anthriscus sylvestris,Pieris sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Anthriscus sylvestris,Unidentified sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Anthriscus sylvestris,Unidentified sp10 M_PL_046,Plant,Pollinator,1
+M_PL_046,Anthriscus sylvestris,Unidentified sp22 M_PL_046,Plant,Pollinator,1
+M_PL_046,Anthriscus sylvestris,Unidentified sp3 M_PL_046,Plant,Pollinator,1
+M_PL_046,Anthriscus sylvestris,Unidentified sp8 M_PL_046,Plant,Pollinator,1
+M_PL_046,Anthriscus sylvestris,Vespula sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Chamaenerium angustifolium,Andreana sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Chamaenerium angustifolium,Bombus pascuorum,Plant,Pollinator,1
+M_PL_046,Chamaenerium angustifolium,Coleoptera sp4 M_PL_046,Plant,Pollinator,1
+M_PL_046,Chamaenerium angustifolium,Diptera sp13 M_PL_046,Plant,Pollinator,1
+M_PL_046,Chamaenerium angustifolium,Diptera sp15 M_PL_046,Plant,Pollinator,1
+M_PL_046,Chamaenerium angustifolium,Diptera sp16 M_PL_046,Plant,Pollinator,1
+M_PL_046,Chamaenerium angustifolium,Diptera sp2 M_PL_046,Plant,Pollinator,1
+M_PL_046,Chamaenerium angustifolium,Diptera sp5 M_PL_046,Plant,Pollinator,1
+M_PL_046,Chamaenerium angustifolium,Diptera sp6 M_PL_046,Plant,Pollinator,1
+M_PL_046,Chamaenerium angustifolium,Diptera sp7 M_PL_046,Plant,Pollinator,1
+M_PL_046,Chamaenerium angustifolium,Inachis io,Plant,Pollinator,1
+M_PL_046,Chamaenerium angustifolium,Lucilia sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Chamaenerium angustifolium,Meligethes sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Chamaenerium angustifolium,Musca sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Chamaenerium angustifolium,Pieris sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Chamaenerium angustifolium,Unidentified sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Chamaenerium angustifolium,Unidentified sp10 M_PL_046,Plant,Pollinator,1
+M_PL_046,Chamaenerium angustifolium,Unidentified sp3 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Apis mellifera,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Asilus sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Bombus lapidarius,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Bombus pascuorum,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Bombus terrestris,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Cetonia aurata,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Coleoptera sp4 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Colias croceus,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Diptera sp11 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Diptera sp12 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Diptera sp13 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Diptera sp16 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Diptera sp17 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Diptera sp2 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Diptera sp5 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Diptera sp6 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Diptera sp7 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Diptera sp9 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Lepidoptera sp14 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Lucilia sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Meligethes sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Meligethes sp2 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Musca sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Pararge aegeria,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Pieris sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Rhynconycha sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Unidentified sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Unidentified sp10 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Unidentified sp3 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium arvense,Unidentified sp8 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium pratensis,Asilus sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium pratensis,Bombus lapidarius,Plant,Pollinator,1
+M_PL_046,Cirsium pratensis,Bombus pascuorum,Plant,Pollinator,1
+M_PL_046,Cirsium pratensis,Bombus terrestris,Plant,Pollinator,1
+M_PL_046,Cirsium pratensis,Cetonia aurata,Plant,Pollinator,1
+M_PL_046,Cirsium pratensis,Coleoptera sp4 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium pratensis,Colias croceus,Plant,Pollinator,1
+M_PL_046,Cirsium pratensis,Diptera sp2 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium pratensis,Diptera sp5 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium pratensis,Diptera sp6 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium pratensis,Lucilia sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium pratensis,Meligethes sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium pratensis,Meligethes sp2 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium pratensis,Musca sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium pratensis,Unidentified sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium pratensis,Unidentified sp22 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium pratensis,Unidentified sp3 M_PL_046,Plant,Pollinator,1
+M_PL_046,Cirsium pratensis,Unidentified sp8 M_PL_046,Plant,Pollinator,1
+M_PL_046,Epilobium hirsutum,Andreana sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Epilobium hirsutum,Apis mellifera,Plant,Pollinator,1
+M_PL_046,Epilobium hirsutum,Asilus sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Epilobium hirsutum,Bombus lapidarius,Plant,Pollinator,1
+M_PL_046,Epilobium hirsutum,Bombus pascuorum,Plant,Pollinator,1
+M_PL_046,Epilobium hirsutum,Bombus terrestris,Plant,Pollinator,1
+M_PL_046,Epilobium hirsutum,Cetonia aurata,Plant,Pollinator,1
+M_PL_046,Epilobium hirsutum,Coleoptera sp4 M_PL_046,Plant,Pollinator,1
+M_PL_046,Epilobium hirsutum,Colias croceus,Plant,Pollinator,1
+M_PL_046,Epilobium hirsutum,Diptera sp13 M_PL_046,Plant,Pollinator,1
+M_PL_046,Epilobium hirsutum,Diptera sp17 M_PL_046,Plant,Pollinator,1
+M_PL_046,Epilobium hirsutum,Diptera sp18 M_PL_046,Plant,Pollinator,1
+M_PL_046,Epilobium hirsutum,Diptera sp2 M_PL_046,Plant,Pollinator,1
+M_PL_046,Epilobium hirsutum,Diptera sp5 M_PL_046,Plant,Pollinator,1
+M_PL_046,Epilobium hirsutum,Diptera sp6 M_PL_046,Plant,Pollinator,1
+M_PL_046,Epilobium hirsutum,Diptera sp7 M_PL_046,Plant,Pollinator,1
+M_PL_046,Epilobium hirsutum,Lepidoptera sp14 M_PL_046,Plant,Pollinator,1
+M_PL_046,Epilobium hirsutum,Lucilia sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Epilobium hirsutum,Meligethes sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Epilobium hirsutum,Meligethes sp2 M_PL_046,Plant,Pollinator,1
+M_PL_046,Epilobium hirsutum,Musca sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Epilobium hirsutum,Pieris sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Epilobium hirsutum,Unidentified sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Epilobium hirsutum,Unidentified sp3 M_PL_046,Plant,Pollinator,1
+M_PL_046,Epilobium hirsutum,Unidentified sp8 M_PL_046,Plant,Pollinator,1
+M_PL_046,Lathyrus pratensis,Bombus lapidarius,Plant,Pollinator,1
+M_PL_046,Lathyrus pratensis,Bombus pascuorum,Plant,Pollinator,1
+M_PL_046,Lathyrus pratensis,Bombus terrestris,Plant,Pollinator,1
+M_PL_046,Lathyrus pratensis,Coleoptera sp4 M_PL_046,Plant,Pollinator,1
+M_PL_046,Lathyrus pratensis,Diptera sp11 M_PL_046,Plant,Pollinator,1
+M_PL_046,Lathyrus pratensis,Diptera sp12 M_PL_046,Plant,Pollinator,1
+M_PL_046,Lathyrus pratensis,Diptera sp2 M_PL_046,Plant,Pollinator,1
+M_PL_046,Lathyrus pratensis,Diptera sp5 M_PL_046,Plant,Pollinator,1
+M_PL_046,Lathyrus pratensis,Diptera sp7 M_PL_046,Plant,Pollinator,1
+M_PL_046,Lathyrus pratensis,Diptera sp9 M_PL_046,Plant,Pollinator,1
+M_PL_046,Lathyrus pratensis,Lepidoptera sp14 M_PL_046,Plant,Pollinator,1
+M_PL_046,Lathyrus pratensis,Lucilia sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Lathyrus pratensis,Meligethes sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Lathyrus pratensis,Meligethes sp2 M_PL_046,Plant,Pollinator,1
+M_PL_046,Lathyrus pratensis,Musca sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Lathyrus pratensis,Unidentified sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Lathyrus pratensis,Unidentified sp10 M_PL_046,Plant,Pollinator,1
+M_PL_046,Lathyrus pratensis,Unidentified sp20 M_PL_046,Plant,Pollinator,1
+M_PL_046,Lathyrus pratensis,Unidentified sp23 M_PL_046,Plant,Pollinator,1
+M_PL_046,Lathyrus pratensis,Unidentified sp3 M_PL_046,Plant,Pollinator,1
+M_PL_046,Ranunculus sp1 M_PL_046,Coleoptera sp4 M_PL_046,Plant,Pollinator,1
+M_PL_046,Ranunculus sp1 M_PL_046,Diptera sp2 M_PL_046,Plant,Pollinator,1
+M_PL_046,Ranunculus sp1 M_PL_046,Diptera sp6 M_PL_046,Plant,Pollinator,1
+M_PL_046,Ranunculus sp1 M_PL_046,Meligethes sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Ranunculus sp1 M_PL_046,Musca sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Ranunculus sp1 M_PL_046,Unidentified sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Ranunculus sp1 M_PL_046,Unidentified sp3 M_PL_046,Plant,Pollinator,1
+M_PL_046,Rubus fruticosus,Andreana sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Rubus fruticosus,Bombus pascuorum,Plant,Pollinator,1
+M_PL_046,Rubus fruticosus,Bombus terrestris,Plant,Pollinator,1
+M_PL_046,Rubus fruticosus,Coleoptera sp4 M_PL_046,Plant,Pollinator,1
+M_PL_046,Rubus fruticosus,Diptera sp13 M_PL_046,Plant,Pollinator,1
+M_PL_046,Rubus fruticosus,Diptera sp2 M_PL_046,Plant,Pollinator,1
+M_PL_046,Rubus fruticosus,Diptera sp21 M_PL_046,Plant,Pollinator,1
+M_PL_046,Rubus fruticosus,Diptera sp5 M_PL_046,Plant,Pollinator,1
+M_PL_046,Rubus fruticosus,Diptera sp6 M_PL_046,Plant,Pollinator,1
+M_PL_046,Rubus fruticosus,Lucilia sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Rubus fruticosus,Meligethes sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Rubus fruticosus,Pieris sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Rubus fruticosus,Unidentified sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Rubus fruticosus,Unidentified sp3 M_PL_046,Plant,Pollinator,1
+M_PL_046,Rubus fruticosus,Unidentified sp8 M_PL_046,Plant,Pollinator,1
+M_PL_046,Silene dioica,Diptera sp13 M_PL_046,Plant,Pollinator,1
+M_PL_046,Silene dioica,Meligethes sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Silene dioica,Pieris sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Silene dioica,Unidentified sp3 M_PL_046,Plant,Pollinator,1
+M_PL_046,Stachys sylvatica,Andreana sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Stachys sylvatica,Apis mellifera,Plant,Pollinator,1
+M_PL_046,Stachys sylvatica,Bombus lapidarius,Plant,Pollinator,1
+M_PL_046,Stachys sylvatica,Bombus pascuorum,Plant,Pollinator,1
+M_PL_046,Stachys sylvatica,Bombus terrestris,Plant,Pollinator,1
+M_PL_046,Stachys sylvatica,Diptera sp13 M_PL_046,Plant,Pollinator,1
+M_PL_046,Stachys sylvatica,Diptera sp2 M_PL_046,Plant,Pollinator,1
+M_PL_046,Stachys sylvatica,Meligethes sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Stachys sylvatica,Musca sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Stachys sylvatica,Unidentified sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Torilis japonica,Coleoptera sp4 M_PL_046,Plant,Pollinator,1
+M_PL_046,Torilis japonica,Diptera sp11 M_PL_046,Plant,Pollinator,1
+M_PL_046,Torilis japonica,Diptera sp12 M_PL_046,Plant,Pollinator,1
+M_PL_046,Torilis japonica,Diptera sp2 M_PL_046,Plant,Pollinator,1
+M_PL_046,Torilis japonica,Diptera sp24 M_PL_046,Plant,Pollinator,1
+M_PL_046,Torilis japonica,Diptera sp6 M_PL_046,Plant,Pollinator,1
+M_PL_046,Torilis japonica,Meligethes sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Torilis japonica,Musca sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Torilis japonica,Pieris sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Torilis japonica,Unidentified sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Torilis japonica,Unidentified sp3 M_PL_046,Plant,Pollinator,1
+M_PL_046,Trfolium sp1 M_PL_046,Bombus pascuorum,Plant,Pollinator,1
+M_PL_046,Trfolium sp1 M_PL_046,Diptera sp15 M_PL_046,Plant,Pollinator,1
+M_PL_046,Trfolium sp1 M_PL_046,Diptera sp19 M_PL_046,Plant,Pollinator,1
+M_PL_046,Trfolium sp1 M_PL_046,Diptera sp2 M_PL_046,Plant,Pollinator,1
+M_PL_046,Trfolium sp1 M_PL_046,Diptera sp5 M_PL_046,Plant,Pollinator,1
+M_PL_046,Trfolium sp1 M_PL_046,Diptera sp6 M_PL_046,Plant,Pollinator,1
+M_PL_046,Trfolium sp1 M_PL_046,Diptera sp7 M_PL_046,Plant,Pollinator,1
+M_PL_046,Trfolium sp1 M_PL_046,Diptera sp9 M_PL_046,Plant,Pollinator,1
+M_PL_046,Trfolium sp1 M_PL_046,Meligethes sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Trfolium sp1 M_PL_046,Musca sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Trfolium sp1 M_PL_046,Pieris sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Trfolium sp1 M_PL_046,Unidentified sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Trfolium sp1 M_PL_046,Unidentified sp3 M_PL_046,Plant,Pollinator,1
+M_PL_046,Trifolium arvense,Apis mellifera,Plant,Pollinator,1
+M_PL_046,Trifolium arvense,Bombus lapidarius,Plant,Pollinator,1
+M_PL_046,Trifolium arvense,Bombus pascuorum,Plant,Pollinator,1
+M_PL_046,Trifolium arvense,Bombus terrestris,Plant,Pollinator,1
+M_PL_046,Trifolium arvense,Colias croceus,Plant,Pollinator,1
+M_PL_046,Trifolium arvense,Diptera sp16 M_PL_046,Plant,Pollinator,1
+M_PL_046,Trifolium arvense,Diptera sp2 M_PL_046,Plant,Pollinator,1
+M_PL_046,Trifolium arvense,Meligethes sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Trifolium arvense,Musca sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Trifolium arvense,Pieris sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Trifolium arvense,Unidentified sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Trifolium arvense,Unidentified sp8 M_PL_046,Plant,Pollinator,1
+M_PL_046,Umbellifer sp1 M_PL_046,Asilus sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Umbellifer sp1 M_PL_046,Bombus terrestris,Plant,Pollinator,1
+M_PL_046,Umbellifer sp1 M_PL_046,Coleoptera sp4 M_PL_046,Plant,Pollinator,1
+M_PL_046,Umbellifer sp1 M_PL_046,Diptera sp11 M_PL_046,Plant,Pollinator,1
+M_PL_046,Umbellifer sp1 M_PL_046,Diptera sp12 M_PL_046,Plant,Pollinator,1
+M_PL_046,Umbellifer sp1 M_PL_046,Diptera sp15 M_PL_046,Plant,Pollinator,1
+M_PL_046,Umbellifer sp1 M_PL_046,Diptera sp16 M_PL_046,Plant,Pollinator,1
+M_PL_046,Umbellifer sp1 M_PL_046,Diptera sp17 M_PL_046,Plant,Pollinator,1
+M_PL_046,Umbellifer sp1 M_PL_046,Diptera sp18 M_PL_046,Plant,Pollinator,1
+M_PL_046,Umbellifer sp1 M_PL_046,Diptera sp2 M_PL_046,Plant,Pollinator,1
+M_PL_046,Umbellifer sp1 M_PL_046,Diptera sp5 M_PL_046,Plant,Pollinator,1
+M_PL_046,Umbellifer sp1 M_PL_046,Diptera sp7 M_PL_046,Plant,Pollinator,1
+M_PL_046,Umbellifer sp1 M_PL_046,Diptera sp9 M_PL_046,Plant,Pollinator,1
+M_PL_046,Umbellifer sp1 M_PL_046,Ichneumonidae 1,Plant,Pollinator,1
+M_PL_046,Umbellifer sp1 M_PL_046,Lucilia sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Umbellifer sp1 M_PL_046,Meligethes sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Umbellifer sp1 M_PL_046,Musca sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Umbellifer sp1 M_PL_046,Rhynconycha sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Umbellifer sp1 M_PL_046,Unidentified sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Umbellifer sp1 M_PL_046,Unidentified sp10 M_PL_046,Plant,Pollinator,1
+M_PL_046,Umbellifer sp1 M_PL_046,Unidentified sp3 M_PL_046,Plant,Pollinator,1
+M_PL_046,Umbellifer sp1 M_PL_046,Unidentified sp8 M_PL_046,Plant,Pollinator,1
+M_PL_046,Umbellifer sp1 M_PL_046,Vespula sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Unidentified sp27 M_PL_046,Apis mellifera,Plant,Pollinator,1
+M_PL_046,Unidentified sp27 M_PL_046,Cetonia aurata,Plant,Pollinator,1
+M_PL_046,Unidentified sp27 M_PL_046,Coleoptera sp4 M_PL_046,Plant,Pollinator,1
+M_PL_046,Unidentified sp27 M_PL_046,Diptera sp11 M_PL_046,Plant,Pollinator,1
+M_PL_046,Unidentified sp27 M_PL_046,Diptera sp12 M_PL_046,Plant,Pollinator,1
+M_PL_046,Unidentified sp27 M_PL_046,Diptera sp15 M_PL_046,Plant,Pollinator,1
+M_PL_046,Unidentified sp27 M_PL_046,Diptera sp17 M_PL_046,Plant,Pollinator,1
+M_PL_046,Unidentified sp27 M_PL_046,Diptera sp2 M_PL_046,Plant,Pollinator,1
+M_PL_046,Unidentified sp27 M_PL_046,Diptera sp21 M_PL_046,Plant,Pollinator,1
+M_PL_046,Unidentified sp27 M_PL_046,Diptera sp5 M_PL_046,Plant,Pollinator,1
+M_PL_046,Unidentified sp27 M_PL_046,Diptera sp7 M_PL_046,Plant,Pollinator,1
+M_PL_046,Unidentified sp27 M_PL_046,Diptera sp9 M_PL_046,Plant,Pollinator,1
+M_PL_046,Unidentified sp27 M_PL_046,Lepidoptera sp14 M_PL_046,Plant,Pollinator,1
+M_PL_046,Unidentified sp27 M_PL_046,Lucilia sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Unidentified sp27 M_PL_046,Meligethes sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Unidentified sp27 M_PL_046,Meligethes sp2 M_PL_046,Plant,Pollinator,1
+M_PL_046,Unidentified sp27 M_PL_046,Musca sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Unidentified sp27 M_PL_046,Unidentified sp1 M_PL_046,Plant,Pollinator,1
+M_PL_046,Unidentified sp27 M_PL_046,Unidentified sp10 M_PL_046,Plant,Pollinator,1
+M_PL_046,Unidentified sp27 M_PL_046,Unidentified sp3 M_PL_046,Plant,Pollinator,1

@@ -1,0 +1,30 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_069_01,Aechmea blumenavii,Phaethornis eurynome,Plant,Pollinator,7
+M_PL_069_01,Aechmea blumenavii,Thalurania glaucopis,Plant,Pollinator,1
+M_PL_069_01,Billbergia amoena,Phaethornis eurynome,Plant,Pollinator,6
+M_PL_069_01,Fuchsia regia,Clytolaema rubricauda,Plant,Pollinator,208
+M_PL_069_01,Fuchsia regia,Thalurania glaucopis,Plant,Pollinator,63
+M_PL_069_01,Hedychium coronarium,Amazilia versicolor,Plant,Pollinator,2
+M_PL_069_01,Heliconia farinosa,Phaethornis eurynome,Plant,Pollinator,1
+M_PL_069_01,Heliconia farinosa,Thalurania glaucopis,Plant,Pollinator,33
+M_PL_069_01,Hippeastrum aulicum,Phaethornis eurynome,Plant,Pollinator,32
+M_PL_069_01,Hippeastrum aulicum,Thalurania glaucopis,Plant,Pollinator,3
+M_PL_069_01,Ipomea sp1 M_PL_069_01,Amazilia fimbriata,Plant,Pollinator,7
+M_PL_069_01,Ipomea sp1 M_PL_069_01,Amazilia versicolor,Plant,Pollinator,1
+M_PL_069_01,Ipomea sp1 M_PL_069_01,Thalurania glaucopis,Plant,Pollinator,7
+M_PL_069_01,Justicia brasiliana,Phaethornis eurynome,Plant,Pollinator,71
+M_PL_069_01,Justicia carnea,Phaethornis eurynome,Plant,Pollinator,1
+M_PL_069_01,Justicia carnea,Thalurania glaucopis,Plant,Pollinator,4
+M_PL_069_01,Nematanthus australis,Clytolaema rubricauda,Plant,Pollinator,6
+M_PL_069_01,Nematanthus australis,Thalurania glaucopis,Plant,Pollinator,26
+M_PL_069_01,Nidularium inocentii,Phaethornis eurynome,Plant,Pollinator,17
+M_PL_069_01,Psychotria suterella,Thalurania glaucopis,Plant,Pollinator,32
+M_PL_069_01,Sinningia douglasii,Amazilia fimbriata,Plant,Pollinator,13
+M_PL_069_01,Sinningia douglasii,Phaethornis eurynome,Plant,Pollinator,2
+M_PL_069_01,Tillandsia sp1 M_PL_069_01,Thalurania glaucopis,Plant,Pollinator,5
+M_PL_069_01,Vriesea carinata,Phaethornis eurynome,Plant,Pollinator,3
+M_PL_069_01,Vriesea erythrodactylon,Clytolaema rubricauda,Plant,Pollinator,1
+M_PL_069_01,Vriesea incurvata,Ramphodon naevius,Plant,Pollinator,1
+M_PL_069_01,Vriesea vagans,Clytolaema rubricauda,Plant,Pollinator,4
+M_PL_069_01,Vriesea vagans,Ramphodon naevius,Plant,Pollinator,1
+M_PL_069_01,Vriesea vagans,Thalurania glaucopis,Plant,Pollinator,4

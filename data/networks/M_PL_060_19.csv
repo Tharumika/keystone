@@ -1,0 +1,42 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_060_19,Antidesma madagascariense,Chaetocnema sp1 M_PL_078,Plant,Pollinator,2
+M_PL_060_19,Antidesma madagascariense,Pachycerina crinicornis ,Plant,Pollinator,1
+M_PL_060_19,Antidesma madagascariense,Technomyrmex albipes ,Plant,Pollinator,2
+M_PL_060_19,Antidesma madagascariense,Villa unifasciata,Plant,Pollinator,1
+M_PL_060_19,Badula platiphylla,Chaetocnema sp1 M_PL_078,Plant,Pollinator,1
+M_PL_060_19,Eugenia orbiculata,Villa unifasciata,Plant,Pollinator,1
+M_PL_060_19,Euodia chapelieri,Chaetocnema sp1 M_PL_078,Plant,Pollinator,1
+M_PL_060_19,Euodia obtusifolia,Chaetocnema sp1 M_PL_078,Plant,Pollinator,3
+M_PL_060_19,Gaertnera sp1 M_PL_078,Villa unifasciata,Plant,Pollinator,1
+M_PL_060_19,Grangeria borbonica,Apis mellifera,Plant,Pollinator,3
+M_PL_060_19,Grangeria borbonica,Chaetocnema sp1 M_PL_078,Plant,Pollinator,2
+M_PL_060_19,Grangeria borbonica,Musca domestica,Plant,Pollinator,1
+M_PL_060_19,Grangeria borbonica,Stomorhina lunata,Plant,Pollinator,1
+M_PL_060_19,Helichrysum proteoides,Chaetocnema sp1 M_PL_078,Plant,Pollinator,2
+M_PL_060_19,Helichrysum proteoides,Chrysomya megacephala ,Plant,Pollinator,2
+M_PL_060_19,Helichrysum proteoides,Dysauxes florida,Plant,Pollinator,1
+M_PL_060_19,Helichrysum proteoides,Musca domestica,Plant,Pollinator,3
+M_PL_060_19,Helichrysum proteoides,Pachycerina crinicornis ,Plant,Pollinator,1
+M_PL_060_19,Homalanthus populifolius,Chaetocnema sp1 M_PL_078,Plant,Pollinator,2
+M_PL_060_19,Labourdonnaisia callophylloides,Apis mellifera,Plant,Pollinator,2
+M_PL_060_19,Labourdonnaisia callophylloides,Chaetocnema sp1 M_PL_078,Plant,Pollinator,2
+M_PL_060_19,Labourdonnaisia callophylloides,Pachycerina crinicornis ,Plant,Pollinator,1
+M_PL_060_19,Labourdonnaisia callophylloides,Pelecophora intemipta,Plant,Pollinator,1
+M_PL_060_19,Olea lancea,Chaetocnema sp1 M_PL_078,Plant,Pollinator,3
+M_PL_060_19,Olea lancea,Villa unifasciata,Plant,Pollinator,1
+M_PL_060_19,Phyllanthus phillyreifolius,Chaetocnema sp1 M_PL_078,Plant,Pollinator,2
+M_PL_060_19,Psiadia terebinthina,Apis mellifera,Plant,Pollinator,8
+M_PL_060_19,Psiadia terebinthina,Cerambycidae sp1 M_PL_078,Plant,Pollinator,2
+M_PL_060_19,Psiadia terebinthina,Lygaeidae sp1 M_PL_078,Plant,Pollinator,1
+M_PL_060_19,Psiadia terebinthina,Scolia carniflex,Plant,Pollinator,1
+M_PL_060_19,Psiadia terebinthina,Stomorhina lunata,Plant,Pollinator,1
+M_PL_060_19,Psiadia terebinthina,Technomyrmex albipes ,Plant,Pollinator,1
+M_PL_060_19,Psiadia terebinthina,Villa unifasciata,Plant,Pollinator,3
+M_PL_060_19,Psidium cattleianum,Apis mellifera,Plant,Pollinator,4
+M_PL_060_19,Psidium cattleianum,Villa unifasciata,Plant,Pollinator,6
+M_PL_060_19,Sideroxylon puberulum,Apis mellifera,Plant,Pollinator,24
+M_PL_060_19,Sideroxylon puberulum,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_19,Stillingia lineata,Chaetocnema sp1 M_PL_078,Plant,Pollinator,3
+M_PL_060_19,Stillingia lineata,Pachycerina crinicornis ,Plant,Pollinator,6
+M_PL_060_19,Warneckea trinervis,Apis mellifera,Plant,Pollinator,3
+M_PL_060_19,Wikstroemia indica,Chaetocnema sp1 M_PL_078,Plant,Pollinator,2

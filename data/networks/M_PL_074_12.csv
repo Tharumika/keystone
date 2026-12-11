@@ -1,0 +1,46 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_074_12,Berberis lutea,Metallura theresiae,Plant,Pollinator,2
+M_PL_074_12,Bomarea brevis,Metallura theresiae,Plant,Pollinator,7
+M_PL_074_12,Bomarea setacea,Metallura theresiae,Plant,Pollinator,5
+M_PL_074_12,Brachyotum lutescens,Aglaeactis cupripennis,Plant,Pollinator,1
+M_PL_074_12,Brachyotum lutescens,Coeligena torquata,Plant,Pollinator,1
+M_PL_074_12,Brachyotum lutescens,Lesbia victoriae,Plant,Pollinator,2
+M_PL_074_12,Brachyotum lutescens,Metallura theresiae,Plant,Pollinator,45
+M_PL_074_12,Brachyotum naudinii,Metallura theresiae,Plant,Pollinator,7
+M_PL_074_12,Centropogon isahellinus,Aglaeactis cupripennis,Plant,Pollinator,1
+M_PL_074_12,Centropogon isahellinus,Lafresnaya lafresnayi,Plant,Pollinator,2
+M_PL_074_12,Centropogon isahellinus,Metallura theresiae,Plant,Pollinator,1
+M_PL_074_12,Desfontainia spinosa,Pterophanes cyanopterus,Plant,Pollinator,2
+M_PL_074_12,Disterigma sp1 M_PL_074_12,Metallura theresiae,Plant,Pollinator,5
+M_PL_074_12,Dunalia brachyacantha,Metallura theresiae,Plant,Pollinator,3
+M_PL_074_12,Fuchsia decussata,Aglaeactis cupripennis,Plant,Pollinator,1
+M_PL_074_12,Fuchsia decussata,Coeligena violifer,Plant,Pollinator,2
+M_PL_074_12,Fuchsia decussata,Pterophanes cyanopterus,Plant,Pollinator,3
+M_PL_074_12,Gaiadendron punctatum,Metallura theresiae,Plant,Pollinator,2
+M_PL_074_12,Gaiadendron punctatum,Metallura tyrianthina,Plant,Pollinator,1
+M_PL_074_12,Gaiadendron punctatum,Ramphomicron microrhynchum,Plant,Pollinator,1
+M_PL_074_12,Gaultheria bracteata,Metallura theresiae,Plant,Pollinator,3
+M_PL_074_12,Gentianella fruticulosa,Metallura theresiae,Plant,Pollinator,3
+M_PL_074_12,Gentianella violacea,Metallura theresiae,Plant,Pollinator,8
+M_PL_074_12,Gentianella violacea,Metallura tyrianthina,Plant,Pollinator,1
+M_PL_074_12,Greigia macbrideana,Metallura theresiae,Plant,Pollinator,3
+M_PL_074_12,Meriania radula,Metallura theresiae,Plant,Pollinator,7
+M_PL_074_12,Miconia alpina,Heliangelus amethysticollis,Plant,Pollinator,1
+M_PL_074_12,Miconia alpina,Metallura theresiae,Plant,Pollinator,1
+M_PL_074_12,Monnina salicifolia,Aglaeactis cupripennis,Plant,Pollinator,1
+M_PL_074_12,Monnina salicifolia,Metallura theresiae,Plant,Pollinator,1
+M_PL_074_12,Pellegrinia hirsuta,Metallura theresiae,Plant,Pollinator,1
+M_PL_074_12,Puya pseudoeryngioides,Coeligena torquata,Plant,Pollinator,1
+M_PL_074_12,Puya pseudoeryngioides,Metallura theresiae,Plant,Pollinator,1
+M_PL_074_12,Puya pseudoeryngioides,Patagona gigas,Plant,Pollinator,1
+M_PL_074_12,Ribes incarnatum,Metallura theresiae,Plant,Pollinator,2
+M_PL_074_12,Rubus sp1 M_PL_074_12,Metallura theresiae,Plant,Pollinator,10
+M_PL_074_12,Rubus sp1 M_PL_074_12,Ramphomicron microrhynchum,Plant,Pollinator,1
+M_PL_074_12,Saracha punctata,Metallura theresiae,Plant,Pollinator,1
+M_PL_074_12,Tristerix longebracteatus,Coeligena violifer,Plant,Pollinator,2
+M_PL_074_12,Tristerix longebracteatus,Ensifera ensifera,Plant,Pollinator,2
+M_PL_074_12,Tristerix longebracteatus,Metallura theresiae,Plant,Pollinator,4
+M_PL_074_12,Tristerix longebracteatus,Patagona gigas,Plant,Pollinator,3
+M_PL_074_12,Tristerix longebracteatus,Pterophanes cyanopterus,Plant,Pollinator,38
+M_PL_074_12,Tropaeolum bicolor,Coeligena violifer,Plant,Pollinator,3
+M_PL_074_12,Vaccinium floribundum,Metallura theresiae,Plant,Pollinator,4

@@ -1,0 +1,157 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_031,Befaria glauca,Bombus volucelloides,Plant,Pollinator,1
+M_PL_031,Befaria glauca,Politmus milleri,Plant,Pollinator,1
+M_PL_031,Bonnetia sessilis,Apis mellifera,Plant,Pollinator,1
+M_PL_031,Bonnetia sessilis,Augochloropsis sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Bonnetia sessilis,Bombus atratus,Plant,Pollinator,1
+M_PL_031,Bonnetia sessilis,Bombus pullatus,Plant,Pollinator,1
+M_PL_031,Bonnetia sessilis,Bombus volucelloides,Plant,Pollinator,1
+M_PL_031,Bonnetia sessilis,Melipona scutellaris,Plant,Pollinator,1
+M_PL_031,Bonnetia sessilis,Xylocopa sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Borreria capitata,Ceratina sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Borreria capitata,Dialictus sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Borreria capitata,Pereirapsis sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Brocchinia acuminata,Augochlora sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Brocchinia acuminata,Politmus milleri,Plant,Pollinator,1
+M_PL_031,Brocchinia acuminata,Polybia occidentalis,Plant,Pollinator,1
+M_PL_031,Brocchinia acuminata,Polybia scrobalis,Plant,Pollinator,1
+M_PL_031,Brocchinia acuminata,Sphex ichneumoneus,Plant,Pollinator,1
+M_PL_031,Brocchinia acuminata,Sphex sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Brocchinia acuminata,Volucella sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Calea lucidivenia,Calicopis sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Calea lucidivenia,Campsomeris sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Calea lucidivenia,Copestylum sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Calea lucidivenia,Eristalis sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Calea lucidivenia,Melipona compresipes,Plant,Pollinator,1
+M_PL_031,Calea lucidivenia,Melipona scutellaris,Plant,Pollinator,1
+M_PL_031,Catasetum discolor,Eulaema meriana,Plant,Pollinator,1
+M_PL_031,Chromolanea sp1 M_PL_031,Calicopis sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Chromolanea sp1 M_PL_031,Euglossa sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Clusia grandiflora,Apis mellifera,Plant,Pollinator,1
+M_PL_031,Clusia grandiflora,Bombus atratus,Plant,Pollinator,1
+M_PL_031,Clusia grandiflora,Bombus volucelloides,Plant,Pollinator,1
+M_PL_031,Clusia grandiflora,Xylocopa sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Clusia pusilla,Apis mellifera,Plant,Pollinator,1
+M_PL_031,Clusia pusilla,Augochloropsis sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Clusia pusilla,Bombus atratus,Plant,Pollinator,1
+M_PL_031,Clusia pusilla,Bombus pullatus,Plant,Pollinator,1
+M_PL_031,Clusia pusilla,Bombus volucelloides,Plant,Pollinator,1
+M_PL_031,Clusia pusilla,Melipona scutellaris,Plant,Pollinator,1
+M_PL_031,Clusia pusilla,Xylocopa sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Cybianthus quelchii,Cerciris sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Cybianthus quelchii,Polistes lanio,Plant,Pollinator,1
+M_PL_031,Cybianthus quelchii,Polybia scrobalis,Plant,Pollinator,1
+M_PL_031,Cybianthus quelchii,Sarcodexia innota,Plant,Pollinator,1
+M_PL_031,Cyrilla racemiflora,Montezumia azurescens,Plant,Pollinator,1
+M_PL_031,Cyrilla racemiflora,Pachodynerus nasidens,Plant,Pollinator,1
+M_PL_031,Declieuxia fruticosa,Cerciris sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Declieuxia fruticosa,Exomalopsis sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Digomphia laurifolia,Apis mellifera,Plant,Pollinator,1
+M_PL_031,Digomphia laurifolia,Bombus atratus,Plant,Pollinator,1
+M_PL_031,Digomphia laurifolia,Bombus volucelloides,Plant,Pollinator,1
+M_PL_031,Digomphia laurifolia,Xylocopa sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Epidendrum ibaguense,Euglossa sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Epidendrum ibaguense,Politmus milleri,Plant,Pollinator,1
+M_PL_031,Epistephium duckei,Bombus volucelloides,Plant,Pollinator,1
+M_PL_031,Eriopsis biloba,Euglossa sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Eriopsis biloba,Eulaema meriana,Plant,Pollinator,1
+M_PL_031,Galactophora schomburgkiana,Melipona scutellaris,Plant,Pollinator,1
+M_PL_031,Galactophora schomburgkiana,Xylocopa sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Heliamphora heterodoxa,Apis mellifera,Plant,Pollinator,1
+M_PL_031,Heliamphora heterodoxa,Bombus pullatus,Plant,Pollinator,1
+M_PL_031,Heliamphora heterodoxa,Melipona scutellaris,Plant,Pollinator,1
+M_PL_031,Humiria balsamifera,Apis mellifera,Plant,Pollinator,1
+M_PL_031,Humiria balsamifera,Campsomeris sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Humiria balsamifera,Ceratina sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Humiria balsamifera,Cerciris sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Humiria balsamifera,Polistes lanio,Plant,Pollinator,1
+M_PL_031,Humiria balsamifera,Polybia scrobalis,Plant,Pollinator,1
+M_PL_031,Humiria balsamifera,Sphex ichneumoneus,Plant,Pollinator,1
+M_PL_031,Humiria balsamifera,Sphex sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Humiria balsamifera,Sticia sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Humiria balsamifera,Tachites sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Humiria balsamifera,Xylocopa sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Ilex retusa,Cerciris sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Ilex retusa,Copestylum sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Ilex retusa,Cylindromia sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Ilex retusa,Hylaeus sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Ilex retusa,Pachodynerus nasidens,Plant,Pollinator,1
+M_PL_031,Ilex retusa,Pepsis sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Ilex retusa,Polybia occidentalis,Plant,Pollinator,1
+M_PL_031,Irlbachia nemorosa,Augochlora sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Macairea pachyphylla,Apis mellifera,Plant,Pollinator,1
+M_PL_031,Macairea pachyphylla,Exomalopsis sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Macairea pachyphylla,Melipona scutellaris,Plant,Pollinator,1
+M_PL_031,Macairea parvifolia,Euglossa sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Mandevilla benthamii,Bombus pullatus,Plant,Pollinator,1
+M_PL_031,Mandevilla benthamii,Polistes vibex,Plant,Pollinator,1
+M_PL_031,Marcetia taxifolia,Brachygastra lecheguana,Plant,Pollinator,1
+M_PL_031,Marcetia taxifolia,Calicopis sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Marcetia taxifolia,Polybia scrobalis,Plant,Pollinator,1
+M_PL_031,Meriana sclerophylla,Ceratina sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Meriana sclerophylla,Melipona scutellaris,Plant,Pollinator,1
+M_PL_031,Miconia ciliata,Augochloropsis sp2 M_PL_031,Plant,Pollinator,1
+M_PL_031,Miconia ciliata,Augochloropsis sp3 M_PL_031,Plant,Pollinator,1
+M_PL_031,Mikania psilotachya,Dialictus sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Mikania psilotachya,Oxybelus sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Notopora schomburgkii,Politmus milleri,Plant,Pollinator,1
+M_PL_031,Pagameopsis garryoides,Apis mellifera,Plant,Pollinator,1
+M_PL_031,Pagameopsis garryoides,Dialictus sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Philodendron ptarianum,Cyclocephala sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Philodendron ptarianum,Cyclocephala sp2 M_PL_031,Plant,Pollinator,1
+M_PL_031,Phthirusa adunca,Apis mellifera,Plant,Pollinator,1
+M_PL_031,Phthirusa adunca,Campsomeris sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Phthirusa adunca,Ceratina sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Phthirusa adunca,Cerciris sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Phthirusa adunca,Polistes lanio,Plant,Pollinator,1
+M_PL_031,Phthirusa adunca,Polybia scrobalis,Plant,Pollinator,1
+M_PL_031,Phthirusa adunca,Sphex ichneumoneus,Plant,Pollinator,1
+M_PL_031,Poecilandra retusa,Apis mellifera,Plant,Pollinator,1
+M_PL_031,Poecilandra retusa,Augochloropsis sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Poecilandra retusa,Bombus atratus,Plant,Pollinator,1
+M_PL_031,Poecilandra retusa,Bombus pullatus,Plant,Pollinator,1
+M_PL_031,Poecilandra retusa,Bombus volucelloides,Plant,Pollinator,1
+M_PL_031,Poecilandra retusa,Panoquina bola,Plant,Pollinator,1
+M_PL_031,Poecilandra retusa,Psedagochloropsis sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Poecilandra retusa,Xylocopa sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Pogonia stricta,Politmus milleri,Plant,Pollinator,1
+M_PL_031,Remijia densiflora,Augochlora sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Remijia densiflora,Politmus milleri,Plant,Pollinator,1
+M_PL_031,Sauvagesia angustifolia,Augochloropsis sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Sipanea galioides,Calicopis sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Sipanea galioides,Vehilius inca,Plant,Pollinator,1
+M_PL_031,Siphanthera cordifolia,Apis mellifera,Plant,Pollinator,1
+M_PL_031,Siphanthera cordifolia,Dialictus sp2 M_PL_031,Plant,Pollinator,1
+M_PL_031,Siphanthera cordifolia,Euglossa sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Sobralia liliastrum,Xylocopa sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Stegolepsis angustata,Apis mellifera,Plant,Pollinator,1
+M_PL_031,Stegolepsis angustata,Bombus atratus,Plant,Pollinator,1
+M_PL_031,Stegolepsis angustata,Bombus pullatus,Plant,Pollinator,1
+M_PL_031,Stegolepsis angustata,Bombus volucelloides,Plant,Pollinator,1
+M_PL_031,Stegolepsis angustata,Panoquina bola,Plant,Pollinator,1
+M_PL_031,Stegolepsis angustata,Psedagochloropsis sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Stegolepsis angustata,Xylocopa sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Ternstroemia crassifolia,Apis mellifera,Plant,Pollinator,1
+M_PL_031,Ternstroemia crassifolia,Melipona scutellaris,Plant,Pollinator,1
+M_PL_031,Tibouchina fraterna,Bombus pullatus,Plant,Pollinator,1
+M_PL_031,Tibouchina fraterna,Bombus volucelloides,Plant,Pollinator,1
+M_PL_031,Tibouchina fraterna,Euglossa sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Tibouchina fraterna,Melipona scutellaris,Plant,Pollinator,1
+M_PL_031,Tibouchina fraterna,Xylocopa sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Tococa nitens,Euglossa sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Vaccinium euryanthum,Coereba flaveola ,Plant,Pollinator,1
+M_PL_031,Vaccinium euryanthum,Politmus milleri,Plant,Pollinator,1
+M_PL_031,Vaccinium euryanthum,Zonotrichia capensis,Plant,Pollinator,1
+M_PL_031,Vaccinium puberulum,Apis mellifera,Plant,Pollinator,1
+M_PL_031,Vaccinium puberulum,Copestylum sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Vaccinium puberulum,Euglossa sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Vaccinium puberulum,Melipona scutellaris,Plant,Pollinator,1
+M_PL_031,Vernonia bolivariensis,Apis mellifera,Plant,Pollinator,1
+M_PL_031,Vernonia bolivariensis,Augochloropsis sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Vernonia bolivariensis,Melipona scutellaris,Plant,Pollinator,1
+M_PL_031,Vismia lauriformis,Apis mellifera,Plant,Pollinator,1
+M_PL_031,Vismia lauriformis,Exomalopsis sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Vismia lauriformis,Melipona scutellaris,Plant,Pollinator,1
+M_PL_031,Vismia lauriformis,Pyrrhogige sp1 M_PL_031,Plant,Pollinator,1
+M_PL_031,Xyris setigera,Apis mellifera,Plant,Pollinator,1
+M_PL_031,Xyris setigera,Melipona scutellaris,Plant,Pollinator,1

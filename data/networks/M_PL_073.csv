@@ -1,0 +1,158 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_073,Apocynum cannabinum,Augochlora pura,Plant,Pollinator,1
+M_PL_073,Apocynum cannabinum,Augochloropsis metallica,Plant,Pollinator,3
+M_PL_073,Apocynum cannabinum,Bombus griseocollis,Plant,Pollinator,2
+M_PL_073,Apocynum cannabinum,Coelioxys sayi,Plant,Pollinator,3
+M_PL_073,Apocynum cannabinum,Lasioglossum sp1 M_PL_073,Plant,Pollinator,1
+M_PL_073,Asclepias syriaca,Anthophora abrupta,Plant,Pollinator,1
+M_PL_073,Asclepias syriaca,Bombus bimaculatus,Plant,Pollinator,1
+M_PL_073,Asclepias syriaca,Bombus griseocollis,Plant,Pollinator,52
+M_PL_073,Asclepias syriaca,Ceratina calcarata,Plant,Pollinator,1
+M_PL_073,Asclepias syriaca,Lasioglossum birkmani,Plant,Pollinator,1
+M_PL_073,Asclepias syriaca,Lasioglossum fuscipenne,Plant,Pollinator,1
+M_PL_073,Asclepias syriaca,Megachile mendica,Plant,Pollinator,1
+M_PL_073,Calystegia sepium,Augochlora pura,Plant,Pollinator,1
+M_PL_073,Calystegia sepium,Ceratina calcarata,Plant,Pollinator,2
+M_PL_073,Calystegia sepium,Ptilothrix bombiformus,Plant,Pollinator,1
+M_PL_073,Campsis radicans,Lasioglossum cressonii,Plant,Pollinator,1
+M_PL_073,Cephalanthus occidentalis,Andrena spiraeana,Plant,Pollinator,1
+M_PL_073,Cephalanthus occidentalis,Apis mellifera,Plant,Pollinator,4
+M_PL_073,Cephalanthus occidentalis,Augochlora pura,Plant,Pollinator,5
+M_PL_073,Cephalanthus occidentalis,Bombus auricomus,Plant,Pollinator,1
+M_PL_073,Cephalanthus occidentalis,Bombus bimaculatus,Plant,Pollinator,11
+M_PL_073,Cephalanthus occidentalis,Bombus griseocollis,Plant,Pollinator,7
+M_PL_073,Cephalanthus occidentalis,Bombus impatiens,Plant,Pollinator,13
+M_PL_073,Cephalanthus occidentalis,Bombus perplexus,Plant,Pollinator,7
+M_PL_073,Cephalanthus occidentalis,Ceratina calcarata,Plant,Pollinator,13
+M_PL_073,Cephalanthus occidentalis,Halictus confusus,Plant,Pollinator,1
+M_PL_073,Cephalanthus occidentalis,Hylaeus sp1 M_PL_073,Plant,Pollinator,3
+M_PL_073,Cephalanthus occidentalis,Lasioglossum imitatum,Plant,Pollinator,7
+M_PL_073,Cephalanthus occidentalis,Lasioglossum obscurum,Plant,Pollinator,1
+M_PL_073,Cephalanthus occidentalis,Lasioglossum weemsi,Plant,Pollinator,1
+M_PL_073,Cephalanthus occidentalis,Megachile mendica,Plant,Pollinator,1
+M_PL_073,Cephalanthus occidentalis,Ptilothrix bombiformus,Plant,Pollinator,3
+M_PL_073,Commelina erecta,Augochlora pura,Plant,Pollinator,2
+M_PL_073,Commelina erecta,Augochlorella aurata,Plant,Pollinator,2
+M_PL_073,Conium maculatum,Andrena banksi,Plant,Pollinator,1
+M_PL_073,Conium maculatum,Andrena confederata,Plant,Pollinator,2
+M_PL_073,Conium maculatum,Andrena hilaris,Plant,Pollinator,1
+M_PL_073,Conium maculatum,Andrena imitatrix,Plant,Pollinator,1
+M_PL_073,Conium maculatum,Andrena perplexa,Plant,Pollinator,3
+M_PL_073,Conium maculatum,Andrena vicina,Plant,Pollinator,2
+M_PL_073,Conium maculatum,Augochlora pura,Plant,Pollinator,1
+M_PL_073,Conium maculatum,Bombus bimaculatus,Plant,Pollinator,1
+M_PL_073,Conium maculatum,Colletes thoracicus,Plant,Pollinator,5
+M_PL_073,Conium maculatum,Hylaeus sp1 M_PL_073,Plant,Pollinator,9
+M_PL_073,Conium maculatum,Lasioglossum birkmani,Plant,Pollinator,1
+M_PL_073,Conium maculatum,Lasioglossum obscurum,Plant,Pollinator,2
+M_PL_073,Conium maculatum,Lasioglossum sp1 M_PL_073,Plant,Pollinator,1
+M_PL_073,Erysimum cheiranthoides,Augochlora pura,Plant,Pollinator,2
+M_PL_073,Erysimum cheiranthoides,Augochlorella aurata,Plant,Pollinator,3
+M_PL_073,Erysimum cheiranthoides,Lasioglossum fuscipenne,Plant,Pollinator,1
+M_PL_073,Erysimum cheiranthoides,Megachile mendica,Plant,Pollinator,1
+M_PL_073,Eupatorium coelestinum,Augochlora pura,Plant,Pollinator,6
+M_PL_073,Eupatorium coelestinum,Bombus impatiens,Plant,Pollinator,1
+M_PL_073,Eupatorium coelestinum,Ceratina calcarata,Plant,Pollinator,4
+M_PL_073,Eupatorium coelestinum,Megachile mendica,Plant,Pollinator,1
+M_PL_073,Eupatorium purpureum,Augochlora pura,Plant,Pollinator,5
+M_PL_073,Eupatorium purpureum,Bombus impatiens,Plant,Pollinator,9
+M_PL_073,Eupatorium purpureum,Ceratina calcarata,Plant,Pollinator,1
+M_PL_073,Eupatorium purpureum,Lasioglossum obscurum,Plant,Pollinator,4
+M_PL_073,Eupatorium purpureum,Lasioglossum sp1 M_PL_073,Plant,Pollinator,1
+M_PL_073,Eupatorium purpureum,Megachile mendica,Plant,Pollinator,1
+M_PL_073,Helianthus decapetalus,Augochlora pura,Plant,Pollinator,5
+M_PL_073,Helianthus decapetalus,Bombus impatiens,Plant,Pollinator,1
+M_PL_073,Helianthus decapetalus,Ceratina calcarata,Plant,Pollinator,2
+M_PL_073,Helianthus decapetalus,Lasioglossum sp1 M_PL_073,Plant,Pollinator,1
+M_PL_073,Hibiscus laevis,Augochlora pura,Plant,Pollinator,10
+M_PL_073,Hibiscus laevis,Augochlorella aurata,Plant,Pollinator,1
+M_PL_073,Hibiscus laevis,Augochloropsis metallica,Plant,Pollinator,1
+M_PL_073,Hibiscus laevis,Bombus griseocollis,Plant,Pollinator,2
+M_PL_073,Hibiscus laevis,Bombus impatiens,Plant,Pollinator,3
+M_PL_073,Hibiscus laevis,Ceratina calcarata,Plant,Pollinator,1
+M_PL_073,Hibiscus laevis,Lasioglossum imitatum,Plant,Pollinator,2
+M_PL_073,Hibiscus laevis,Melissodes bimaculata,Plant,Pollinator,1
+M_PL_073,Hibiscus laevis,Ptilothrix bombiformus,Plant,Pollinator,22
+M_PL_073,Hypericum prolificum,Augochlorella aurata,Plant,Pollinator,6
+M_PL_073,Hypericum prolificum,Bombus impatiens,Plant,Pollinator,34
+M_PL_073,Hypericum prolificum,Ceratina calcarata,Plant,Pollinator,3
+M_PL_073,Hypericum prolificum,Lasioglossum ephialtum,Plant,Pollinator,1
+M_PL_073,Hypericum prolificum,Lasioglossum hitchensi,Plant,Pollinator,1
+M_PL_073,Lapsana communis,Augochlora pura,Plant,Pollinator,1
+M_PL_073,Lapsana communis,Augochlorella aurata,Plant,Pollinator,5
+M_PL_073,Lapsana communis,Lasioglossum birkmani,Plant,Pollinator,5
+M_PL_073,Lapsana communis,Lasioglossum cressonii,Plant,Pollinator,3
+M_PL_073,Lapsana communis,Lasioglossum fuscipenne,Plant,Pollinator,1
+M_PL_073,Lapsana communis,Lasioglossum oblongum,Plant,Pollinator,1
+M_PL_073,Lapsana communis,Lasioglossum subviridatum,Plant,Pollinator,1
+M_PL_073,Lindernia dubia,Ceratina calcarata,Plant,Pollinator,10
+M_PL_073,Lindernia dubia,Ceratina sp1 M_PL_073,Plant,Pollinator,1
+M_PL_073,Lindernia dubia,Lasioglossum obscurum,Plant,Pollinator,2
+M_PL_073,Lindernia dubia,Lasioglossum sp1 M_PL_073,Plant,Pollinator,1
+M_PL_073,Lindernia dubia,Lasioglossum tegulare,Plant,Pollinator,2
+M_PL_073,Lycopus rubellus,Augochlora pura,Plant,Pollinator,2
+M_PL_073,Lycopus rubellus,Ceratina calcarata,Plant,Pollinator,5
+M_PL_073,Lycopus rubellus,Lasioglossum weemsi,Plant,Pollinator,1
+M_PL_073,Lysimachia nummularia,Lasioglossum birkmani,Plant,Pollinator,1
+M_PL_073,Oxalis stricta,Augochlora pura,Plant,Pollinator,1
+M_PL_073,Oxalis stricta,Ceratina calcarata,Plant,Pollinator,2
+M_PL_073,Oxalis stricta,Ceratina strenua,Plant,Pollinator,1
+M_PL_073,Oxalis stricta,Lasioglossum macoupinens,Plant,Pollinator,2
+M_PL_073,Oxalis stricta,Lasioglossum obscurum,Plant,Pollinator,1
+M_PL_073,Polygonum amphibium,Augochlorella aurata,Plant,Pollinator,9
+M_PL_073,Polygonum amphibium,Ceratina calcarata,Plant,Pollinator,1
+M_PL_073,Polymnia uvedalia,Agapostemon virescens,Plant,Pollinator,1
+M_PL_073,Polymnia uvedalia,Augochlora pura,Plant,Pollinator,37
+M_PL_073,Polymnia uvedalia,Bombus impatiens,Plant,Pollinator,10
+M_PL_073,Polymnia uvedalia,Ceratina calcarata,Plant,Pollinator,12
+M_PL_073,Rudbeckia hirta,Ceratina calcarata,Plant,Pollinator,3
+M_PL_073,Rudbeckia hirta,Ceratina strenua,Plant,Pollinator,1
+M_PL_073,Rudbeckia laciniata,Augochlora pura,Plant,Pollinator,32
+M_PL_073,Rudbeckia laciniata,Augochloropsis metallica,Plant,Pollinator,2
+M_PL_073,Rudbeckia laciniata,Bombus impatiens,Plant,Pollinator,3
+M_PL_073,Rudbeckia laciniata,Ceratina calcarata,Plant,Pollinator,1
+M_PL_073,Rudbeckia laciniata,Lasioglossum quebecense,Plant,Pollinator,1
+M_PL_073,Rudbeckia laciniata,Megachile mendica,Plant,Pollinator,1
+M_PL_073,Satchys tenuifolia,Bombus bimaculatus,Plant,Pollinator,2
+M_PL_073,Satchys tenuifolia,Bombus griseocollis,Plant,Pollinator,1
+M_PL_073,Satchys tenuifolia,Bombus impatiens,Plant,Pollinator,11
+M_PL_073,Satchys tenuifolia,Ceratina calcarata,Plant,Pollinator,2
+M_PL_073,Satchys tenuifolia,Megachile mendica,Plant,Pollinator,2
+M_PL_073,Scrophularia marilandica,Augochlora pura,Plant,Pollinator,27
+M_PL_073,Scrophularia marilandica,Augochlorella aurata,Plant,Pollinator,1
+M_PL_073,Scrophularia marilandica,Ceratina calcarata,Plant,Pollinator,1
+M_PL_073,Scrophularia marilandica,Lasioglossum macoupinens,Plant,Pollinator,2
+M_PL_073,Scrophularia marilandica,Lasioglossum obscurum,Plant,Pollinator,3
+M_PL_073,Solanum carolinense,Augochloropsis metallica,Plant,Pollinator,4
+M_PL_073,Solanum carolinense,Bombus griseocollis,Plant,Pollinator,1
+M_PL_073,Solanum carolinense,Bombus impatiens,Plant,Pollinator,23
+M_PL_073,Solidago sp1 M_PL_073,Augochlora pura,Plant,Pollinator,19
+M_PL_073,Solidago sp1 M_PL_073,Ceratina sp1 M_PL_073,Plant,Pollinator,1
+M_PL_073,Solidago sp1 M_PL_073,Ceratina strenua,Plant,Pollinator,1
+M_PL_073,Symphiotrichum lanceolatum,Augochlora pura,Plant,Pollinator,1
+M_PL_073,Symphiotrichum lanceolatum,Bombus bimaculatus,Plant,Pollinator,1
+M_PL_073,Symphiotrichum lanceolatum,Ceratina calcarata,Plant,Pollinator,17
+M_PL_073,Symphiotrichum lanceolatum,Ceratina sp1 M_PL_073,Plant,Pollinator,1
+M_PL_073,Symphiotrichum lanceolatum,Ceratina strenua,Plant,Pollinator,1
+M_PL_073,Symphiotrichum lanceolatum,Lasioglossum tegulare,Plant,Pollinator,1
+M_PL_073,Symphiotrichum lanceolatum,Megachile mendica,Plant,Pollinator,1
+M_PL_073,Verbena hastata,Augochlora pura,Plant,Pollinator,6
+M_PL_073,Verbena hastata,Augochlorella aurata,Plant,Pollinator,24
+M_PL_073,Verbena hastata,Ceratina calcarata,Plant,Pollinator,22
+M_PL_073,Verbena hastata,Ceratina sp1 M_PL_073,Plant,Pollinator,5
+M_PL_073,Verbena hastata,Coelioxys sayi,Plant,Pollinator,1
+M_PL_073,Verbena hastata,Megachile mendica,Plant,Pollinator,1
+M_PL_073,Verbena urticifolia,Apis mellifera,Plant,Pollinator,4
+M_PL_073,Verbena urticifolia,Augochlora pura,Plant,Pollinator,31
+M_PL_073,Verbena urticifolia,Augochlorella aurata,Plant,Pollinator,5
+M_PL_073,Verbena urticifolia,Augochloropsis metallica,Plant,Pollinator,1
+M_PL_073,Verbena urticifolia,Bombus perplexus,Plant,Pollinator,1
+M_PL_073,Verbena urticifolia,Ceratina calcarata,Plant,Pollinator,8
+M_PL_073,Verbena urticifolia,Ceratina sp1 M_PL_073,Plant,Pollinator,1
+M_PL_073,Verbena urticifolia,Coelioxys sayi,Plant,Pollinator,1
+M_PL_073,Verbena urticifolia,Halictus confusus,Plant,Pollinator,1
+M_PL_073,Verbena urticifolia,Megachile mendica,Plant,Pollinator,3
+M_PL_073,Verbesina alternifolia,Augochlora pura,Plant,Pollinator,10
+M_PL_073,Verbesina alternifolia,Augochlorella aurata,Plant,Pollinator,1
+M_PL_073,Verbesina alternifolia,Bombus impatiens,Plant,Pollinator,2
+M_PL_073,Verbesina alternifolia,Ceratina calcarata,Plant,Pollinator,2

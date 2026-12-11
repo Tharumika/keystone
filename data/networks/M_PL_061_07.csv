@@ -1,0 +1,63 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_07,Alstonia macrophylla,Apis mellifera,Plant,Pollinator,2
+M_PL_061_07,Alstonia macrophylla,Eagris sabadius,Plant,Pollinator,1
+M_PL_061_07,Alstonia macrophylla,Euodynerus cylindricus,Plant,Pollinator,3
+M_PL_061_07,Alstonia macrophylla,Melanostoma annulipes,Plant,Pollinator,1
+M_PL_061_07,Alstonia macrophylla,Neophyllomyza approximatonervis,Plant,Pollinator,2
+M_PL_061_07,Alstonia macrophylla,Ornidia obesa,Plant,Pollinator,1
+M_PL_061_07,Alstonia macrophylla,Polistes olivaceus,Plant,Pollinator,1
+M_PL_061_07,Alstonia macrophylla,Rhynchium brunneum,Plant,Pollinator,2
+M_PL_061_07,Alstonia macrophylla,Unidentified sp5 M_PL_090,Plant,Pollinator,2
+M_PL_061_07,Canthium bibracteatum,Apis mellifera,Plant,Pollinator,44
+M_PL_061_07,Canthium bibracteatum,Hemipyrellia germana,Plant,Pollinator,3
+M_PL_061_07,Canthium bibracteatum,Lasioglossum mahense,Plant,Pollinator,4
+M_PL_061_07,Canthium bibracteatum,Megachile seychellensis,Plant,Pollinator,11
+M_PL_061_07,Canthium bibracteatum,Neophyllomyza approximatonervis,Plant,Pollinator,3
+M_PL_061_07,Canthium bibracteatum,Polistes olivaceus,Plant,Pollinator,1
+M_PL_061_07,Canthium bibracteatum,Scaptodrosophila sp1 M_PL_090,Plant,Pollinator,1
+M_PL_061_07,Canthium bibracteatum,Unidentified sp5 M_PL_090,Plant,Pollinator,1
+M_PL_061_07,Deckenia nobilis,Apis mellifera,Plant,Pollinator,27
+M_PL_061_07,Deckenia nobilis,Hemipyrellia germana,Plant,Pollinator,9
+M_PL_061_07,Deckenia nobilis,Lasioglossum mahense,Plant,Pollinator,9
+M_PL_061_07,Deckenia nobilis,Melanostoma annulipes,Plant,Pollinator,1
+M_PL_061_07,Deckenia nobilis,Ornidia obesa,Plant,Pollinator,5
+M_PL_061_07,Deckenia nobilis,Phelsuma sp1 M_PL_090,Plant,Pollinator,3
+M_PL_061_07,Medusagyne oppositifolia,Apis mellifera,Plant,Pollinator,25
+M_PL_061_07,Medusagyne oppositifolia,Lasioglossum mahense,Plant,Pollinator,1
+M_PL_061_07,Medusagyne oppositifolia,Ornidia obesa,Plant,Pollinator,2
+M_PL_061_07,Medusagyne oppositifolia,Unidentified sp2 M_PL_090,Plant,Pollinator,1
+M_PL_061_07,Medusagyne oppositifolia,Unidentified sp3 M_PL_090,Plant,Pollinator,1
+M_PL_061_07,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,27
+M_PL_061_07,Nephrosperma vanhoutteanum,Ceratina tabescens,Plant,Pollinator,4
+M_PL_061_07,Nephrosperma vanhoutteanum,Diptera sp1 M_PL_090,Plant,Pollinator,1
+M_PL_061_07,Nephrosperma vanhoutteanum,Hemipyrellia germana,Plant,Pollinator,4
+M_PL_061_07,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,23
+M_PL_061_07,Nephrosperma vanhoutteanum,Megachile seychellensis,Plant,Pollinator,3
+M_PL_061_07,Nephrosperma vanhoutteanum,Melanostoma annulipes,Plant,Pollinator,4
+M_PL_061_07,Nephrosperma vanhoutteanum,Ornidia obesa,Plant,Pollinator,2
+M_PL_061_07,Nephrosperma vanhoutteanum,Phelsuma sp1 M_PL_090,Plant,Pollinator,1
+M_PL_061_07,Nephrosperma vanhoutteanum,Polistes olivaceus,Plant,Pollinator,1
+M_PL_061_07,Nephrosperma vanhoutteanum,Rhiparida seychellensis,Plant,Pollinator,4
+M_PL_061_07,Nephrosperma vanhoutteanum,Tricimba seychellensis,Plant,Pollinator,1
+M_PL_061_07,Nephrosperma vanhoutteanum,Unidentified sp2 M_PL_090,Plant,Pollinator,3
+M_PL_061_07,Paragenipa wrightii,Apis mellifera,Plant,Pollinator,30
+M_PL_061_07,Paragenipa wrightii,Diptera sp1 M_PL_090,Plant,Pollinator,1
+M_PL_061_07,Paragenipa wrightii,Diptera sp4 M_PL_090,Plant,Pollinator,1
+M_PL_061_07,Paragenipa wrightii,Lasioglossum mahense,Plant,Pollinator,16
+M_PL_061_07,Paragenipa wrightii,Megachile seychellensis,Plant,Pollinator,1
+M_PL_061_07,Paragenipa wrightii,Neophyllomyza approximatonervis,Plant,Pollinator,2
+M_PL_061_07,Paragenipa wrightii,Pachycerina seychellensis,Plant,Pollinator,1
+M_PL_061_07,Paragenipa wrightii,Phelsuma sp1 M_PL_090,Plant,Pollinator,1
+M_PL_061_07,Paragenipa wrightii,Polistes olivaceus,Plant,Pollinator,1
+M_PL_061_07,Phoenicophorium borsigianum,Apis mellifera,Plant,Pollinator,22
+M_PL_061_07,Phoenicophorium borsigianum,Hemipyrellia germana,Plant,Pollinator,2
+M_PL_061_07,Phoenicophorium borsigianum,Lasioglossum mahense,Plant,Pollinator,15
+M_PL_061_07,Phoenicophorium borsigianum,Megachile seychellensis,Plant,Pollinator,1
+M_PL_061_07,Phoenicophorium borsigianum,Neophyllomyza approximatonervis,Plant,Pollinator,4
+M_PL_061_07,Phoenicophorium borsigianum,Ornidia obesa,Plant,Pollinator,5
+M_PL_061_07,Phoenicophorium borsigianum,Phelsuma sp1 M_PL_090,Plant,Pollinator,2
+M_PL_061_07,Phoenicophorium borsigianum,Polistes olivaceus,Plant,Pollinator,1
+M_PL_061_07,Psychotria pervillei,Apis mellifera,Plant,Pollinator,15
+M_PL_061_07,Psychotria pervillei,Lasioglossum mahense,Plant,Pollinator,3
+M_PL_061_07,Psychotria pervillei,Megachile seychellensis,Plant,Pollinator,1
+M_PL_061_07,Syzygium wrightii,Nectarinia dussumieri,Plant,Pollinator,3

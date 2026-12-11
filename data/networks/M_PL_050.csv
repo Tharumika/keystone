@@ -1,0 +1,87 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_050,Argyranthemum frutescencs,Coleoptera sp15 M_PL_050,Plant,Pollinator,1
+M_PL_050,Argyranthemum frutescencs,Eucera gracilipes,Plant,Pollinator,1
+M_PL_050,Argyranthemum frutescencs,Lasioglossum evylaeus,Plant,Pollinator,1
+M_PL_050,Argyranthemum frutescencs,Thysanoptera sp17 M_PL_050,Plant,Pollinator,1
+M_PL_050,Argyranthemum frutescencs,Unidentified sp1 M_PL_050,Plant,Pollinator,1
+M_PL_050,Argyranthemum frutescencs,Unidentified sp11 M_PL_050,Plant,Pollinator,1
+M_PL_050,Argyranthemum frutescencs,Unidentified sp2 M_PL_050,Plant,Pollinator,1
+M_PL_050,Argyranthemum frutescencs,Unidentified sp3 M_PL_050,Plant,Pollinator,1
+M_PL_050,Argyranthemum frutescencs,Unidentified sp5 M_PL_050,Plant,Pollinator,1
+M_PL_050,Argyranthemum frutescencs,Unidentified sp8 M_PL_050,Plant,Pollinator,1
+M_PL_050,Ceballosia fruticosa,Sphecodes marginatus ,Plant,Pollinator,1
+M_PL_050,Ceballosia fruticosa,Unidentified sp6 M_PL_050,Plant,Pollinator,1
+M_PL_050,Convolvulus sp1 M_PL_050,Amegilla sp1 M_PL_050,Plant,Pollinator,1
+M_PL_050,Convolvulus sp1 M_PL_050,Camponotus rufoglaucus,Plant,Pollinator,1
+M_PL_050,Convolvulus sp1 M_PL_050,Eucera gracilipes,Plant,Pollinator,1
+M_PL_050,Convolvulus sp1 M_PL_050,Lasioglossum evylaeus,Plant,Pollinator,1
+M_PL_050,Convolvulus sp1 M_PL_050,Sphecodes marginatus ,Plant,Pollinator,1
+M_PL_050,Convolvulus sp1 M_PL_050,Unidentified sp1 M_PL_050,Plant,Pollinator,1
+M_PL_050,Convolvulus sp1 M_PL_050,Unidentified sp12 M_PL_050,Plant,Pollinator,1
+M_PL_050,Convolvulus sp1 M_PL_050,Unidentified sp3 M_PL_050,Plant,Pollinator,1
+M_PL_050,Convolvulus sp1 M_PL_050,Unidentified sp6 M_PL_050,Plant,Pollinator,1
+M_PL_050,Convolvulus sp1 M_PL_050,Unidentified sp8 M_PL_050,Plant,Pollinator,1
+M_PL_050,Echium aculeatum,Amegilla quadrifasciata,Plant,Pollinator,1
+M_PL_050,Echium aculeatum,Camponotus rufoglaucus,Plant,Pollinator,1
+M_PL_050,Echium bonnetii,Amegilla quadrifasciata,Plant,Pollinator,1
+M_PL_050,Echium bonnetii,Anthophora orotavae,Plant,Pollinator,1
+M_PL_050,Echium bonnetii,Eucera gracilipes,Plant,Pollinator,1
+M_PL_050,Echium bonnetii,Gallotia galloti,Plant,Pollinator,1
+M_PL_050,Echium bonnetii,Lasioglossum evylaeus,Plant,Pollinator,1
+M_PL_050,Euphorbia canariensis,Camponotus rufoglaucus,Plant,Pollinator,1
+M_PL_050,Euphorbia canariensis,Diptera sp4 M_PL_050,Plant,Pollinator,1
+M_PL_050,Euphorbia canariensis,Diptera sp7 M_PL_050,Plant,Pollinator,1
+M_PL_050,Euphorbia canariensis,Hylaeus sp1 M_PL_050,Plant,Pollinator,1
+M_PL_050,Euphorbia canariensis,Lasioglossum evylaeus,Plant,Pollinator,1
+M_PL_050,Euphorbia canariensis,Lucilia sp1 M_PL_050,Plant,Pollinator,1
+M_PL_050,Euphorbia canariensis,Unidentified sp1 M_PL_050,Plant,Pollinator,1
+M_PL_050,Euphorbia canariensis,Unidentified sp2 M_PL_050,Plant,Pollinator,1
+M_PL_050,Euphorbia obtusifolia,Camponotus rufoglaucus,Plant,Pollinator,1
+M_PL_050,Euphorbia obtusifolia,Diptera sp18 M_PL_050,Plant,Pollinator,1
+M_PL_050,Euphorbia obtusifolia,Diptera sp19 M_PL_050,Plant,Pollinator,1
+M_PL_050,Euphorbia obtusifolia,Diptera sp20 M_PL_050,Plant,Pollinator,1
+M_PL_050,Euphorbia obtusifolia,Diptera sp21 M_PL_050,Plant,Pollinator,1
+M_PL_050,Euphorbia obtusifolia,Diptera sp4 M_PL_050,Plant,Pollinator,1
+M_PL_050,Euphorbia obtusifolia,Diptera sp7 M_PL_050,Plant,Pollinator,1
+M_PL_050,Euphorbia obtusifolia,Hylaeus sp1 M_PL_050,Plant,Pollinator,1
+M_PL_050,Euphorbia obtusifolia,Hymenoptera sp10 M_PL_050,Plant,Pollinator,1
+M_PL_050,Euphorbia obtusifolia,Hymenoptera sp13 M_PL_050,Plant,Pollinator,1
+M_PL_050,Euphorbia obtusifolia,Hymenoptera sp14 M_PL_050,Plant,Pollinator,1
+M_PL_050,Euphorbia obtusifolia,Lasioglossum evylaeus,Plant,Pollinator,1
+M_PL_050,Euphorbia obtusifolia,Sphecodes marginatus ,Plant,Pollinator,1
+M_PL_050,Euphorbia obtusifolia,Unidentified sp1 M_PL_050,Plant,Pollinator,1
+M_PL_050,Euphorbia obtusifolia,Unidentified sp16 M_PL_050,Plant,Pollinator,1
+M_PL_050,Euphorbia obtusifolia,Unidentified sp2 M_PL_050,Plant,Pollinator,1
+M_PL_050,Euphorbia obtusifolia,Unidentified sp22 M_PL_050,Plant,Pollinator,1
+M_PL_050,Fagonia albiflora,Eucera gracilipes,Plant,Pollinator,1
+M_PL_050,Lavandula buchii,Amegilla canifrons,Plant,Pollinator,1
+M_PL_050,Lavandula buchii,Amegilla quadrifasciata,Plant,Pollinator,1
+M_PL_050,Lavandula buchii,Amegilla sp1 M_PL_050,Plant,Pollinator,1
+M_PL_050,Lavandula buchii,Anthophora alluardii,Plant,Pollinator,1
+M_PL_050,Lavandula buchii,Anthophora orotavae,Plant,Pollinator,1
+M_PL_050,Lavandula buchii,Eucera gracilipes,Plant,Pollinator,1
+M_PL_050,Lavandula buchii,Lasioglossum evylaeus,Plant,Pollinator,1
+M_PL_050,Lavandula buchii,Sphecodes marginatus ,Plant,Pollinator,1
+M_PL_050,Lotus sp1 M_PL_050,Eucera gracilipes,Plant,Pollinator,1
+M_PL_050,Noechamaelea pulverulenta,Camponotus rufoglaucus,Plant,Pollinator,1
+M_PL_050,Parolinea intermedia,Amegilla canifrons,Plant,Pollinator,1
+M_PL_050,Parolinea intermedia,Amegilla sp1 M_PL_050,Plant,Pollinator,1
+M_PL_050,Parolinea intermedia,Anthophora orotavae,Plant,Pollinator,1
+M_PL_050,Parolinea intermedia,Apis mellifera,Plant,Pollinator,1
+M_PL_050,Parolinea intermedia,Eucera gracilipes,Plant,Pollinator,1
+M_PL_050,Parolinea intermedia,Hymenoptera sp9 M_PL_050,Plant,Pollinator,1
+M_PL_050,Parolinea intermedia,Lasioglossum evylaeus,Plant,Pollinator,1
+M_PL_050,Parolinea intermedia,Sphecodes marginatus ,Plant,Pollinator,1
+M_PL_050,Parolinea intermedia,Unidentified sp1 M_PL_050,Plant,Pollinator,1
+M_PL_050,Parolinea intermedia,Unidentified sp3 M_PL_050,Plant,Pollinator,1
+M_PL_050,Parolinea intermedia,Unidentified sp5 M_PL_050,Plant,Pollinator,1
+M_PL_050,Periploca laevigata,Camponotus rufoglaucus,Plant,Pollinator,1
+M_PL_050,Periploca laevigata,Diptera sp4 M_PL_050,Plant,Pollinator,1
+M_PL_050,Periploca laevigata,Lucilia sp1 M_PL_050,Plant,Pollinator,1
+M_PL_050,Periploca laevigata,Unidentified sp2 M_PL_050,Plant,Pollinator,1
+M_PL_050,Plocama pendula,Apis mellifera,Plant,Pollinator,1
+M_PL_050,Plocama pendula,Camponotus rufoglaucus,Plant,Pollinator,1
+M_PL_050,Plocama pendula,Hylaeus sp1 M_PL_050,Plant,Pollinator,1
+M_PL_050,Plocama pendula,Hymenoptera sp9 M_PL_050,Plant,Pollinator,1
+M_PL_050,Plocama pendula,Lasioglossum evylaeus,Plant,Pollinator,1
+M_PL_050,Plocama pendula,Sphecodes marginatus ,Plant,Pollinator,1

@@ -1,0 +1,188 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_074_04,Abarema jupunba,Amazilia brevirostris,Plant,Pollinator,1
+M_PL_074_04,Abarema jupunba,Chlorestes notata,Plant,Pollinator,1
+M_PL_074_04,Abarema jupunba,Chrysolampis mosquitus,Plant,Pollinator,1
+M_PL_074_04,Aechmea aquilega,Amazilia brevirostris,Plant,Pollinator,1
+M_PL_074_04,Aechmea aquilega,Amazilia tobaci,Plant,Pollinator,4
+M_PL_074_04,Aechmea aquilega,Glaucis hirsutus,Plant,Pollinator,8
+M_PL_074_04,Aechmea aquilega,Phaethornis guy,Plant,Pollinator,3
+M_PL_074_04,Aechmea aquilega,Phaethornis longuemareus,Plant,Pollinator,1
+M_PL_074_04,Aechmea dichlamydea,Amazilia tobaci,Plant,Pollinator,5
+M_PL_074_04,Aechmea dichlamydea,Glaucis hirsutus,Plant,Pollinator,2
+M_PL_074_04,Aechmea fendleri,Amazilia tobaci,Plant,Pollinator,2
+M_PL_074_04,Aechmea fendleri,Glaucis hirsutus,Plant,Pollinator,2
+M_PL_074_04,Aechmea nudicaulis,Amazilia brevirostris,Plant,Pollinator,1
+M_PL_074_04,Aechmea nudicaulis,Amazilia tobaci,Plant,Pollinator,4
+M_PL_074_04,Aechmea nudicaulis,Phaethornis longuemareus,Plant,Pollinator,2
+M_PL_074_04,Aegiphila perplexa,Amazilia tobaci,Plant,Pollinator,1
+M_PL_074_04,Aegiphila perplexa,Anthracothorax nigricollis,Plant,Pollinator,1
+M_PL_074_04,Albizia saman,Amazilia brevirostris,Plant,Pollinator,17
+M_PL_074_04,Albizia saman,Amazilia tobaci,Plant,Pollinator,37
+M_PL_074_04,Albizia saman,Anthracothorax nigricollis,Plant,Pollinator,1
+M_PL_074_04,Albizia saman,Chlorestes notata,Plant,Pollinator,22
+M_PL_074_04,Albizia saman,Chrysolampis mosquitus,Plant,Pollinator,11
+M_PL_074_04,Albizia saman,Florisuga mellivora,Plant,Pollinator,1
+M_PL_074_04,Billbergia pyramidalis,Amazilia tobaci,Plant,Pollinator,1
+M_PL_074_04,Billbergia pyramidalis,Phaethornis longuemareus,Plant,Pollinator,1
+M_PL_074_04,Brownea coccinea capitella,Glaucis hirsutus,Plant,Pollinator,3
+M_PL_074_04,Brownea coccinea capitella,Phaethornis guy,Plant,Pollinator,6
+M_PL_074_04,Brownea coccinea capitella,Phaethornis longuemareus,Plant,Pollinator,1
+M_PL_074_04,Calliandra guildingii,Amazilia brevirostris,Plant,Pollinator,16
+M_PL_074_04,Calliandra guildingii,Amazilia tobaci,Plant,Pollinator,18
+M_PL_074_04,Calliandra guildingii,Anthracothorax nigricollis,Plant,Pollinator,3
+M_PL_074_04,Calliandra guildingii,Chlorestes notata,Plant,Pollinator,23
+M_PL_074_04,Calliandra guildingii,Glaucis hirsutus,Plant,Pollinator,1
+M_PL_074_04,Calliandra guildingii,Phaethornis guy,Plant,Pollinator,1
+M_PL_074_04,Calliandra guildingii,Phaethornis longuemareus,Plant,Pollinator,2
+M_PL_074_04,Centropogon cornutus,Glaucis hirsutus,Plant,Pollinator,38
+M_PL_074_04,Centropogon cornutus,Phaethornis guy,Plant,Pollinator,14
+M_PL_074_04,Centropogon cornutus,Phaethornis longuemareus,Plant,Pollinator,3
+M_PL_074_04,Chelonanthus alatus,Amazilia tobaci,Plant,Pollinator,2
+M_PL_074_04,Chelonanthus alatus,Chlorestes notata,Plant,Pollinator,5
+M_PL_074_04,Chelonanthus alatus,Phaethornis longuemareus,Plant,Pollinator,2
+M_PL_074_04,Citrus sp1 M_PL_074_04,Amazilia tobaci,Plant,Pollinator,8
+M_PL_074_04,Citrus sp1 M_PL_074_04,Anthracothorax nigricollis,Plant,Pollinator,1
+M_PL_074_04,Citrus sp1 M_PL_074_04,Chrysolampis mosquitus,Plant,Pollinator,1
+M_PL_074_04,Clathrotropis brachypetala,Amazilia brevirostris,Plant,Pollinator,1
+M_PL_074_04,Clathrotropis brachypetala,Amazilia tobaci,Plant,Pollinator,3
+M_PL_074_04,Cordia bicolor,Amazilia brevirostris,Plant,Pollinator,1
+M_PL_074_04,Cordia bicolor,Amazilia tobaci,Plant,Pollinator,2
+M_PL_074_04,Cordia bicolor,Chrysolampis mosquitus,Plant,Pollinator,9
+M_PL_074_04,Cordia curassavica,Chlorestes notata,Plant,Pollinator,1
+M_PL_074_04,Cordia curassavica,Chrysolampis mosquitus,Plant,Pollinator,2
+M_PL_074_04,Cordia curassavica,Phaethornis longuemareus,Plant,Pollinator,4
+M_PL_074_04,Costus sp1 M_PL_074_04,Phaethornis longuemareus,Plant,Pollinator,2
+M_PL_074_04,Costus spiralis,Amazilia tobaci,Plant,Pollinator,1
+M_PL_074_04,Costus spiralis,Chlorestes notata,Plant,Pollinator,1
+M_PL_074_04,Costus spiralis,Glaucis hirsutus,Plant,Pollinator,17
+M_PL_074_04,Costus spiralis,Phaethornis guy,Plant,Pollinator,15
+M_PL_074_04,Costus spiralis,Phaethornis longuemareus,Plant,Pollinator,34
+M_PL_074_04,Cuspidaria inaequalis,Amazilia brevirostris,Plant,Pollinator,1
+M_PL_074_04,Cuspidaria inaequalis,Amazilia tobaci,Plant,Pollinator,1
+M_PL_074_04,Dolichandra unguis-cati,Amazilia tobaci,Plant,Pollinator,2
+M_PL_074_04,Dolichandra unguis-cati,Chlorestes notata,Plant,Pollinator,1
+M_PL_074_04,Dolichandra unguis-cati,Florisuga mellivora,Plant,Pollinator,1
+M_PL_074_04,Dolichandra unguis-cati,Phaethornis longuemareus,Plant,Pollinator,2
+M_PL_074_04,Erythrina corallodendron,Glaucis hirsutus,Plant,Pollinator,3
+M_PL_074_04,Erythrina corallodendron,Phaethornis guy,Plant,Pollinator,1
+M_PL_074_04,Erythrina fusca,Amazilia brevirostris,Plant,Pollinator,1
+M_PL_074_04,Erythrina fusca,Anthracothorax nigricollis,Plant,Pollinator,1
+M_PL_074_04,Erythrina fusca,Chrysolampis mosquitus,Plant,Pollinator,1
+M_PL_074_04,Erythrina poeppigiana,Amazilia brevirostris,Plant,Pollinator,36
+M_PL_074_04,Erythrina poeppigiana,Amazilia tobaci,Plant,Pollinator,19
+M_PL_074_04,Erythrina poeppigiana,Anthracothorax nigricollis,Plant,Pollinator,20
+M_PL_074_04,Erythrina poeppigiana,Chlorestes notata,Plant,Pollinator,8
+M_PL_074_04,Erythrina poeppigiana,Florisuga mellivora,Plant,Pollinator,7
+M_PL_074_04,Gonzalagunia hirsuta,Amazilia tobaci,Plant,Pollinator,5
+M_PL_074_04,Gonzalagunia hirsuta,Chlorestes notata,Plant,Pollinator,1
+M_PL_074_04,Gonzalagunia hirsuta,Phaethornis longuemareus,Plant,Pollinator,5
+M_PL_074_04,Gurania lobata,Amazilia brevirostris,Plant,Pollinator,1
+M_PL_074_04,Gurania lobata,Amazilia tobaci,Plant,Pollinator,15
+M_PL_074_04,Gurania lobata,Chlorestes notata,Plant,Pollinator,7
+M_PL_074_04,Gurania lobata,Chrysolampis mosquitus,Plant,Pollinator,1
+M_PL_074_04,Gurania lobata,Phaethornis longuemareus,Plant,Pollinator,1
+M_PL_074_04,Guzmania monostachia,Amazilia tobaci,Plant,Pollinator,1
+M_PL_074_04,Guzmania monostachia,Phaethornis guy,Plant,Pollinator,2
+M_PL_074_04,Guzmania monostachia,Phaethornis longuemareus,Plant,Pollinator,2
+M_PL_074_04,Hamelia patens,Amazilia tobaci,Plant,Pollinator,3
+M_PL_074_04,Hamelia patens,Phaethornis longuemareus,Plant,Pollinator,3
+M_PL_074_04,Heliconia bihai,Amazilia brevirostris,Plant,Pollinator,3
+M_PL_074_04,Heliconia bihai,Amazilia tobaci,Plant,Pollinator,2
+M_PL_074_04,Heliconia bihai,Chlorestes notata,Plant,Pollinator,6
+M_PL_074_04,Heliconia bihai,Glaucis hirsutus,Plant,Pollinator,120
+M_PL_074_04,Heliconia bihai,Phaethornis guy,Plant,Pollinator,107
+M_PL_074_04,Heliconia bihai,Phaethornis longuemareus,Plant,Pollinator,16
+M_PL_074_04,Heliconia hirsuta,Amazilia brevirostris,Plant,Pollinator,1
+M_PL_074_04,Heliconia hirsuta,Glaucis hirsutus,Plant,Pollinator,5
+M_PL_074_04,Heliconia hirsuta,Phaethornis guy,Plant,Pollinator,17
+M_PL_074_04,Heliconia hirsuta,Phaethornis longuemareus,Plant,Pollinator,11
+M_PL_074_04,Heliconia psittacorum,Phaethornis longuemareus,Plant,Pollinator,6
+M_PL_074_04,Heliconia sp6 M_PL_074_04,Phaethornis guy,Plant,Pollinator,2
+M_PL_074_04,Inga ingoides,Amazilia brevirostris,Plant,Pollinator,3
+M_PL_074_04,Inga ingoides,Amazilia tobaci,Plant,Pollinator,2
+M_PL_074_04,Inga ingoides,Chrysolampis mosquitus,Plant,Pollinator,2
+M_PL_074_04,Inga ingoides,Florisuga mellivora,Plant,Pollinator,1
+M_PL_074_04,Inga sp3 M_PL_074_04,Amazilia tobaci,Plant,Pollinator,5
+M_PL_074_04,Inga sp3 M_PL_074_04,Chrysolampis mosquitus,Plant,Pollinator,1
+M_PL_074_04,Inga sp3 M_PL_074_04,Phaethornis longuemareus,Plant,Pollinator,2
+M_PL_074_04,Inga venosa,Amazilia brevirostris,Plant,Pollinator,3
+M_PL_074_04,Inga venosa,Amazilia tobaci,Plant,Pollinator,2
+M_PL_074_04,Inga venosa,Anthracothorax nigricollis,Plant,Pollinator,1
+M_PL_074_04,Inga venosa,Chlorestes notata,Plant,Pollinator,2
+M_PL_074_04,Inga venosa,Glaucis hirsutus,Plant,Pollinator,1
+M_PL_074_04,Ischnosiphon arouma,Phaethornis longuemareus,Plant,Pollinator,2
+M_PL_074_04,Isertia parviflora,Amazilia brevirostris,Plant,Pollinator,1
+M_PL_074_04,Isertia parviflora,Amazilia tobaci,Plant,Pollinator,27
+M_PL_074_04,Isertia parviflora,Anthracothorax nigricollis,Plant,Pollinator,1
+M_PL_074_04,Isertia parviflora,Chlorestes notata,Plant,Pollinator,1
+M_PL_074_04,Isertia parviflora,Chrysolampis mosquitus,Plant,Pollinator,12
+M_PL_074_04,Isertia parviflora,Glaucis hirsutus,Plant,Pollinator,1
+M_PL_074_04,Isertia parviflora,Phaethornis longuemareus,Plant,Pollinator,8
+M_PL_074_04,Justicia sp3 M_PL_074_04,Amazilia brevirostris,Plant,Pollinator,6
+M_PL_074_04,Justicia sp3 M_PL_074_04,Amazilia tobaci,Plant,Pollinator,6
+M_PL_074_04,Justicia sp3 M_PL_074_04,Chlorestes notata,Plant,Pollinator,1
+M_PL_074_04,Justicia sp3 M_PL_074_04,Glaucis hirsutus,Plant,Pollinator,1
+M_PL_074_04,Justicia sp3 M_PL_074_04,Phaethornis longuemareus,Plant,Pollinator,23
+M_PL_074_04,Lantana camara,Chlorestes notata,Plant,Pollinator,3
+M_PL_074_04,Mandevilla hirsuta,Florisuga mellivora,Plant,Pollinator,1
+M_PL_074_04,Mandevilla hirsuta,Glaucis hirsutus,Plant,Pollinator,1
+M_PL_074_04,Mandevilla hirsuta,Phaethornis guy,Plant,Pollinator,8
+M_PL_074_04,Mandevilla hirsuta,Phaethornis longuemareus,Plant,Pollinator,4
+M_PL_074_04,Marcgravia sp1 M_PL_074_04,Amazilia tobaci,Plant,Pollinator,2
+M_PL_074_04,Marcgravia sp1 M_PL_074_04,Phaethornis guy,Plant,Pollinator,1
+M_PL_074_04,Norantea guianensis,Amazilia brevirostris,Plant,Pollinator,3
+M_PL_074_04,Norantea guianensis,Amazilia tobaci,Plant,Pollinator,3
+M_PL_074_04,Norantea guianensis,Anthracothorax nigricollis,Plant,Pollinator,5
+M_PL_074_04,Norantea guianensis,Chlorestes notata,Plant,Pollinator,2
+M_PL_074_04,Norantea guianensis,Florisuga mellivora,Plant,Pollinator,18
+M_PL_074_04,Norantea guianensis,Glaucis hirsutus,Plant,Pollinator,1
+M_PL_074_04,Pachystachys coccinea,Amazilia brevirostris,Plant,Pollinator,12
+M_PL_074_04,Pachystachys coccinea,Amazilia tobaci,Plant,Pollinator,28
+M_PL_074_04,Pachystachys coccinea,Anthracothorax nigricollis,Plant,Pollinator,1
+M_PL_074_04,Pachystachys coccinea,Glaucis hirsutus,Plant,Pollinator,28
+M_PL_074_04,Pachystachys coccinea,Phaethornis guy,Plant,Pollinator,40
+M_PL_074_04,Pachystachys coccinea,Phaethornis longuemareus,Plant,Pollinator,47
+M_PL_074_04,Palicourea crocea,Amazilia brevirostris,Plant,Pollinator,8
+M_PL_074_04,Palicourea crocea,Amazilia tobaci,Plant,Pollinator,17
+M_PL_074_04,Palicourea crocea,Chlorestes notata,Plant,Pollinator,9
+M_PL_074_04,Palicourea crocea,Glaucis hirsutus,Plant,Pollinator,1
+M_PL_074_04,Palicourea crocea,Phaethornis guy,Plant,Pollinator,1
+M_PL_074_04,Palicourea crocea,Phaethornis longuemareus,Plant,Pollinator,61
+M_PL_074_04,Psychotria mapourioides,Phaethornis guy,Plant,Pollinator,1
+M_PL_074_04,Psychotria mapourioides,Phaethornis longuemareus,Plant,Pollinator,2
+M_PL_074_04,Psychotria muscosa,Chlorestes notata,Plant,Pollinator,7
+M_PL_074_04,Psychotria muscosa,Glaucis hirsutus,Plant,Pollinator,1
+M_PL_074_04,Psychotria muscosa,Phaethornis guy,Plant,Pollinator,1
+M_PL_074_04,Psychotria muscosa,Phaethornis longuemareus,Plant,Pollinator,17
+M_PL_074_04,Psychotria sp1 M_PL_074_04,Amazilia brevirostris,Plant,Pollinator,2
+M_PL_074_04,Psychotria sp1 M_PL_074_04,Amazilia tobaci,Plant,Pollinator,4
+M_PL_074_04,Psychotria sp1 M_PL_074_04,Chlorestes notata,Plant,Pollinator,5
+M_PL_074_04,Psychotria sp1 M_PL_074_04,Phaethornis longuemareus,Plant,Pollinator,1
+M_PL_074_04,Renealmia sp1 M_PL_074_04,Phaethornis guy,Plant,Pollinator,1
+M_PL_074_04,Renealmia sp1 M_PL_074_04,Phaethornis longuemareus,Plant,Pollinator,1
+M_PL_074_04,Ryania speciosa,Amazilia tobaci,Plant,Pollinator,9
+M_PL_074_04,Ryania speciosa,Anthracothorax nigricollis,Plant,Pollinator,1
+M_PL_074_04,Ryania speciosa,Chlorestes notata,Plant,Pollinator,16
+M_PL_074_04,Ryania speciosa,Phaethornis guy,Plant,Pollinator,2
+M_PL_074_04,Symphonia globulifera,Amazilia brevirostris,Plant,Pollinator,8
+M_PL_074_04,Symphonia globulifera,Amazilia tobaci,Plant,Pollinator,4
+M_PL_074_04,Symphonia globulifera,Anthracothorax nigricollis,Plant,Pollinator,3
+M_PL_074_04,Symphonia globulifera,Chlorestes notata,Plant,Pollinator,4
+M_PL_074_04,Symphonia globulifera,Florisuga mellivora,Plant,Pollinator,5
+M_PL_074_04,Syzygium jambos,Amazilia brevirostris,Plant,Pollinator,2
+M_PL_074_04,Syzygium jambos,Amazilia tobaci,Plant,Pollinator,2
+M_PL_074_04,Tabebuia stenocalyx,Chrysolampis mosquitus,Plant,Pollinator,1
+M_PL_074_04,Tabebuia stenocalyx,Phaethornis longuemareus,Plant,Pollinator,2
+M_PL_074_04,Tabernaemontana cymosa,Chlorestes notata,Plant,Pollinator,4
+M_PL_074_04,Tabernaemontana cymosa,Phaethornis guy,Plant,Pollinator,1
+M_PL_074_04,Tabernaemontana cymosa,Phaethornis longuemareus,Plant,Pollinator,1
+M_PL_074_04,Tillandsia fasciculata,Phaethornis guy,Plant,Pollinator,40
+M_PL_074_04,Tillandsia utriculata,Phaethornis guy,Plant,Pollinator,1
+M_PL_074_04,Tillandsia utriculata,Phaethornis longuemareus,Plant,Pollinator,1
+M_PL_074_04,Vitex divaricata,Chlorestes notata,Plant,Pollinator,1
+M_PL_074_04,Vitex divaricata,Chrysolampis mosquitus,Plant,Pollinator,5
+M_PL_074_04,Vriesea procera,Phaethornis longuemareus,Plant,Pollinator,3
+M_PL_074_04,Warszewiczia coccinea,Amazilia brevirostris,Plant,Pollinator,1
+M_PL_074_04,Warszewiczia coccinea,Amazilia tobaci,Plant,Pollinator,11
+M_PL_074_04,Warszewiczia coccinea,Chlorestes notata,Plant,Pollinator,5
+M_PL_074_04,Warszewiczia coccinea,Chrysolampis mosquitus,Plant,Pollinator,1

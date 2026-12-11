@@ -1,0 +1,146 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_012,Adenocarpus foliosus,Bombus canariensis ,Plant,Pollinator,1
+M_PL_012,Adenocarpus foliosus,Vanessa indica ,Plant,Pollinator,1
+M_PL_012,Ageretina adenophora,Eristalis tenax,Plant,Pollinator,1
+M_PL_012,Aichryson laxum,Bombus canariensis ,Plant,Pollinator,1
+M_PL_012,Anacyclus radiatus,Artogeia rapae ,Plant,Pollinator,1
+M_PL_012,Anacyclus radiatus,Cyclyrius webbianus,Plant,Pollinator,1
+M_PL_012,Anacyclus radiatus,Delia platura ,Plant,Pollinator,1
+M_PL_012,Anacyclus radiatus,Eristalis tenax,Plant,Pollinator,1
+M_PL_012,Anacyclus radiatus,Lycaena phlaeas ,Plant,Pollinator,1
+M_PL_012,Anacyclus radiatus,Maniola jurtina,Plant,Pollinator,1
+M_PL_012,Anacyclus radiatus,Mordella israelsoni ,Plant,Pollinator,1
+M_PL_012,Anacyclus radiatus,Pararge xiphioides ,Plant,Pollinator,1
+M_PL_012,Anacyclus radiatus,Pontia daplidice ,Plant,Pollinator,1
+M_PL_012,Anacyclus radiatus,Pseudogonia fasciata ,Plant,Pollinator,1
+M_PL_012,Anacyclus radiatus,Siphona sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Anacyclus radiatus,Tachina canariensis,Plant,Pollinator,1
+M_PL_012,Anacyclus radiatus,Thyreus histrionicus ,Plant,Pollinator,1
+M_PL_012,Anacyclus radiatus,Unidentified sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Anacyclus radiatus,Vanessa indica ,Plant,Pollinator,1
+M_PL_012,Andryala pinnatifida,Apis mellifera,Plant,Pollinator,1
+M_PL_012,Andryala pinnatifida,Artogeia rapae ,Plant,Pollinator,1
+M_PL_012,Andryala pinnatifida,Bombus canariensis ,Plant,Pollinator,1
+M_PL_012,Andryala pinnatifida,Colias crocea ,Plant,Pollinator,1
+M_PL_012,Andryala pinnatifida,Cyclyrius webbianus,Plant,Pollinator,1
+M_PL_012,Andryala pinnatifida,Eristalis tenax,Plant,Pollinator,1
+M_PL_012,Andryala pinnatifida,Lasioglossum chalcodes,Plant,Pollinator,1
+M_PL_012,Andryala pinnatifida,Lasioglossum loetum ,Plant,Pollinator,1
+M_PL_012,Andryala pinnatifida,Lycaena phlaeas ,Plant,Pollinator,1
+M_PL_012,Andryala pinnatifida,Podalonia tydei ,Plant,Pollinator,1
+M_PL_012,Andryala pinnatifida,Pontia daplidice ,Plant,Pollinator,1
+M_PL_012,Andryala pinnatifida,Unidentified sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Andryala pinnatifida,Vanessa indica ,Plant,Pollinator,1
+M_PL_012,Appolonias barbujana,Bombus canariensis ,Plant,Pollinator,1
+M_PL_012,Argyranthemum broussonetti,Tachina canariensis,Plant,Pollinator,1
+M_PL_012,Carduus tenuiflorus,Bombus canariensis ,Plant,Pollinator,1
+M_PL_012,Cedronella canariensis,Andrena sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Cedronella canariensis,Anthophora alluaudi,Plant,Pollinator,1
+M_PL_012,Cedronella canariensis,Apis mellifera,Plant,Pollinator,1
+M_PL_012,Cedronella canariensis,Artogeia rapae ,Plant,Pollinator,1
+M_PL_012,Cedronella canariensis,Attalus sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Cedronella canariensis,Bombus canariensis ,Plant,Pollinator,1
+M_PL_012,Cedronella canariensis,Cleora fortunata ,Plant,Pollinator,1
+M_PL_012,Cedronella canariensis,Cornutiplusia circumflexa ,Plant,Pollinator,1
+M_PL_012,Cedronella canariensis,Cyclyrius webbianus,Plant,Pollinator,1
+M_PL_012,Cedronella canariensis,Empis sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Cedronella canariensis,Gonepteryx cleopatra,Plant,Pollinator,1
+M_PL_012,Cedronella canariensis,Heringia adpropinquans ,Plant,Pollinator,1
+M_PL_012,Cedronella canariensis,Lampides boeticus ,Plant,Pollinator,1
+M_PL_012,Cedronella canariensis,Lasioglossum loetum ,Plant,Pollinator,1
+M_PL_012,Cedronella canariensis,Macroglossum stellatarum,Plant,Pollinator,1
+M_PL_012,Cedronella canariensis,Maniola jurtina,Plant,Pollinator,1
+M_PL_012,Cedronella canariensis,Meliscaeva auricollis ,Plant,Pollinator,1
+M_PL_012,Cedronella canariensis,Myotropa florea ,Plant,Pollinator,1
+M_PL_012,Cedronella canariensis,Pandoriana pandora ,Plant,Pollinator,1
+M_PL_012,Cedronella canariensis,Pararge xiphioides ,Plant,Pollinator,1
+M_PL_012,Cedronella canariensis,Thyreus histrionicus ,Plant,Pollinator,1
+M_PL_012,Cedronella canariensis,Unidentified sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Cedronella canariensis,Unidentified sp2 M_PL_012,Plant,Pollinator,1
+M_PL_012,Cedronella canariensis,Vanessa indica ,Plant,Pollinator,1
+M_PL_012,Cistus monspeliensis,Anaspis proteus ,Plant,Pollinator,1
+M_PL_012,Cistus monspeliensis,Attalus sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Cistus monspeliensis,Unidentified sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Echium plantagineum,Anthophora alluaudi,Plant,Pollinator,1
+M_PL_012,Echium plantagineum,Apis mellifera,Plant,Pollinator,1
+M_PL_012,Echium plantagineum,Bombus canariensis ,Plant,Pollinator,1
+M_PL_012,Echium plantagineum,Lasioglossum loetum ,Plant,Pollinator,1
+M_PL_012,Echium plantagineum,Macroglossum stellatarum,Plant,Pollinator,1
+M_PL_012,Echium plantagineum,Unidentified sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Erica arborea,Apis mellifera,Plant,Pollinator,1
+M_PL_012,Galactites tomentosa,Apis mellifera,Plant,Pollinator,1
+M_PL_012,Galactites tomentosa,Aricia cramera ,Plant,Pollinator,1
+M_PL_012,Galactites tomentosa,Artogeia rapae ,Plant,Pollinator,1
+M_PL_012,Galactites tomentosa,Bombus canariensis ,Plant,Pollinator,1
+M_PL_012,Galactites tomentosa,Cyclyrius webbianus,Plant,Pollinator,1
+M_PL_012,Galactites tomentosa,Eristalis tenax,Plant,Pollinator,1
+M_PL_012,Galactites tomentosa,Gonepteryx cleopatra,Plant,Pollinator,1
+M_PL_012,Galactites tomentosa,Halictus sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Galactites tomentosa,Lasioglossum chalcodes,Plant,Pollinator,1
+M_PL_012,Galactites tomentosa,Lycaena phlaeas ,Plant,Pollinator,1
+M_PL_012,Galactites tomentosa,Macroglossum stellatarum,Plant,Pollinator,1
+M_PL_012,Galactites tomentosa,Maniola jurtina,Plant,Pollinator,1
+M_PL_012,Galactites tomentosa,Pandoriana pandora ,Plant,Pollinator,1
+M_PL_012,Galactites tomentosa,Pontia daplidice ,Plant,Pollinator,1
+M_PL_012,Galactites tomentosa,Thyreus histrionicus ,Plant,Pollinator,1
+M_PL_012,Galactites tomentosa,Unidentified sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Galactites tomentosa,Vanessa atalanta ,Plant,Pollinator,1
+M_PL_012,Galactites tomentosa,Vanessa cardui ,Plant,Pollinator,1
+M_PL_012,Galactites tomentosa,Vanessa indica ,Plant,Pollinator,1
+M_PL_012,Geranium canariense,Anaspis proteus ,Plant,Pollinator,1
+M_PL_012,Geranium canariense,Anthophora alluaudi,Plant,Pollinator,1
+M_PL_012,Geranium canariense,Apis mellifera,Plant,Pollinator,1
+M_PL_012,Geranium canariense,Bombus canariensis ,Plant,Pollinator,1
+M_PL_012,Geranium canariense,Bruchidius wollastoni ,Plant,Pollinator,1
+M_PL_012,Geranium canariense,Delia platura ,Plant,Pollinator,1
+M_PL_012,Geranium canariense,Lasioglossum chalcodes,Plant,Pollinator,1
+M_PL_012,Geranium canariense,Macroglossum stellatarum,Plant,Pollinator,1
+M_PL_012,Geranium canariense,Pararge xiphioides ,Plant,Pollinator,1
+M_PL_012,Geranium canariense,Sapromyza sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Geranium canariense,Unidentified sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Geranium robertianum,Anthophora alluaudi,Plant,Pollinator,1
+M_PL_012,Hypericum grandifolium,Bombus canariensis ,Plant,Pollinator,1
+M_PL_012,Ilex canarienis,Bombus canariensis ,Plant,Pollinator,1
+M_PL_012,Ilex canarienis,Unidentified sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Laurus azorica,Bibio elmoi,Plant,Pollinator,1
+M_PL_012,Laurus azorica,Bombus canariensis ,Plant,Pollinator,1
+M_PL_012,Laurus azorica,Brachypterus sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Laurus azorica,Dasyphora albofasciata ,Plant,Pollinator,1
+M_PL_012,Laurus azorica,Eristalis tenax,Plant,Pollinator,1
+M_PL_012,Laurus azorica,Piezodorus punctipes ,Plant,Pollinator,1
+M_PL_012,Laurus azorica,Tachina canariensis,Plant,Pollinator,1
+M_PL_012,Laurus azorica,Unidentified sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Laurus azorica,Unidentified sp3 M_PL_012,Plant,Pollinator,1
+M_PL_012,Laurus azorica,Vanessa indica ,Plant,Pollinator,1
+M_PL_012,Leontodon taraxacoides,Anthophora alluaudi,Plant,Pollinator,1
+M_PL_012,Leontodon taraxacoides,Unidentified sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Picconia excelsa,Meliscaeva auricollis ,Plant,Pollinator,1
+M_PL_012,Picconia excelsa,Unidentified sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Psoralia bituminosa,Gonepteryx cleopatra,Plant,Pollinator,1
+M_PL_012,Ranunculus cortusaefolius,Halictus sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Ranunculus cortusaefolius,Unidentified sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Raphanus raphanistrum,Anthophora alluaudi,Plant,Pollinator,1
+M_PL_012,Raphanus raphanistrum,Chrysotoxum triarcuatum ,Plant,Pollinator,1
+M_PL_012,Raphanus raphanistrum,Macroglossum stellatarum,Plant,Pollinator,1
+M_PL_012,Rhamnus glandulosa,Unidentified sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Senecio steetzii,Bombus canariensis ,Plant,Pollinator,1
+M_PL_012,Senecio steetzii,Empis sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Senecio steetzii,Eristalis tenax,Plant,Pollinator,1
+M_PL_012,Senecio steetzii,Macroglossum stellatarum,Plant,Pollinator,1
+M_PL_012,Senecio steetzii,Sphecodes marginatus ,Plant,Pollinator,1
+M_PL_012,Senecio steetzii,Sphecodes ruficrus ,Plant,Pollinator,1
+M_PL_012,Senecio steetzii,Tachina canariensis,Plant,Pollinator,1
+M_PL_012,Senecio steetzii,Unidentified sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Senecio steetzii,Vanessa indica ,Plant,Pollinator,1
+M_PL_012,Silene gallica,Anthophora alluaudi,Plant,Pollinator,1
+M_PL_012,Sonchus cf. ortunoi,Acmaeodera cisti ,Plant,Pollinator,1
+M_PL_012,Sonchus cf. ortunoi,Bruchidius wollastoni ,Plant,Pollinator,1
+M_PL_012,Sonchus cf. ortunoi,Drosophila sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Sonchus cf. ortunoi,Thaumatomyia notata ,Plant,Pollinator,1
+M_PL_012,Sonchus cf. ortunoi,Tricimba humeralis ,Plant,Pollinator,1
+M_PL_012,Sonchus cf. ortunoi,Unidentified sp1 M_PL_012,Plant,Pollinator,1
+M_PL_012,Sonchus cf. ortunoi,Unidentified sp4 M_PL_012,Plant,Pollinator,1
+M_PL_012,Sonchus tenerrimus,Artogeia rapae ,Plant,Pollinator,1
+M_PL_012,Sonchus tenerrimus,Bombus canariensis ,Plant,Pollinator,1
+M_PL_012,Viola riviniana,Anthophora alluaudi,Plant,Pollinator,1
+M_PL_012,Viola riviniana,Unidentified sp1 M_PL_012,Plant,Pollinator,1

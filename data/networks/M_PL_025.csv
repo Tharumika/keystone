@@ -1,0 +1,144 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_025,Aesculus sylvatica,Bombus bimaculatus,Plant,Pollinator,25
+M_PL_025,Aesculus sylvatica,Bombus pennsylvanicus,Plant,Pollinator,2
+M_PL_025,Aesculus sylvatica,Ephemoropsis laboriosa,Plant,Pollinator,1
+M_PL_025,Cardamine angustata angustata,Andrena arabis,Plant,Pollinator,2
+M_PL_025,Cardamine angustata angustata,Andrena carlini,Plant,Pollinator,7
+M_PL_025,Cardamine angustata angustata,Andrena dunningi,Plant,Pollinator,1
+M_PL_025,Cardamine angustata angustata,Andrena erigeniae,Plant,Pollinator,2
+M_PL_025,Cardamine angustata angustata,Andrena nasonii,Plant,Pollinator,2
+M_PL_025,Cardamine angustata angustata,Andrena nigrihirta,Plant,Pollinator,16
+M_PL_025,Cardamine angustata angustata,Andrena tridens,Plant,Pollinator,4
+M_PL_025,Cardamine angustata angustata,Apis mellifera,Plant,Pollinator,5
+M_PL_025,Cardamine angustata angustata,Augochlora pura,Plant,Pollinator,3
+M_PL_025,Cardamine angustata angustata,Bombus bimaculatus,Plant,Pollinator,5
+M_PL_025,Cardamine angustata angustata,Bombus pennsylvanicus,Plant,Pollinator,1
+M_PL_025,Cardamine angustata angustata,Bombylius major,Plant,Pollinator,79
+M_PL_025,Cardamine angustata angustata,Euchlo creusa lotta,Plant,Pollinator,2
+M_PL_025,Cardamine angustata angustata,Gonia sp1 M_PL_025,Plant,Pollinator,2
+M_PL_025,Cardamine angustata angustata,Lassioglossum fuscipenne,Plant,Pollinator,1
+M_PL_025,Cardamine angustata angustata,Nomada perplexa,Plant,Pollinator,2
+M_PL_025,Cardamine angustata angustata,Nomada pygmaea,Plant,Pollinator,1
+M_PL_025,Cardamine angustata angustata,Nomada sp1 M_PL_025,Plant,Pollinator,2
+M_PL_025,Cardamine angustata angustata,Osmia conjucta,Plant,Pollinator,1
+M_PL_025,Cardamine angustata angustata,Osmia lignaria,Plant,Pollinator,2
+M_PL_025,Cardamine angustata angustata,Osmia sp1 M_PL_025,Plant,Pollinator,1
+M_PL_025,Cardamine angustata angustata,Platycheirus obscurus,Plant,Pollinator,4
+M_PL_025,Cardamine angustata angustata,Unidentified sp1 M_PL_025,Plant,Pollinator,2
+M_PL_025,Cardamine angustata angustata,Xylocopa virginica virginica,Plant,Pollinator,1
+M_PL_025,Claytonia virginica,Andrena carlini,Plant,Pollinator,1
+M_PL_025,Claytonia virginica,Andrena ceanothi,Plant,Pollinator,1
+M_PL_025,Claytonia virginica,Andrena erigeniae,Plant,Pollinator,378
+M_PL_025,Claytonia virginica,Andrena imatrix,Plant,Pollinator,1
+M_PL_025,Claytonia virginica,Andrena nasonii,Plant,Pollinator,3
+M_PL_025,Claytonia virginica,Andrena nigrihirta,Plant,Pollinator,13
+M_PL_025,Claytonia virginica,Andrena tridens,Plant,Pollinator,2
+M_PL_025,Claytonia virginica,Andrena ziziaeformis,Plant,Pollinator,1
+M_PL_025,Claytonia virginica,Apis mellifera,Plant,Pollinator,4
+M_PL_025,Claytonia virginica,Augochlora pura,Plant,Pollinator,1
+M_PL_025,Claytonia virginica,Augochorella striata,Plant,Pollinator,1
+M_PL_025,Claytonia virginica,Bombylius major,Plant,Pollinator,418
+M_PL_025,Claytonia virginica,Ceratina calcarata,Plant,Pollinator,3
+M_PL_025,Claytonia virginica,Dialictus abanci,Plant,Pollinator,7
+M_PL_025,Claytonia virginica,Dialictus cressonii,Plant,Pollinator,5
+M_PL_025,Claytonia virginica,Euchlo creusa lotta,Plant,Pollinator,5
+M_PL_025,Claytonia virginica,Evylaeus macoupinensis,Plant,Pollinator,4
+M_PL_025,Claytonia virginica,Gonia sp1 M_PL_025,Plant,Pollinator,37
+M_PL_025,Claytonia virginica,Halictid sp1 M_PL_025,Plant,Pollinator,22
+M_PL_025,Claytonia virginica,Hylema platura,Plant,Pollinator,16
+M_PL_025,Claytonia virginica,Lycaenopsis argiolus,Plant,Pollinator,2
+M_PL_025,Claytonia virginica,Nomada perplexa,Plant,Pollinator,6
+M_PL_025,Claytonia virginica,Nomada pygmaea,Plant,Pollinator,8
+M_PL_025,Claytonia virginica,Nomada sp1 M_PL_025,Plant,Pollinator,32
+M_PL_025,Claytonia virginica,Osmia conjucta,Plant,Pollinator,7
+M_PL_025,Claytonia virginica,Osmia lignaria,Plant,Pollinator,3
+M_PL_025,Claytonia virginica,Osmia sp1 M_PL_025,Plant,Pollinator,4
+M_PL_025,Claytonia virginica,Platycheirus obscurus,Plant,Pollinator,10
+M_PL_025,Claytonia virginica,Toxomerous geminatus,Plant,Pollinator,4
+M_PL_025,Claytonia virginica,Xylocopa virginica virginica,Plant,Pollinator,1
+M_PL_025,Erythronium umbilicatum,Andrena carlini,Plant,Pollinator,4
+M_PL_025,Erythronium umbilicatum,Andrena nigrihirta,Plant,Pollinator,273
+M_PL_025,Erythronium umbilicatum,Andrena tridens,Plant,Pollinator,72
+M_PL_025,Erythronium umbilicatum,Apis mellifera,Plant,Pollinator,52
+M_PL_025,Erythronium umbilicatum,Augochlora pura,Plant,Pollinator,1
+M_PL_025,Erythronium umbilicatum,Augochorella striata,Plant,Pollinator,1
+M_PL_025,Erythronium umbilicatum,Bombylius major,Plant,Pollinator,2
+M_PL_025,Erythronium umbilicatum,Dialictus abanci,Plant,Pollinator,3
+M_PL_025,Erythronium umbilicatum,Nomada perplexa,Plant,Pollinator,8
+M_PL_025,Erythronium umbilicatum,Nomada sp1 M_PL_025,Plant,Pollinator,1
+M_PL_025,Erythronium umbilicatum,Osmia conjucta,Plant,Pollinator,4
+M_PL_025,Erythronium umbilicatum,Osmia lignaria,Plant,Pollinator,4
+M_PL_025,Erythronium umbilicatum,Osmia sp1 M_PL_025,Plant,Pollinator,7
+M_PL_025,Erythronium umbilicatum,Xylocopa virginica virginica,Plant,Pollinator,2
+M_PL_025,Hepatica americana,Andrena carlini,Plant,Pollinator,1
+M_PL_025,Hepatica americana,Andrena nigrihirta,Plant,Pollinator,27
+M_PL_025,Hepatica americana,Andrena tridens,Plant,Pollinator,9
+M_PL_025,Hepatica americana,Apis mellifera,Plant,Pollinator,4
+M_PL_025,Hepatica americana,Bombus bimaculatus,Plant,Pollinator,2
+M_PL_025,Hepatica americana,Bombylius major,Plant,Pollinator,20
+M_PL_025,Hepatica americana,Dialictus abanci,Plant,Pollinator,5
+M_PL_025,Hepatica americana,Evylaeus macoupinensis,Plant,Pollinator,5
+M_PL_025,Hepatica americana,Gonia sp1 M_PL_025,Plant,Pollinator,4
+M_PL_025,Hepatica americana,Halictid sp1 M_PL_025,Plant,Pollinator,1
+M_PL_025,Hepatica americana,Hylema platura,Plant,Pollinator,8
+M_PL_025,Hepatica americana,Nomada sp1 M_PL_025,Plant,Pollinator,4
+M_PL_025,Podophyllum peltatum,Bombus bimaculatus,Plant,Pollinator,3
+M_PL_025,Podophyllum peltatum,Xylocopa virginica virginica,Plant,Pollinator,1
+M_PL_025,Sangiunaria canadensis,Andrena carlini,Plant,Pollinator,2
+M_PL_025,Sangiunaria canadensis,Apis mellifera,Plant,Pollinator,21
+M_PL_025,Sangiunaria canadensis,Bombus bimaculatus,Plant,Pollinator,1
+M_PL_025,Sangiunaria canadensis,Bombylius major,Plant,Pollinator,20
+M_PL_025,Sangiunaria canadensis,Dialictus cressonii,Plant,Pollinator,1
+M_PL_025,Sangiunaria canadensis,Toxomerous geminatus,Plant,Pollinator,1
+M_PL_025,Sangiunaria canadensis,Xylocopa virginica virginica,Plant,Pollinator,1
+M_PL_025,Stellaria pubera,Andrena carlini,Plant,Pollinator,2
+M_PL_025,Stellaria pubera,Andrena erigeniae,Plant,Pollinator,3
+M_PL_025,Stellaria pubera,Andrena nasonii,Plant,Pollinator,8
+M_PL_025,Stellaria pubera,Andrena nigrihirta,Plant,Pollinator,6
+M_PL_025,Stellaria pubera,Andrena personata,Plant,Pollinator,1
+M_PL_025,Stellaria pubera,Augochlora pura,Plant,Pollinator,3
+M_PL_025,Stellaria pubera,Bombylius major,Plant,Pollinator,122
+M_PL_025,Stellaria pubera,Ceratina calcarata,Plant,Pollinator,2
+M_PL_025,Stellaria pubera,Dialictus abanci,Plant,Pollinator,3
+M_PL_025,Stellaria pubera,Gonia sp1 M_PL_025,Plant,Pollinator,4
+M_PL_025,Stellaria pubera,Nomada bishopii,Plant,Pollinator,1
+M_PL_025,Stellaria pubera,Nomada luteola,Plant,Pollinator,3
+M_PL_025,Stellaria pubera,Nomada perplexa,Plant,Pollinator,4
+M_PL_025,Stellaria pubera,Nomada pygmaea,Plant,Pollinator,5
+M_PL_025,Stellaria pubera,Nomada sayi,Plant,Pollinator,1
+M_PL_025,Stellaria pubera,Nomada sp1 M_PL_025,Plant,Pollinator,44
+M_PL_025,Stellaria pubera,Osmia atriventris,Plant,Pollinator,3
+M_PL_025,Stellaria pubera,Osmia conjucta,Plant,Pollinator,7
+M_PL_025,Stellaria pubera,Osmia sp1 M_PL_025,Plant,Pollinator,3
+M_PL_025,Stellaria pubera,Platycheirus obscurus,Plant,Pollinator,1
+M_PL_025,Stellaria pubera,Toxomerous geminatus,Plant,Pollinator,3
+M_PL_025,Thalictrum thalictroides,Andrena erigeniae,Plant,Pollinator,1
+M_PL_025,Thalictrum thalictroides,Bombylius major,Plant,Pollinator,130
+M_PL_025,Thalictrum thalictroides,Ceratina calcarata,Plant,Pollinator,2
+M_PL_025,Thalictrum thalictroides,Dialictus abanci,Plant,Pollinator,6
+M_PL_025,Thalictrum thalictroides,Evylaeus macoupinensis,Plant,Pollinator,1
+M_PL_025,Thalictrum thalictroides,Gonia sp1 M_PL_025,Plant,Pollinator,8
+M_PL_025,Thalictrum thalictroides,Halictid sp1 M_PL_025,Plant,Pollinator,9
+M_PL_025,Thalictrum thalictroides,Nomada sp1 M_PL_025,Plant,Pollinator,1
+M_PL_025,Thalictrum thalictroides,Osmia sp1 M_PL_025,Plant,Pollinator,1
+M_PL_025,Thalictrum thalictroides,Platycheirus obscurus,Plant,Pollinator,2
+M_PL_025,Tiarella cordifolia collina,Apis mellifera,Plant,Pollinator,1
+M_PL_025,Tiarella cordifolia collina,Bombus bimaculatus,Plant,Pollinator,18
+M_PL_025,Tiarella cordifolia collina,Bombylius major,Plant,Pollinator,8
+M_PL_025,Tiarella cordifolia collina,Dialictus cressonii,Plant,Pollinator,1
+M_PL_025,Tiarella cordifolia collina,Ephemoropsis laboriosa,Plant,Pollinator,2
+M_PL_025,Tiarella cordifolia collina,Evylaeus macoupinensis,Plant,Pollinator,1
+M_PL_025,Tiarella cordifolia collina,Osmia conjucta,Plant,Pollinator,1
+M_PL_025,Trillium catesbei,Andrena carlini,Plant,Pollinator,1
+M_PL_025,Trillium catesbei,Bombus bimaculatus,Plant,Pollinator,2
+M_PL_025,Trillium catesbei,Xylocopa virginica virginica,Plant,Pollinator,1
+M_PL_025,Uvularia sessilifolia,Andrena nigrihirta,Plant,Pollinator,15
+M_PL_025,Uvularia sessilifolia,Andrena tridens,Plant,Pollinator,2
+M_PL_025,Uvularia sessilifolia,Andrena ziziaeformis,Plant,Pollinator,1
+M_PL_025,Uvularia sessilifolia,Dialictus abanci,Plant,Pollinator,2
+M_PL_025,Uvularia sessilifolia,Evylaeus macoupinensis,Plant,Pollinator,1
+M_PL_025,Viola papilionacea,Andrena violae,Plant,Pollinator,4
+M_PL_025,Viola papilionacea,Bombylius major,Plant,Pollinator,17
+M_PL_025,Viola papilionacea,Osmia atriventris,Plant,Pollinator,3
+M_PL_025,Viola papilionacea,Osmia conjucta,Plant,Pollinator,2
+M_PL_025,Viola papilionacea,Osmia simillima,Plant,Pollinator,1

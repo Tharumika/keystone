@@ -1,0 +1,38 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_060_20,Antidesma madagascariense,Dysauxes florida,Plant,Pollinator,1
+M_PL_060_20,Antidesma madagascariense,Technomyrmex albipes ,Plant,Pollinator,5
+M_PL_060_20,Euodia obtusifolia,Chaetocnema sp1 M_PL_079,Plant,Pollinator,3
+M_PL_060_20,Gaertnera sp1 M_PL_079,Ahasverus advena ,Plant,Pollinator,1
+M_PL_060_20,Gaertnera sp1 M_PL_079,Apis mellifera,Plant,Pollinator,1
+M_PL_060_20,Gaertnera sp1 M_PL_079,Nacoleia sp1 M_PL_079,Plant,Pollinator,9
+M_PL_060_20,Gaertnera sp1 M_PL_079,Polistes hebraeus,Plant,Pollinator,2
+M_PL_060_20,Gaertnera sp1 M_PL_079,Villa unifasciata,Plant,Pollinator,2
+M_PL_060_20,Labourdonnaisia callophylloides,Apis mellifera,Plant,Pollinator,4
+M_PL_060_20,Olea lancea,Villa unifasciata,Plant,Pollinator,2
+M_PL_060_20,Psathura terniflora,Dysauxes florida,Plant,Pollinator,1
+M_PL_060_20,Psathura terniflora,Villa unifasciata,Plant,Pollinator,5
+M_PL_060_20,Psiadia terebinthina,Ahasverus advena ,Plant,Pollinator,1
+M_PL_060_20,Psiadia terebinthina,Allograpta nasuta,Plant,Pollinator,1
+M_PL_060_20,Psiadia terebinthina,Apis mellifera,Plant,Pollinator,2
+M_PL_060_20,Psiadia terebinthina,Chaetocnema sp1 M_PL_079,Plant,Pollinator,7
+M_PL_060_20,Psiadia terebinthina,Dysauxes florida,Plant,Pollinator,2
+M_PL_060_20,Psiadia terebinthina,Miridae sp1 M_PL_079,Plant,Pollinator,1
+M_PL_060_20,Psiadia terebinthina,Stomorhina lunata,Plant,Pollinator,1
+M_PL_060_20,Psiadia terebinthina,Syritta nigrofemorata,Plant,Pollinator,2
+M_PL_060_20,Psiadia terebinthina,Villa unifasciata,Plant,Pollinator,2
+M_PL_060_20,Psidium cattleianum,Villa unifasciata,Plant,Pollinator,2
+M_PL_060_20,Stillingia lineata,Ahasverus advena ,Plant,Pollinator,5
+M_PL_060_20,Stillingia lineata,Allograpta nasuta,Plant,Pollinator,1
+M_PL_060_20,Stillingia lineata,Nacoleia sp1 M_PL_079,Plant,Pollinator,4
+M_PL_060_20,Stillingia lineata,Orthellia albigena ,Plant,Pollinator,1
+M_PL_060_20,Stillingia lineata,Pachycerina crinicornis ,Plant,Pollinator,1
+M_PL_060_20,Stillingia lineata,Villa unifasciata,Plant,Pollinator,3
+M_PL_060_20,Syzygium coriaceum,Brachymyrmex sp1 M_PL_079,Plant,Pollinator,3
+M_PL_060_20,Syzygium coriaceum,Chaetocnema sp1 M_PL_079,Plant,Pollinator,1
+M_PL_060_20,Syzygium coriaceum,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_20,Syzygium coriaceum,Phorinia sp1 M_PL_079,Plant,Pollinator,1
+M_PL_060_20,Syzygium coriaceum,Technomyrmex albipes ,Plant,Pollinator,4
+M_PL_060_20,Tabernaemontana persicarifolia,Chaetocnema sp1 M_PL_079,Plant,Pollinator,3
+M_PL_060_20,Tabernaemontana persicarifolia,Nacoleia sp1 M_PL_079,Plant,Pollinator,3
+M_PL_060_20,Tristhema mauritiana,Phalanta phalantha,Plant,Pollinator,1
+M_PL_060_20,Tristhema mauritiana,Villa unifasciata,Plant,Pollinator,2

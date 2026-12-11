@@ -1,0 +1,46 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_23,Campnosperma seychellarum,Ceratina tabescens,Plant,Pollinator,1
+M_PL_061_23,Campnosperma seychellarum,Forcipomyia sp1 M_PL_106,Plant,Pollinator,1
+M_PL_061_23,Campnosperma seychellarum,Hemipyrellia sp1 M_PL_106,Plant,Pollinator,1
+M_PL_061_23,Campnosperma seychellarum,Lygistorrhina sp1 M_PL_106,Plant,Pollinator,3
+M_PL_061_23,Campnosperma seychellarum,Rhiparida seychellensis,Plant,Pollinator,1
+M_PL_061_23,Campnosperma seychellarum,Simosyrphus aegyptius,Plant,Pollinator,1
+M_PL_061_23,Chrysobalanus icaco,Apis mellifera,Plant,Pollinator,17
+M_PL_061_23,Chrysobalanus icaco,Hemipyrellia germana,Plant,Pollinator,1
+M_PL_061_23,Chrysobalanus icaco,Nectarinia dussumieri,Plant,Pollinator,1
+M_PL_061_23,Chrysobalanus icaco,Ornidia obesa,Plant,Pollinator,1
+M_PL_061_23,Chrysobalanus icaco,Rhynchium brunneum,Plant,Pollinator,3
+M_PL_061_23,Dillenia ferruginea,Apis mellifera,Plant,Pollinator,11
+M_PL_061_23,Dillenia ferruginea,Hemipyrellia germana,Plant,Pollinator,2
+M_PL_061_23,Dillenia ferruginea,Lasioglossum mahense,Plant,Pollinator,4
+M_PL_061_23,Dillenia ferruginea,Megachile seychellensis,Plant,Pollinator,1
+M_PL_061_23,Dillenia ferruginea,Ornidia obesa,Plant,Pollinator,1
+M_PL_061_23,Dillenia ferruginea,Rhiparida seychellensis,Plant,Pollinator,2
+M_PL_061_23,Dillenia ferruginea,Xylocopa caffra,Plant,Pollinator,1
+M_PL_061_23,Excoecaria benthiamiana,Apis mellifera,Plant,Pollinator,1
+M_PL_061_23,Gastonia crassa,Apis mellifera,Plant,Pollinator,18
+M_PL_061_23,Gastonia crassa,Nectarinia dussumieri,Plant,Pollinator,10
+M_PL_061_23,Glionnetia sericea,Agrius convolvuli,Plant,Pollinator,3
+M_PL_061_23,Memecylon eleagni,Apis mellifera,Plant,Pollinator,8
+M_PL_061_23,Memecylon eleagni,Lasioglossum mahense,Plant,Pollinator,3
+M_PL_061_23,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,32
+M_PL_061_23,Nephrosperma vanhoutteanum,Ceratina tabescens,Plant,Pollinator,4
+M_PL_061_23,Nephrosperma vanhoutteanum,Hemipyrellia germana,Plant,Pollinator,7
+M_PL_061_23,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,36
+M_PL_061_23,Nephrosperma vanhoutteanum,Melanostoma annulipes,Plant,Pollinator,1
+M_PL_061_23,Nephrosperma vanhoutteanum,Neophyllomyza approximatonervis,Plant,Pollinator,2
+M_PL_061_23,Nephrosperma vanhoutteanum,Pachycerina seychellensis,Plant,Pollinator,6
+M_PL_061_23,Nephrosperma vanhoutteanum,Scaptodrosophila sp1 M_PL_106,Plant,Pollinator,4
+M_PL_061_23,Psychotria pervillei,Apis mellifera,Plant,Pollinator,25
+M_PL_061_23,Psychotria pervillei,Lasioglossum mahense,Plant,Pollinator,10
+M_PL_061_23,Psychotria pervillei,Nectarinia dussumieri,Plant,Pollinator,8
+M_PL_061_23,Roscheria melanochaetes,Diptera sp4 M_PL_106,Plant,Pollinator,2
+M_PL_061_23,Roscheria melanochaetes,Diptera sp5 M_PL_106,Plant,Pollinator,7
+M_PL_061_23,Roscheria melanochaetes,Diptera sp6 M_PL_106,Plant,Pollinator,3
+M_PL_061_23,Roscheria melanochaetes,Forcipomyia sp1 M_PL_106,Plant,Pollinator,1
+M_PL_061_23,Roscheria melanochaetes,Neophyllomyza approximatonervis,Plant,Pollinator,3
+M_PL_061_23,Roscheria melanochaetes,Perissoma aenescens,Plant,Pollinator,1
+M_PL_061_23,Roscheria melanochaetes,Rhiparida seychellensis,Plant,Pollinator,6
+M_PL_061_23,Roscheria melanochaetes,Unidentified sp1 M_PL_106,Plant,Pollinator,5
+M_PL_061_23,Roscheria melanochaetes,Unidentified sp2 M_PL_106,Plant,Pollinator,3
+M_PL_061_23,Roscheria melanochaetes,Unidentified sp3 M_PL_106,Plant,Pollinator,2

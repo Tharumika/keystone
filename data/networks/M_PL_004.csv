@@ -1,0 +1,168 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_004,Aralia nudicaulis,Andrena w-scripta,Plant,Pollinator,1
+M_PL_004,Aralia nudicaulis,Andrena wheeleri,Plant,Pollinator,1
+M_PL_004,Aralia nudicaulis,Bombus perplexus,Plant,Pollinator,3
+M_PL_004,Aralia nudicaulis,Bombus terricola,Plant,Pollinator,2
+M_PL_004,Aralia nudicaulis,Bombus vagans,Plant,Pollinator,8
+M_PL_004,Aralia nudicaulis,Cateres pennatus,Plant,Pollinator,1
+M_PL_004,Aralia nudicaulis,Cheilosia tristis,Plant,Pollinator,1
+M_PL_004,Aralia nudicaulis,Dialictus cressoni,Plant,Pollinator,3
+M_PL_004,Aralia nudicaulis,Dialictus imitatus,Plant,Pollinator,1
+M_PL_004,Aralia nudicaulis,Dialictus sp1 M_PL_004,Plant,Pollinator,1
+M_PL_004,Aralia nudicaulis,Eusphalerum convexum,Plant,Pollinator,7
+M_PL_004,Aralia nudicaulis,Eusphalerum phothos,Plant,Pollinator,2
+M_PL_004,Aralia nudicaulis,Eusphalerum sp1 M_PL_004,Plant,Pollinator,31
+M_PL_004,Aralia nudicaulis,Evylaeus quebecensis,Plant,Pollinator,1
+M_PL_004,Aralia nudicaulis,Halictus rubicundus,Plant,Pollinator,1
+M_PL_004,Aralia nudicaulis,Mallota posticata,Plant,Pollinator,1
+M_PL_004,Aralia nudicaulis,Trachysida aspera,Plant,Pollinator,1
+M_PL_004,Chimaphila umbellata,Bombus terricola,Plant,Pollinator,4
+M_PL_004,Chimaphila umbellata,Bombus vagans,Plant,Pollinator,5
+M_PL_004,Chimaphila umbellata,Paramyia nitens,Plant,Pollinator,61
+M_PL_004,Clintonia borealis,Andrena wilkella,Plant,Pollinator,1
+M_PL_004,Clintonia borealis,Bombus ternarius,Plant,Pollinator,2
+M_PL_004,Clintonia borealis,Bombus terricola,Plant,Pollinator,3
+M_PL_004,Clintonia borealis,Bombus vagans,Plant,Pollinator,6
+M_PL_004,Clintonia borealis,Carposcalis confusus,Plant,Pollinator,1
+M_PL_004,Clintonia borealis,Dialictus cressoni,Plant,Pollinator,1
+M_PL_004,Clintonia borealis,Dialictus imitatus,Plant,Pollinator,1
+M_PL_004,Clintonia borealis,Dialictus sp1 M_PL_004,Plant,Pollinator,1
+M_PL_004,Clintonia borealis,Osmia lignaria,Plant,Pollinator,1
+M_PL_004,Clintonia borealis,Parasyrphus relictus,Plant,Pollinator,2
+M_PL_004,Clintonia borealis,Pidonia ruficolis,Plant,Pollinator,1
+M_PL_004,Clintonia borealis,Poanes hobomok,Plant,Pollinator,1
+M_PL_004,Clintonia borealis,Rhopalum sp1 M_PL_004,Plant,Pollinator,1
+M_PL_004,Clintonia borealis,Sarcophaga nearctica,Plant,Pollinator,1
+M_PL_004,Clintonia borealis,Sphaerophoria sp1 M_PL_004,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Acmaeopsoides rufula,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Ancistrocerus sp1 M_PL_004,Plant,Pollinator,2
+M_PL_004,Cornus canadensis,Andrena melanochroa,Plant,Pollinator,3
+M_PL_004,Cornus canadensis,Andrena miranda,Plant,Pollinator,2
+M_PL_004,Cornus canadensis,Andrena nivalis,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Andrena rufosignata,Plant,Pollinator,2
+M_PL_004,Cornus canadensis,Andrena sigmundi,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Andrena thaspii,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Andrena w-scripta,Plant,Pollinator,7
+M_PL_004,Cornus canadensis,Anthaxia expansa,Plant,Pollinator,3
+M_PL_004,Cornus canadensis,Anthonomus sp1 M_PL_004,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Blera badia,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Blera confusa,Plant,Pollinator,10
+M_PL_004,Cornus canadensis,Blera nigripes,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Bombus perplexus,Plant,Pollinator,2
+M_PL_004,Cornus canadensis,Bombus ternarius,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Bombus terricola,Plant,Pollinator,4
+M_PL_004,Cornus canadensis,Bombus vagans,Plant,Pollinator,17
+M_PL_004,Cornus canadensis,Bombylius major,Plant,Pollinator,4
+M_PL_004,Cornus canadensis,Cantharis sp1 M_PL_004,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Celastrina argiolus,Plant,Pollinator,2
+M_PL_004,Cornus canadensis,Chalcosyrphus curvarius,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Chalcosyrphus inarmatus,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Chalcosyrphus memorum,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Chalcosyrphus nigra,Plant,Pollinator,2
+M_PL_004,Cornus canadensis,Cheilosia sialia,Plant,Pollinator,2
+M_PL_004,Cornus canadensis,Crabro sp1 M_PL_004,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Dalopius sp1 M_PL_004,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Dialictus sp1 M_PL_004,Plant,Pollinator,17
+M_PL_004,Cornus canadensis,Eclimus harrisi,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Eudasyphora cyanicolor,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Eusphalerum phothos,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Evodinus monticola,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Evylaeus divergens,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Evylaeus quebecensis,Plant,Pollinator,7
+M_PL_004,Cornus canadensis,Halictus confusus,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Hylaeus basalis,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Judolia montivagans,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Lygus refidorsus,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Mallota posticata,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Nomada sayi,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Orsodacne atra,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Orthoneura pulchella,Plant,Pollinator,2
+M_PL_004,Cornus canadensis,Osmia proxima,Plant,Pollinator,2
+M_PL_004,Cornus canadensis,Paramyia nitens,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Parasyrphus relictus,Plant,Pollinator,7
+M_PL_004,Cornus canadensis,Phaonia serva,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Pidonia ruficolis,Plant,Pollinator,8
+M_PL_004,Cornus canadensis,Pieris napi,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Psithyrus sp1 M_PL_004,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Sarcophaga nearctica,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Sphaerophoria bifurcata,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Sphaerophoria longipilosa,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Sphecodes sp1 M_PL_004,Plant,Pollinator,2
+M_PL_004,Cornus canadensis,Syritta pipiens,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Syritta rectus,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Temnostoma alternans,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Temnostoma balyras,Plant,Pollinator,3
+M_PL_004,Cornus canadensis,Temnostoma barberi,Plant,Pollinator,2
+M_PL_004,Cornus canadensis,Tropidia quadrata,Plant,Pollinator,2
+M_PL_004,Cornus canadensis,Tychius stephensi,Plant,Pollinator,3
+M_PL_004,Cornus canadensis,Xylota bigelowi,Plant,Pollinator,10
+M_PL_004,Cornus canadensis,Xylota hinei,Plant,Pollinator,2
+M_PL_004,Cornus canadensis,Xylota sp1 M_PL_004,Plant,Pollinator,1
+M_PL_004,Cornus canadensis,Zeraea americana,Plant,Pollinator,1
+M_PL_004,Cypripedium acaule,Bombus vagans,Plant,Pollinator,2
+M_PL_004,Cypripedium acaule,Eusphalerum sp1 M_PL_004,Plant,Pollinator,6
+M_PL_004,Linnaea borealis,Bombus vagans,Plant,Pollinator,1
+M_PL_004,Linnaea borealis,Carposcalis confusus,Plant,Pollinator,1
+M_PL_004,Linnaea borealis,Crabro sp1 M_PL_004,Plant,Pollinator,1
+M_PL_004,Linnaea borealis,Dialictus cressoni,Plant,Pollinator,1
+M_PL_004,Linnaea borealis,Dialictus sp1 M_PL_004,Plant,Pollinator,6
+M_PL_004,Linnaea borealis,Eclimus harrisi,Plant,Pollinator,3
+M_PL_004,Linnaea borealis,Eupyses vestris,Plant,Pollinator,1
+M_PL_004,Linnaea borealis,Eusphalerum sp1 M_PL_004,Plant,Pollinator,2
+M_PL_004,Linnaea borealis,Evylaeus quebecensis,Plant,Pollinator,3
+M_PL_004,Linnaea borealis,Fannia ungulata,Plant,Pollinator,2
+M_PL_004,Linnaea borealis,Hylaeus ellipticus,Plant,Pollinator,5
+M_PL_004,Linnaea borealis,Hylaeus stevensi,Plant,Pollinator,1
+M_PL_004,Linnaea borealis,Melagyna lasiophthalma,Plant,Pollinator,1
+M_PL_004,Linnaea borealis,Osmia proxima,Plant,Pollinator,1
+M_PL_004,Linnaea borealis,Osmia pumila,Plant,Pollinator,1
+M_PL_004,Linnaea borealis,Passaloecus sp1 M_PL_004,Plant,Pollinator,1
+M_PL_004,Linnaea borealis,Phaonia serva,Plant,Pollinator,2
+M_PL_004,Linnaea borealis,Pyrophaena rosarum,Plant,Pollinator,1
+M_PL_004,Linnaea borealis,Sphaerophoria bifurcata,Plant,Pollinator,1
+M_PL_004,Linnaea borealis,Sphaerophoria sp1 M_PL_004,Plant,Pollinator,1
+M_PL_004,Linnaea borealis,Zeraea americana,Plant,Pollinator,1
+M_PL_004,Maianthemum canadense,Agiotes stabilis,Plant,Pollinator,2
+M_PL_004,Maianthemum canadense,Andrena miranda,Plant,Pollinator,1
+M_PL_004,Maianthemum canadense,Andrena nivalis,Plant,Pollinator,1
+M_PL_004,Maianthemum canadense,Bombus vagans,Plant,Pollinator,1
+M_PL_004,Maianthemum canadense,Bombylius major,Plant,Pollinator,3
+M_PL_004,Maianthemum canadense,Bombylius pigmaeus,Plant,Pollinator,1
+M_PL_004,Maianthemum canadense,Carposcalis confusus,Plant,Pollinator,1
+M_PL_004,Maianthemum canadense,Cheilosia slossonae,Plant,Pollinator,1
+M_PL_004,Maianthemum canadense,Dialictus cressoni,Plant,Pollinator,3
+M_PL_004,Maianthemum canadense,Dialictus sp1 M_PL_004,Plant,Pollinator,14
+M_PL_004,Maianthemum canadense,Eremomyioides setosa,Plant,Pollinator,1
+M_PL_004,Maianthemum canadense,Eusphalerum sp1 M_PL_004,Plant,Pollinator,1
+M_PL_004,Maianthemum canadense,Evylaeus divergens,Plant,Pollinator,1
+M_PL_004,Maianthemum canadense,Evylaeus quebecensis,Plant,Pollinator,1
+M_PL_004,Maianthemum canadense,Halictus rubicundus,Plant,Pollinator,1
+M_PL_004,Maianthemum canadense,Melagyna lasiophthalma,Plant,Pollinator,1
+M_PL_004,Maianthemum canadense,Nomada cuneata,Plant,Pollinator,1
+M_PL_004,Maianthemum canadense,Orthoneura pulchella,Plant,Pollinator,1
+M_PL_004,Maianthemum canadense,Parasyrphus relictus,Plant,Pollinator,41
+M_PL_004,Maianthemum canadense,Pegohylemyia fugax,Plant,Pollinator,1
+M_PL_004,Maianthemum canadense,Phalaenophana pyramusalis,Plant,Pollinator,1
+M_PL_004,Maianthemum canadense,Sphaerophoria bifurcata,Plant,Pollinator,1
+M_PL_004,Maianthemum canadense,Sphaerophoria sp1 M_PL_004,Plant,Pollinator,1
+M_PL_004,Maianthemum canadense,Thamnotettix confinis,Plant,Pollinator,1
+M_PL_004,Maianthemum canadense,Tropidia quadrata,Plant,Pollinator,2
+M_PL_004,Maianthemum canadense,Xylota hinei,Plant,Pollinator,1
+M_PL_004,Medeola virginiana,Ephemerella sp1 M_PL_004,Plant,Pollinator,1
+M_PL_004,Oxalis montana,Cheilosia pallipes,Plant,Pollinator,2
+M_PL_004,Oxalis montana,Dialictus sp1 M_PL_004,Plant,Pollinator,1
+M_PL_004,Oxalis montana,Eusphalerum convexum,Plant,Pollinator,1
+M_PL_004,Oxalis montana,Eusphalerum phothos,Plant,Pollinator,11
+M_PL_004,Oxalis montana,Eusphalerum sp1 M_PL_004,Plant,Pollinator,64
+M_PL_004,Oxalis montana,Melanostoma sp1 M_PL_004,Plant,Pollinator,2
+M_PL_004,Pyrola secunda,Bombus vagans,Plant,Pollinator,1
+M_PL_004,Pyrola secunda,Dialictus sp1 M_PL_004,Plant,Pollinator,1
+M_PL_004,Pyrola secunda,Hoplitis producta,Plant,Pollinator,1
+M_PL_004,Pyrola secunda,Vespula arenaria,Plant,Pollinator,1
+M_PL_004,Trientalis borealis,Carposcalis confusus,Plant,Pollinator,1
+M_PL_004,Trientalis borealis,Carposcalis obscura,Plant,Pollinator,1
+M_PL_004,Trientalis borealis,Sphaerophoria bifurcata,Plant,Pollinator,1
+M_PL_004,Trillium undulatum,Anthaxia expansa,Plant,Pollinator,1
+M_PL_004,Trillium undulatum,Carposcalis confusus,Plant,Pollinator,1
+M_PL_004,Trillium undulatum,Dialictus sp1 M_PL_004,Plant,Pollinator,1
+M_PL_004,Trillium undulatum,Sphaerophoria bifurcata,Plant,Pollinator,1

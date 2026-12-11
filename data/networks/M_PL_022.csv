@@ -1,0 +1,84 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_022,Adesmia haemisphaerica,Anthidium chubuti,Plant,Pollinator,1
+M_PL_022,Adesmia haemisphaerica,Megachile sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Adesmia haemisphaerica,Megachile sp2 M_PL_022,Plant,Pollinator,1
+M_PL_022,Adesmia haemisphaerica,Phulia sp2 M_PL_022,Plant,Pollinator,1
+M_PL_022,Adesmia haemisphaerica,Unidentified sp5 M_PL_022,Plant,Pollinator,1
+M_PL_022,Astragalus cruckshanksii,Megachile sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Astragalus nivicola,Geron sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Astragalus nivicola,Megachile sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Astragalus nivicola,Megachile sp2 M_PL_022,Plant,Pollinator,1
+M_PL_022,Azorella monanthos,Chlorobrachycoma versicolor ,Plant,Pollinator,1
+M_PL_022,Azorella monanthos,Coccinela anchoralis,Plant,Pollinator,1
+M_PL_022,Azorella monanthos,Ichneumonidae sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Azorella monanthos,Liphantus sp2 M_PL_022,Plant,Pollinator,1
+M_PL_022,Azorella monanthos,Microcerella rusca ,Plant,Pollinator,1
+M_PL_022,Azorella monanthos,Mosillus sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Azorella monanthos,Podagritus sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Azorella monanthos,Thyridanthrax sp2 M_PL_022,Plant,Pollinator,1
+M_PL_022,Azorella monanthos,Thyridanthrax sp4 M_PL_022,Plant,Pollinator,1
+M_PL_022,Azorella monanthos,Unidentified sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Azorella monanthos,Unidentified sp2 M_PL_022,Plant,Pollinator,1
+M_PL_022,Azorella monanthos,Unidentified sp5 M_PL_022,Plant,Pollinator,1
+M_PL_022,Calandrinia caespitosa,Hypodinerus sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Cerastium arvense,Calliphoridae sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Cerastium arvense,Tropidia notata,Plant,Pollinator,1
+M_PL_022,Discaria nana,Agrotis ipsilon ,Plant,Pollinator,1
+M_PL_022,Discaria nana,Chironomidae sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Discaria nana,Chlorobrachycoma versicolor ,Plant,Pollinator,1
+M_PL_022,Discaria nana,Dasybaris chillan ,Plant,Pollinator,1
+M_PL_022,Discaria nana,Dolichogyna sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Discaria nana,Geron sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Discaria nana,Hypodinerus sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Discaria nana,Hypodinerus sp2 M_PL_022,Plant,Pollinator,1
+M_PL_022,Discaria nana,Issoria lathonioides,Plant,Pollinator,1
+M_PL_022,Discaria nana,Microcerella rusca ,Plant,Pollinator,1
+M_PL_022,Discaria nana,Peridroma saucia ,Plant,Pollinator,1
+M_PL_022,Discaria nana,Phulia sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Discaria nana,Pseudoleucania nobilis ,Plant,Pollinator,1
+M_PL_022,Discaria nana,Pseudoleucania sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Discaria nana,Tamseuxoa ingoufii ,Plant,Pollinator,1
+M_PL_022,Discaria nana,Thyridanthrax sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Discaria nana,Thyridanthrax sp2 M_PL_022,Plant,Pollinator,1
+M_PL_022,Discaria nana,Thyridanthrax sp3 M_PL_022,Plant,Pollinator,1
+M_PL_022,Discaria nana,Tropidia notata,Plant,Pollinator,1
+M_PL_022,Discaria nana,Unidentified sp2 M_PL_022,Plant,Pollinator,1
+M_PL_022,Discaria nana,Unidentified sp3 M_PL_022,Plant,Pollinator,1
+M_PL_022,Epilobium nivale ,Chilimelissa sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Hypochoeris montana ,Astylus sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Jaborosa laciniata ,Liphantus sp2 M_PL_022,Plant,Pollinator,1
+M_PL_022,Jaborosa laciniata ,Mosillus sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Jaborosa laciniata ,Unidentified sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Jaborosa laciniata ,Unidentified sp2 M_PL_022,Plant,Pollinator,1
+M_PL_022,Jaborosa laciniata ,Unidentified sp4 M_PL_022,Plant,Pollinator,1
+M_PL_022,Leuceria candidissima ,Liphantus sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Loasa incurva ,Anthidium chubuti,Plant,Pollinator,1
+M_PL_022,Menonvillea hookeri ,Thysanoptera sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Montiopsis gilliesii ,Chilimelissa sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Montiopsis gilliesii ,Geron sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Oxalis erythrorhiza,Astylus sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Oxalis erythrorhiza,Chilimelissa sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Perezia pilifera,Chilimelissa sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Perezia pilifera,Geron sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Phacelia secunda,Chilimelissa farellones ,Plant,Pollinator,1
+M_PL_022,Phacelia secunda,Chironomidae sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Phacelia secunda,Megachile sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Phacelia secunda,Unidentified sp2 M_PL_022,Plant,Pollinator,1
+M_PL_022,Phacelia secunda,Unidentified sp5 M_PL_022,Plant,Pollinator,1
+M_PL_022,Phacelia secunda,Unidentified sp6 M_PL_022,Plant,Pollinator,1
+M_PL_022,Senecio looseri ,Megachile sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Senecio looseri ,Megachile sp2 M_PL_022,Plant,Pollinator,1
+M_PL_022,Senecio looseri ,Pyrgus fides ,Plant,Pollinator,1
+M_PL_022,Senecio looseri ,Spinoliella sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Senecio looseri ,Thysanoptera sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Senecio looseri ,Unidentified sp5 M_PL_022,Plant,Pollinator,1
+M_PL_022,Senecio tricephalus ,Ichneumonidae sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Senecio tricephalus ,Thysanoptera sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Sisyrinchium junceum,Alloscirtetica antarctica ,Plant,Pollinator,1
+M_PL_022,Sisyrinchium junceum,Alloscirtetica sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Sisyrinchium junceum,Anthidium chubuti,Plant,Pollinator,1
+M_PL_022,Sisyrinchium junceum,Liphantus sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Sisyrinchium junceum,Megachile sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Sisyrinchium junceum,Megachile sp2 M_PL_022,Plant,Pollinator,1
+M_PL_022,Tarasa humilis ,Megachile sp1 M_PL_022,Plant,Pollinator,1
+M_PL_022,Tarasa humilis ,Spinoliella sp1 M_PL_022,Plant,Pollinator,1

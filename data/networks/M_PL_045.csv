@@ -1,0 +1,64 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_045,Campanula gieseckiana,Acarina sp1 M_PL_045,Plant,Pollinator,10
+M_PL_045,Campanula gieseckiana,Delia sp1 M_PL_045,Plant,Pollinator,2
+M_PL_045,Campanula gieseckiana,Dolichopus sp1 M_PL_045,Plant,Pollinator,1
+M_PL_045,Campanula gieseckiana,Eupeodes curtus,Plant,Pollinator,1
+M_PL_045,Campanula gieseckiana,Platycheirus groenlandicus,Plant,Pollinator,1
+M_PL_045,Campanula gieseckiana,Platycheirus lundbecki,Plant,Pollinator,1
+M_PL_045,Campanula gieseckiana,Protophormia terranovae,Plant,Pollinator,1
+M_PL_045,Campanula gieseckiana,Unidentified sp3 M_PL_045,Plant,Pollinator,1
+M_PL_045,Campanula gieseckiana,Unidentified sp8 M_PL_045,Plant,Pollinator,1
+M_PL_045,Cassiope tetragona,Unidentified sp6 M_PL_045,Plant,Pollinator,1
+M_PL_045,Cerastium alpinum,Eupeodes curtus,Plant,Pollinator,1
+M_PL_045,Cerastium alpinum,Sphaerophoria scripta,Plant,Pollinator,1
+M_PL_045,Cerastium alpinum,Thysanoptera sp1 M_PL_045,Plant,Pollinator,1
+M_PL_045,Dryas integrifolia,Eupeodes curtus,Plant,Pollinator,2
+M_PL_045,Dryas integrifolia,Eupeodes luniger,Plant,Pollinator,1
+M_PL_045,Dryas integrifolia,Lasiomma sp1 M_PL_045,Plant,Pollinator,1
+M_PL_045,Dryas integrifolia,Nysius groenlandicus,Plant,Pollinator,2
+M_PL_045,Dryas integrifolia,Pegomya sp1 M_PL_045,Plant,Pollinator,1
+M_PL_045,Dryas integrifolia,Platycheirus hyperboreus,Plant,Pollinator,2
+M_PL_045,Dryas integrifolia,Platycheirus lundbecki,Plant,Pollinator,2
+M_PL_045,Dryas integrifolia,Sphaerophoria scripta,Plant,Pollinator,1
+M_PL_045,Dryas integrifolia,Spilogona sp1 M_PL_045,Plant,Pollinator,1
+M_PL_045,Dryas integrifolia,Thysanoptera sp1 M_PL_045,Plant,Pollinator,3
+M_PL_045,Dryas integrifolia,Unidentified sp1 M_PL_045,Plant,Pollinator,6
+M_PL_045,Dryas integrifolia,Unidentified sp2 M_PL_045,Plant,Pollinator,1
+M_PL_045,Dryas integrifolia,Unidentified sp3 M_PL_045,Plant,Pollinator,4
+M_PL_045,Dryas integrifolia,Unidentified sp9 M_PL_045,Plant,Pollinator,1
+M_PL_045,Epilobium latifolium,Nysius groenlandicus,Plant,Pollinator,2
+M_PL_045,Ledum palustre,Dolichopus sp1 M_PL_045,Plant,Pollinator,3
+M_PL_045,Ledum palustre,Thysanoptera sp1 M_PL_045,Plant,Pollinator,1
+M_PL_045,Ledum palustre,Unidentified sp1 M_PL_045,Plant,Pollinator,5
+M_PL_045,Ledum palustre,Unidentified sp2 M_PL_045,Plant,Pollinator,1
+M_PL_045,Ledum palustre,Unidentified sp4 M_PL_045,Plant,Pollinator,1
+M_PL_045,Ledum palustre,Unidentified sp5 M_PL_045,Plant,Pollinator,1
+M_PL_045,Pedicularis flammea,Unidentified sp1 M_PL_045,Plant,Pollinator,1
+M_PL_045,Polygonum viviparum,Eupeodes curtus,Plant,Pollinator,1
+M_PL_045,Polygonum viviparum,Nysius groenlandicus,Plant,Pollinator,5
+M_PL_045,Polygonum viviparum,Sympsitis zetterstedtii,Plant,Pollinator,1
+M_PL_045,Polygonum viviparum,Unidentified sp1 M_PL_045,Plant,Pollinator,1
+M_PL_045,Polygonum viviparum,Unidentified sp4 M_PL_045,Plant,Pollinator,1
+M_PL_045,Potentilla rubricaulis,Nysius groenlandicus,Plant,Pollinator,1
+M_PL_045,Pyrola grandiflora,Eupeodes curtus,Plant,Pollinator,1
+M_PL_045,Rhododendron lapponicum,Thysanoptera sp1 M_PL_045,Plant,Pollinator,1
+M_PL_045,Rhododendron lapponicum,Unidentified sp2 M_PL_045,Plant,Pollinator,3
+M_PL_045,Salix sp1 M_PL_045,Coccinella transversoguttata,Plant,Pollinator,1
+M_PL_045,Salix sp1 M_PL_045,Spilogona sp1 M_PL_045,Plant,Pollinator,1
+M_PL_045,Salix sp1 M_PL_045,Unidentified sp1 M_PL_045,Plant,Pollinator,1
+M_PL_045,Salix sp1 M_PL_045,Unidentified sp2 M_PL_045,Plant,Pollinator,1
+M_PL_045,Saxifraga caespitosa,Unidentified sp2 M_PL_045,Plant,Pollinator,1
+M_PL_045,Saxifraga tricuspidata,Spilogona sp1 M_PL_045,Plant,Pollinator,2
+M_PL_045,Saxifraga tricuspidata,Thysanoptera sp1 M_PL_045,Plant,Pollinator,3
+M_PL_045,Saxifraga tricuspidata,Unidentified sp1 M_PL_045,Plant,Pollinator,45
+M_PL_045,Saxifraga tricuspidata,Unidentified sp2 M_PL_045,Plant,Pollinator,1
+M_PL_045,Saxifraga tricuspidata,Unidentified sp3 M_PL_045,Plant,Pollinator,1
+M_PL_045,Saxifraga tricuspidata,Unidentified sp7 M_PL_045,Plant,Pollinator,1
+M_PL_045,Silene acaulis,Pegomya sp1 M_PL_045,Plant,Pollinator,1
+M_PL_045,Silene acaulis,Platycheirus hyperboreus,Plant,Pollinator,1
+M_PL_045,Silene acaulis,Unidentified sp1 M_PL_045,Plant,Pollinator,1
+M_PL_045,Silene acaulis,Unidentified sp2 M_PL_045,Plant,Pollinator,1
+M_PL_045,Silene acaulis,Unidentified sp3 M_PL_045,Plant,Pollinator,2
+M_PL_045,Vaccinium uliginosum,Unidentified sp1 M_PL_045,Plant,Pollinator,1
+M_PL_045,Vaccinium uliginosum,Unidentified sp2 M_PL_045,Plant,Pollinator,1
+M_PL_045,Viscaria alpina,Nysius groenlandicus,Plant,Pollinator,2

@@ -1,0 +1,53 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_011,Dracaena concinna,Phelsuma ornata,Plant,Pollinator,1
+M_PL_011,Dracaena concinna,Syrphid sp1 M_PL_011,Plant,Pollinator,1
+M_PL_011,Gastonia mauritiana,Apis mellifera,Plant,Pollinator,1
+M_PL_011,Gastonia mauritiana,Leptotes pirithous,Plant,Pollinator,1
+M_PL_011,Gastonia mauritiana,Lucilia sp1 M_PL_011,Plant,Pollinator,1
+M_PL_011,Gastonia mauritiana,Ornidia obesa,Plant,Pollinator,1
+M_PL_011,Gastonia mauritiana,Phelsuma ornata,Plant,Pollinator,1
+M_PL_011,Gastonia mauritiana,Protaetia aurichalcea,Plant,Pollinator,1
+M_PL_011,Gastonia mauritiana,Unidentified sp1 M_PL_011,Plant,Pollinator,1
+M_PL_011,Gastonia mauritiana,Unidentified sp4 M_PL_011,Plant,Pollinator,1
+M_PL_011,Hibiscus tiliaceus,Apis mellifera,Plant,Pollinator,1
+M_PL_011,Hibiscus tiliaceus,Phelsuma ornata,Plant,Pollinator,1
+M_PL_011,Ipomoea macrantha,Apis mellifera,Plant,Pollinator,1
+M_PL_011,Leucaena leucocephala,Apis mellifera,Plant,Pollinator,1
+M_PL_011,Leucaena leucocephala,Phelsuma ornata,Plant,Pollinator,1
+M_PL_011,Leucaena leucocephala,Unidentified sp1 M_PL_011,Plant,Pollinator,1
+M_PL_011,Morinda citrifolia,Apis mellifera,Plant,Pollinator,1
+M_PL_011,Morinda citrifolia,Leptotes pirithous,Plant,Pollinator,1
+M_PL_011,Morinda citrifolia,Phelsuma ornata,Plant,Pollinator,1
+M_PL_011,Passiflora suberosa,Apis mellifera,Plant,Pollinator,1
+M_PL_011,Passiflora suberosa,Phelsuma ornata,Plant,Pollinator,1
+M_PL_011,Pemphis acidula,Apis mellifera,Plant,Pollinator,1
+M_PL_011,Pemphis acidula,Leptotes pirithous,Plant,Pollinator,1
+M_PL_011,Pemphis acidula,Phalantha phalantha,Plant,Pollinator,1
+M_PL_011,Pemphis acidula,Phelsuma ornata,Plant,Pollinator,1
+M_PL_011,Pemphis acidula,Unidentified sp1 M_PL_011,Plant,Pollinator,1
+M_PL_011,Pemphis acidula,Xylocopa fenestrata,Plant,Pollinator,1
+M_PL_011,Scaevola sericea,Apis mellifera,Plant,Pollinator,1
+M_PL_011,Scaevola sericea,Phelsuma ornata,Plant,Pollinator,1
+M_PL_011,Scaevola sericea,Unidentified sp2 M_PL_011,Plant,Pollinator,1
+M_PL_011,Scaevola sericea,Xylocopa fenestrata,Plant,Pollinator,1
+M_PL_011,Stachytapheta jamaicensis,Apis mellifera,Plant,Pollinator,1
+M_PL_011,Stachytapheta jamaicensis,Leptotes pirithous,Plant,Pollinator,1
+M_PL_011,Stachytapheta jamaicensis,Phalantha phalantha,Plant,Pollinator,1
+M_PL_011,Stachytapheta jamaicensis,Syrphid sp1 M_PL_011,Plant,Pollinator,1
+M_PL_011,Stachytapheta jamaicensis,Unidentified sp1 M_PL_011,Plant,Pollinator,1
+M_PL_011,Stachytapheta jamaicensis,Unidentified sp3 M_PL_011,Plant,Pollinator,1
+M_PL_011,Suriana maritima,Leptotes pirithous,Plant,Pollinator,1
+M_PL_011,Suriana maritima,Unidentified sp2 M_PL_011,Plant,Pollinator,1
+M_PL_011,Thespesia populnea,Apis mellifera,Plant,Pollinator,1
+M_PL_011,Thespesia populnea,Phelsuma ornata,Plant,Pollinator,1
+M_PL_011,Thespesia populnea,Unidentified sp1 M_PL_011,Plant,Pollinator,1
+M_PL_011,Thespesia populnea,Unidentified sp3 M_PL_011,Plant,Pollinator,1
+M_PL_011,Tourneortia argentea,Apis mellifera,Plant,Pollinator,1
+M_PL_011,Tourneortia argentea,Phelsuma ornata,Plant,Pollinator,1
+M_PL_011,Tourneortia argentea,Syrphid sp1 M_PL_011,Plant,Pollinator,1
+M_PL_011,Tourneortia argentea,Unidentified sp4 M_PL_011,Plant,Pollinator,1
+M_PL_011,Turnera angustifolia,Apis mellifera,Plant,Pollinator,1
+M_PL_011,Turnera angustifolia,Unidentified sp1 M_PL_011,Plant,Pollinator,1
+M_PL_011,Turnera angustifolia,Unidentified sp2 M_PL_011,Plant,Pollinator,1
+M_PL_011,Turnera angustifolia,Unidentified sp3 M_PL_011,Plant,Pollinator,1
+M_PL_011,Turnera angustifolia,Xylocopa fenestrata,Plant,Pollinator,1

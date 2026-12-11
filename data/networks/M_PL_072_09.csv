@@ -1,0 +1,133 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_072_09,Abutilon terminale,Bombyliidae sp2 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Achyrocline satureoides,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_09,Achyrocline satureoides,Brachygastra lechiguana,Plant,Pollinator,1
+M_PL_072_09,Achyrocline satureoides,Camponotus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Achyrocline satureoides,Chrysodina sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Achyrocline satureoides,Palpada sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Achyrocline satureoides,Polybia scutellaris,Plant,Pollinator,1
+M_PL_072_09,Alophia lahue,Astylus quadrilineatus,Plant,Pollinator,1
+M_PL_072_09,Apodanthera sagitifolia,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_09,Baccharis articulata,Astylus quadrilineatus,Plant,Pollinator,1
+M_PL_072_09,Baccharis articulata,Augochloropsis sp2 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Baccharis articulata,Palpada sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Baccharis articulata,Sarcophagidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Baccharis tandilensis,Anthomyiidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Baccharis tandilensis,Apis mellifera,Plant,Pollinator,1
+M_PL_072_09,Baccharis tandilensis,Astylus quadrilineatus,Plant,Pollinator,1
+M_PL_072_09,Baccharis tandilensis,Chrysodina sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Baccharis tandilensis,Harmonia axyrides,Plant,Pollinator,1
+M_PL_072_09,Baccharis tandilensis,Platycheirus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Baccharis tandilensis,Polistes sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Baccharis tandilensis,Polybia scutellaris,Plant,Pollinator,1
+M_PL_072_09,Baccharis tandilensis,Tatochila autodice,Plant,Pollinator,1
+M_PL_072_09,Baccharis tandilensis,Vanessa sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Baccharis tandilensis,Xylocopa ciliata,Plant,Pollinator,1
+M_PL_072_09,Commelina erecta,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_09,Echium plantagineum,Apis mellifera,Plant,Pollinator,1
+M_PL_072_09,Eryngium stenophyllum,Allograpta sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Eryngium stenophyllum,Anthomyiidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Eryngium stenophyllum,Apis mellifera,Plant,Pollinator,1
+M_PL_072_09,Eryngium stenophyllum,Astylus quadrilineatus,Plant,Pollinator,1
+M_PL_072_09,Eryngium stenophyllum,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_09,Eryngium stenophyllum,Augochlorella ephyra,Plant,Pollinator,1
+M_PL_072_09,Eryngium stenophyllum,Augochloropsis sp2 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Eryngium stenophyllum,Brachygastra lechiguana,Plant,Pollinator,1
+M_PL_072_09,Eryngium stenophyllum,Camponotus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Eryngium stenophyllum,Chalcidoidea sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Eryngium stenophyllum,Chauliognathus scriptus,Plant,Pollinator,1
+M_PL_072_09,Eryngium stenophyllum,Cochliomyia macellaria,Plant,Pollinator,1
+M_PL_072_09,Eryngium stenophyllum,Colletes sp2 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Eryngium stenophyllum,Drosophilidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Eryngium stenophyllum,Hedriodiscus pulcher,Plant,Pollinator,1
+M_PL_072_09,Eryngium stenophyllum,Lucilia sericata,Plant,Pollinator,1
+M_PL_072_09,Eryngium stenophyllum,Mordellidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Eryngium stenophyllum,Palpada sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Eryngium stenophyllum,Platycheirus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Eryngium stenophyllum,Polistes sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Eryngium stenophyllum,Polybia scutellaris,Plant,Pollinator,1
+M_PL_072_09,Eryngium stenophyllum,Ruizantheda divaricata,Plant,Pollinator,1
+M_PL_072_09,Eryngium stenophyllum,Sarcophagidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Eryngium stenophyllum,Tachypompilus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Eryngium stenophyllum,Toxomerus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Eupatorium subhastatum,Apis mellifera,Plant,Pollinator,1
+M_PL_072_09,Eupatorium subhastatum,Pampasatyrus gyrtone,Plant,Pollinator,1
+M_PL_072_09,Eupatorium subhastatum,Prionyx sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Eupatorium tenacetifolium,Apis mellifera,Plant,Pollinator,1
+M_PL_072_09,Eupatorium tenacetifolium,Astylus quadrilineatus,Plant,Pollinator,1
+M_PL_072_09,Eupatorium tenacetifolium,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_09,Eupatorium tenacetifolium,Augochlorella ephyra,Plant,Pollinator,1
+M_PL_072_09,Eupatorium tenacetifolium,Augochloropsis sp2 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Eupatorium tenacetifolium,Campsomeris bistrimacula,Plant,Pollinator,1
+M_PL_072_09,Eupatorium tenacetifolium,Corticea immocerina,Plant,Pollinator,1
+M_PL_072_09,Eupatorium tenacetifolium,Dactylozodes sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Eupatorium tenacetifolium,Lerodea eufala,Plant,Pollinator,1
+M_PL_072_09,Eupatorium tenacetifolium,Palpada sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Eupatorium tenacetifolium,Vanessa sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Habranthus andersoni,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_09,Habranthus gracilifolius,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_09,Habranthus gracilifolius,Augochlorella ephyra,Plant,Pollinator,1
+M_PL_072_09,Habranthus gracilifolius,Phalacridae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Hypochaeris pampasica,Augochlorella ephyra,Plant,Pollinator,1
+M_PL_072_09,Hypochaeris rosengurtii,Toxomerus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Hypochaeris rosengurtii,Vanessa sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Hysterionica pinifolia,Anthomyiidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Hysterionica pinifolia,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_09,Hysterionica pinifolia,Augochlorella ephyra,Plant,Pollinator,1
+M_PL_072_09,Hysterionica pinifolia,Bombyliidae sp2 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Hysterionica pinifolia,Coelioxys sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Hysterionica pinifolia,Drosophilidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Hysterionica pinifolia,Euptoieta claudia hortensia,Plant,Pollinator,1
+M_PL_072_09,Hysterionica pinifolia,Pyrgus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Hysterionica pinifolia,Strymon eurytulus,Plant,Pollinator,1
+M_PL_072_09,Lathyrus pubescens,Astylus quadrilineatus,Plant,Pollinator,1
+M_PL_072_09,Lathyrus pubescens,Bombus bellicosus,Plant,Pollinator,1
+M_PL_072_09,Lathyrus pubescens,Xylocopa ciliata,Plant,Pollinator,1
+M_PL_072_09,Oxalis articulata,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_09,Oxalis articulata,Bombyliidae sp2 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Oxalis articulata,Chilicola sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Oxalis articulata,Panurgillus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Oxalis articulata,Tatochila autodice,Plant,Pollinator,1
+M_PL_072_09,Pavonia cymbalaria,Bombyliidae sp2 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Rapistrum rugosum,Augochlorella ephyra,Plant,Pollinator,1
+M_PL_072_09,Rodophiala bifida,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_09,Rodophiala bifida,Panurgillus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Rodophiala bifida,Phalacridae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Senecio bravensis,Allograpta sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Senecio bravensis,Anthomyiidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Senecio bravensis,Apis mellifera,Plant,Pollinator,1
+M_PL_072_09,Senecio bravensis,Astylus quadrilineatus,Plant,Pollinator,1
+M_PL_072_09,Senecio bravensis,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_09,Senecio bravensis,Augochlorella ephyra,Plant,Pollinator,1
+M_PL_072_09,Senecio bravensis,Augochloropsis sp2 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Senecio bravensis,Bombus bellicosus,Plant,Pollinator,1
+M_PL_072_09,Senecio bravensis,Camponotus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Senecio bravensis,Chrysodina sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Senecio bravensis,Copestylum sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Senecio bravensis,Corticea immocerina,Plant,Pollinator,1
+M_PL_072_09,Senecio bravensis,Eristalis tenax,Plant,Pollinator,1
+M_PL_072_09,Senecio bravensis,Lerodea eufala,Plant,Pollinator,1
+M_PL_072_09,Senecio bravensis,Palpada sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Senecio bravensis,Platycheirus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Senecio bravensis,Toxomerus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Senecio bravensis,Vanessa sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Senecio madagascariensis,Astylus quadrilineatus,Plant,Pollinator,1
+M_PL_072_09,Senecio madagascariensis,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_09,Senecio madagascariensis,Eristalis tenax,Plant,Pollinator,1
+M_PL_072_09,Senecio madagascariensis,Lerodea eufala,Plant,Pollinator,1
+M_PL_072_09,Senecio madagascariensis,Toxomerus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Senecio selloi,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_09,Sisyrinchium iridifolium,Astylus quadrilineatus,Plant,Pollinator,1
+M_PL_072_09,Spilanthes stolonifera,Astylus quadrilineatus,Plant,Pollinator,1
+M_PL_072_09,Spilanthes stolonifera,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_09,Spilanthes stolonifera,Augochlorella ephyra,Plant,Pollinator,1
+M_PL_072_09,Stevia satureiifolia,Apis mellifera,Plant,Pollinator,1
+M_PL_072_09,Stevia satureiifolia,Astylus quadrilineatus,Plant,Pollinator,1
+M_PL_072_09,Stevia satureiifolia,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_09,Stevia satureiifolia,Copestylum sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Stevia satureiifolia,Corticea immocerina,Plant,Pollinator,1
+M_PL_072_09,Stevia satureiifolia,Toxomerus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Vernonia echioides,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_09,Vernonia echioides,Augochlorella ephyra,Plant,Pollinator,1
+M_PL_072_09,Vernonia echioides,Dactylozodes sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_09,Vernonia echioides,Gaesischia sp1 M_PL_072,Plant,Pollinator,1

@@ -2,7 +2,7 @@
 
 This work has used the Web of Life database (www.web-of-life.es).
 
-The edge lists were downloaded from the Web of Life API on 12 December 2026. Netzschleuder catalogs the same networks and their sizes at https://networks.skewed.de/net/web_of_life. The files here are the Web of Life CSVs.
+The edge lists were downloaded from the Web of Life API on 12 December 2026. `catalog.csv` indexes the 174 pollination networks that contain visits. Five parent ids in the database (M_PL_060, M_PL_061, M_PL_069, M_PL_072, M_PL_074) have no edges of their own; their sites are separate files. Netzschleuder catalogs the same networks and their sizes at https://networks.skewed.de/net/web_of_life. The files here are the Web of Life CSVs.
 
 A row is one recorded visit. An insect with no other plant has no other plant in that study. The study did not record the rest of its diet.
 

@@ -1,0 +1,107 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_008,Adenocarpus viscosus,Geron hesperidon,Plant,Pollinator,1
+M_PL_008,Adenocarpus viscosus,Osmia canariensis,Plant,Pollinator,1
+M_PL_008,Argyranthemum teneriffae,Apis mellifera,Plant,Pollinator,1
+M_PL_008,Argyranthemum teneriffae,Cephalodromia sp1 M_PL_008,Plant,Pollinator,1
+M_PL_008,Argyranthemum teneriffae,Drosophila sp1 M_PL_008,Plant,Pollinator,1
+M_PL_008,Argyranthemum teneriffae,Geron hesperidon,Plant,Pollinator,1
+M_PL_008,Argyranthemum teneriffae,Linnaemyia soror,Plant,Pollinator,1
+M_PL_008,Argyranthemum teneriffae,Lucilia sericata,Plant,Pollinator,1
+M_PL_008,Argyranthemum teneriffae,Unidentified sp1 M_PL_008,Plant,Pollinator,1
+M_PL_008,Echium wildpretii,Anastoechus latifrons,Plant,Pollinator,1
+M_PL_008,Echium wildpretii,Anthophora alluaudi,Plant,Pollinator,1
+M_PL_008,Echium wildpretii,Anthrax anthrax,Plant,Pollinator,1
+M_PL_008,Echium wildpretii,Apis mellifera,Plant,Pollinator,1
+M_PL_008,Echium wildpretii,Eristalis tenax,Plant,Pollinator,1
+M_PL_008,Echium wildpretii,Estheria simonyi,Plant,Pollinator,1
+M_PL_008,Echium wildpretii,Eucera gracilipes,Plant,Pollinator,1
+M_PL_008,Echium wildpretii,Hyleaus canariensis,Plant,Pollinator,1
+M_PL_008,Echium wildpretii,Lasioglossum chalcodes,Plant,Pollinator,1
+M_PL_008,Echium wildpretii,Lasioglossum viride,Plant,Pollinator,1
+M_PL_008,Echium wildpretii,Linnaemyia soror,Plant,Pollinator,1
+M_PL_008,Echium wildpretii,Macroglossum stellatarum,Plant,Pollinator,1
+M_PL_008,Echium wildpretii,Megachile canariensis,Plant,Pollinator,1
+M_PL_008,Echium wildpretii,Melecta curvispina,Plant,Pollinator,1
+M_PL_008,Echium wildpretii,Phylloscopus collybita,Plant,Pollinator,1
+M_PL_008,Echium wildpretii,Serinus canarius,Plant,Pollinator,1
+M_PL_008,Echium wildpretii,Stomorhina lunata,Plant,Pollinator,1
+M_PL_008,Echium wildpretii,Unidentified sp1 M_PL_008,Plant,Pollinator,1
+M_PL_008,Erysimum scoparium,Anastoechus latifrons,Plant,Pollinator,1
+M_PL_008,Erysimum scoparium,Anthophora alluaudi,Plant,Pollinator,1
+M_PL_008,Erysimum scoparium,Apis mellifera,Plant,Pollinator,1
+M_PL_008,Erysimum scoparium,Cyclyrius webbianus,Plant,Pollinator,1
+M_PL_008,Erysimum scoparium,Eucera gracilipes,Plant,Pollinator,1
+M_PL_008,Erysimum scoparium,Geron hesperidon,Plant,Pollinator,1
+M_PL_008,Erysimum scoparium,Macroglossum stellatarum,Plant,Pollinator,1
+M_PL_008,Erysimum scoparium,Megachile canariensis,Plant,Pollinator,1
+M_PL_008,Erysimum scoparium,Melecta curvispina,Plant,Pollinator,1
+M_PL_008,Erysimum scoparium,Osmia canariensis,Plant,Pollinator,1
+M_PL_008,Mentha longifolia,Anthophora alluaudi,Plant,Pollinator,1
+M_PL_008,Mentha longifolia,Bibio elmoi,Plant,Pollinator,1
+M_PL_008,Mentha longifolia,Colletes dimidiatus,Plant,Pollinator,1
+M_PL_008,Mentha longifolia,Cyclyrius webbianus,Plant,Pollinator,1
+M_PL_008,Mentha longifolia,Eristalis tenax,Plant,Pollinator,1
+M_PL_008,Mentha longifolia,Estheria simonyi,Plant,Pollinator,1
+M_PL_008,Mentha longifolia,Euodynerus reflexus,Plant,Pollinator,1
+M_PL_008,Mentha longifolia,Lasioglossum actifrons,Plant,Pollinator,1
+M_PL_008,Mentha longifolia,Linnaemyia soror,Plant,Pollinator,1
+M_PL_008,Mentha longifolia,Peleteria ruficornis,Plant,Pollinator,1
+M_PL_008,Mentha longifolia,Stomorhina lunata,Plant,Pollinator,1
+M_PL_008,Mentha longifolia,Tachina canariensis,Plant,Pollinator,1
+M_PL_008,Nepeta teydea,Anastoechus latifrons,Plant,Pollinator,1
+M_PL_008,Nepeta teydea,Anthidium manicatum,Plant,Pollinator,1
+M_PL_008,Nepeta teydea,Anthophora alluaudi,Plant,Pollinator,1
+M_PL_008,Nepeta teydea,Eucera gracilipes,Plant,Pollinator,1
+M_PL_008,Nepeta teydea,Euodynerus reflexus,Plant,Pollinator,1
+M_PL_008,Pimpinella cumbrae,Anthrax anthrax,Plant,Pollinator,1
+M_PL_008,Pimpinella cumbrae,Apis mellifera,Plant,Pollinator,1
+M_PL_008,Pimpinella cumbrae,Cephalodromia sp1 M_PL_008,Plant,Pollinator,1
+M_PL_008,Pimpinella cumbrae,Dermasothes gracile,Plant,Pollinator,1
+M_PL_008,Pimpinella cumbrae,Eristalis tenax,Plant,Pollinator,1
+M_PL_008,Pimpinella cumbrae,Euodynerus reflexus,Plant,Pollinator,1
+M_PL_008,Pimpinella cumbrae,Gasteruption sp1 M_PL_008,Plant,Pollinator,1
+M_PL_008,Pimpinella cumbrae,Geron hesperidon,Plant,Pollinator,1
+M_PL_008,Pimpinella cumbrae,Hyleaus canariensis,Plant,Pollinator,1
+M_PL_008,Pimpinella cumbrae,Lasioglossum actifrons,Plant,Pollinator,1
+M_PL_008,Pimpinella cumbrae,Lasioglossum viride,Plant,Pollinator,1
+M_PL_008,Pimpinella cumbrae,Leptochilus eatoni,Plant,Pollinator,1
+M_PL_008,Pimpinella cumbrae,Linnaemyia soror,Plant,Pollinator,1
+M_PL_008,Pimpinella cumbrae,Nyctia lugubris,Plant,Pollinator,1
+M_PL_008,Pterocephalus lasiospermus,Anastoechus latifrons,Plant,Pollinator,1
+M_PL_008,Pterocephalus lasiospermus,Anthrax anthrax,Plant,Pollinator,1
+M_PL_008,Pterocephalus lasiospermus,Apis mellifera,Plant,Pollinator,1
+M_PL_008,Pterocephalus lasiospermus,Cyclyrius webbianus,Plant,Pollinator,1
+M_PL_008,Pterocephalus lasiospermus,Eristalis tenax,Plant,Pollinator,1
+M_PL_008,Pterocephalus lasiospermus,Estheria simonyi,Plant,Pollinator,1
+M_PL_008,Pterocephalus lasiospermus,Gasteruption sp1 M_PL_008,Plant,Pollinator,1
+M_PL_008,Pterocephalus lasiospermus,Geron hesperidon,Plant,Pollinator,1
+M_PL_008,Pterocephalus lasiospermus,Lasioglossum viride,Plant,Pollinator,1
+M_PL_008,Pterocephalus lasiospermus,Lucilia sericata,Plant,Pollinator,1
+M_PL_008,Pterocephalus lasiospermus,Megachile canariensis,Plant,Pollinator,1
+M_PL_008,Pterocephalus lasiospermus,Melecta curvispina,Plant,Pollinator,1
+M_PL_008,Pterocephalus lasiospermus,Osmia canariensis,Plant,Pollinator,1
+M_PL_008,Pterocephalus lasiospermus,Scaeva albomaculata,Plant,Pollinator,1
+M_PL_008,Scrophularia glabrata,Anthophora alluaudi,Plant,Pollinator,1
+M_PL_008,Scrophularia glabrata,Anthrax anthrax,Plant,Pollinator,1
+M_PL_008,Scrophularia glabrata,Euodynerus reflexus,Plant,Pollinator,1
+M_PL_008,Scrophularia glabrata,Lasioglossum actifrons,Plant,Pollinator,1
+M_PL_008,Scrophularia glabrata,Lasioglossum viride,Plant,Pollinator,1
+M_PL_008,Scrophularia glabrata,Scaeva albomaculata,Plant,Pollinator,1
+M_PL_008,Scrophularia glabrata,Tachysphex unicolor,Plant,Pollinator,1
+M_PL_008,Spartocytisus supranubius,Anastoechus latifrons,Plant,Pollinator,1
+M_PL_008,Spartocytisus supranubius,Andrena wollestoni,Plant,Pollinator,1
+M_PL_008,Spartocytisus supranubius,Anthophora alluaudi,Plant,Pollinator,1
+M_PL_008,Spartocytisus supranubius,Apis mellifera,Plant,Pollinator,1
+M_PL_008,Spartocytisus supranubius,Colletes dimidiatus,Plant,Pollinator,1
+M_PL_008,Spartocytisus supranubius,Eucera gracilipes,Plant,Pollinator,1
+M_PL_008,Spartocytisus supranubius,Euodynerus reflexus,Plant,Pollinator,1
+M_PL_008,Spartocytisus supranubius,Hyleaus canariensis,Plant,Pollinator,1
+M_PL_008,Spartocytisus supranubius,Megachile canariensis,Plant,Pollinator,1
+M_PL_008,Tolpis webbii,Anastoechus latifrons,Plant,Pollinator,1
+M_PL_008,Tolpis webbii,Andrena wollestoni,Plant,Pollinator,1
+M_PL_008,Tolpis webbii,Cephalodromia sp1 M_PL_008,Plant,Pollinator,1
+M_PL_008,Tolpis webbii,Eristalis tenax,Plant,Pollinator,1
+M_PL_008,Tolpis webbii,Euodynerus reflexus,Plant,Pollinator,1
+M_PL_008,Tolpis webbii,Geron hesperidon,Plant,Pollinator,1
+M_PL_008,Tolpis webbii,Hyleaus canariensis,Plant,Pollinator,1
+M_PL_008,Tolpis webbii,Megachile canariensis,Plant,Pollinator,1

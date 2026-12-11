@@ -9,7 +9,20 @@ from urllib.parse import unquote, urlparse
 
 from keystone.networks import NETWORKS
 from keystone.paths import store_dir
-from keystone.queries import connect_read, exclusive_names, rank
+from keystone.queries import census, connect_read, exclusive_names, rank
+
+_CENSUS = None
+
+
+def get_census() -> dict:
+    global _CENSUS
+    if _CENSUS is None:
+        conn = connect_read(store_dir())
+        try:
+            _CENSUS = census(conn)
+        finally:
+            conn.close()
+    return _CENSUS
 
 PAGE = Path(__file__).resolve().parents[2] / "web" / "index.html"
 
@@ -46,10 +59,13 @@ class Handler(BaseHTTPRequestHandler):
         if path == "/":
             self._send(200, PAGE.read_bytes(), "text/html; charset=utf-8")
             return
+        if path == "/api/census":
+            self._send(200, json.dumps(get_census()).encode(), "application/json")
+            return
         if path == "/api/studies":
             payload = [
-                {"id": network, "place": meta["place"]}
-                for network, meta in NETWORKS.items()
+                {"id": item["id"], "place": item["place"], "gap": item["gap"], "agree": item["agree"]}
+                for item in get_census()["findings"]
             ]
             self._send(200, json.dumps(payload).encode(), "application/json")
             return

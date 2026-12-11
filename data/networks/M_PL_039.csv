@@ -1,0 +1,130 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_039,Argyranthemum frutescens,Amegilla sp1 M_PL_058,Plant,Pollinator,1
+M_PL_039,Argyranthemum frutescens,Coleoptera sp16 M_PL_058,Plant,Pollinator,1
+M_PL_039,Argyranthemum frutescens,Diptera sp19 M_PL_058,Plant,Pollinator,1
+M_PL_039,Argyranthemum frutescens,Eucera gracilipes,Plant,Pollinator,1
+M_PL_039,Argyranthemum frutescens,Lasioglossum evylaeus,Plant,Pollinator,1
+M_PL_039,Argyranthemum frutescens,Lucilia sp1 M_PL_058,Plant,Pollinator,1
+M_PL_039,Argyranthemum frutescens,Thysanoptera sp1 M_PL_058,Plant,Pollinator,1
+M_PL_039,Argyranthemum frutescens,Unidentified sp1 M_PL_058,Plant,Pollinator,1
+M_PL_039,Argyranthemum frutescens,Unidentified sp11 M_PL_058,Plant,Pollinator,1
+M_PL_039,Argyranthemum frutescens,Unidentified sp13 M_PL_058,Plant,Pollinator,1
+M_PL_039,Argyranthemum frutescens,Unidentified sp22 M_PL_058,Plant,Pollinator,1
+M_PL_039,Argyranthemum frutescens,Unidentified sp23 M_PL_058,Plant,Pollinator,1
+M_PL_039,Argyranthemum frutescens,Unidentified sp3 M_PL_058,Plant,Pollinator,1
+M_PL_039,Argyranthemum frutescens,Unidentified sp5 M_PL_058,Plant,Pollinator,1
+M_PL_039,Bituminaria bituminosa,Amegilla quadrifasciata,Plant,Pollinator,1
+M_PL_039,Bituminaria bituminosa,Amegilla sp1 M_PL_058,Plant,Pollinator,1
+M_PL_039,Bituminaria bituminosa,Anthophora alluardii,Plant,Pollinator,1
+M_PL_039,Bituminaria bituminosa,Eucera gracilipes,Plant,Pollinator,1
+M_PL_039,Bituminaria bituminosa,Lasioglossum evylaeus,Plant,Pollinator,1
+M_PL_039,Bituminaria bituminosa,Unidentified sp6 M_PL_058,Plant,Pollinator,1
+M_PL_039,Ceballosia fruticosa,Lasioglossum evylaeus,Plant,Pollinator,1
+M_PL_039,Ceballosia fruticosa,Sphecodes marginatus ,Plant,Pollinator,1
+M_PL_039,Ceballosia fruticosa,Unidentified sp3 M_PL_058,Plant,Pollinator,1
+M_PL_039,Convolvulus floridus,Amegilla sp1 M_PL_058,Plant,Pollinator,1
+M_PL_039,Convolvulus floridus,Coleoptera sp14 M_PL_058,Plant,Pollinator,1
+M_PL_039,Convolvulus floridus,Coleoptera sp2 M_PL_058,Plant,Pollinator,1
+M_PL_039,Convolvulus floridus,Coleoptera sp29 M_PL_058,Plant,Pollinator,1
+M_PL_039,Convolvulus floridus,Coleoptera sp32 M_PL_058,Plant,Pollinator,1
+M_PL_039,Convolvulus floridus,Coleoptera sp7 M_PL_058,Plant,Pollinator,1
+M_PL_039,Convolvulus floridus,Eucera gracilipes,Plant,Pollinator,1
+M_PL_039,Convolvulus floridus,Lasioglossum evylaeus,Plant,Pollinator,1
+M_PL_039,Convolvulus floridus,Unidentified sp3 M_PL_058,Plant,Pollinator,1
+M_PL_039,Convolvulus floridus,Unidentified sp30 M_PL_058,Plant,Pollinator,1
+M_PL_039,Convolvulus floridus,Unidentified sp31 M_PL_058,Plant,Pollinator,1
+M_PL_039,Convolvulus floridus,Unidentified sp9 M_PL_058,Plant,Pollinator,1
+M_PL_039,Echium aculeatum,Amegilla canifrons,Plant,Pollinator,1
+M_PL_039,Echium aculeatum,Amegilla sp1 M_PL_058,Plant,Pollinator,1
+M_PL_039,Echium aculeatum,Anthophora alluardii,Plant,Pollinator,1
+M_PL_039,Echium aculeatum,Apis mellifera,Plant,Pollinator,1
+M_PL_039,Echium aculeatum,Eucera gracilipes,Plant,Pollinator,1
+M_PL_039,Echium plantagineum,Amegilla canifrons,Plant,Pollinator,1
+M_PL_039,Echium plantagineum,Amegilla sp1 M_PL_058,Plant,Pollinator,1
+M_PL_039,Echium plantagineum,Anthophora alluardii,Plant,Pollinator,1
+M_PL_039,Echium plantagineum,Anthophora orotavae,Plant,Pollinator,1
+M_PL_039,Echium plantagineum,Eucera gracilipes,Plant,Pollinator,1
+M_PL_039,Echium plantagineum,Lasioglossum evylaeus,Plant,Pollinator,1
+M_PL_039,Euphorbia canariensis,Andrena vucana,Plant,Pollinator,1
+M_PL_039,Euphorbia canariensis,Coleoptera sp2 M_PL_058,Plant,Pollinator,1
+M_PL_039,Euphorbia canariensis,Diptera sp10 M_PL_058,Plant,Pollinator,1
+M_PL_039,Euphorbia canariensis,Diptera sp12 M_PL_058,Plant,Pollinator,1
+M_PL_039,Euphorbia canariensis,Diptera sp20 M_PL_058,Plant,Pollinator,1
+M_PL_039,Euphorbia canariensis,Hylaeus sp1 M_PL_058,Plant,Pollinator,1
+M_PL_039,Euphorbia canariensis,Lasioglossum evylaeus,Plant,Pollinator,1
+M_PL_039,Euphorbia canariensis,Lucilia sp1 M_PL_058,Plant,Pollinator,1
+M_PL_039,Euphorbia canariensis,Tachina canariensis,Plant,Pollinator,1
+M_PL_039,Euphorbia canariensis,Unidentified sp1 M_PL_058,Plant,Pollinator,1
+M_PL_039,Euphorbia canariensis,Unidentified sp17 M_PL_058,Plant,Pollinator,1
+M_PL_039,Euphorbia canariensis,Unidentified sp5 M_PL_058,Plant,Pollinator,1
+M_PL_039,Euphorbia obtusifolia,Apis mellifera,Plant,Pollinator,1
+M_PL_039,Euphorbia obtusifolia,Coleoptera sp14 M_PL_058,Plant,Pollinator,1
+M_PL_039,Euphorbia obtusifolia,Coleoptera sp2 M_PL_058,Plant,Pollinator,1
+M_PL_039,Euphorbia obtusifolia,Coleoptera sp7 M_PL_058,Plant,Pollinator,1
+M_PL_039,Euphorbia obtusifolia,Diptera sp10 M_PL_058,Plant,Pollinator,1
+M_PL_039,Euphorbia obtusifolia,Diptera sp12 M_PL_058,Plant,Pollinator,1
+M_PL_039,Euphorbia obtusifolia,Diptera sp28 M_PL_058,Plant,Pollinator,1
+M_PL_039,Euphorbia obtusifolia,Eucera gracilipes,Plant,Pollinator,1
+M_PL_039,Euphorbia obtusifolia,Hylaeus sp1 M_PL_058,Plant,Pollinator,1
+M_PL_039,Euphorbia obtusifolia,Lasioglossum evylaeus,Plant,Pollinator,1
+M_PL_039,Euphorbia obtusifolia,Lucilia sp1 M_PL_058,Plant,Pollinator,1
+M_PL_039,Euphorbia obtusifolia,Unidentified sp1 M_PL_058,Plant,Pollinator,1
+M_PL_039,Euphorbia obtusifolia,Unidentified sp11 M_PL_058,Plant,Pollinator,1
+M_PL_039,Euphorbia obtusifolia,Unidentified sp34 M_PL_058,Plant,Pollinator,1
+M_PL_039,Euphorbia obtusifolia,Unidentified sp5 M_PL_058,Plant,Pollinator,1
+M_PL_039,Euphorbia obtusifolia,Unidentified sp8 M_PL_058,Plant,Pollinator,1
+M_PL_039,Euphorbia obtusifolia,Unidentified sp9 M_PL_058,Plant,Pollinator,1
+M_PL_039,Fagonia albiflora,Anthophora orotavae,Plant,Pollinator,1
+M_PL_039,Fagonia albiflora,Eucera gracilipes,Plant,Pollinator,1
+M_PL_039,Galactites tomentosa,Amegilla canifrons,Plant,Pollinator,1
+M_PL_039,Galactites tomentosa,Amegilla sp1 M_PL_058,Plant,Pollinator,1
+M_PL_039,Galactites tomentosa,Apis mellifera,Plant,Pollinator,1
+M_PL_039,Galactites tomentosa,Coleoptera sp15 M_PL_058,Plant,Pollinator,1
+M_PL_039,Galactites tomentosa,Eucera gracilipes,Plant,Pollinator,1
+M_PL_039,Galactites tomentosa,Hymenoptera sp24 M_PL_058,Plant,Pollinator,1
+M_PL_039,Galactites tomentosa,Lasioglossum evylaeus,Plant,Pollinator,1
+M_PL_039,Galactites tomentosa,Unidentified sp1 M_PL_058,Plant,Pollinator,1
+M_PL_039,Galactites tomentosa,Unidentified sp4 M_PL_058,Plant,Pollinator,1
+M_PL_039,Galactites tomentosa,Unidentified sp6 M_PL_058,Plant,Pollinator,1
+M_PL_039,Lavandula buchii,Amegilla canifrons,Plant,Pollinator,1
+M_PL_039,Lavandula buchii,Amegilla quadrifasciata,Plant,Pollinator,1
+M_PL_039,Lavandula buchii,Amegilla sp1 M_PL_058,Plant,Pollinator,1
+M_PL_039,Lavandula buchii,Anthophora alluardii,Plant,Pollinator,1
+M_PL_039,Lavandula buchii,Anthophora orotavae,Plant,Pollinator,1
+M_PL_039,Lavandula buchii,Apis mellifera,Plant,Pollinator,1
+M_PL_039,Lavandula buchii,Cyclyrius webbianus,Plant,Pollinator,1
+M_PL_039,Lavandula buchii,Eucera gracilipes,Plant,Pollinator,1
+M_PL_039,Lavandula buchii,Lasioglossum evylaeus,Plant,Pollinator,1
+M_PL_039,Lavandula buchii,Macroglossum stellatarum,Plant,Pollinator,1
+M_PL_039,Lavandula buchii,Unidentified sp13 M_PL_058,Plant,Pollinator,1
+M_PL_039,Lavandula buchii,Unidentified sp4 M_PL_058,Plant,Pollinator,1
+M_PL_039,Lotus glaucus,Amegilla canifrons,Plant,Pollinator,1
+M_PL_039,Lotus glaucus,Amegilla sp1 M_PL_058,Plant,Pollinator,1
+M_PL_039,Lotus glaucus,Anthophora alluardii,Plant,Pollinator,1
+M_PL_039,Lotus glaucus,Anthophora orotavae,Plant,Pollinator,1
+M_PL_039,Lotus glaucus,Eucera gracilipes,Plant,Pollinator,1
+M_PL_039,Oxalis pes-caprae,Amegilla quadrifasciata,Plant,Pollinator,1
+M_PL_039,Oxalis pes-caprae,Anthophora alluardii,Plant,Pollinator,1
+M_PL_039,Oxalis pes-caprae,Lasioglossum evylaeus,Plant,Pollinator,1
+M_PL_039,Oxalis pes-caprae,Unidentified sp21 M_PL_058,Plant,Pollinator,1
+M_PL_039,Oxalis pes-caprae,Unidentified sp4 M_PL_058,Plant,Pollinator,1
+M_PL_039,Plocama pendula,Apis mellifera,Plant,Pollinator,1
+M_PL_039,Plocama pendula,Camponotus rufoglaucus,Plant,Pollinator,1
+M_PL_039,Plocama pendula,Coleoptera sp33 M_PL_058,Plant,Pollinator,1
+M_PL_039,Plocama pendula,Eucera gracilipes,Plant,Pollinator,1
+M_PL_039,Plocama pendula,Lasioglossum evylaeus,Plant,Pollinator,1
+M_PL_039,Plocama pendula,Unidentified sp1 M_PL_058,Plant,Pollinator,1
+M_PL_039,Plocama pendula,Unidentified sp18 M_PL_058,Plant,Pollinator,1
+M_PL_039,Plocama pendula,Unidentified sp3 M_PL_058,Plant,Pollinator,1
+M_PL_039,Plocama pendula,Unidentified sp8 M_PL_058,Plant,Pollinator,1
+M_PL_039,Scandix pecten-veneris,Coleoptera sp2 M_PL_058,Plant,Pollinator,1
+M_PL_039,Scandix pecten-veneris,Diptera sp25 M_PL_058,Plant,Pollinator,1
+M_PL_039,Scandix pecten-veneris,Diptera sp26 M_PL_058,Plant,Pollinator,1
+M_PL_039,Scandix pecten-veneris,Diptera sp27 M_PL_058,Plant,Pollinator,1
+M_PL_039,Sideritis argosphacelus,Apis mellifera,Plant,Pollinator,1
+M_PL_039,Sideritis argosphacelus,Eucera gracilipes,Plant,Pollinator,1
+M_PL_039,Sideritis argosphacelus,Lasioglossum evylaeus,Plant,Pollinator,1
+M_PL_039,Sideritis argosphacelus,Unidentified sp6 M_PL_058,Plant,Pollinator,1
+M_PL_039,Sideritis nervosa,Anthophora orotavae,Plant,Pollinator,1
+M_PL_039,Sideritis nervosa,Eucera gracilipes,Plant,Pollinator,1
+M_PL_039,Sideritis nervosa,Lasioglossum evylaeus,Plant,Pollinator,1

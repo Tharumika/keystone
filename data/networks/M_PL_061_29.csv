@@ -1,0 +1,40 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_29,Alstonia macrophylla,Ornidia obesa,Plant,Pollinator,1
+M_PL_061_29,Deckenia nobilis,Apis mellifera,Plant,Pollinator,16
+M_PL_061_29,Deckenia nobilis,Hemipyrellia germana,Plant,Pollinator,4
+M_PL_061_29,Deckenia nobilis,Lasioglossum mahense,Plant,Pollinator,9
+M_PL_061_29,Deckenia nobilis,Neophyllomyza approximatonervis,Plant,Pollinator,1
+M_PL_061_29,Deckenia nobilis,Ornidia obesa,Plant,Pollinator,5
+M_PL_061_29,Deckenia nobilis,Phelsuma sp1 M_PL_112,Plant,Pollinator,6
+M_PL_061_29,Erythroxylum sechellarum,Apis mellifera,Plant,Pollinator,2
+M_PL_061_29,Erythroxylum sechellarum,Diptera sp2 M_PL_112,Plant,Pollinator,2
+M_PL_061_29,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,15
+M_PL_061_29,Erythroxylum sechellarum,Lygistorrhina sp1 M_PL_112,Plant,Pollinator,2
+M_PL_061_29,Memecylon eleagni,Apis mellifera,Plant,Pollinator,10
+M_PL_061_29,Memecylon eleagni,Chalcidoma disjunctum,Plant,Pollinator,2
+M_PL_061_29,Memecylon eleagni,Lasioglossum mahense,Plant,Pollinator,2
+M_PL_061_29,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,19
+M_PL_061_29,Nephrosperma vanhoutteanum,Hemipyrellia germana,Plant,Pollinator,2
+M_PL_061_29,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,23
+M_PL_061_29,Nephrosperma vanhoutteanum,Lygistorrhina sp1 M_PL_112,Plant,Pollinator,10
+M_PL_061_29,Nephrosperma vanhoutteanum,Megachile seychellensis,Plant,Pollinator,4
+M_PL_061_29,Nephrosperma vanhoutteanum,Neophyllomyza approximatonervis,Plant,Pollinator,5
+M_PL_061_29,Nephrosperma vanhoutteanum,Ornidia obesa,Plant,Pollinator,7
+M_PL_061_29,Nephrosperma vanhoutteanum,Phelsuma sp1 M_PL_112,Plant,Pollinator,1
+M_PL_061_29,Nephrosperma vanhoutteanum,Unidentified sp1 M_PL_112,Plant,Pollinator,22
+M_PL_061_29,Ochna kirkii,Lasioglossum mahense,Plant,Pollinator,1
+M_PL_061_29,Ochna kirkii,Simosyrphus aegyptius,Plant,Pollinator,1
+M_PL_061_29,Ochna kirkii,Xylocopa caffra,Plant,Pollinator,12
+M_PL_061_29,Premna serratifolia,Apis mellifera,Plant,Pollinator,1
+M_PL_061_29,Premna serratifolia,Eagris sabadius,Plant,Pollinator,1
+M_PL_061_29,Premna serratifolia,Eristalinus vicarians,Plant,Pollinator,1
+M_PL_061_29,Premna serratifolia,Hemipyrellia sp1 M_PL_112,Plant,Pollinator,4
+M_PL_061_29,Premna serratifolia,Lasioglossum mahense,Plant,Pollinator,14
+M_PL_061_29,Premna serratifolia,Megachile seychellensis,Plant,Pollinator,9
+M_PL_061_29,Premna serratifolia,Rhiparida seychellensis,Plant,Pollinator,1
+M_PL_061_29,Premna serratifolia,Rhynchium brunneum,Plant,Pollinator,19
+M_PL_061_29,Psidium cattleianum,Apis mellifera,Plant,Pollinator,21
+M_PL_061_29,Psidium cattleianum,Hemipyrellia germana,Plant,Pollinator,5
+M_PL_061_29,Psidium cattleianum,Lasioglossum mahense,Plant,Pollinator,2
+M_PL_061_29,Psidium cattleianum,Ornidia obesa,Plant,Pollinator,10
+M_PL_061_29,Psidium cattleianum,Xylocopa caffra,Plant,Pollinator,5

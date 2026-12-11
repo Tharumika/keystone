@@ -1,0 +1,18 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_01,Memecylon eleagni,Apis mellifera,Plant,Pollinator,6
+M_PL_061_01,Memecylon eleagni,Xylocopa caffra,Plant,Pollinator,1
+M_PL_061_01,Mimusops sechellarum,Diptera sp1 M_PL_084,Plant,Pollinator,1
+M_PL_061_01,Mimusops sechellarum,Scaptodrosophila sp1 M_PL_084,Plant,Pollinator,2
+M_PL_061_01,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,7
+M_PL_061_01,Nephrosperma vanhoutteanum,Diptera sp1 M_PL_084,Plant,Pollinator,2
+M_PL_061_01,Nephrosperma vanhoutteanum,Diptera sp3 M_PL_084,Plant,Pollinator,1
+M_PL_061_01,Nephrosperma vanhoutteanum,Geron seychellarum,Plant,Pollinator,1
+M_PL_061_01,Nephrosperma vanhoutteanum,Lygistorrhina sp1 M_PL_084,Plant,Pollinator,8
+M_PL_061_01,Nephrosperma vanhoutteanum,Phelsuma sp1 M_PL_084,Plant,Pollinator,1
+M_PL_061_01,Nephrosperma vanhoutteanum,Rhiparida seychellensis,Plant,Pollinator,13
+M_PL_061_01,Nephrosperma vanhoutteanum,Unidentified sp2 M_PL_084,Plant,Pollinator,20
+M_PL_061_01,Paragenipa wrightii,Apis mellifera,Plant,Pollinator,22
+M_PL_061_01,Paragenipa wrightii,Lasioglossum mahense,Plant,Pollinator,11
+M_PL_061_01,Paragenipa wrightii,Polistes olivaceus,Plant,Pollinator,1
+M_PL_061_01,Paragenipa wrightii,Xylocopa caffra,Plant,Pollinator,1
+M_PL_061_01,Soulamea terminaloides,Diptera sp1 M_PL_084,Plant,Pollinator,2

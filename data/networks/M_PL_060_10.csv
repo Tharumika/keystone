@@ -1,0 +1,52 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_060_10,Diospyros revaughanii,Allograpta sp1 M_PL_069,Plant,Pollinator,1
+M_PL_060_10,Diospyros revaughanii,Apis mellifera,Plant,Pollinator,4
+M_PL_060_10,Diospyros revaughanii,Nacoleia sp1 M_PL_069,Plant,Pollinator,1
+M_PL_060_10,Diospyros revaughanii,Phelsuma cepediana,Plant,Pollinator,1
+M_PL_060_10,Embelia angustifolia,Phorinia sp1 M_PL_069,Plant,Pollinator,1
+M_PL_060_10,Embelia angustifolia,Stomorhina lunata,Plant,Pollinator,1
+M_PL_060_10,Euodia obtusifolia,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_10,Euodia obtusifolia,Melanostoma annulipes,Plant,Pollinator,1
+M_PL_060_10,Euodia obtusifolia,Paragus borbonicus,Plant,Pollinator,1
+M_PL_060_10,Gaertnera sp1 M_PL_069,Apis mellifera,Plant,Pollinator,3
+M_PL_060_10,Gaertnera sp1 M_PL_069,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_10,Gaertnera sp1 M_PL_069,Hydrillodes sp1 M_PL_069,Plant,Pollinator,7
+M_PL_060_10,Gaertnera sp1 M_PL_069,Macroglossum milvus,Plant,Pollinator,1
+M_PL_060_10,Gaertnera sp1 M_PL_069,Nacoleia sp1 M_PL_069,Plant,Pollinator,1
+M_PL_060_10,Gaertnera sp1 M_PL_069,Panara naso,Plant,Pollinator,1
+M_PL_060_10,Gaertnera sp1 M_PL_069,Scopariinae sp1 M_PL_069,Plant,Pollinator,1
+M_PL_060_10,Labourdonnaisia callophylloides,Apis mellifera,Plant,Pollinator,15
+M_PL_060_10,Labourdonnaisia callophylloides,Technomyrmex albipes ,Plant,Pollinator,12
+M_PL_060_10,Labourdonnaisia callophylloides,Villa unifasciata,Plant,Pollinator,1
+M_PL_060_10,Memecylon ovatifolium,Musca domestica,Plant,Pollinator,1
+M_PL_060_10,Memecylon ovatifolium,Nacoleia sp1 M_PL_069,Plant,Pollinator,1
+M_PL_060_10,Pyrostria fasciculata,Apis mellifera,Plant,Pollinator,25
+M_PL_060_10,Pyrostria fasciculata,Musca domestica,Plant,Pollinator,1
+M_PL_060_10,Pyrostria fasciculata,Nacoleia sp1 M_PL_069,Plant,Pollinator,1
+M_PL_060_10,Pyrostria fasciculata,Panara naso,Plant,Pollinator,1
+M_PL_060_10,Pyrostria fasciculata,Villa unifasciata,Plant,Pollinator,1
+M_PL_060_10,Stillingia lineata,Chrysomya megacephala ,Plant,Pollinator,3
+M_PL_060_10,Stillingia lineata,Dolichopodidae sp1 M_PL_069,Plant,Pollinator,2
+M_PL_060_10,Stillingia lineata,Graphomya maculata,Plant,Pollinator,1
+M_PL_060_10,Stillingia lineata,Musca domestica,Plant,Pollinator,7
+M_PL_060_10,Stillingia lineata,Paragus borbonicus,Plant,Pollinator,3
+M_PL_060_10,Stillingia lineata,Phorinia sp1 M_PL_069,Plant,Pollinator,4
+M_PL_060_10,Stillingia lineata,Pteromalidae sp1 M_PL_069,Plant,Pollinator,1
+M_PL_060_10,Stillingia lineata,Stomorhina lunata,Plant,Pollinator,1
+M_PL_060_10,Stillingia lineata,Stomoxys calcitrans,Plant,Pollinator,1
+M_PL_060_10,Stillingia lineata,Trirhithrum sp1 M_PL_069,Plant,Pollinator,2
+M_PL_060_10,Syzygium commersonii,Phelsuma cepediana,Plant,Pollinator,1
+M_PL_060_10,Syzygium commersonii,Technomyrmex albipes ,Plant,Pollinator,1
+M_PL_060_10,Syzygium coriaceum,Brachymyrmex sp1 M_PL_069,Plant,Pollinator,6
+M_PL_060_10,Syzygium coriaceum,Chrysomya megacephala ,Plant,Pollinator,8
+M_PL_060_10,Syzygium coriaceum,Graphomya maculata,Plant,Pollinator,1
+M_PL_060_10,Syzygium coriaceum,Musca domestica,Plant,Pollinator,2
+M_PL_060_10,Syzygium coriaceum,Nacoleia sp1 M_PL_069,Plant,Pollinator,2
+M_PL_060_10,Syzygium coriaceum,Phorinia sp1 M_PL_069,Plant,Pollinator,1
+M_PL_060_10,Syzygium coriaceum,Stomorhina lunata,Plant,Pollinator,1
+M_PL_060_10,Syzygium coriaceum,Syritta sp1 M_PL_069,Plant,Pollinator,1
+M_PL_060_10,Syzygium coriaceum,Technomyrmex albipes ,Plant,Pollinator,3
+M_PL_060_10,Syzygium petrinese,Technomyrmex albipes ,Plant,Pollinator,15
+M_PL_060_10,Tabernaemontana persicarifolia,Strictopterinae sp1 M_PL_069,Plant,Pollinator,1
+M_PL_060_10,Tristhema mauritiana,Technomyrmex albipes ,Plant,Pollinator,2
+M_PL_060_10,Xyris sp1 M_PL_069,Conocephalus sp1 M_PL_069,Plant,Pollinator,1

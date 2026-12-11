@@ -1,0 +1,36 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_08,Canthium bibracteatum,Apis mellifera,Plant,Pollinator,1
+M_PL_061_08,Canthium bibracteatum,Ceratina tabescens,Plant,Pollinator,4
+M_PL_061_08,Canthium bibracteatum,Megachile seychellensis,Plant,Pollinator,11
+M_PL_061_08,Erythroxylum sechellarum,Apis mellifera,Plant,Pollinator,17
+M_PL_061_08,Erythroxylum sechellarum,Diptera sp1 M_PL_091,Plant,Pollinator,1
+M_PL_061_08,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,11
+M_PL_061_08,Erythroxylum sechellarum,Lygistorrhina sp1 M_PL_091,Plant,Pollinator,1
+M_PL_061_08,Erythroxylum sechellarum,Tricimba seychellensis,Plant,Pollinator,2
+M_PL_061_08,Memecylon eleagni,Apis mellifera,Plant,Pollinator,9
+M_PL_061_08,Memecylon eleagni,Chalcidoma disjunctum,Plant,Pollinator,8
+M_PL_061_08,Memecylon eleagni,Lasioglossum mahense,Plant,Pollinator,2
+M_PL_061_08,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,27
+M_PL_061_08,Nephrosperma vanhoutteanum,Geron seychellarum,Plant,Pollinator,1
+M_PL_061_08,Nephrosperma vanhoutteanum,Hemipyrellia germana,Plant,Pollinator,3
+M_PL_061_08,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,16
+M_PL_061_08,Nephrosperma vanhoutteanum,Megachile seychellensis,Plant,Pollinator,1
+M_PL_061_08,Nephrosperma vanhoutteanum,Melanostoma annulipes,Plant,Pollinator,1
+M_PL_061_08,Nephrosperma vanhoutteanum,Neophyllomyza approximatonervis,Plant,Pollinator,1
+M_PL_061_08,Nephrosperma vanhoutteanum,Phelsuma sp1 M_PL_091,Plant,Pollinator,1
+M_PL_061_08,Nephrosperma vanhoutteanum,Rhiparida seychellensis,Plant,Pollinator,1
+M_PL_061_08,Nephrosperma vanhoutteanum,Unidentified sp2 M_PL_091,Plant,Pollinator,1
+M_PL_061_08,Nephrosperma vanhoutteanum,Unidentified sp4 M_PL_091,Plant,Pollinator,2
+M_PL_061_08,Paragenipa wrightii,Apis mellifera,Plant,Pollinator,4
+M_PL_061_08,Paragenipa wrightii,Diptera sp1 M_PL_091,Plant,Pollinator,1
+M_PL_061_08,Paragenipa wrightii,Lasioglossum mahense,Plant,Pollinator,6
+M_PL_061_08,Phoenicophorium borsigianum,Apis mellifera,Plant,Pollinator,6
+M_PL_061_08,Phoenicophorium borsigianum,Cratopus aurostriatus,Plant,Pollinator,6
+M_PL_061_08,Phoenicophorium borsigianum,Hemipyrellia germana,Plant,Pollinator,2
+M_PL_061_08,Phoenicophorium borsigianum,Lasioglossum mahense,Plant,Pollinator,9
+M_PL_061_08,Phoenicophorium borsigianum,Neophyllomyza approximatonervis,Plant,Pollinator,3
+M_PL_061_08,Phoenicophorium borsigianum,Phelsuma sp1 M_PL_091,Plant,Pollinator,3
+M_PL_061_08,Phoenicophorium borsigianum,Polistes olivaceus,Plant,Pollinator,2
+M_PL_061_08,Phoenicophorium borsigianum,Rhiparida seychellensis,Plant,Pollinator,1
+M_PL_061_08,Phoenicophorium borsigianum,Tricimba seychellensis,Plant,Pollinator,1
+M_PL_061_08,Phoenicophorium borsigianum,Unidentified sp3 M_PL_091,Plant,Pollinator,8

@@ -1,0 +1,73 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_037,Allium scorodoprasum,Apocrita sp1 M_PL_037,Plant,Pollinator,1
+M_PL_037,Allium scorodoprasum,Thymelicus sylvestris,Plant,Pollinator,1
+M_PL_037,Allium scorodoprasum,Unidentified sp2 M_PL_037,Plant,Pollinator,1
+M_PL_037,Allium scorodoprasum,Unidentified sp4 M_PL_037,Plant,Pollinator,1
+M_PL_037,Allium scorodoprasum,Unidentified sp7 M_PL_037,Plant,Pollinator,1
+M_PL_037,Calystegia sepium,Bombus lapidarius,Plant,Pollinator,1
+M_PL_037,Calystegia sepium,Bombus pascuorum,Plant,Pollinator,1
+M_PL_037,Calystegia sepium,Leptura rubra,Plant,Pollinator,1
+M_PL_037,Calystegia sepium,Melanostoma scalare,Plant,Pollinator,1
+M_PL_037,Calystegia sepium,Meligethes sp1 M_PL_037,Plant,Pollinator,1
+M_PL_037,Cirsium arvense,Apocrita sp1 M_PL_037,Plant,Pollinator,1
+M_PL_037,Cirsium arvense,Bombus lapidarius,Plant,Pollinator,1
+M_PL_037,Cirsium arvense,Bombus pascuorum,Plant,Pollinator,1
+M_PL_037,Cirsium arvense,Bombus terrestris,Plant,Pollinator,1
+M_PL_037,Cirsium arvense,Diptera sp13 M_PL_037,Plant,Pollinator,1
+M_PL_037,Cirsium arvense,Epuraea depressa Illiger,Plant,Pollinator,1
+M_PL_037,Cirsium arvense,Meligethes sp1 M_PL_037,Plant,Pollinator,1
+M_PL_037,Cirsium arvense,Olibrus aeneus ,Plant,Pollinator,1
+M_PL_037,Cirsium arvense,Pieris napi,Plant,Pollinator,1
+M_PL_037,Cirsium arvense,Strangalia maculata,Plant,Pollinator,1
+M_PL_037,Cirsium arvense,Thymelicus sylvestris,Plant,Pollinator,1
+M_PL_037,Cirsium arvense,Unidentified sp1 M_PL_037,Plant,Pollinator,1
+M_PL_037,Cirsium arvense,Unidentified sp12 M_PL_037,Plant,Pollinator,1
+M_PL_037,Cirsium arvense,Unidentified sp2 M_PL_037,Plant,Pollinator,1
+M_PL_037,Cirsium arvense,Unidentified sp3 M_PL_037,Plant,Pollinator,1
+M_PL_037,Cirsium arvense,Unidentified sp5 M_PL_037,Plant,Pollinator,1
+M_PL_037,Cirsium arvense,Unidentified sp6 M_PL_037,Plant,Pollinator,1
+M_PL_037,Eupatorium cannabinum,Apocrita sp1 M_PL_037,Plant,Pollinator,1
+M_PL_037,Eupatorium cannabinum,Bombus lapidarius,Plant,Pollinator,1
+M_PL_037,Eupatorium cannabinum,Bombus lucorum,Plant,Pollinator,1
+M_PL_037,Eupatorium cannabinum,Bombus pascuorum,Plant,Pollinator,1
+M_PL_037,Eupatorium cannabinum,Bombus terrestris,Plant,Pollinator,1
+M_PL_037,Eupatorium cannabinum,Ceuthorrhynchus assimilis ,Plant,Pollinator,1
+M_PL_037,Eupatorium cannabinum,Eoseristalis horticola,Plant,Pollinator,1
+M_PL_037,Eupatorium cannabinum,Meligethes sp1 M_PL_037,Plant,Pollinator,1
+M_PL_037,Eupatorium cannabinum,Psithyrus bohemicus,Plant,Pollinator,1
+M_PL_037,Juncus effusus,Meligethes sp1 M_PL_037,Plant,Pollinator,1
+M_PL_037,Juncus effusus,Olibrus aeneus ,Plant,Pollinator,1
+M_PL_037,Juncus effusus,Unidentified sp1 M_PL_037,Plant,Pollinator,1
+M_PL_037,Juncus effusus,Unidentified sp2 M_PL_037,Plant,Pollinator,1
+M_PL_037,Juncus effusus,Unidentified sp4 M_PL_037,Plant,Pollinator,1
+M_PL_037,Juncus effusus,Unidentified sp8 M_PL_037,Plant,Pollinator,1
+M_PL_037,Lychnis flos-cuculi,Eumerus tuberculatus ,Plant,Pollinator,1
+M_PL_037,Lychnis flos-cuculi,Nemophora degeerella,Plant,Pollinator,1
+M_PL_037,Lychnis flos-cuculi,Unidentified sp1 M_PL_037,Plant,Pollinator,1
+M_PL_037,Lychnis flos-cuculi,Unidentified sp10 M_PL_037,Plant,Pollinator,1
+M_PL_037,Lychnis flos-cuculi,Unidentified sp14 M_PL_037,Plant,Pollinator,1
+M_PL_037,Lychnis flos-cuculi,Zygaena filipendulae ,Plant,Pollinator,1
+M_PL_037,Silene dioica,Unidentified sp5 M_PL_037,Plant,Pollinator,1
+M_PL_037,Sonchus arvensis,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_037,Sonchus arvensis,Meligethes sp1 M_PL_037,Plant,Pollinator,1
+M_PL_037,Sonchus arvensis,Unidentified sp2 M_PL_037,Plant,Pollinator,1
+M_PL_037,Sonchus arvensis,Unidentified sp3 M_PL_037,Plant,Pollinator,1
+M_PL_037,Sonchus arvensis,Unidentified sp4 M_PL_037,Plant,Pollinator,1
+M_PL_037,Sonchus arvensis,Unidentified sp6 M_PL_037,Plant,Pollinator,1
+M_PL_037,Sonchus palustris,Bombus lapidarius,Plant,Pollinator,1
+M_PL_037,Sonchus palustris,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_037,Sonchus palustris,Meligethes sp1 M_PL_037,Plant,Pollinator,1
+M_PL_037,Sonchus palustris,Scaeva pyrastri,Plant,Pollinator,1
+M_PL_037,Sonchus palustris,Syrphus ribesii,Plant,Pollinator,1
+M_PL_037,Sonchus palustris,Syrphus vitripennis ,Plant,Pollinator,1
+M_PL_037,Sonchus palustris,Unidentified sp3 M_PL_037,Plant,Pollinator,1
+M_PL_037,Sonchus palustris,Unidentified sp9 M_PL_037,Plant,Pollinator,1
+M_PL_037,Stachys palustris,Bombus pascuorum,Plant,Pollinator,1
+M_PL_037,Stachys palustris,Chrysomela fastuosa,Plant,Pollinator,1
+M_PL_037,Stachys palustris,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_037,Stachys palustris,Eumerus tuberculatus ,Plant,Pollinator,1
+M_PL_037,Stachys palustris,Meligethes sp1 M_PL_037,Plant,Pollinator,1
+M_PL_037,Stachys palustris,Mesapamea secalis,Plant,Pollinator,1
+M_PL_037,Stachys palustris,Unidentified sp1 M_PL_037,Plant,Pollinator,1
+M_PL_037,Stachys palustris,Unidentified sp11 M_PL_037,Plant,Pollinator,1
+M_PL_037,Stachys palustris,Unidentified sp15 M_PL_037,Plant,Pollinator,1

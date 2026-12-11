@@ -1,0 +1,20 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_35,Chrysobalanus icaco,Apis mellifera,Plant,Pollinator,3
+M_PL_061_35,Chrysobalanus icaco,Leptotes pirithous,Plant,Pollinator,2
+M_PL_061_35,Chrysobalanus icaco,Nectarinia dussumieri,Plant,Pollinator,4
+M_PL_061_35,Cinnamomum verum,Apis mellifera,Plant,Pollinator,22
+M_PL_061_35,Cinnamomum verum,Hemipyrellia sp1 M_PL_118,Plant,Pollinator,1
+M_PL_061_35,Cinnamomum verum,Lasioglossum mahense,Plant,Pollinator,1
+M_PL_061_35,Cinnamomum verum,Megachile seychellensis,Plant,Pollinator,1
+M_PL_061_35,Cinnamomum verum,Ornidia obesa,Plant,Pollinator,2
+M_PL_061_35,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,3
+M_PL_061_35,Memecylon eleagni,Apis mellifera,Plant,Pollinator,10
+M_PL_061_35,Mimusops sechellarum,Phelsuma sp1 M_PL_118,Plant,Pollinator,1
+M_PL_061_35,Nepenthes pervillei,Apis mellifera,Plant,Pollinator,1
+M_PL_061_35,Nepenthes pervillei,Hemipyrellia sp1 M_PL_118,Plant,Pollinator,2
+M_PL_061_35,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,5
+M_PL_061_35,Nephrosperma vanhoutteanum,Diptera sp1 M_PL_118,Plant,Pollinator,4
+M_PL_061_35,Nephrosperma vanhoutteanum,Lygistorrhina sp1 M_PL_118,Plant,Pollinator,5
+M_PL_061_35,Nephrosperma vanhoutteanum,Neophyllomyza approximatonervis,Plant,Pollinator,9
+M_PL_061_35,Roscheria melanochaetes,Unidentified sp2 M_PL_118,Plant,Pollinator,5
+M_PL_061_35,Timonius sechellensis,Lampides boeticus ,Plant,Pollinator,1

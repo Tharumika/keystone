@@ -1,0 +1,205 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_026,Abelmoschus manihot,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Abutilon depauperatum,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Acacia insulae-iacobi,Urbanus dorantes,Plant,Pollinator,1
+M_PL_026,Acacia insulae-iacobi,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Acacia macracantha,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Ageratum conyzoides,Toxomerus crockeri,Plant,Pollinator,1
+M_PL_026,Avicennia germinans,Paratrechina longicornis,Plant,Pollinator,1
+M_PL_026,Avicennia germinans,Tapinoma melanocephalum,Plant,Pollinator,1
+M_PL_026,Bacopa monniera,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Bastardia viscosa,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Bidens pilosa,Phoebis sennae,Plant,Pollinator,1
+M_PL_026,Bidens pilosa,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Bougainvillea sp1 M_PL_026,Phoebis sennae,Plant,Pollinator,1
+M_PL_026,Brassica campestris,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Bursera graveolens,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Cacabus miersii,Agrius cingulatus,Plant,Pollinator,1
+M_PL_026,Caesalpinia pulcherrima,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Canna sp1 M_PL_026,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Capsicum frutescens,Wasmannia auropunctata,Plant,Pollinator,1
+M_PL_026,Cardiospermum galapageium,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Carica papaya,Agrius cingulatus,Plant,Pollinator,1
+M_PL_026,Cassia occidentalis,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Cassia picta,Phoebis sennae,Plant,Pollinator,1
+M_PL_026,Cassia picta,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Cassia sp1 M_PL_026,Atteva hysginiella,Plant,Pollinator,1
+M_PL_026,Cassia sp1 M_PL_026,Euchrombius ocellus,Plant,Pollinator,1
+M_PL_026,Cassia sp1 M_PL_026,Oxacis sp1 M_PL_026,Plant,Pollinator,1
+M_PL_026,Cassia sp1 M_PL_026,Phoebis sennae,Plant,Pollinator,1
+M_PL_026,Cassia sp1 M_PL_026,Unidentified sp4 M_PL_026,Plant,Pollinator,1
+M_PL_026,Castela galapageia,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Catharanthus roseus,Phoebis sennae,Plant,Pollinator,1
+M_PL_026,Chicocca alba,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Clerodendrum molle,Unidentified sp5 M_PL_026,Plant,Pollinator,1
+M_PL_026,Clerodendrum molle,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Clerodendrum molle glabr.,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Clerodendrum molle var.,Manduca rustica,Plant,Pollinator,1
+M_PL_026,Clerodendrum molle var.,Psedoplusia includens,Plant,Pollinator,1
+M_PL_026,Clerodendrum molle var.,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Coffea arabica ,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Commicarpus tuberosus,Leptotes parrhasioides,Plant,Pollinator,1
+M_PL_026,Commicarpus tuberosus,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Cordia leucophlyctis,Atteva hysginiella,Plant,Pollinator,1
+M_PL_026,Cordia leucophlyctis,Disclisioprocta stellata,Plant,Pollinator,1
+M_PL_026,Cordia leucophlyctis,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Cordia lutea,Amblycerus piurae,Plant,Pollinator,1
+M_PL_026,Cordia lutea,Atteva hysginiella,Plant,Pollinator,1
+M_PL_026,Cordia lutea,Camponotus planus,Plant,Pollinator,1
+M_PL_026,Cordia lutea,Chrysopa sp1 M_PL_026,Plant,Pollinator,1
+M_PL_026,Cordia lutea,Coleoptera sp1 M_PL_026,Plant,Pollinator,1
+M_PL_026,Cordia lutea,Enyo lugubris delanoi,Plant,Pollinator,1
+M_PL_026,Cordia lutea,Euchrombius ocellus,Plant,Pollinator,1
+M_PL_026,Cordia lutea,Hypasclera collenettei,Plant,Pollinator,1
+M_PL_026,Cordia lutea,Hypasclera sp1 M_PL_026,Plant,Pollinator,1
+M_PL_026,Cordia lutea,Manduca rustica,Plant,Pollinator,1
+M_PL_026,Cordia lutea,Melipotis indomita,Plant,Pollinator,1
+M_PL_026,Cordia lutea,Metacanthus galapagensis,Plant,Pollinator,1
+M_PL_026,Cordia lutea,Monomorium floricola,Plant,Pollinator,1
+M_PL_026,Cordia lutea,Oxacis sp1 M_PL_026,Plant,Pollinator,1
+M_PL_026,Cordia lutea,Paratrechina longicornis,Plant,Pollinator,1
+M_PL_026,Cordia lutea,Paratrechina vaga,Plant,Pollinator,1
+M_PL_026,Cordia lutea,Perepitragus fascipes,Plant,Pollinator,1
+M_PL_026,Cordia lutea,Phoebis sennae,Plant,Pollinator,1
+M_PL_026,Cordia lutea,Unidentified sp4 M_PL_026,Plant,Pollinator,1
+M_PL_026,Cordia lutea,Urbanus dorantes,Plant,Pollinator,1
+M_PL_026,Cordia lutea,Utetheisa galapagensis,Plant,Pollinator,1
+M_PL_026,Cordia lutea,Wasmannia auropunctata,Plant,Pollinator,1
+M_PL_026,Cordia lutea,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Cordia sp1 M_PL_026,Psedoplusia includens,Plant,Pollinator,1
+M_PL_026,Crotalaria incana,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Croton scouleri,Atteva hysginiella,Plant,Pollinator,1
+M_PL_026,Croton scouleri,Lepidoptera sp2 M_PL_026,Plant,Pollinator,1
+M_PL_026,Cryptocarpus pyriformis,Camponotus planus,Plant,Pollinator,1
+M_PL_026,Cryptocarpus pyriformis,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Cucurbita pepo,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Cuphea racemosa,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Darwiniothamnus tenuifolius,Atteva hysginiella,Plant,Pollinator,1
+M_PL_026,Darwiniothamnus tenuifolius,Darwinysius marginalis,Plant,Pollinator,1
+M_PL_026,Darwiniothamnus tenuifolius,Goniozus sp1 M_PL_026,Plant,Pollinator,1
+M_PL_026,Darwiniothamnus tenuifolius,Lepidanthrax tinctus,Plant,Pollinator,1
+M_PL_026,Darwiniothamnus tenuifolius,Olcella sp1 M_PL_026,Plant,Pollinator,1
+M_PL_026,Darwiniothamnus tenuifolius,Orthoperus sp1 M_PL_026,Plant,Pollinator,1
+M_PL_026,Darwiniothamnus tenuifolius,Toxomerus crockeri,Plant,Pollinator,1
+M_PL_026,Darwiniothamnus tenuifolius,Unidentified sp10 M_PL_026,Plant,Pollinator,1
+M_PL_026,Darwiniothamnus tenuifolius,Unidentified sp8 M_PL_026,Plant,Pollinator,1
+M_PL_026,Darwiniothamnus tenuifolius,Urbanus dorantes,Plant,Pollinator,1
+M_PL_026,Darwiniothamnus tenuifolius,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Diodia radula,Phoebis sennae,Plant,Pollinator,1
+M_PL_026,Diodia radula,Toxomerus crockeri,Plant,Pollinator,1
+M_PL_026,Diodia radula,Urbanus dorantes,Plant,Pollinator,1
+M_PL_026,Encelia hispida,Heliothis cystiphora,Plant,Pollinator,1
+M_PL_026,Euphorbia cyathophora,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Galactea striata,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Galvezia leucantha,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Galvezia leucantha pubescen,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Geoffroea spinosa,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Gossypium barbadense,Phoebis sennae,Plant,Pollinator,1
+M_PL_026,Gossypium barbadense,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Gossypium sp1 M_PL_026,Atteva hysginiella,Plant,Pollinator,1
+M_PL_026,Gossypium sp1 M_PL_026,Euchrombius ocellus,Plant,Pollinator,1
+M_PL_026,Gossypium sp1 M_PL_026,Oxacis sp1 M_PL_026,Plant,Pollinator,1
+M_PL_026,Gossypium sp1 M_PL_026,Phoebis sennae,Plant,Pollinator,1
+M_PL_026,Gossypium sp1 M_PL_026,Unidentified sp4 M_PL_026,Plant,Pollinator,1
+M_PL_026,Hibiscus teliaceus,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Inga edulis,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Ipomoea linearifolia,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Ipomoea pes-caprae,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Ipomoea sp1 M_PL_026,Agrius cingulatus,Plant,Pollinator,1
+M_PL_026,Jaegeria gracilis,Toxomerus crockeri,Plant,Pollinator,1
+M_PL_026,Justicia galapagana,Hemiptera sp3 M_PL_026,Plant,Pollinator,1
+M_PL_026,Justicia galapagana,Leptotes parrhasioides,Plant,Pollinator,1
+M_PL_026,Justicia galapagana,Orthoptera sp11 M_PL_026,Plant,Pollinator,1
+M_PL_026,Justicia galapagana,Phoebis sennae,Plant,Pollinator,1
+M_PL_026,Justicia galapagana,Toxomerus crockeri,Plant,Pollinator,1
+M_PL_026,Justicia galapagana,Urbanus dorantes,Plant,Pollinator,1
+M_PL_026,Justicia galapagana,Wasmannia auropunctata,Plant,Pollinator,1
+M_PL_026,Justicia galapagana,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Lantana peducularis,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Lycopersicon cheesmanii,Leptotes parrhasioides,Plant,Pollinator,1
+M_PL_026,Lycopersicon cheesmanii,Urbanus dorantes,Plant,Pollinator,1
+M_PL_026,Lycopersicon cheesmanii,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Lycopersicon cheesmanii minor,Unidentified sp6 M_PL_026,Plant,Pollinator,1
+M_PL_026,Macraea laricifolia,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Malvastrum coromandelianum,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Mentzelia aspera,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Miconia robinsoniana,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Mirabilis jalapa,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Mormordica charantia,Leptotes parrhasioides,Plant,Pollinator,1
+M_PL_026,Mormordica charantia,Wasmannia auropunctata,Plant,Pollinator,1
+M_PL_026,Mormordica charantia,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Nolana galapagensis,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Opuntia echios,Ammophorus sp1 M_PL_026,Plant,Pollinator,1
+M_PL_026,Opuntia echios,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Opuntia echios gigantea,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Opuntia helleri,Cricket sp1 M_PL_026,Plant,Pollinator,1
+M_PL_026,Opuntia helleri,Lepidoptera sp2 M_PL_026,Plant,Pollinator,1
+M_PL_026,Opuntia helleri,Manduca rustica,Plant,Pollinator,1
+M_PL_026,Opuntia helleri,Monomorium floricola,Plant,Pollinator,1
+M_PL_026,Opuntia helleri,Tetramorium guineense,Plant,Pollinator,1
+M_PL_026,Opuntia megasperma,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Opuntia sp1 M_PL_026,Phoebis sennae,Plant,Pollinator,1
+M_PL_026,Opuntia sp2 M_PL_026,Agrius cingulatus,Plant,Pollinator,1
+M_PL_026,Parkinsonia aculeata,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Passiflora foetida,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Persea maericana,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Phyla sp1 M_PL_026,Leptotes parrhasioides,Plant,Pollinator,1
+M_PL_026,Physalis pubescens,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Piscidia carthagenesis,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Plumbago scandens,Cardiocondyla nuda,Plant,Pollinator,1
+M_PL_026,Plumbago scandens,Lepidanthrax tinctus,Plant,Pollinator,1
+M_PL_026,Plumbago scandens,Naucles sp1 M_PL_026,Plant,Pollinator,1
+M_PL_026,Plumbago scandens,Ornebius erraticus,Plant,Pollinator,1
+M_PL_026,Plumbago scandens,Paratrechina vaga,Plant,Pollinator,1
+M_PL_026,Plumbago scandens,Phoebis sennae,Plant,Pollinator,1
+M_PL_026,Plumbago scandens,Urbanus dorantes,Plant,Pollinator,1
+M_PL_026,Plumbago scandens,Wasmannia auropunctata,Plant,Pollinator,1
+M_PL_026,Plumbago scandens,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Polygonum opelousanum,Toxomerus crockeri,Plant,Pollinator,1
+M_PL_026,Portulaca oleracea,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Prosopis juliflora,Tapinoma melanocephalum,Plant,Pollinator,1
+M_PL_026,Prosopis juliflora,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Psidium guajava,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Psychotria rufipes,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Rhynchosia minima,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Scalesia affinis,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Scalesia beurii,Atteva hysginiella,Plant,Pollinator,1
+M_PL_026,Scalesia beurii,Lepidanthrax tinctus,Plant,Pollinator,1
+M_PL_026,Scalesia beurii,Mythenteles sp1 M_PL_026,Plant,Pollinator,1
+M_PL_026,Scalesia beurii,Rhinacloa sp1 M_PL_026,Plant,Pollinator,1
+M_PL_026,Scalesia beurii,Unidentified sp9 M_PL_026,Plant,Pollinator,1
+M_PL_026,Scalesia helleri,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Scalesia pedunculata,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Scalesia sp1 M_PL_026,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Scaveola plumieri,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Sesuvium portulacastrum,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Setaria geniculta,Wasmannia auropunctata,Plant,Pollinator,1
+M_PL_026,Sida acuta,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Sida paniculata,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Sida rhombifolia,Leptotes parrhasioides,Plant,Pollinator,1
+M_PL_026,Sida rhombifolia,Phoebis sennae,Plant,Pollinator,1
+M_PL_026,Sida rhombifolia,Utetheisa galapagensis,Plant,Pollinator,1
+M_PL_026,Sida rhombifolia,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Sida spinosa,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Solanum americanum,Toxomerus crockeri,Plant,Pollinator,1
+M_PL_026,Solanum americanum,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Sonchus oleraceus,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Stachtarpheta cayanensis,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Tetramerium nervosum,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Tournefortia psilostachya,Leptotes parrhasioides,Plant,Pollinator,1
+M_PL_026,Tournefortia psilostachya,Unidentified sp9 M_PL_026,Plant,Pollinator,1
+M_PL_026,Tournefortia rufo-sericea,Disclisioprocta stellata,Plant,Pollinator,1
+M_PL_026,Tournefortia rufo-sericea,Frankliniella sp1 M_PL_026,Plant,Pollinator,1
+M_PL_026,Tournefortia rufo-sericea,Mordellistena galapagensis,Plant,Pollinator,1
+M_PL_026,Tournefortia rufo-sericea,Phoebis sennae,Plant,Pollinator,1
+M_PL_026,Tournefortia rufo-sericea,Unidentified sp7 M_PL_026,Plant,Pollinator,1
+M_PL_026,Tournefortia rufo-sericea,Utetheisa galapagensis,Plant,Pollinator,1
+M_PL_026,Tournefortia rufo-sericea,Wasmannia auropunctata,Plant,Pollinator,1
+M_PL_026,Tribulus cistoides,Leptotes parrhasioides,Plant,Pollinator,1
+M_PL_026,Tribulus cistoides,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Vallesia glabra,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Vigna luteola,Leptotes parrhasioides,Plant,Pollinator,1
+M_PL_026,Vigna luteola,Utetheisa galapagensis,Plant,Pollinator,1
+M_PL_026,Vigna luteola,Xylocopa darwini,Plant,Pollinator,1
+M_PL_026,Waltheria ovata,Atteva hysginiella,Plant,Pollinator,1
+M_PL_026,Waltheria ovata,Xylocopa darwini,Plant,Pollinator,1

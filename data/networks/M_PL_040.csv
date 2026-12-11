@@ -1,0 +1,115 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_040,Aechmea paniculigera,Camponotus hannani,Plant,Pollinator,1
+M_PL_040,Aechmea paniculigera,Euglossa jamaicensis,Plant,Pollinator,26
+M_PL_040,Aechmea paniculigera,Trochilus polytmus polytmus,Plant,Pollinator,1
+M_PL_040,Blakea trinervia,Coereba flaveola ,Plant,Pollinator,1
+M_PL_040,Blakea trinervia,Euglossa jamaicensis,Plant,Pollinator,6
+M_PL_040,Blakea trinervia,Euneornis campestris,Plant,Pollinator,2
+M_PL_040,Blakea trinervia,Nesopsar nigerrimus,Plant,Pollinator,3
+M_PL_040,Byrsonima sp1 M_PL_040,Camponotus hannani,Plant,Pollinator,1
+M_PL_040,Byrsonima sp1 M_PL_040,Mellisuga minima,Plant,Pollinator,1
+M_PL_040,Byrsonima sp1 M_PL_040,Unidentified sp1 M_PL_040,Plant,Pollinator,5
+M_PL_040,Byrsonima sp1 M_PL_040,Unidentified sp5 M_PL_040,Plant,Pollinator,1
+M_PL_040,Byrsonima sp1 M_PL_040,Unidentified sp6 M_PL_040,Plant,Pollinator,1
+M_PL_040,Dendropanax arboreus ,Adelpha abyla,Plant,Pollinator,3
+M_PL_040,Dendropanax arboreus ,Aguna asander jasper,Plant,Pollinator,14
+M_PL_040,Dendropanax arboreus ,Apis mellifera,Plant,Pollinator,44
+M_PL_040,Dendropanax arboreus ,Atlantea pantoni,Plant,Pollinator,2
+M_PL_040,Dendropanax arboreus ,Coereba flaveola ,Plant,Pollinator,2
+M_PL_040,Dendropanax arboreus ,Dione vanillae insularis,Plant,Pollinator,2
+M_PL_040,Dendropanax arboreus ,Dryas iulia delila,Plant,Pollinator,43
+M_PL_040,Dendropanax arboreus ,Eurytides marcellinus,Plant,Pollinator,2
+M_PL_040,Dendropanax arboreus ,Heliconius charitonius simulator,Plant,Pollinator,38
+M_PL_040,Dendropanax arboreus ,Marpesia chiron,Plant,Pollinator,4
+M_PL_040,Dendropanax arboreus ,Mellisuga minima,Plant,Pollinator,12
+M_PL_040,Dendropanax arboreus ,Papilio thersites,Plant,Pollinator,11
+M_PL_040,Dendropanax arboreus ,Sphex jamaicensis,Plant,Pollinator,2
+M_PL_040,Dendropanax arboreus ,Trochilus polytmus polytmus,Plant,Pollinator,11
+M_PL_040,Dendropanax arboreus ,Unidentified sp3 M_PL_040,Plant,Pollinator,10
+M_PL_040,Dendropanax arboreus ,Unidentified sp4 M_PL_040,Plant,Pollinator,57
+M_PL_040,Dendropanax arboreus ,Unidentified sp6 M_PL_040,Plant,Pollinator,1
+M_PL_040,Dendropanax arboreus ,Unidentified sp7 M_PL_040,Plant,Pollinator,10
+M_PL_040,Dendropanax sp1 M_PL_040,Aguna asander jasper,Plant,Pollinator,1
+M_PL_040,Dendropanax sp1 M_PL_040,Anolis grahami,Plant,Pollinator,11
+M_PL_040,Dendropanax sp1 M_PL_040,Apis mellifera,Plant,Pollinator,22
+M_PL_040,Dendropanax sp1 M_PL_040,Centris sp1 M_PL_040,Plant,Pollinator,14
+M_PL_040,Dendropanax sp1 M_PL_040,Coereba flaveola ,Plant,Pollinator,1
+M_PL_040,Dendropanax sp1 M_PL_040,Eurytides marcellinus,Plant,Pollinator,7
+M_PL_040,Dendropanax sp1 M_PL_040,Marpesia chiron,Plant,Pollinator,3
+M_PL_040,Dendropanax sp1 M_PL_040,Paragymnetis lanius,Plant,Pollinator,1
+M_PL_040,Dendropanax sp1 M_PL_040,Paraphrissopoda chrysostoma,Plant,Pollinator,3
+M_PL_040,Dendropanax sp1 M_PL_040,Sphex jamaicensis,Plant,Pollinator,50
+M_PL_040,Dendropanax sp1 M_PL_040,Unidentified sp3 M_PL_040,Plant,Pollinator,15
+M_PL_040,Dendropanax sp1 M_PL_040,Unidentified sp4 M_PL_040,Plant,Pollinator,10
+M_PL_040,Dendropanax sp1 M_PL_040,Unidentified sp5 M_PL_040,Plant,Pollinator,1
+M_PL_040,Dendropanax sp1 M_PL_040,Unidentified sp7 M_PL_040,Plant,Pollinator,1
+M_PL_040,Guarea swartzii,Centris sp1 M_PL_040,Plant,Pollinator,2
+M_PL_040,Impatiens walleriana,Crematogaster steinheili,Plant,Pollinator,4
+M_PL_040,Impatiens walleriana,Unidentified sp1 M_PL_040,Plant,Pollinator,2
+M_PL_040,Impatiens walleriana,Unidentified sp2 M_PL_040,Plant,Pollinator,2
+M_PL_040,Impatiens walleriana,Wasmannia auropunctata,Plant,Pollinator,14
+M_PL_040,Miconia sp1 M_PL_040,Apis mellifera,Plant,Pollinator,3
+M_PL_040,Miconia sp1 M_PL_040,Centris sp1 M_PL_040,Plant,Pollinator,1
+M_PL_040,Miconia sp1 M_PL_040,Centris sp2 M_PL_040,Plant,Pollinator,2
+M_PL_040,Miconia sp1 M_PL_040,Euglossa jamaicensis,Plant,Pollinator,8
+M_PL_040,Miconia sp1 M_PL_040,Polistes sp1 M_PL_040,Plant,Pollinator,2
+M_PL_040,Miconia sp1 M_PL_040,Unidentified sp4 M_PL_040,Plant,Pollinator,1
+M_PL_040,Miconia sp1 M_PL_040,Xylocopa sp1 M_PL_040,Plant,Pollinator,27
+M_PL_040,Nectandra coriacea,Unidentified sp3 M_PL_040,Plant,Pollinator,1
+M_PL_040,Passiflora sp1 M_PL_040,Crematogaster steinheili,Plant,Pollinator,1
+M_PL_040,Passiflora sp1 M_PL_040,Wasmannia auropunctata,Plant,Pollinator,2
+M_PL_040,Petiveria sp1 M_PL_040,Unidentified sp2 M_PL_040,Plant,Pollinator,1
+M_PL_040,Petiveria sp1 M_PL_040,Wasmannia auropunctata,Plant,Pollinator,21
+M_PL_040,Pilea sp1 M_PL_040,Unidentified sp8 M_PL_040,Plant,Pollinator,1
+M_PL_040,Pilea sp1 M_PL_040,Wasmannia auropunctata,Plant,Pollinator,5
+M_PL_040,Pilea sp2 M_PL_040,Anolis sagrei,Plant,Pollinator,1
+M_PL_040,Portlandia grandiflora,Agapostemon sp1 M_PL_040,Plant,Pollinator,1
+M_PL_040,Portlandia grandiflora,Conotelus obscurus,Plant,Pollinator,8
+M_PL_040,Portlandia grandiflora,Unidentified sp1 M_PL_040,Plant,Pollinator,15
+M_PL_040,Portlandia grandiflora,Wasmannia auropunctata,Plant,Pollinator,33
+M_PL_040,Psidium montanum,Unidentified sp2 M_PL_040,Plant,Pollinator,1
+M_PL_040,Psidium montanum,Wasmannia auropunctata,Plant,Pollinator,1
+M_PL_040,Spermacoce assurgens,Crematogaster steinheili,Plant,Pollinator,3
+M_PL_040,Spermacoce assurgens,Unidentified sp9 M_PL_040,Plant,Pollinator,1
+M_PL_040,Spermacoce assurgens,Wasmannia auropunctata,Plant,Pollinator,35
+M_PL_040,Tradescantia zebrina,Unidentified sp2 M_PL_040,Plant,Pollinator,1
+M_PL_040,Unidentified sp13 M_PL_040,Adelpha abyla,Plant,Pollinator,1
+M_PL_040,Unidentified sp13 M_PL_040,Apis mellifera,Plant,Pollinator,6
+M_PL_040,Unidentified sp13 M_PL_040,Camponotus hannani,Plant,Pollinator,2
+M_PL_040,Unidentified sp13 M_PL_040,Centris sp2 M_PL_040,Plant,Pollinator,4
+M_PL_040,Unidentified sp13 M_PL_040,Crematogaster steinheili,Plant,Pollinator,6
+M_PL_040,Unidentified sp13 M_PL_040,Euglossa jamaicensis,Plant,Pollinator,1
+M_PL_040,Unidentified sp13 M_PL_040,Mellisuga minima,Plant,Pollinator,3
+M_PL_040,Unidentified sp13 M_PL_040,Trochilus polytmus polytmus,Plant,Pollinator,6
+M_PL_040,Unidentified sp13 M_PL_040,Wasmannia auropunctata,Plant,Pollinator,5
+M_PL_040,Unidentified sp13 M_PL_040,Xylocopa sp1 M_PL_040,Plant,Pollinator,1
+M_PL_040,Unidentified sp14 M_PL_040,Camponotus hannani,Plant,Pollinator,49
+M_PL_040,Unidentified sp14 M_PL_040,Crematogaster steinheili,Plant,Pollinator,26
+M_PL_040,Unidentified sp14 M_PL_040,Diptera sp1 M_PL_040,Plant,Pollinator,1
+M_PL_040,Unidentified sp14 M_PL_040,Paraphrissopoda chrysostoma,Plant,Pollinator,1
+M_PL_040,Unidentified sp14 M_PL_040,Unidentified sp1 M_PL_040,Plant,Pollinator,1
+M_PL_040,Unidentified sp14 M_PL_040,Unidentified sp11 M_PL_040,Plant,Pollinator,4
+M_PL_040,Unidentified sp14 M_PL_040,Unidentified sp12 M_PL_040,Plant,Pollinator,3
+M_PL_040,Unidentified sp15 M_PL_040,Agapostemon sp1 M_PL_040,Plant,Pollinator,5
+M_PL_040,Unidentified sp15 M_PL_040,Apis mellifera,Plant,Pollinator,1
+M_PL_040,Unidentified sp15 M_PL_040,Camponotus hannani,Plant,Pollinator,2
+M_PL_040,Unidentified sp15 M_PL_040,Centris sp2 M_PL_040,Plant,Pollinator,23
+M_PL_040,Unidentified sp15 M_PL_040,Euglossa jamaicensis,Plant,Pollinator,1
+M_PL_040,Unidentified sp15 M_PL_040,Xylocopa sp1 M_PL_040,Plant,Pollinator,2
+M_PL_040,Unidentified sp16 M_PL_040,Coereba flaveola ,Plant,Pollinator,1
+M_PL_040,Unidentified sp16 M_PL_040,Euglossa jamaicensis,Plant,Pollinator,3
+M_PL_040,Unidentified sp16 M_PL_040,Trochilus polytmus polytmus,Plant,Pollinator,1
+M_PL_040,Unidentified sp17 M_PL_040,Trochilus polytmus polytmus,Plant,Pollinator,1
+M_PL_040,Unidentified sp17 M_PL_040,Unidentified sp1 M_PL_040,Plant,Pollinator,1
+M_PL_040,Unidentified sp17 M_PL_040,Unidentified sp2 M_PL_040,Plant,Pollinator,1
+M_PL_040,Unidentified sp18 M_PL_040,Apis mellifera,Plant,Pollinator,3
+M_PL_040,Unidentified sp18 M_PL_040,Xylocopa sp1 M_PL_040,Plant,Pollinator,2
+M_PL_040,Unidentified sp19 M_PL_040,Camponotus hannani,Plant,Pollinator,7
+M_PL_040,Unidentified sp19 M_PL_040,Camponotus subdepilis,Plant,Pollinator,5
+M_PL_040,Unidentified sp20 M_PL_040,Camponotus subdepilis,Plant,Pollinator,1
+M_PL_040,Unidentified sp20 M_PL_040,Crematogaster steinheili,Plant,Pollinator,4
+M_PL_040,Unidentified sp21 M_PL_040,Crematogaster steinheili,Plant,Pollinator,30
+M_PL_040,Unidentified sp21 M_PL_040,Wasmannia auropunctata,Plant,Pollinator,78
+M_PL_040,Unidentified sp22 M_PL_040,Xylocopa sp1 M_PL_040,Plant,Pollinator,2
+M_PL_040,Unidentified sp23 M_PL_040,Wasmannia auropunctata,Plant,Pollinator,46
+M_PL_040,Wallenia laurifolia,Camponotus subdepilis,Plant,Pollinator,5

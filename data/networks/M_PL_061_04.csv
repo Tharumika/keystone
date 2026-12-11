@@ -1,0 +1,30 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_04,Canthium bibracteatum,Apis mellifera,Plant,Pollinator,15
+M_PL_061_04,Canthium bibracteatum,Lasioglossum mahense,Plant,Pollinator,3
+M_PL_061_04,Canthium bibracteatum,Megachile seychellensis,Plant,Pollinator,1
+M_PL_061_04,Erythroxylum sechellarum,Apis mellifera,Plant,Pollinator,16
+M_PL_061_04,Erythroxylum sechellarum,Diptera sp1 M_PL_087,Plant,Pollinator,3
+M_PL_061_04,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,8
+M_PL_061_04,Erythroxylum sechellarum,Megachile seychellensis,Plant,Pollinator,2
+M_PL_061_04,Memecylon eleagni,Apis mellifera,Plant,Pollinator,13
+M_PL_061_04,Memecylon eleagni,Chalcidoma disjunctum,Plant,Pollinator,1
+M_PL_061_04,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,25
+M_PL_061_04,Nephrosperma vanhoutteanum,Cratopus aurostriatus,Plant,Pollinator,3
+M_PL_061_04,Nephrosperma vanhoutteanum,Diptera sp1 M_PL_087,Plant,Pollinator,6
+M_PL_061_04,Nephrosperma vanhoutteanum,Diptera sp3 M_PL_087,Plant,Pollinator,1
+M_PL_061_04,Nephrosperma vanhoutteanum,Hemipyrellia sp1 M_PL_087,Plant,Pollinator,8
+M_PL_061_04,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,26
+M_PL_061_04,Nephrosperma vanhoutteanum,Neophyllomyza approximatonervis,Plant,Pollinator,4
+M_PL_061_04,Nephrosperma vanhoutteanum,Rhiparida seychellensis,Plant,Pollinator,6
+M_PL_061_04,Nephrosperma vanhoutteanum,Unidentified sp2 M_PL_087,Plant,Pollinator,17
+M_PL_061_04,Nephrosperma vanhoutteanum,Unidentified sp4 M_PL_087,Plant,Pollinator,6
+M_PL_061_04,Paragenipa wrightii,Apis mellifera,Plant,Pollinator,17
+M_PL_061_04,Paragenipa wrightii,Lasioglossum mahense,Plant,Pollinator,6
+M_PL_061_04,Paragenipa wrightii,Nectarinia dussumieri,Plant,Pollinator,6
+M_PL_061_04,Phoenicophorium borsigianum,Apis mellifera,Plant,Pollinator,2
+M_PL_061_04,Phoenicophorium borsigianum,Cratopus aurostriatus,Plant,Pollinator,1
+M_PL_061_04,Phoenicophorium borsigianum,Lasioglossum mahense,Plant,Pollinator,12
+M_PL_061_04,Psychotria pervillei,Apis mellifera,Plant,Pollinator,4
+M_PL_061_04,Psychotria pervillei,Lasioglossum mahense,Plant,Pollinator,2
+M_PL_061_04,Psychotria pervillei,Nectarinia dussumieri,Plant,Pollinator,3
+M_PL_061_04,Syzygium wrightii,Mabuya sechellensis,Plant,Pollinator,2

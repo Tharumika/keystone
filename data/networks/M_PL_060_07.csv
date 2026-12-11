@@ -1,0 +1,109 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_060_07,Agauria salicifolia,Apis mellifera,Plant,Pollinator,3
+M_PL_060_07,Agauria salicifolia,Syritta sp1 M_PL_066,Plant,Pollinator,1
+M_PL_060_07,Antidesma madagascariense,Panara naso,Plant,Pollinator,1
+M_PL_060_07,Antidesma madagascariense,Stomorhina lunata,Plant,Pollinator,1
+M_PL_060_07,Antidesma madagascariense,Technomyrmex albipes ,Plant,Pollinator,2
+M_PL_060_07,Badula platiphylla,Ahasverus advena ,Plant,Pollinator,1
+M_PL_060_07,Badula platiphylla,Technomyrmex albipes ,Plant,Pollinator,1
+M_PL_060_07,Bakerella hoyifolia,Apis mellifera,Plant,Pollinator,2
+M_PL_060_07,Bakerella hoyifolia,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_07,Bakerella hoyifolia,Technomyrmex albipes ,Plant,Pollinator,10
+M_PL_060_07,Cordemoya integrifolia,Apis mellifera,Plant,Pollinator,2
+M_PL_060_07,Cordemoya integrifolia,Technomyrmex albipes ,Plant,Pollinator,2
+M_PL_060_07,Erythrospermum monticolum,Allograpta nasuta,Plant,Pollinator,1
+M_PL_060_07,Erythrospermum monticolum,Melanostoma bituberculatum ,Plant,Pollinator,1
+M_PL_060_07,Erythrospermum monticolum,Pachycerina crinicornis ,Plant,Pollinator,1
+M_PL_060_07,Erythrospermum monticolum,Paragus borbonicus,Plant,Pollinator,1
+M_PL_060_07,Eugenia orbiculata,Apis mellifera,Plant,Pollinator,1
+M_PL_060_07,Eugenia orbiculata,Cerambycidae sp1 M_PL_066,Plant,Pollinator,1
+M_PL_060_07,Eugenia orbiculata,Technomyrmex albipes ,Plant,Pollinator,2
+M_PL_060_07,Eugenia orbiculata,Villa unifasciata,Plant,Pollinator,3
+M_PL_060_07,Euodia chapelieri,Apis mellifera,Plant,Pollinator,1
+M_PL_060_07,Euodia chapelieri,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_07,Euodia chapelieri,Pachycerina crinicornis ,Plant,Pollinator,1
+M_PL_060_07,Euodia chapelieri,Paragus borbonicus,Plant,Pollinator,1
+M_PL_060_07,Euodia chapelieri,Technomyrmex albipes ,Plant,Pollinator,1
+M_PL_060_07,Euodia obtusifolia,Apis mellifera,Plant,Pollinator,1
+M_PL_060_07,Euodia obtusifolia,Pachycerina crinicornis ,Plant,Pollinator,1
+M_PL_060_07,Euodia obtusifolia,Paragus borbonicus,Plant,Pollinator,1
+M_PL_060_07,Euodia obtusifolia,Technomyrmex albipes ,Plant,Pollinator,1
+M_PL_060_07,Flagellaria indica,Apis mellifera,Plant,Pollinator,2
+M_PL_060_07,Flagellaria indica,Ischiodon aegyptius ,Plant,Pollinator,1
+M_PL_060_07,Flagellaria indica,Pachycerina crinicornis ,Plant,Pollinator,1
+M_PL_060_07,Flagellaria indica,Villa unifasciata,Plant,Pollinator,1
+M_PL_060_07,Gaertnera petrinensis,Mordellidae sp1 M_PL_066,Plant,Pollinator,2
+M_PL_060_07,Gaertnera petrinensis,Panara naso,Plant,Pollinator,1
+M_PL_060_07,Gaertnera petrinensis,Technomyrmex albipes ,Plant,Pollinator,1
+M_PL_060_07,Gaertnera petrinensis,Villa unifasciata,Plant,Pollinator,1
+M_PL_060_07,Gaertnera rotundifolia,Hippotion eson,Plant,Pollinator,1
+M_PL_060_07,Gaertnera sp1 M_PL_066,Apis mellifera,Plant,Pollinator,1
+M_PL_060_07,Gaertnera sp1 M_PL_066,Hippotion eson,Plant,Pollinator,1
+M_PL_060_07,Gaertnera sp1 M_PL_066,Macroglossum milvus,Plant,Pollinator,2
+M_PL_060_07,Gaertnera sp1 M_PL_066,Technomyrmex albipes ,Plant,Pollinator,1
+M_PL_060_07,Gaertnera sp1 M_PL_066,Villa unifasciata,Plant,Pollinator,4
+M_PL_060_07,Grangeria borbonica,Apis mellifera,Plant,Pollinator,1
+M_PL_060_07,Grangeria borbonica,Technomyrmex albipes ,Plant,Pollinator,1
+M_PL_060_07,Helichrysum proteoides,Apis mellifera,Plant,Pollinator,4
+M_PL_060_07,Labourdonnaisia callophylloides,Apis mellifera,Plant,Pollinator,4
+M_PL_060_07,Labourdonnaisia callophylloides,Phelsuma cepediana,Plant,Pollinator,1
+M_PL_060_07,Labourdonnaisia callophylloides,Polistes hebraeus,Plant,Pollinator,1
+M_PL_060_07,Labourdonnaisia callophylloides,Technomyrmex albipes ,Plant,Pollinator,15
+M_PL_060_07,Mimusops erythroxylon,Apis mellifera,Plant,Pollinator,2
+M_PL_060_07,Mimusops erythroxylon,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_07,Monimiastrum globosum,Technomyrmex albipes ,Plant,Pollinator,2
+M_PL_060_07,Monimiastrum globosum,Villa unifasciata,Plant,Pollinator,1
+M_PL_060_07,Ocotea laevigata,Pachycerina crinicornis ,Plant,Pollinator,1
+M_PL_060_07,Ocotea laevigata,Sapromyza sp1 M_PL_066,Plant,Pollinator,1
+M_PL_060_07,Olea lancea,Apis mellifera,Plant,Pollinator,1
+M_PL_060_07,Olea lancea,Cerambycidae sp1 M_PL_066,Plant,Pollinator,1
+M_PL_060_07,Olea lancea,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_07,Olea lancea,Paragus borbonicus,Plant,Pollinator,1
+M_PL_060_07,Pandanus barklyi,Apis mellifera,Plant,Pollinator,1
+M_PL_060_07,Pandanus barklyi,Phelsuma cepediana,Plant,Pollinator,1
+M_PL_060_07,Pandanus barklyi,Stomorhina lunata,Plant,Pollinator,1
+M_PL_060_07,Pandanus wiehii,Phelsuma cepediana,Plant,Pollinator,2
+M_PL_060_07,Phyllanthus phillyreifolius,Bactrocera cucurbitae,Plant,Pollinator,1
+M_PL_060_07,Phyllanthus phillyreifolius,Paragus borbonicus,Plant,Pollinator,1
+M_PL_060_07,Phyllanthus phillyreifolius,Psilopa iceryae ,Plant,Pollinator,1
+M_PL_060_07,Phyllanthus phillyreifolius,Siphona sp1 M_PL_066,Plant,Pollinator,1
+M_PL_060_07,Phyllanthus phillyreifolius,Technomyrmex albipes ,Plant,Pollinator,2
+M_PL_060_07,Psiadia terebinthina,Apis mellifera,Plant,Pollinator,8
+M_PL_060_07,Psiadia terebinthina,Brachymyrmex sp1 M_PL_066,Plant,Pollinator,1
+M_PL_060_07,Psiadia terebinthina,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_07,Psiadia terebinthina,Musca domestica,Plant,Pollinator,1
+M_PL_060_07,Psiadia terebinthina,Phalanta phalantha,Plant,Pollinator,1
+M_PL_060_07,Psiadia terebinthina,Phorinia sp1 M_PL_066,Plant,Pollinator,1
+M_PL_060_07,Psiadia terebinthina,Stomorhina lunata,Plant,Pollinator,2
+M_PL_060_07,Psiadia terebinthina,Technomyrmex albipes ,Plant,Pollinator,1
+M_PL_060_07,Psiadia terebinthina,Villa unifasciata,Plant,Pollinator,2
+M_PL_060_07,Pyrostria fasciculata,Apis mellifera,Plant,Pollinator,1
+M_PL_060_07,Pyrostria fasciculata,Nacoleia sp1 M_PL_066,Plant,Pollinator,1
+M_PL_060_07,Pyrostria fasciculata,Villa unifasciata,Plant,Pollinator,1
+M_PL_060_07,Sideroxylon puberulum,Apis mellifera,Plant,Pollinator,13
+M_PL_060_07,Sideroxylon puberulum,Ceratitis roas,Plant,Pollinator,3
+M_PL_060_07,Sideroxylon puberulum,Chrysomya megacephala ,Plant,Pollinator,3
+M_PL_060_07,Sideroxylon puberulum,Dioxyna sororcula ,Plant,Pollinator,1
+M_PL_060_07,Sideroxylon puberulum,Fannia pusio ,Plant,Pollinator,1
+M_PL_060_07,Sideroxylon puberulum,Lygistorrhina sp1 M_PL_066,Plant,Pollinator,7
+M_PL_060_07,Sideroxylon puberulum,Melanostoma bituberculatum ,Plant,Pollinator,2
+M_PL_060_07,Sideroxylon puberulum,Musca domestica,Plant,Pollinator,3
+M_PL_060_07,Sideroxylon puberulum,Nacoleia sp1 M_PL_066,Plant,Pollinator,3
+M_PL_060_07,Sideroxylon puberulum,Ornidia obesa,Plant,Pollinator,1
+M_PL_060_07,Sideroxylon puberulum,Orthellia albigena ,Plant,Pollinator,1
+M_PL_060_07,Sideroxylon puberulum,Psilopa iceryae ,Plant,Pollinator,1
+M_PL_060_07,Sideroxylon puberulum,Sepsis lateralis ,Plant,Pollinator,1
+M_PL_060_07,Sideroxylon puberulum,Stomoxys calcitrans,Plant,Pollinator,1
+M_PL_060_07,Sideroxylon puberulum,Zosterops mauritianus,Plant,Pollinator,1
+M_PL_060_07,Smilax anceps,Apis mellifera,Plant,Pollinator,1
+M_PL_060_07,Smilax anceps,Brachymyrmex sp1 M_PL_066,Plant,Pollinator,1
+M_PL_060_07,Smilax anceps,Paragus borbonicus,Plant,Pollinator,2
+M_PL_060_07,Stillingia lineata,Apis mellifera,Plant,Pollinator,1
+M_PL_060_07,Stillingia lineata,Chaetocnema sp1 M_PL_066,Plant,Pollinator,3
+M_PL_060_07,Stillingia lineata,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_07,Stillingia lineata,Fannia pusio ,Plant,Pollinator,3
+M_PL_060_07,Stillingia lineata,Lauxania sp1 M_PL_066,Plant,Pollinator,1
+M_PL_060_07,Stillingia lineata,Paragus borbonicus,Plant,Pollinator,2
+M_PL_060_07,Warneckea trinervis,Apis mellifera,Plant,Pollinator,6
+M_PL_060_07,Warneckea trinervis,Pachycerina crinicornis ,Plant,Pollinator,2
+M_PL_060_07,Warneckea trinervis,Villa unifasciata,Plant,Pollinator,2

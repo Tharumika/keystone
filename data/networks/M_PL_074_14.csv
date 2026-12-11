@@ -1,0 +1,50 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_074_14,Arachnothryx gonzaleoides,Amazilia beryllina,Plant,Pollinator,10
+M_PL_074_14,Bejaria aestuans,Atthis ellioti,Plant,Pollinator,4
+M_PL_074_14,Bejaria aestuans,Lampornis viridipallens,Plant,Pollinator,7
+M_PL_074_14,Calliandra magdalenae,Amazilia beryllina,Plant,Pollinator,1
+M_PL_074_14,Calliandra magdalenae,Archilochus colubris,Plant,Pollinator,2
+M_PL_074_14,Clethra mexicana,Abeillia abeillei,Plant,Pollinator,3
+M_PL_074_14,Clethra mexicana,Amazilia beryllina,Plant,Pollinator,5
+M_PL_074_14,Clethra mexicana,Atthis ellioti,Plant,Pollinator,2
+M_PL_074_14,Cuphea nitidula,Lampornis viridipallens,Plant,Pollinator,43
+M_PL_074_14,Erythrina chiapasana,Heliomaster constantii,Plant,Pollinator,12
+M_PL_074_14,Fuchsia paniculata,Archilochus colubris,Plant,Pollinator,13
+M_PL_074_14,Fuchsia paniculata,Lampornis viridipallens,Plant,Pollinator,14
+M_PL_074_14,Fuchsia paniculata,Tilmatura dupontii,Plant,Pollinator,6
+M_PL_074_14,Heliconia adflexa,Campylopterus hemileucurus,Plant,Pollinator,9
+M_PL_074_14,Heliconia adflexa,Campylopterus rufus,Plant,Pollinator,2
+M_PL_074_14,Heliconia collinsiana,Campylopterus hemileucurus,Plant,Pollinator,18
+M_PL_074_14,Heliconia collinsiana,Campylopterus rufus,Plant,Pollinator,13
+M_PL_074_14,Inga densiflora,Amazilia beryllina,Plant,Pollinator,247
+M_PL_074_14,Inga densiflora,Amazilia candida,Plant,Pollinator,53
+M_PL_074_14,Inga densiflora,Amazilia rutila,Plant,Pollinator,7
+M_PL_074_14,Ipomoea cholulensis,Campylopterus hemileucurus,Plant,Pollinator,9
+M_PL_074_14,Ipomoea tricolor,Amazilia beryllina,Plant,Pollinator,12
+M_PL_074_14,Ipomoea tricolor,Amazilia candida,Plant,Pollinator,2
+M_PL_074_14,Malvaviscus arboreus,Campylopterus hemileucurus,Plant,Pollinator,8
+M_PL_074_14,Malvaviscus arboreus,Campylopterus rufus,Plant,Pollinator,12
+M_PL_074_14,Moussonia deppeana,Amazilia beryllina,Plant,Pollinator,9
+M_PL_074_14,Moussonia deppeana,Lampornis viridipallens,Plant,Pollinator,4
+M_PL_074_14,Psittacanthus rhynchanthus,Amazilia beryllina,Plant,Pollinator,2
+M_PL_074_14,Psychotria costivenia,Abeillia abeillei,Plant,Pollinator,6
+M_PL_074_14,Rogiera cordata,Lampornis viridipallens,Plant,Pollinator,2
+M_PL_074_14,Rovaeanthus strigosus,Amazilia beryllina,Plant,Pollinator,2
+M_PL_074_14,Russelia sarmentosa,Amazilia beryllina,Plant,Pollinator,4
+M_PL_074_14,Russelia sarmentosa,Archilochus colubris,Plant,Pollinator,1
+M_PL_074_14,Salvia tonalensis,Amazilia beryllina,Plant,Pollinator,10
+M_PL_074_14,Saurauia scabrida,Amazilia beryllina,Plant,Pollinator,11
+M_PL_074_14,Saurauia scabrida,Campylopterus hemileucurus,Plant,Pollinator,5
+M_PL_074_14,Serjania mexicana,Amazilia candida,Plant,Pollinator,14
+M_PL_074_14,Symplocos longipes,Amazilia beryllina,Plant,Pollinator,8
+M_PL_074_14,Triplaris americana,Amazilia beryllina,Plant,Pollinator,3
+M_PL_074_14,Triumfetta speciosa,Amazilia beryllina,Plant,Pollinator,6
+M_PL_074_14,Triumfetta speciosa,Archilochus colubris,Plant,Pollinator,18
+M_PL_074_14,Triumfetta speciosa,Campylopterus hemileucurus,Plant,Pollinator,14
+M_PL_074_14,Triumfetta speciosa,Campylopterus rufus,Plant,Pollinator,8
+M_PL_074_14,Triumfetta speciosa,Lampornis viridipallens,Plant,Pollinator,41
+M_PL_074_14,Triumfetta speciosa,Tilmatura dupontii,Plant,Pollinator,5
+M_PL_074_14,Unidentified sp2 M_PL_074_14,Amazilia beryllina,Plant,Pollinator,7
+M_PL_074_14,Unidentified sp2 M_PL_074_14,Campylopterus hemileucurus,Plant,Pollinator,10
+M_PL_074_14,Unidentified sp3 M_PL_074_14,Amazilia beryllina,Plant,Pollinator,4
+M_PL_074_14,Unidentified sp4 M_PL_074_14,Abeillia abeillei,Plant,Pollinator,2

@@ -1,0 +1,73 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_060_08,Aphloia theiformis,Apis mellifera,Plant,Pollinator,4
+M_PL_060_08,Aphloia theiformis,Phorinia sp1 M_PL_067,Plant,Pollinator,2
+M_PL_060_08,Aphloia theiformis,Technomyrmex albipes ,Plant,Pollinator,18
+M_PL_060_08,Aphloia theiformis,Villa unifasciata,Plant,Pollinator,9
+M_PL_060_08,Cordemoya integrifolia,Apis mellifera,Plant,Pollinator,1
+M_PL_060_08,Diospyros revaughanii,Apis mellifera,Plant,Pollinator,2
+M_PL_060_08,Diospyros revaughanii,Lecithoceridae sp1 M_PL_067,Plant,Pollinator,1
+M_PL_060_08,Diospyros revaughanii,Nacoleia sp1 M_PL_067,Plant,Pollinator,14
+M_PL_060_08,Diospyros revaughanii,Phelsuma cepediana,Plant,Pollinator,1
+M_PL_060_08,Euodia chapelieri,Paragus borbonicus,Plant,Pollinator,1
+M_PL_060_08,Euodia chapelieri,Villa unifasciata,Plant,Pollinator,1
+M_PL_060_08,Euodia obtusifolia,Phorinia sp1 M_PL_067,Plant,Pollinator,1
+M_PL_060_08,Euodia obtusifolia,Technomyrmex albipes ,Plant,Pollinator,2
+M_PL_060_08,Euodia obtusifolia,Villa unifasciata,Plant,Pollinator,6
+M_PL_060_08,Gaertnera petrinensis,Apis mellifera,Plant,Pollinator,1
+M_PL_060_08,Gaertnera petrinensis,Nacoleia sp1 M_PL_067,Plant,Pollinator,3
+M_PL_060_08,Gaertnera petrinensis,Nacoleia sp2 M_PL_067,Plant,Pollinator,2
+M_PL_060_08,Gaertnera rotundifolia,Nacoleia sp1 M_PL_067,Plant,Pollinator,12
+M_PL_060_08,Gaertnera sp1 M_PL_067,Cephonodes trochilus,Plant,Pollinator,1
+M_PL_060_08,Gaertnera sp1 M_PL_067,Hippotion eson,Plant,Pollinator,5
+M_PL_060_08,Gaertnera sp1 M_PL_067,Nacoleia sp1 M_PL_067,Plant,Pollinator,13
+M_PL_060_08,Gaertnera sp1 M_PL_067,Villa unifasciata,Plant,Pollinator,1
+M_PL_060_08,Labourdonnaisia callophylloides,Apis mellifera,Plant,Pollinator,1
+M_PL_060_08,Labourdonnaisia callophylloides,Phelsuma cepediana,Plant,Pollinator,4
+M_PL_060_08,Labourdonnaisia callophylloides,Zosterops mauritianus,Plant,Pollinator,1
+M_PL_060_08,Ochna mauritiana,Technomyrmex albipes ,Plant,Pollinator,1
+M_PL_060_08,Ochna mauritiana,Villa unifasciata,Plant,Pollinator,1
+M_PL_060_08,Pandanus barklyi,Apis mellifera,Plant,Pollinator,65
+M_PL_060_08,Pandanus barklyi,Episyrphus sp1 M_PL_067,Plant,Pollinator,2
+M_PL_060_08,Pandanus barklyi,Ischiodon aegyptius ,Plant,Pollinator,2
+M_PL_060_08,Pandanus barklyi,Phelsuma cepediana,Plant,Pollinator,2
+M_PL_060_08,Phyllanthus phillyreifolius,Pheidole megacephala,Plant,Pollinator,1
+M_PL_060_08,Phyllanthus phillyreifolius,Technomyrmex albipes ,Plant,Pollinator,3
+M_PL_060_08,Pittosporum senacia,Apis mellifera,Plant,Pollinator,10
+M_PL_060_08,Pittosporum senacia,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_08,Pittosporum senacia,Eristalinus flaveolus,Plant,Pollinator,1
+M_PL_060_08,Pittosporum senacia,Nacoleia sp1 M_PL_067,Plant,Pollinator,1
+M_PL_060_08,Pittosporum senacia,Pachycerina crinicornis ,Plant,Pollinator,3
+M_PL_060_08,Pittosporum senacia,Phorinia sp1 M_PL_067,Plant,Pollinator,1
+M_PL_060_08,Pittosporum senacia,Technomyrmex albipes ,Plant,Pollinator,25
+M_PL_060_08,Pittosporum senacia,Villa unifasciata,Plant,Pollinator,3
+M_PL_060_08,Psiadia terebinthina,Apis mellifera,Plant,Pollinator,1
+M_PL_060_08,Psiadia terebinthina,Lygaeidae sp1 M_PL_067,Plant,Pollinator,1
+M_PL_060_08,Psiadia terebinthina,Nacoleia sp1 M_PL_067,Plant,Pollinator,2
+M_PL_060_08,Psiadia terebinthina,Nogodinidae sp1 M_PL_067,Plant,Pollinator,5
+M_PL_060_08,Psiadia terebinthina,Paragus borbonicus,Plant,Pollinator,1
+M_PL_060_08,Psiadia terebinthina,Technomyrmex albipes ,Plant,Pollinator,1
+M_PL_060_08,Psiadia terebinthina,Villa unifasciata,Plant,Pollinator,4
+M_PL_060_08,Smilax anceps,Nacoleia sp1 M_PL_067,Plant,Pollinator,1
+M_PL_060_08,Stillingia lineata,Allograpta nasuta,Plant,Pollinator,1
+M_PL_060_08,Stillingia lineata,Brachymyrmex sp1 M_PL_067,Plant,Pollinator,4
+M_PL_060_08,Stillingia lineata,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_08,Stillingia lineata,Fannia pusio ,Plant,Pollinator,1
+M_PL_060_08,Stillingia lineata,Melanagromyza sojae ,Plant,Pollinator,1
+M_PL_060_08,Stillingia lineata,Musca domestica,Plant,Pollinator,1
+M_PL_060_08,Stillingia lineata,Pachycerina crinicornis ,Plant,Pollinator,1
+M_PL_060_08,Stillingia lineata,Paragus borbonicus,Plant,Pollinator,1
+M_PL_060_08,Stillingia lineata,Phorinia sp1 M_PL_067,Plant,Pollinator,1
+M_PL_060_08,Stillingia lineata,Stomorhina lunata,Plant,Pollinator,1
+M_PL_060_08,Stillingia lineata,Syritta sp1 M_PL_067,Plant,Pollinator,2
+M_PL_060_08,Syzygium coriaceum,Chrysomya megacephala ,Plant,Pollinator,3
+M_PL_060_08,Syzygium coriaceum,Eristalinus flaveolus,Plant,Pollinator,1
+M_PL_060_08,Syzygium coriaceum,Musca domestica,Plant,Pollinator,1
+M_PL_060_08,Syzygium coriaceum,Pachycerina crinicornis ,Plant,Pollinator,3
+M_PL_060_08,Syzygium coriaceum,Paragus borbonicus,Plant,Pollinator,11
+M_PL_060_08,Syzygium coriaceum,Phorinia sp1 M_PL_067,Plant,Pollinator,12
+M_PL_060_08,Syzygium coriaceum,Villa unifasciata,Plant,Pollinator,16
+M_PL_060_08,Tabernaemontana persicarifolia,Lecithoceridae sp1 M_PL_067,Plant,Pollinator,2
+M_PL_060_08,Tabernaemontana persicarifolia,Nacoleia sp1 M_PL_067,Plant,Pollinator,16
+M_PL_060_08,Tabernaemontana persicarifolia,Sarrothripinae sp1 M_PL_067,Plant,Pollinator,1
+M_PL_060_08,Turraea rigida,Technomyrmex albipes ,Plant,Pollinator,6
+M_PL_060_08,Turraea rigida,Villa unifasciata,Plant,Pollinator,2

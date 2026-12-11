@@ -1,0 +1,26 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_042,Chiococa alba,Halmenus cuspidatus,Plant,Pollinator,1
+M_PL_042,Chiococa alba,Lepidanthrax tinctus,Plant,Pollinator,1
+M_PL_042,Chiococa alba,Xylocopa darwini,Plant,Pollinator,1
+M_PL_042,Cordia lutea,Xylocopa darwini,Plant,Pollinator,1
+M_PL_042,Cordia revoluta,Xylocopa darwini,Plant,Pollinator,1
+M_PL_042,Darwiniothamnus tenuifolius,Halmenus cuspidatus,Plant,Pollinator,1
+M_PL_042,Darwiniothamnus tenuifolius,Lepidanthrax tinctus,Plant,Pollinator,1
+M_PL_042,Darwiniothamnus tenuifolius,Xylocopa darwini,Plant,Pollinator,1
+M_PL_042,Jasminoserius thouarsii,Xylocopa darwini,Plant,Pollinator,1
+M_PL_042,Lippia rosmarinifolia,Xylocopa darwini,Plant,Pollinator,1
+M_PL_042,Opuntia echios,Halmenus cuspidatus,Plant,Pollinator,1
+M_PL_042,Opuntia echios,Lepidanthrax tinctus,Plant,Pollinator,1
+M_PL_042,Opuntia echios,Xylocopa darwini,Plant,Pollinator,1
+M_PL_042,Passiflora foetida,Xylocopa darwini,Plant,Pollinator,1
+M_PL_042,Pectis tenuifolia,Lepidanthrax tinctus,Plant,Pollinator,1
+M_PL_042,Pectis tenuifolia,Unidentified sp1 M_PL_042,Plant,Pollinator,1
+M_PL_042,Pectis tenuifolia,Unidentified sp2 M_PL_042,Plant,Pollinator,1
+M_PL_042,Pectis tenuifolia,Xylocopa darwini,Plant,Pollinator,1
+M_PL_042,Plumbago scandens,Phoebis sennae,Plant,Pollinator,1
+M_PL_042,Scalesia affinis,Halmenus cuspidatus,Plant,Pollinator,1
+M_PL_042,Scalesia affinis,Lepidanthrax tinctus,Plant,Pollinator,1
+M_PL_042,Scalesia affinis,Xylocopa darwini,Plant,Pollinator,1
+M_PL_042,Waltheria ovata,Halmenus cuspidatus,Plant,Pollinator,1
+M_PL_042,Waltheria ovata,Lepidanthrax tinctus,Plant,Pollinator,1
+M_PL_042,Waltheria ovata,Xylocopa darwini,Plant,Pollinator,1

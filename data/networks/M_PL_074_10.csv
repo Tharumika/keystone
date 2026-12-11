@@ -1,0 +1,82 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_074_10,Aechmea coelestis,Phaethornis squalidus,Plant,Pollinator,3
+M_PL_074_10,Aechmea coelestis,Ramphodon naevius,Plant,Pollinator,6
+M_PL_074_10,Aechmea coelestis,Thalurania glaucopis,Plant,Pollinator,9
+M_PL_074_10,Aechmea nudicaulis,Amazilia versicolor,Plant,Pollinator,4
+M_PL_074_10,Aechmea nudicaulis,Ramphodon naevius,Plant,Pollinator,1
+M_PL_074_10,Aechmea nudicaulis,Thalurania glaucopis,Plant,Pollinator,3
+M_PL_074_10,Aechmea ornata,Phaethornis squalidus,Plant,Pollinator,13
+M_PL_074_10,Aechmea pectinata,Florisuga fusca,Plant,Pollinator,1
+M_PL_074_10,Aechmea pectinata,Ramphodon naevius,Plant,Pollinator,1
+M_PL_074_10,Aechmea pectinata,Thalurania glaucopis,Plant,Pollinator,14
+M_PL_074_10,Apocynaceae sp1 M_PL_074_10,Phaethornis squalidus,Plant,Pollinator,1
+M_PL_074_10,Apocynaceae sp1 M_PL_074_10,Thalurania glaucopis,Plant,Pollinator,1
+M_PL_074_10,Calathea communis,Amazilia versicolor,Plant,Pollinator,1
+M_PL_074_10,Calathea communis,Ramphodon naevius,Plant,Pollinator,1
+M_PL_074_10,Canistrum cyathiforme,Ramphodon naevius,Plant,Pollinator,2
+M_PL_074_10,Canistrum cyathiforme,Thalurania glaucopis,Plant,Pollinator,5
+M_PL_074_10,Canistrum fragrans,Ramphodon naevius,Plant,Pollinator,2
+M_PL_074_10,Citharexylum myrianthum,Anthracothorax nigricollis,Plant,Pollinator,66
+M_PL_074_10,Citharexylum myrianthum,Chlorostilbon lucidus,Plant,Pollinator,3
+M_PL_074_10,Citharexylum myrianthum,Thalurania glaucopis,Plant,Pollinator,1
+M_PL_074_10,Costus spiralis,Ramphodon naevius,Plant,Pollinator,9
+M_PL_074_10,Dahlstedtia pinnata,Phaethornis squalidus,Plant,Pollinator,1
+M_PL_074_10,Dahlstedtia pinnata,Ramphodon naevius,Plant,Pollinator,14
+M_PL_074_10,Dahlstedtia pinnata,Thalurania glaucopis,Plant,Pollinator,5
+M_PL_074_10,Dyssochroma viridiflora,Ramphodon naevius,Plant,Pollinator,4
+M_PL_074_10,Dyssochroma viridiflora,Thalurania glaucopis,Plant,Pollinator,3
+M_PL_074_10,Elleanthus brasiliensis,Thalurania glaucopis,Plant,Pollinator,1
+M_PL_074_10,Fuchsia regia,Clytolaema rubricauda,Plant,Pollinator,1
+M_PL_074_10,Fuchsia regia,Leucochloris albicollis,Plant,Pollinator,1
+M_PL_074_10,Fuchsia regia,Phaethornis squalidus,Plant,Pollinator,9
+M_PL_074_10,Fuchsia regia,Ramphodon naevius,Plant,Pollinator,2
+M_PL_074_10,Fuchsia regia,Thalurania glaucopis,Plant,Pollinator,13
+M_PL_074_10,Hedychium coronarium,Clytolaema rubricauda,Plant,Pollinator,1
+M_PL_074_10,Heliconia sp4 M_PL_074_10,Amazilia versicolor,Plant,Pollinator,1
+M_PL_074_10,Heliconia sp4 M_PL_074_10,Anthracothorax nigricollis,Plant,Pollinator,1
+M_PL_074_10,Heliconia sp4 M_PL_074_10,Florisuga fusca,Plant,Pollinator,1
+M_PL_074_10,Heliconia sp4 M_PL_074_10,Phaethornis squalidus,Plant,Pollinator,5
+M_PL_074_10,Heliconia sp4 M_PL_074_10,Ramphodon naevius,Plant,Pollinator,5
+M_PL_074_10,Heliconia sp4 M_PL_074_10,Thalurania glaucopis,Plant,Pollinator,1
+M_PL_074_10,Hillia illustris,Ramphodon naevius,Plant,Pollinator,2
+M_PL_074_10,Inga edulis,Thalurania glaucopis,Plant,Pollinator,7
+M_PL_074_10,Justicia carnea,Phaethornis eurynome,Plant,Pollinator,1
+M_PL_074_10,Justicia carnea,Ramphodon naevius,Plant,Pollinator,7
+M_PL_074_10,Mendoncia coccinea,Phaethornis squalidus,Plant,Pollinator,4
+M_PL_074_10,Mendoncia coccinea,Thalurania glaucopis,Plant,Pollinator,39
+M_PL_074_10,Musa ornata,Aphantochroa cirrochloris,Plant,Pollinator,1
+M_PL_074_10,Musa ornata,Florisuga fusca,Plant,Pollinator,1
+M_PL_074_10,Musa ornata,Phaethornis squalidus,Plant,Pollinator,1
+M_PL_074_10,Musa ornata,Ramphodon naevius,Plant,Pollinator,22
+M_PL_074_10,Musa ornata,Thalurania glaucopis,Plant,Pollinator,1
+M_PL_074_10,Nematanthus gregarius,Amazilia versicolor,Plant,Pollinator,1
+M_PL_074_10,Nematanthus gregarius,Thalurania glaucopis,Plant,Pollinator,6
+M_PL_074_10,Nematanthus striatus,Florisuga fusca,Plant,Pollinator,1
+M_PL_074_10,Nematanthus striatus,Phaethornis squalidus,Plant,Pollinator,11
+M_PL_074_10,Nematanthus striatus,Ramphodon naevius,Plant,Pollinator,10
+M_PL_074_10,Nematanthus striatus,Thalurania glaucopis,Plant,Pollinator,4
+M_PL_074_10,Nidularium billbergioides,Thalurania glaucopis,Plant,Pollinator,17
+M_PL_074_10,Nidularium krisgreeniae,Phaethornis squalidus,Plant,Pollinator,9
+M_PL_074_10,Nidularium krisgreeniae,Ramphodon naevius,Plant,Pollinator,17
+M_PL_074_10,Nidularium krisgreeniae,Thalurania glaucopis,Plant,Pollinator,1
+M_PL_074_10,Psittacanthus dichrous,Thalurania glaucopis,Plant,Pollinator,7
+M_PL_074_10,Schwartzia brasiliensis,Florisuga fusca,Plant,Pollinator,1
+M_PL_074_10,Schwartzia brasiliensis,Ramphodon naevius,Plant,Pollinator,3
+M_PL_074_10,Schwartzia brasiliensis,Thalurania glaucopis,Plant,Pollinator,3
+M_PL_074_10,Sinningia sp1 M_PL_074_10,Phaethornis squalidus,Plant,Pollinator,5
+M_PL_074_10,Spirotheca rivieri,Anthracothorax nigricollis,Plant,Pollinator,2
+M_PL_074_10,Spirotheca rivieri,Lophornis chalybeus,Plant,Pollinator,3
+M_PL_074_10,Spirotheca rivieri,Ramphodon naevius,Plant,Pollinator,15
+M_PL_074_10,Spirotheca rivieri,Thalurania glaucopis,Plant,Pollinator,29
+M_PL_074_10,Tillandsia stricta,Thalurania glaucopis,Plant,Pollinator,2
+M_PL_074_10,Vriesea ensiformis,Ramphodon naevius,Plant,Pollinator,18
+M_PL_074_10,Vriesea philippocoburgii,Anthracothorax nigricollis,Plant,Pollinator,1
+M_PL_074_10,Vriesea philippocoburgii,Phaethornis squalidus,Plant,Pollinator,2
+M_PL_074_10,Vriesea philippocoburgii,Ramphodon naevius,Plant,Pollinator,5
+M_PL_074_10,Vriesea philippocoburgii,Thalurania glaucopis,Plant,Pollinator,8
+M_PL_074_10,Vriesea platynema,Phaethornis squalidus,Plant,Pollinator,3
+M_PL_074_10,Vriesea platynema,Ramphodon naevius,Plant,Pollinator,1
+M_PL_074_10,Vriesea rodigasiana,Ramphodon naevius,Plant,Pollinator,13
+M_PL_074_10,Vriesea rodigasiana,Thalurania glaucopis,Plant,Pollinator,17
+M_PL_074_10,Vriesea vagans,Ramphodon naevius,Plant,Pollinator,1
+M_PL_074_10,Vriesea vagans,Thalurania glaucopis,Plant,Pollinator,1

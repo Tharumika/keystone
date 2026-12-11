@@ -1,0 +1,24 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_44,Canthium bibracteatum,Apis mellifera,Plant,Pollinator,6
+M_PL_061_44,Canthium bibracteatum,Lygistorrhina sp1 M_PL_127,Plant,Pollinator,1
+M_PL_061_44,Chrysobalanus icaco,Apis mellifera,Plant,Pollinator,6
+M_PL_061_44,Dillenia suffruticosa,Apis mellifera,Plant,Pollinator,1
+M_PL_061_44,Dillenia suffruticosa,Xylocopa caffra,Plant,Pollinator,6
+M_PL_061_44,Erythroxylum sechellarum,Apis mellifera,Plant,Pollinator,8
+M_PL_061_44,Erythroxylum sechellarum,Diptera sp1 M_PL_127,Plant,Pollinator,2
+M_PL_061_44,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,4
+M_PL_061_44,Memecylon eleagni,Apis mellifera,Plant,Pollinator,6
+M_PL_061_44,Nepenthes pervillei,Apis mellifera,Plant,Pollinator,8
+M_PL_061_44,Nepenthes pervillei,Eristalinus vicarians,Plant,Pollinator,1
+M_PL_061_44,Nepenthes pervillei,Hemipyrellia sp1 M_PL_127,Plant,Pollinator,9
+M_PL_061_44,Nepenthes pervillei,Leptotes pirithous,Plant,Pollinator,1
+M_PL_061_44,Nepenthes pervillei,Lygistorrhina sp1 M_PL_127,Plant,Pollinator,1
+M_PL_061_44,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,32
+M_PL_061_44,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,24
+M_PL_061_44,Nephrosperma vanhoutteanum,Lygistorrhina sp1 M_PL_127,Plant,Pollinator,2
+M_PL_061_44,Nephrosperma vanhoutteanum,Megachile seychellensis,Plant,Pollinator,2
+M_PL_061_44,Nephrosperma vanhoutteanum,Unidentified sp2 M_PL_127,Plant,Pollinator,1
+M_PL_061_44,Paragenipa wrightii,Apis mellifera,Plant,Pollinator,7
+M_PL_061_44,Psychotria pervillei,Apis mellifera,Plant,Pollinator,3
+M_PL_061_44,Psychotria pervillei,Lasioglossum mahense,Plant,Pollinator,7
+M_PL_061_44,Roscheria melanochaetes,Cratopus aurostriatus,Plant,Pollinator,1

@@ -1,0 +1,21 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_10,Dillenia ferruginea,Apis mellifera,Plant,Pollinator,1
+M_PL_061_10,Dillenia ferruginea,Cratopus aurostriatus,Plant,Pollinator,2
+M_PL_061_10,Dillenia ferruginea,Ornidia obesa,Plant,Pollinator,2
+M_PL_061_10,Dillenia ferruginea,Unidentified sp4 M_PL_093,Plant,Pollinator,2
+M_PL_061_10,Erythroxylum sechellarum,Diptera sp5 M_PL_093,Plant,Pollinator,2
+M_PL_061_10,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,20
+M_PL_061_10,Erythroxylum sechellarum,Lygistorrhina sp1 M_PL_093,Plant,Pollinator,1
+M_PL_061_10,Erythroxylum sechellarum,Pachycerina seychellensis,Plant,Pollinator,2
+M_PL_061_10,Erythroxylum sechellarum,Plagiostenopterina cyanosoma,Plant,Pollinator,2
+M_PL_061_10,Memecylon eleagni,Apis mellifera,Plant,Pollinator,3
+M_PL_061_10,Memecylon eleagni,Lasioglossum mahense,Plant,Pollinator,5
+M_PL_061_10,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,14
+M_PL_061_10,Nephrosperma vanhoutteanum,Diptera sp1 M_PL_093,Plant,Pollinator,8
+M_PL_061_10,Nephrosperma vanhoutteanum,Diptera sp3 M_PL_093,Plant,Pollinator,1
+M_PL_061_10,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,2
+M_PL_061_10,Nephrosperma vanhoutteanum,Lygistorrhina sp1 M_PL_093,Plant,Pollinator,3
+M_PL_061_10,Nephrosperma vanhoutteanum,Phelsuma sp1 M_PL_093,Plant,Pollinator,1
+M_PL_061_10,Nephrosperma vanhoutteanum,Unidentified sp2 M_PL_093,Plant,Pollinator,2
+M_PL_061_10,Soulamea terminaloides,Diptera sp1 M_PL_093,Plant,Pollinator,1
+M_PL_061_10,Soulamea terminaloides,Hemipyrellia sp1 M_PL_093,Plant,Pollinator,1

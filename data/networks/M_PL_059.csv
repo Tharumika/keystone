@@ -1,0 +1,72 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_059,Banisteriopsis muricata,Apis mellifera,Plant,Pollinator,44
+M_PL_059,Banisteriopsis muricata,Centris aenea,Plant,Pollinator,396
+M_PL_059,Banisteriopsis muricata,Centris caxiensis,Plant,Pollinator,108
+M_PL_059,Banisteriopsis muricata,Centris flavifrons,Plant,Pollinator,272
+M_PL_059,Banisteriopsis muricata,Centris fuscata,Plant,Pollinator,468
+M_PL_059,Banisteriopsis muricata,Centris obsoleta,Plant,Pollinator,912
+M_PL_059,Banisteriopsis muricata,Centris sp2 M_PL_059,Plant,Pollinator,368
+M_PL_059,Banisteriopsis muricata,Centris tarsata,Plant,Pollinator,140
+M_PL_059,Banisteriopsis muricata,Centris trigonoides,Plant,Pollinator,652
+M_PL_059,Banisteriopsis muricata,Epicharis sp1 M_PL_059,Plant,Pollinator,364
+M_PL_059,Banisteriopsis muricata,Xylocopa grisescens,Plant,Pollinator,84
+M_PL_059,Banisteriopsis muricata,Xylocopa sp1 M_PL_059,Plant,Pollinator,164
+M_PL_059,Banisteriopsis schizoptera,Centris aenea,Plant,Pollinator,228
+M_PL_059,Banisteriopsis schizoptera,Centris caxiensis,Plant,Pollinator,124
+M_PL_059,Banisteriopsis schizoptera,Centris fuscata,Plant,Pollinator,224
+M_PL_059,Banisteriopsis schizoptera,Centris tarsata,Plant,Pollinator,120
+M_PL_059,Banisteriopsis stellaris,Centris aenea,Plant,Pollinator,292
+M_PL_059,Banisteriopsis stellaris,Centris caxiensis,Plant,Pollinator,244
+M_PL_059,Banisteriopsis stellaris,Centris fuscata,Plant,Pollinator,300
+M_PL_059,Banisteriopsis stellaris,Centris tarsata,Plant,Pollinator,116
+M_PL_059,Byrsonima gardnerana,Apis mellifera,Plant,Pollinator,28
+M_PL_059,Byrsonima gardnerana,Centris aenea,Plant,Pollinator,924
+M_PL_059,Byrsonima gardnerana,Centris caxiensis,Plant,Pollinator,2108
+M_PL_059,Byrsonima gardnerana,Centris flavifrons,Plant,Pollinator,284
+M_PL_059,Byrsonima gardnerana,Centris fuscata,Plant,Pollinator,320
+M_PL_059,Byrsonima gardnerana,Centris tarsata,Plant,Pollinator,464
+M_PL_059,Carolus chasei,Centris aenea,Plant,Pollinator,604
+M_PL_059,Carolus chasei,Centris caxiensis,Plant,Pollinator,432
+M_PL_059,Carolus chasei,Centris fuscata,Plant,Pollinator,452
+M_PL_059,Carolus chasei,Centris tarsata,Plant,Pollinator,200
+M_PL_059,Dicella bracteosa,Centris aenea,Plant,Pollinator,556
+M_PL_059,Dicella bracteosa,Centris caxiensis,Plant,Pollinator,356
+M_PL_059,Dicella bracteosa,Centris flavifrons,Plant,Pollinator,524
+M_PL_059,Dicella bracteosa,Centris fuscata,Plant,Pollinator,512
+M_PL_059,Dicella bracteosa,Centris tarsata,Plant,Pollinator,132
+M_PL_059,Diplopterys pubipetala,Apis mellifera,Plant,Pollinator,364
+M_PL_059,Diplopterys pubipetala,Centris aenea,Plant,Pollinator,1368
+M_PL_059,Diplopterys pubipetala,Centris caxiensis,Plant,Pollinator,740
+M_PL_059,Diplopterys pubipetala,Centris flavifrons,Plant,Pollinator,416
+M_PL_059,Diplopterys pubipetala,Centris fuscata,Plant,Pollinator,1364
+M_PL_059,Diplopterys pubipetala,Centris sp1 M_PL_059,Plant,Pollinator,368
+M_PL_059,Diplopterys pubipetala,Centris tarsata,Plant,Pollinator,460
+M_PL_059,Diplopterys pubipetala,Centris trigonoides,Plant,Pollinator,256
+M_PL_059,Diplopterys pubipetala,Epicharis sp1 M_PL_059,Plant,Pollinator,328
+M_PL_059,Heteropterys sp1 M_PL_059,Centris aenea,Plant,Pollinator,764
+M_PL_059,Heteropterys sp1 M_PL_059,Centris caxiensis,Plant,Pollinator,528
+M_PL_059,Heteropterys sp1 M_PL_059,Centris flavifrons,Plant,Pollinator,404
+M_PL_059,Heteropterys sp1 M_PL_059,Centris fuscata,Plant,Pollinator,680
+M_PL_059,Heteropterys sp1 M_PL_059,Centris tarsata,Plant,Pollinator,308
+M_PL_059,Heteropterys sp1 M_PL_059,Centris trigonoides,Plant,Pollinator,300
+M_PL_059,Heteropterys sp1 M_PL_059,Epicharis sp1 M_PL_059,Plant,Pollinator,28
+M_PL_059,Heteropterys sp1 M_PL_059,Xylocopa sp1 M_PL_059,Plant,Pollinator,76
+M_PL_059,Heteropterys sp2 M_PL_059,Apis mellifera,Plant,Pollinator,116
+M_PL_059,Heteropterys sp2 M_PL_059,Centris aenea,Plant,Pollinator,740
+M_PL_059,Heteropterys sp2 M_PL_059,Centris caxiensis,Plant,Pollinator,528
+M_PL_059,Heteropterys sp2 M_PL_059,Centris fuscata,Plant,Pollinator,656
+M_PL_059,Heteropterys sp2 M_PL_059,Centris tarsata,Plant,Pollinator,332
+M_PL_059,Heteropterys sp2 M_PL_059,Centris trigonoides,Plant,Pollinator,324
+M_PL_059,Heteropterys sp2 M_PL_059,Epicharis sp1 M_PL_059,Plant,Pollinator,116
+M_PL_059,Janusia anisandra,Centris aenea,Plant,Pollinator,188
+M_PL_059,Janusia anisandra,Centris fuscata,Plant,Pollinator,244
+M_PL_059,Janusia anisandra,Centris tarsata,Plant,Pollinator,96
+M_PL_059,Stigmaphyllon auriculatum,Centris aenea,Plant,Pollinator,240
+M_PL_059,Stigmaphyllon auriculatum,Centris caxiensis,Plant,Pollinator,68
+M_PL_059,Stigmaphyllon auriculatum,Centris flavifrons,Plant,Pollinator,196
+M_PL_059,Stigmaphyllon auriculatum,Centris fuscata,Plant,Pollinator,164
+M_PL_059,Stigmaphyllon ciliatum,Centris aenea,Plant,Pollinator,268
+M_PL_059,Stigmaphyllon ciliatum,Centris flavifrons,Plant,Pollinator,164
+M_PL_059,Stigmaphyllon ciliatum,Centris fuscata,Plant,Pollinator,196
+M_PL_059,Stigmaphyllon paralias,Centris aenea,Plant,Pollinator,504
+M_PL_059,Stigmaphyllon paralias,Centris fuscata,Plant,Pollinator,816

@@ -1,0 +1,169 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_072_10,Achyrocline satureoides,Apis mellifera,Plant,Pollinator,1
+M_PL_072_10,Achyrocline satureoides,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_10,Achyrocline satureoides,Brachygastra lechiguana,Plant,Pollinator,1
+M_PL_072_10,Achyrocline satureoides,Chauliognathus scriptus,Plant,Pollinator,1
+M_PL_072_10,Achyrocline satureoides,Chlorion sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Achyrocline satureoides,Chrysodina sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Achyrocline satureoides,Villa sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Blumenbachia insignis,Astylus quadrilineatus,Plant,Pollinator,1
+M_PL_072_10,Blumenbachia insignis,Colletes cyaneus,Plant,Pollinator,1
+M_PL_072_10,Blumenbachia insignis,Leioproctus indigoticus,Plant,Pollinator,1
+M_PL_072_10,Blumenbachia insignis,Palpada sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Blumenbachia insignis,Panurgillus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Allograpta sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Anthomyiidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Apis mellifera,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Astylus quadrilineatus,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Augochlorella ephyra,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Bombyliidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Campsomeris bistrimacula,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Campsomeris sp2 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Cantharidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Chauliognathus scriptus,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Chlorion sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Chrysodina sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Colias lesbia,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Corticea immocerina,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Danaus plexipus erippus,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Discodon sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Discodon sp2 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Drosophilidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Entypus ferruginipennis,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Euptoieta claudia hortensia,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Halictillus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Lerodea eufala,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Phalacridae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Ruizantheda divaricata,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Stratiomyidae sp2 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Tatochila vanvolxemi,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Thespieus catochra,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Vanessa sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Carduus acanthoides,Yphthimoides celmis,Plant,Pollinator,1
+M_PL_072_10,Conyza bonariensis,Agrotis sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Conyza bonariensis,Apis mellifera,Plant,Pollinator,1
+M_PL_072_10,Conyza bonariensis,Chlorion sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Conyza bonariensis,Discodon sp2 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Conyza bonariensis,Tachinidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Cynara cardunculus,Apis mellifera,Plant,Pollinator,1
+M_PL_072_10,Cynara cardunculus,Campsomeris bistrimacula,Plant,Pollinator,1
+M_PL_072_10,Cynara cardunculus,Cantharidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Cynara cardunculus,Vanessa sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Cynara cardunculus,Xylocopa ciliata,Plant,Pollinator,1
+M_PL_072_10,Echium plantagineum,Apis mellifera,Plant,Pollinator,1
+M_PL_072_10,Echium plantagineum,Astylus quadrilineatus,Plant,Pollinator,1
+M_PL_072_10,Echium plantagineum,Bombus bellicosus,Plant,Pollinator,1
+M_PL_072_10,Echium plantagineum,Bombyliidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Echium plantagineum,Vanessa sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Echium plantagineum,Xylocopa ciliata,Plant,Pollinator,1
+M_PL_072_10,Eryngium horridum,Allograpta sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Eryngium horridum,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_10,Eryngium horridum,Cantharidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Eryngium horridum,Chauliognathus scriptus,Plant,Pollinator,1
+M_PL_072_10,Eryngium horridum,Discodon sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Eryngium horridum,Lucilia sericata,Plant,Pollinator,1
+M_PL_072_10,Eryngium horridum,Sarcophagidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Eryngium stenophyllum,Allograpta sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Eryngium stenophyllum,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_10,Eryngium stenophyllum,Brachygastra lechiguana,Plant,Pollinator,1
+M_PL_072_10,Eryngium stenophyllum,Camponotus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Eryngium stenophyllum,Cantharidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Eryngium stenophyllum,Discodon sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Eryngium stenophyllum,Drosophilidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Eryngium stenophyllum,Isodontia sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Eryngium stenophyllum,Lucilia sericata,Plant,Pollinator,1
+M_PL_072_10,Eryngium stenophyllum,Neochrysis sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Eryngium stenophyllum,Pompilidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Eryngium stenophyllum,Sarcophagidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Eupatorium squarrulosum,Euptoieta claudia hortensia,Plant,Pollinator,1
+M_PL_072_10,Eupatorium squarrulosum,Phalacridae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Eupatorium subhastatum,Chrysodina sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Eupatorium tenacetifolium,Anthrax sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Eupatorium tenacetifolium,Apis mellifera,Plant,Pollinator,1
+M_PL_072_10,Eupatorium tenacetifolium,Astylus quadrilineatus,Plant,Pollinator,1
+M_PL_072_10,Eupatorium tenacetifolium,Audre epulus signata,Plant,Pollinator,1
+M_PL_072_10,Eupatorium tenacetifolium,Camponotus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Eupatorium tenacetifolium,Corticea immocerina,Plant,Pollinator,1
+M_PL_072_10,Eupatorium tenacetifolium,Dactylozodes sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Eupatorium tenacetifolium,Discodon sp2 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Eupatorium tenacetifolium,Eudesmia australis,Plant,Pollinator,1
+M_PL_072_10,Eupatorium tenacetifolium,Euptoieta claudia hortensia,Plant,Pollinator,1
+M_PL_072_10,Eupatorium tenacetifolium,Lerodea eufala,Plant,Pollinator,1
+M_PL_072_10,Eupatorium tenacetifolium,Muscidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Eupatorium tenacetifolium,Mydidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Eupatorium tenacetifolium,Palpada sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Eupatorium tenacetifolium,Prionyx sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Eupatorium tenacetifolium,Toxomerus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Eupatorium tenacetifolium,Vanessa sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Gomphrena perennis,Agrotis sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Gomphrena perennis,Allograpta sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Gomphrena perennis,Apis mellifera,Plant,Pollinator,1
+M_PL_072_10,Gomphrena perennis,Audre epulus signata,Plant,Pollinator,1
+M_PL_072_10,Gomphrena perennis,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_10,Gomphrena perennis,Brachygastra lechiguana,Plant,Pollinator,1
+M_PL_072_10,Gomphrena perennis,Braconidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Gomphrena perennis,Cantharidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Gomphrena perennis,Chauliognathus scriptus,Plant,Pollinator,1
+M_PL_072_10,Gomphrena perennis,Epicauta sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Gomphrena perennis,Euptoieta claudia hortensia,Plant,Pollinator,1
+M_PL_072_10,Gomphrena perennis,Ichneumonoidea sp3 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Gomphrena perennis,Lerodea eufala,Plant,Pollinator,1
+M_PL_072_10,Gomphrena perennis,Palpada sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Gomphrena perennis,Pampasatyrus gyrtone,Plant,Pollinator,1
+M_PL_072_10,Gomphrena perennis,Pyrgus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Gomphrena perennis,Tatochila vanvolxemi,Plant,Pollinator,1
+M_PL_072_10,Gomphrena perennis,Villa sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Gomphrena perennis,Yphthimoides celmis,Plant,Pollinator,1
+M_PL_072_10,Habranthus gracilifolius,Augochlorella ephyra,Plant,Pollinator,1
+M_PL_072_10,Habranthus gracilifolius,Cantharidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Habranthus gracilifolius,Chauliognathus scriptus,Plant,Pollinator,1
+M_PL_072_10,Habranthus gracilifolius,Discodon sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Habranthus gracilifolius,Epicauta sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Hypochaeris rosengurtii,Anthomyiidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Hypochaeris rosengurtii,Astylus quadrilineatus,Plant,Pollinator,1
+M_PL_072_10,Hypochaeris rosengurtii,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_10,Hypochaeris rosengurtii,Augochlorella ephyra,Plant,Pollinator,1
+M_PL_072_10,Hypochaeris rosengurtii,Augochloropsis erato,Plant,Pollinator,1
+M_PL_072_10,Hypochaeris rosengurtii,Cantharidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Hypochaeris rosengurtii,Chauliognathus scriptus,Plant,Pollinator,1
+M_PL_072_10,Hypochaeris rosengurtii,Chrysodina sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Hypochaeris rosengurtii,Corticea immocerina,Plant,Pollinator,1
+M_PL_072_10,Hypochaeris rosengurtii,Dialictus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Hypochaeris rosengurtii,Euptoieta claudia hortensia,Plant,Pollinator,1
+M_PL_072_10,Hypochaeris rosengurtii,Palpada sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Hypochaeris rosengurtii,Panurgillus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Hypochaeris rosengurtii,Toxomerus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Lathyrus pubescens,Astylus quadrilineatus,Plant,Pollinator,1
+M_PL_072_10,Lathyrus pubescens,Augochloropsis erato,Plant,Pollinator,1
+M_PL_072_10,Lathyrus pubescens,Bombus bellicosus,Plant,Pollinator,1
+M_PL_072_10,Lathyrus pubescens,Lerodea eufala,Plant,Pollinator,1
+M_PL_072_10,Lathyrus pubescens,Megachilidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Lathyrus pubescens,Polistes sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Lathyrus pubescens,Vanessa sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Lathyrus pubescens,Xylocopa ciliata,Plant,Pollinator,1
+M_PL_072_10,Oxalis articulata,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_10,Oxalis articulata,Euptoieta claudia hortensia,Plant,Pollinator,1
+M_PL_072_10,Oxalis articulata,Toxomerus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Oxalis articulata,Vanessa sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Rapistrum rugosum,Apis mellifera,Plant,Pollinator,1
+M_PL_072_10,Rapistrum rugosum,Astylus quadrilineatus,Plant,Pollinator,1
+M_PL_072_10,Rapistrum rugosum,Parachytas sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Rapistrum rugosum,Sarcophagidae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Rapistrum rugosum,Toxomerus sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Rapistrum rugosum,Vanessa sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Rodophiala bifida,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_10,Rodophiala bifida,Bombyliidae sp2 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Rodophiala bifida,Ceratina montana,Plant,Pollinator,1
+M_PL_072_10,Rodophiala bifida,Colias lesbia,Plant,Pollinator,1
+M_PL_072_10,Rodophiala bifida,Phalacridae sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Rodophiala bifida,Xylocopa ciliata,Plant,Pollinator,1
+M_PL_072_10,Sida flavescens,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_10,Solidago chilensis,Augochlora semiramis,Plant,Pollinator,1
+M_PL_072_10,Solidago chilensis,Bombyliidae sp2 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Solidago chilensis,Chauliognathus scriptus,Plant,Pollinator,1
+M_PL_072_10,Stevia satureiifolia,Apis mellifera,Plant,Pollinator,1
+M_PL_072_10,Stevia satureiifolia,Augochlorella ephyra,Plant,Pollinator,1
+M_PL_072_10,Stevia satureiifolia,Chrysodina sp1 M_PL_072,Plant,Pollinator,1
+M_PL_072_10,Turnera pinnatifida,Astylus quadrilineatus,Plant,Pollinator,1
+M_PL_072_10,Turnera pinnatifida,Augochlora semiramis,Plant,Pollinator,1

@@ -1,0 +1,25 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_12,Canthium bibracteatum,Apis mellifera,Plant,Pollinator,5
+M_PL_061_12,Canthium bibracteatum,Hemipyrellia sp1 M_PL_095,Plant,Pollinator,3
+M_PL_061_12,Canthium bibracteatum,Lasioglossum mahense,Plant,Pollinator,7
+M_PL_061_12,Dillenia ferruginea,Apis mellifera,Plant,Pollinator,2
+M_PL_061_12,Dillenia ferruginea,Hemipyrellia germana,Plant,Pollinator,1
+M_PL_061_12,Dillenia ferruginea,Lasioglossum mahense,Plant,Pollinator,4
+M_PL_061_12,Dillenia ferruginea,Nectarinia dussumieri,Plant,Pollinator,1
+M_PL_061_12,Dillenia ferruginea,Parasarcophaga hirticeps,Plant,Pollinator,1
+M_PL_061_12,Memecylon eleagni,Apis mellifera,Plant,Pollinator,8
+M_PL_061_12,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,8
+M_PL_061_12,Nephrosperma vanhoutteanum,Diptera sp1 M_PL_095,Plant,Pollinator,1
+M_PL_061_12,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,18
+M_PL_061_12,Nephrosperma vanhoutteanum,Rhiparida seychellensis,Plant,Pollinator,2
+M_PL_061_12,Nephrosperma vanhoutteanum,Unidentified sp2 M_PL_095,Plant,Pollinator,4
+M_PL_061_12,Phoenicophorium borsigianum,Apis mellifera,Plant,Pollinator,4
+M_PL_061_12,Phoenicophorium borsigianum,Lasioglossum mahense,Plant,Pollinator,18
+M_PL_061_12,Phoenicophorium borsigianum,Ornidia obesa,Plant,Pollinator,1
+M_PL_061_12,Phoenicophorium borsigianum,Unidentified sp3 M_PL_095,Plant,Pollinator,2
+M_PL_061_12,Psidium cattleianum,Apis mellifera,Plant,Pollinator,3
+M_PL_061_12,Psidium cattleianum,Eristalinus vicarians,Plant,Pollinator,1
+M_PL_061_12,Psidium cattleianum,Ornidia obesa,Plant,Pollinator,2
+M_PL_061_12,Psychotria pervillei,Apis mellifera,Plant,Pollinator,18
+M_PL_061_12,Psychotria pervillei,Lasioglossum mahense,Plant,Pollinator,13
+M_PL_061_12,Psychotria pervillei,Nectarinia dussumieri,Plant,Pollinator,1

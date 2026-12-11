@@ -1,0 +1,84 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_068,Barnadesia spinosa,Aglaeactis cupripennis,Plant,Pollinator,51
+M_PL_068,Barnadesia spinosa,Eriocnemis derbyi,Plant,Pollinator,11
+M_PL_068,Barnadesia spinosa,Eriocnemis mosquera,Plant,Pollinator,3
+M_PL_068,Barnadesia spinosa,Lafresnaya lafresnayi,Plant,Pollinator,11
+M_PL_068,Barnadesia spinosa,Metallura tyrianthina,Plant,Pollinator,11
+M_PL_068,Bejaria aestuans,Eriocnemis mosquera,Plant,Pollinator,1
+M_PL_068,Bomarea linifolia,Chalcostigma herrani,Plant,Pollinator,1
+M_PL_068,Bomarea linifolia,Eriocnemis mosquera,Plant,Pollinator,5
+M_PL_068,Bomarea sp1 M_PL_068,Aglaeactis cupripennis,Plant,Pollinator,2
+M_PL_068,Bomarea sp1 M_PL_068,Eriocnemis derbyi,Plant,Pollinator,2
+M_PL_068,Bomarea sp1 M_PL_068,Eriocnemis mosquera,Plant,Pollinator,3
+M_PL_068,Brachyotum ledifolium,Aglaeactis cupripennis,Plant,Pollinator,3
+M_PL_068,Brachyotum ledifolium,Eriocnemis mosquera,Plant,Pollinator,5
+M_PL_068,Brachyotum ledifolium,Pterophanes cyanopterus,Plant,Pollinator,1
+M_PL_068,Brachyotum lindenii,Aglaeactis cupripennis,Plant,Pollinator,3
+M_PL_068,Brachyotum lindenii,Chalcostigma herrani,Plant,Pollinator,14
+M_PL_068,Brachyotum lindenii,Eriocnemis mosquera,Plant,Pollinator,34
+M_PL_068,Brachyotum sp1 M_PL_068,Eriocnemis mosquera,Plant,Pollinator,7
+M_PL_068,Centropogon sp1 M_PL_068,Eriocnemis derbyi,Plant,Pollinator,2
+M_PL_068,Centropogon sp1 M_PL_068,Eriocnemis mosquera,Plant,Pollinator,1
+M_PL_068,Centropogon sp1 M_PL_068,Lafresnaya lafresnayi,Plant,Pollinator,2
+M_PL_068,Desfontainea spinosa,Coeligena lutetiae,Plant,Pollinator,1
+M_PL_068,Desfontainea spinosa,Eriocnemis derbyi,Plant,Pollinator,1
+M_PL_068,Desfontainea spinosa,Eriocnemis mosquera,Plant,Pollinator,23
+M_PL_068,Diplostephium sp1 M_PL_068,Eriocnemis mosquera,Plant,Pollinator,1
+M_PL_068,Disterigma codonanthum,Chalcostigma herrani,Plant,Pollinator,5
+M_PL_068,Disterigma codonanthum,Eriocnemis derbyi,Plant,Pollinator,3
+M_PL_068,Disterigma codonanthum,Eriocnemis mosquera,Plant,Pollinator,22
+M_PL_068,Disterigma codonanthum,Metallura tyrianthina,Plant,Pollinator,14
+M_PL_068,Disterigma sp1 M_PL_068,Eriocnemis mosquera,Plant,Pollinator,7
+M_PL_068,Disterigma sp1 M_PL_068,Metallura tyrianthina,Plant,Pollinator,5
+M_PL_068,Elleanthus sp1 M_PL_068,Chalcostigma herrani,Plant,Pollinator,1
+M_PL_068,Elleanthus sp1 M_PL_068,Eriocnemis mosquera,Plant,Pollinator,4
+M_PL_068,Espeletia sp1 M_PL_068,Chalcostigma herrani,Plant,Pollinator,16
+M_PL_068,Fuchsia corollata,Aglaeactis cupripennis,Plant,Pollinator,1
+M_PL_068,Fuchsia corollata,Coeligena lutetiae,Plant,Pollinator,3
+M_PL_068,Fuchsia corollata,Metallura tyrianthina,Plant,Pollinator,3
+M_PL_068,Gaiadendron punctatum,Chalcostigma herrani,Plant,Pollinator,10
+M_PL_068,Gaultheria erecta,Chalcostigma herrani,Plant,Pollinator,1
+M_PL_068,Gaultheria erecta,Eriocnemis mosquera,Plant,Pollinator,5
+M_PL_068,Gaultheria erecta,Metallura tyrianthina,Plant,Pollinator,7
+M_PL_068,Gaultheria insipida,Chalcostigma herrani,Plant,Pollinator,1
+M_PL_068,Gaultheria insipida,Metallura tyrianthina,Plant,Pollinator,1
+M_PL_068,Guzmania bakeri,Eriocnemis derbyi,Plant,Pollinator,1
+M_PL_068,Guzmania bakeri,Eriocnemis mosquera,Plant,Pollinator,24
+M_PL_068,Guzmania candelabrum,Chalcostigma herrani,Plant,Pollinator,1
+M_PL_068,Guzmania candelabrum,Eriocnemis derbyi,Plant,Pollinator,4
+M_PL_068,Guzmania candelabrum,Eriocnemis mosquera,Plant,Pollinator,22
+M_PL_068,Guzmania candelabrum,Metallura tyrianthina,Plant,Pollinator,1
+M_PL_068,Macleania rupestris,Chalcostigma herrani,Plant,Pollinator,2
+M_PL_068,Macleania rupestris,Eriocnemis derbyi,Plant,Pollinator,3
+M_PL_068,Macleania rupestris,Eriocnemis mosquera,Plant,Pollinator,24
+M_PL_068,Macleania rupestris,Metallura tyrianthina,Plant,Pollinator,1
+M_PL_068,Macleania rupestris,Pterophanes cyanopterus,Plant,Pollinator,1
+M_PL_068,Passiflora mixta,Ensifera ensifera,Plant,Pollinator,3
+M_PL_068,Passiflora mixta,Eriocnemis mosquera,Plant,Pollinator,1
+M_PL_068,Pernettya prostrata,Chalcostigma herrani,Plant,Pollinator,1
+M_PL_068,Puya clava-herculis,Aglaeactis cupripennis,Plant,Pollinator,1
+M_PL_068,Puya clava-herculis,Eriocnemis mosquera,Plant,Pollinator,5
+M_PL_068,Puya clava-herculis,Pterophanes cyanopterus,Plant,Pollinator,30
+M_PL_068,Racinaea tetrantha,Eriocnemis derbyi,Plant,Pollinator,2
+M_PL_068,Racinaea tetrantha,Eriocnemis mosquera,Plant,Pollinator,3
+M_PL_068,Racinaea tetrantha,Metallura tyrianthina,Plant,Pollinator,5
+M_PL_068,Siphocampylus giganteus,Aglaeactis cupripennis,Plant,Pollinator,22
+M_PL_068,Siphocampylus giganteus,Chalcostigma herrani,Plant,Pollinator,1
+M_PL_068,Siphocampylus giganteus,Coeligena lutetiae,Plant,Pollinator,1
+M_PL_068,Siphocampylus giganteus,Eriocnemis derbyi,Plant,Pollinator,3
+M_PL_068,Siphocampylus giganteus,Eriocnemis mosquera,Plant,Pollinator,5
+M_PL_068,Siphocampylus giganteus,Pterophanes cyanopterus,Plant,Pollinator,3
+M_PL_068,Siphocampylus paramicola,Aglaeactis cupripennis,Plant,Pollinator,26
+M_PL_068,Siphocampylus paramicola,Chalcostigma herrani,Plant,Pollinator,3
+M_PL_068,Siphocampylus paramicola,Eriocnemis derbyi,Plant,Pollinator,10
+M_PL_068,Siphocampylus paramicola,Eriocnemis mosquera,Plant,Pollinator,6
+M_PL_068,Siphocampylus paramicola,Lafresnaya lafresnayi,Plant,Pollinator,7
+M_PL_068,Siphocampylus paramicola,Metallura tyrianthina,Plant,Pollinator,1
+M_PL_068,Siphocampylus paramicola,Pterophanes cyanopterus,Plant,Pollinator,24
+M_PL_068,Tillandsia complanata,Eriocnemis mosquera,Plant,Pollinator,3
+M_PL_068,Tillandsia complanata,Metallura tyrianthina,Plant,Pollinator,1
+M_PL_068,Tillandsia orbicularis,Eriocnemis mosquera,Plant,Pollinator,11
+M_PL_068,Tristerix longebracteatus,Pterophanes cyanopterus,Plant,Pollinator,4
+M_PL_068,Vaccinium floribundum,Chalcostigma herrani,Plant,Pollinator,1
+M_PL_068,Vaccinium floribundum,Eriocnemis mosquera,Plant,Pollinator,5
+M_PL_068,Vaccinium floribundum,Metallura tyrianthina,Plant,Pollinator,2

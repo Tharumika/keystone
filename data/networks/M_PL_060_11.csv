@@ -1,0 +1,44 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_060_11,Calophyllum eputamen,Apis mellifera,Plant,Pollinator,1
+M_PL_060_11,Calophyllum eputamen,Chaetocnema sp1 M_PL_070,Plant,Pollinator,7
+M_PL_060_11,Calophyllum eputamen,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_11,Calophyllum eputamen,Episyrphus sp1 M_PL_070,Plant,Pollinator,1
+M_PL_060_11,Casearia coriacea,Brachymyrmex sp1 M_PL_070,Plant,Pollinator,1
+M_PL_060_11,Casearia coriacea,Technomyrmex albipes ,Plant,Pollinator,15
+M_PL_060_11,Cordemoya integrifolia,Apis mellifera,Plant,Pollinator,2
+M_PL_060_11,Diospyros revaughanii,Apis mellifera,Plant,Pollinator,16
+M_PL_060_11,Diospyros revaughanii,Nacoleia sp1 M_PL_070,Plant,Pollinator,1
+M_PL_060_11,Diospyros revaughanii,Phelsuma cepediana,Plant,Pollinator,1
+M_PL_060_11,Euodia obtusifolia,Episyrphus sp1 M_PL_070,Plant,Pollinator,1
+M_PL_060_11,Gaertnera sp1 M_PL_070,Anthomyia faciata,Plant,Pollinator,1
+M_PL_060_11,Gaertnera sp1 M_PL_070,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_11,Gaertnera sp1 M_PL_070,Eristalinus flaveolus,Plant,Pollinator,3
+M_PL_060_11,Gaertnera sp1 M_PL_070,Macroglossum milvus,Plant,Pollinator,1
+M_PL_060_11,Gaertnera sp1 M_PL_070,Musca domestica,Plant,Pollinator,2
+M_PL_060_11,Gaertnera sp1 M_PL_070,Panara naso,Plant,Pollinator,2
+M_PL_060_11,Labourdonnaisia callophylloides,Apis mellifera,Plant,Pollinator,8
+M_PL_060_11,Labourdonnaisia callophylloides,Technomyrmex albipes ,Plant,Pollinator,3
+M_PL_060_11,Ocotea laevigata,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_11,Ocotea laevigata,Eristalinus flaveolus,Plant,Pollinator,2
+M_PL_060_11,Ocotea laevigata,Musca domestica,Plant,Pollinator,4
+M_PL_060_11,Stillingia lineata,Chaetocnema sp1 M_PL_070,Plant,Pollinator,1
+M_PL_060_11,Stillingia lineata,Musca domestica,Plant,Pollinator,3
+M_PL_060_11,Stillingia lineata,Thelairodrino sp1 M_PL_070,Plant,Pollinator,1
+M_PL_060_11,Syzygium commersonii,Phelsuma cepediana,Plant,Pollinator,1
+M_PL_060_11,Syzygium coriaceum,Brachymyrmex sp1 M_PL_070,Plant,Pollinator,3
+M_PL_060_11,Syzygium coriaceum,Chaetocnema sp1 M_PL_070,Plant,Pollinator,2
+M_PL_060_11,Syzygium coriaceum,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_11,Syzygium coriaceum,Melanagromyza sojae ,Plant,Pollinator,1
+M_PL_060_11,Syzygium coriaceum,Musca domestica,Plant,Pollinator,8
+M_PL_060_11,Syzygium coriaceum,Ornidia obesa,Plant,Pollinator,1
+M_PL_060_11,Syzygium coriaceum,Paragus borbonicus,Plant,Pollinator,1
+M_PL_060_11,Syzygium coriaceum,Phorinia sp1 M_PL_070,Plant,Pollinator,1
+M_PL_060_11,Syzygium coriaceum,Syritta sp1 M_PL_070,Plant,Pollinator,1
+M_PL_060_11,Syzygium coriaceum,Technomyrmex albipes ,Plant,Pollinator,7
+M_PL_060_11,Syzygium mauritianum,Apis mellifera,Plant,Pollinator,2
+M_PL_060_11,Syzygium mauritianum,Phelsuma cepediana,Plant,Pollinator,1
+M_PL_060_11,Syzygium petrinese,Paragus borbonicus,Plant,Pollinator,1
+M_PL_060_11,Syzygium petrinese,Phelsuma cepediana,Plant,Pollinator,4
+M_PL_060_11,Syzygium petrinese,Polistes hebraeus,Plant,Pollinator,1
+M_PL_060_11,Syzygium petrinese,Technomyrmex albipes ,Plant,Pollinator,12
+M_PL_060_11,Tristhema mauritiana,Technomyrmex albipes ,Plant,Pollinator,2

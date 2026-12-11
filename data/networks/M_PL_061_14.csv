@@ -1,0 +1,19 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_14,Alstonia macrophylla,Eagris sabadius,Plant,Pollinator,1
+M_PL_061_14,Canthium bibracteatum,Lasioglossum mahense,Plant,Pollinator,1
+M_PL_061_14,Canthium bibracteatum,Neophyllomyza approximatonervis,Plant,Pollinator,1
+M_PL_061_14,Canthium bibracteatum,Rhynchium brunneum,Plant,Pollinator,1
+M_PL_061_14,Erythroxylum sechellarum,Apis mellifera,Plant,Pollinator,11
+M_PL_061_14,Erythroxylum sechellarum,Diptera sp1 M_PL_097,Plant,Pollinator,3
+M_PL_061_14,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,23
+M_PL_061_14,Memecylon eleagni,Apis mellifera,Plant,Pollinator,4
+M_PL_061_14,Memecylon eleagni,Cratopus aurostriatus,Plant,Pollinator,1
+M_PL_061_14,Memecylon eleagni,Lasioglossum mahense,Plant,Pollinator,7
+M_PL_061_14,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,11
+M_PL_061_14,Nephrosperma vanhoutteanum,Hemipyrellia germana,Plant,Pollinator,1
+M_PL_061_14,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,47
+M_PL_061_14,Nephrosperma vanhoutteanum,Phelsuma sp1 M_PL_097,Plant,Pollinator,3
+M_PL_061_14,Phoenicophorium borsigianum,Cratopus aurostriatus,Plant,Pollinator,1
+M_PL_061_14,Phoenicophorium borsigianum,Hemipyrellia sp1 M_PL_097,Plant,Pollinator,1
+M_PL_061_14,Phoenicophorium borsigianum,Lasioglossum mahense,Plant,Pollinator,13
+M_PL_061_14,Phoenicophorium borsigianum,Rhiparida seychellensis,Plant,Pollinator,58

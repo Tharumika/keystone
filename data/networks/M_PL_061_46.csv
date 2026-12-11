@@ -1,0 +1,46 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_46,Canthium bibracteatum,Apis mellifera,Plant,Pollinator,2
+M_PL_061_46,Canthium bibracteatum,Lasioglossum mahense,Plant,Pollinator,3
+M_PL_061_46,Canthium bibracteatum,Pachycerina seychellensis,Plant,Pollinator,3
+M_PL_061_46,Canthium bibracteatum,Simosyrphus aegyptius,Plant,Pollinator,1
+M_PL_061_46,Chrysobalanus icaco,Apis mellifera,Plant,Pollinator,15
+M_PL_061_46,Chrysobalanus icaco,Hemipyrellia germana,Plant,Pollinator,2
+M_PL_061_46,Chrysobalanus icaco,Nectarinia dussumieri,Plant,Pollinator,3
+M_PL_061_46,Dillenia ferruginea,Apis mellifera,Plant,Pollinator,11
+M_PL_061_46,Dillenia ferruginea,Hemipyrellia germana,Plant,Pollinator,5
+M_PL_061_46,Dillenia ferruginea,Lasioglossum mahense,Plant,Pollinator,4
+M_PL_061_46,Dillenia ferruginea,Ornidia obesa,Plant,Pollinator,1
+M_PL_061_46,Dillenia ferruginea,Rhiparida seychellensis,Plant,Pollinator,1
+M_PL_061_46,Dillenia suffruticosa,Apis mellifera,Plant,Pollinator,4
+M_PL_061_46,Dillenia suffruticosa,Xylocopa caffra,Plant,Pollinator,10
+M_PL_061_46,Erythroxylum sechellarum,Apis mellifera,Plant,Pollinator,15
+M_PL_061_46,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,8
+M_PL_061_46,Erythroxylum sechellarum,Pachycerina seychellensis,Plant,Pollinator,3
+M_PL_061_46,Erythroxylum sechellarum,Rhynchium brunneum,Plant,Pollinator,3
+M_PL_061_46,Excoecaria benthiamiana,Apis mellifera,Plant,Pollinator,1
+M_PL_061_46,Memecylon eleagni,Apis mellifera,Plant,Pollinator,7
+M_PL_061_46,Memecylon eleagni,Chalcidoma disjunctum,Plant,Pollinator,1
+M_PL_061_46,Memecylon eleagni,Eristalinus vicarians,Plant,Pollinator,1
+M_PL_061_46,Memecylon eleagni,Lasioglossum mahense,Plant,Pollinator,1
+M_PL_061_46,Nepenthes pervillei,Diptera sp1 M_PL_129,Plant,Pollinator,3
+M_PL_061_46,Nepenthes pervillei,Eristalinus vicarians,Plant,Pollinator,3
+M_PL_061_46,Nepenthes pervillei,Hemipyrellia sp1 M_PL_129,Plant,Pollinator,3
+M_PL_061_46,Nepenthes pervillei,Lasioglossum mahense,Plant,Pollinator,1
+M_PL_061_46,Nepenthes pervillei,Ornidia obesa,Plant,Pollinator,4
+M_PL_061_46,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,22
+M_PL_061_46,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,12
+M_PL_061_46,Nephrosperma vanhoutteanum,Phelsuma sp1 M_PL_129,Plant,Pollinator,1
+M_PL_061_46,Phoenicophorium borsigianum,Lasioglossum mahense,Plant,Pollinator,1
+M_PL_061_46,Phoenicophorium borsigianum,Unidentified sp2 M_PL_129,Plant,Pollinator,9
+M_PL_061_46,Phoenicophorium borsigianum,Unidentified sp3 M_PL_129,Plant,Pollinator,10
+M_PL_061_46,Pittosporum senacia,Diptera sp1 M_PL_129,Plant,Pollinator,3
+M_PL_061_46,Soulamea terminaloides,Dichaetomyia fasciculifera,Plant,Pollinator,1
+M_PL_061_46,Soulamea terminaloides,Diptera sp1 M_PL_129,Plant,Pollinator,2
+M_PL_061_46,Soulamea terminaloides,Neophyllomyza approximatonervis,Plant,Pollinator,1
+M_PL_061_46,Soulamea terminaloides,Rhiparida seychellensis,Plant,Pollinator,3
+M_PL_061_46,Soulamea terminaloides,Tricimba seychellensis,Plant,Pollinator,1
+M_PL_061_46,Syzygium wrightii,Apis mellifera,Plant,Pollinator,2
+M_PL_061_46,Syzygium wrightii,Hemipyrellia germana,Plant,Pollinator,1
+M_PL_061_46,Syzygium wrightii,Mabuya sechellensis,Plant,Pollinator,3
+M_PL_061_46,Syzygium wrightii,Nectarinia dussumieri,Plant,Pollinator,10
+M_PL_061_46,Syzygium wrightii,Phelsuma sp1 M_PL_129,Plant,Pollinator,1

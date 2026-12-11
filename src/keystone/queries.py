@@ -8,6 +8,8 @@ from pathlib import Path
 
 import relate
 
+from keystone.networks import NETWORKS
+
 RANK = """
 MATCH (p:Plant {network: $network})<-[:VISITS]-(a:Pollinator)
 MATCH (a)-[:VISITS]->(other:Plant {network: $network})
@@ -52,6 +54,36 @@ def visitor_count(conn, network: str, plant: str) -> int | None:
     if row is None:
         return None
     return row["visitors"]
+
+
+
+def busiest(rows: list[dict]) -> dict:
+    return min(rows, key=lambda row: (-row["visitors"], row["plant"]))
+
+
+def census(conn) -> dict:
+    findings = []
+    for network, meta in NETWORKS.items():
+        rows = rank(conn, network)
+        if not rows:
+            continue
+        visitor_leader = busiest(rows)
+        stranded_leader = rows[0]
+        findings.append({
+            "id": network,
+            "place": meta["place"],
+            "citation": meta["citation"],
+            "agree": visitor_leader["plant"] == stranded_leader["plant"],
+            "mostVisitors": visitor_leader,
+            "mostStranded": stranded_leader,
+            "gap": stranded_leader["stranded"] - visitor_leader["stranded"],
+        })
+    findings.sort(key=lambda item: (-item["gap"], item["id"]))
+    return {
+        "studies": len(findings),
+        "disagree": sum(1 for item in findings if not item["agree"]),
+        "findings": findings,
+    }
 
 
 def removal_matches_delete(store: Path, network: str, plant: str) -> int:

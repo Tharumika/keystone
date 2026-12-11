@@ -1,0 +1,26 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_20,Aphloia theiformis,Hemipyrellia germana,Plant,Pollinator,1
+M_PL_061_20,Craterispermum microdon,Apis mellifera,Plant,Pollinator,12
+M_PL_061_20,Craterispermum microdon,Lasioglossum mahense,Plant,Pollinator,6
+M_PL_061_20,Dillenia ferruginea,Ornidia obesa,Plant,Pollinator,1
+M_PL_061_20,Dillenia ferruginea,Pachycerina seychellensis,Plant,Pollinator,1
+M_PL_061_20,Dillenia ferruginea,Unidentified sp3 M_PL_103,Plant,Pollinator,1
+M_PL_061_20,Erythroxylum sechellarum,Apis mellifera,Plant,Pollinator,6
+M_PL_061_20,Gastonia crassa,Apis mellifera,Plant,Pollinator,1
+M_PL_061_20,Gastonia crassa,Hemipyrellia germana,Plant,Pollinator,2
+M_PL_061_20,Gastonia crassa,Lasioglossum mahense,Plant,Pollinator,3
+M_PL_061_20,Gastonia crassa,Nectarinia dussumieri,Plant,Pollinator,12
+M_PL_061_20,Gastonia crassa,Phelsuma sp1 M_PL_103,Plant,Pollinator,5
+M_PL_061_20,Gastonia crassa,Physiphoa azurea ,Plant,Pollinator,1
+M_PL_061_20,Glionnetia sericea,Agrius convolvuli,Plant,Pollinator,5
+M_PL_061_20,Memecylon eleagni,Lasioglossum mahense,Plant,Pollinator,4
+M_PL_061_20,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,1
+M_PL_061_20,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,15
+M_PL_061_20,Paragenipa wrightii,Lasioglossum mahense,Plant,Pollinator,1
+M_PL_061_20,Psychotria pervillei,Apis mellifera,Plant,Pollinator,13
+M_PL_061_20,Psychotria pervillei,Nectarinia dussumieri,Plant,Pollinator,2
+M_PL_061_20,Roscheria melanochaetes,Diptera sp2 M_PL_103,Plant,Pollinator,7
+M_PL_061_20,Roscheria melanochaetes,Forcipomyia sp1 M_PL_103,Plant,Pollinator,4
+M_PL_061_20,Roscheria melanochaetes,Lygistorrhina sp1 M_PL_103,Plant,Pollinator,4
+M_PL_061_20,Roscheria melanochaetes,Phelsuma sp1 M_PL_103,Plant,Pollinator,1
+M_PL_061_20,Roscheria melanochaetes,Unidentified sp1 M_PL_103,Plant,Pollinator,1

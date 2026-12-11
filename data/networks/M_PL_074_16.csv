@@ -1,0 +1,94 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_074_16,Besleria solanoides,Amazilia franciae,Plant,Pollinator,3
+M_PL_074_16,Besleria solanoides,Amazilia saucerottei,Plant,Pollinator,10
+M_PL_074_16,Besleria solanoides,Boissonneaua flavescens,Plant,Pollinator,7
+M_PL_074_16,Besleria solanoides,Ocreatus underwoodii,Plant,Pollinator,15
+M_PL_074_16,Besleria solanoides,Phaethornis guy,Plant,Pollinator,1
+M_PL_074_16,Bomarea carderi,Adelomyia melanogenys,Plant,Pollinator,4
+M_PL_074_16,Bomarea carderi,Boissonneaua flavescens,Plant,Pollinator,3
+M_PL_074_16,Bomarea carderi,Coeligena coeligena,Plant,Pollinator,5
+M_PL_074_16,Bomarea carderi,Colibri coruscans,Plant,Pollinator,9
+M_PL_074_16,Bomarea carderi,Doryfera ludovicae,Plant,Pollinator,2
+M_PL_074_16,Bomarea sp1 M_PL_074_16,Adelomyia melanogenys,Plant,Pollinator,2
+M_PL_074_16,Bomarea sp1 M_PL_074_16,Amazilia franciae,Plant,Pollinator,3
+M_PL_074_16,Bomarea sp1 M_PL_074_16,Coeligena coeligena,Plant,Pollinator,12
+M_PL_074_16,Bomarea sp1 M_PL_074_16,Doryfera ludovicae,Plant,Pollinator,9
+M_PL_074_16,Cavendishia bracteata,Adelomyia melanogenys,Plant,Pollinator,4
+M_PL_074_16,Cavendishia bracteata,Coeligena coeligena,Plant,Pollinator,18
+M_PL_074_16,Cavendishia bracteata,Colibri coruscans,Plant,Pollinator,19
+M_PL_074_16,Cavendishia bracteata,Doryfera ludovicae,Plant,Pollinator,10
+M_PL_074_16,Centropogon cornutus,Phaethornis guy,Plant,Pollinator,30
+M_PL_074_16,Centropogon latisepalus,Phaethornis guy,Plant,Pollinator,12
+M_PL_074_16,Columnea dimidiata,Phaethornis guy,Plant,Pollinator,3
+M_PL_074_16,Costus sp1 M_PL_074_16,Phaethornis guy,Plant,Pollinator,3
+M_PL_074_16,Elleanthus aurantiacus,Adelomyia melanogenys,Plant,Pollinator,9
+M_PL_074_16,Elleanthus aurantiacus,Boissonneaua flavescens,Plant,Pollinator,2
+M_PL_074_16,Elleanthus aurantiacus,Ocreatus underwoodii,Plant,Pollinator,7
+M_PL_074_16,Erythrina rubrinervia,Amazilia franciae,Plant,Pollinator,4
+M_PL_074_16,Erythrina rubrinervia,Amazilia saucerottei,Plant,Pollinator,54
+M_PL_074_16,Erythrina rubrinervia,Amazilia tzacatl,Plant,Pollinator,14
+M_PL_074_16,Erythrina rubrinervia,Anthracothorax nigricollis,Plant,Pollinator,42
+M_PL_074_16,Erythrina rubrinervia,Coeligena coeligena,Plant,Pollinator,16
+M_PL_074_16,Erythrina rubrinervia,Colibri coruscans,Plant,Pollinator,26
+M_PL_074_16,Erythrina rubrinervia,Doryfera ludovicae,Plant,Pollinator,3
+M_PL_074_16,Erythrina rubrinervia,Florisuga mellivora,Plant,Pollinator,15
+M_PL_074_16,Erythrina rubrinervia,Phaethornis guy,Plant,Pollinator,14
+M_PL_074_16,Eucalyptus globulus,Aglaiocercus kingii,Plant,Pollinator,15
+M_PL_074_16,Eucalyptus globulus,Amazilia saucerottei,Plant,Pollinator,15
+M_PL_074_16,Eucalyptus globulus,Amazilia tzacatl,Plant,Pollinator,3
+M_PL_074_16,Eucalyptus globulus,Colibri coruscans,Plant,Pollinator,20
+M_PL_074_16,Guzmania sp1 M_PL_074_16,Adelomyia melanogenys,Plant,Pollinator,2
+M_PL_074_16,Guzmania sp1 M_PL_074_16,Aglaiocercus kingii,Plant,Pollinator,4
+M_PL_074_16,Guzmania sp1 M_PL_074_16,Boissonneaua flavescens,Plant,Pollinator,1
+M_PL_074_16,Guzmania sp1 M_PL_074_16,Coeligena coeligena,Plant,Pollinator,3
+M_PL_074_16,Guzmania sp1 M_PL_074_16,Colibri coruscans,Plant,Pollinator,8
+M_PL_074_16,Hamelia patens,Adelomyia melanogenys,Plant,Pollinator,4
+M_PL_074_16,Hamelia patens,Aglaiocercus kingii,Plant,Pollinator,3
+M_PL_074_16,Hamelia patens,Amazilia franciae,Plant,Pollinator,22
+M_PL_074_16,Hamelia patens,Amazilia saucerottei,Plant,Pollinator,73
+M_PL_074_16,Hamelia patens,Amazilia tzacatl,Plant,Pollinator,62
+M_PL_074_16,Hamelia patens,Anthracothorax nigricollis,Plant,Pollinator,5
+M_PL_074_16,Hamelia patens,Boissonneaua flavescens,Plant,Pollinator,48
+M_PL_074_16,Hamelia patens,Colibri coruscans,Plant,Pollinator,29
+M_PL_074_16,Hamelia patens,Florisuga mellivora,Plant,Pollinator,6
+M_PL_074_16,Hamelia patens,Ocreatus underwoodii,Plant,Pollinator,17
+M_PL_074_16,Heliconia griggsiana,Phaethornis guy,Plant,Pollinator,48
+M_PL_074_16,Heliconia latispatha,Amazilia saucerottei,Plant,Pollinator,3
+M_PL_074_16,Heliconia latispatha,Amazilia tzacatl,Plant,Pollinator,8
+M_PL_074_16,Heliconia latispatha,Phaethornis guy,Plant,Pollinator,17
+M_PL_074_16,Heliconia venusta,Phaethornis guy,Plant,Pollinator,7
+M_PL_074_16,Inga ingoides,Adelomyia melanogenys,Plant,Pollinator,17
+M_PL_074_16,Inga ingoides,Aglaiocercus kingii,Plant,Pollinator,170
+M_PL_074_16,Inga ingoides,Amazilia franciae,Plant,Pollinator,55
+M_PL_074_16,Inga ingoides,Amazilia saucerottei,Plant,Pollinator,270
+M_PL_074_16,Inga ingoides,Amazilia tzacatl,Plant,Pollinator,35
+M_PL_074_16,Inga ingoides,Anthracothorax nigricollis,Plant,Pollinator,45
+M_PL_074_16,Inga ingoides,Boissonneaua flavescens,Plant,Pollinator,250
+M_PL_074_16,Inga ingoides,Coeligena coeligena,Plant,Pollinator,22
+M_PL_074_16,Inga ingoides,Colibri coruscans,Plant,Pollinator,520
+M_PL_074_16,Inga ingoides,Doryfera ludovicae,Plant,Pollinator,8
+M_PL_074_16,Inga ingoides,Florisuga mellivora,Plant,Pollinator,35
+M_PL_074_16,Inga ingoides,Ocreatus underwoodii,Plant,Pollinator,394
+M_PL_074_16,Inga ingoides,Phaethornis guy,Plant,Pollinator,7
+M_PL_074_16,Kohleria affinis,Coeligena coeligena,Plant,Pollinator,16
+M_PL_074_16,Kohleria affinis,Colibri coruscans,Plant,Pollinator,4
+M_PL_074_16,Kohleria affinis,Doryfera ludovicae,Plant,Pollinator,2
+M_PL_074_16,Kohleria inaequalis,Amazilia franciae,Plant,Pollinator,4
+M_PL_074_16,Kohleria inaequalis,Amazilia saucerottei,Plant,Pollinator,2
+M_PL_074_16,Kohleria inaequalis,Ocreatus underwoodii,Plant,Pollinator,7
+M_PL_074_16,Mezobromelia sp1 M_PL_074_16,Coeligena coeligena,Plant,Pollinator,4
+M_PL_074_16,Musa velutina,Amazilia saucerottei,Plant,Pollinator,5
+M_PL_074_16,Musa velutina,Amazilia tzacatl,Plant,Pollinator,18
+M_PL_074_16,Musa velutina,Phaethornis guy,Plant,Pollinator,7
+M_PL_074_16,Palicourea acetosoides,Adelomyia melanogenys,Plant,Pollinator,9
+M_PL_074_16,Palicourea acetosoides,Aglaiocercus kingii,Plant,Pollinator,5
+M_PL_074_16,Palicourea acetosoides,Amazilia franciae,Plant,Pollinator,17
+M_PL_074_16,Palicourea acetosoides,Amazilia saucerottei,Plant,Pollinator,28
+M_PL_074_16,Palicourea acetosoides,Boissonneaua flavescens,Plant,Pollinator,8
+M_PL_074_16,Palicourea acetosoides,Colibri coruscans,Plant,Pollinator,26
+M_PL_074_16,Palicourea acetosoides,Ocreatus underwoodii,Plant,Pollinator,32
+M_PL_074_16,Trichanthera gigantea,Amazilia saucerottei,Plant,Pollinator,29
+M_PL_074_16,Trichanthera gigantea,Amazilia tzacatl,Plant,Pollinator,38
+M_PL_074_16,Trichanthera gigantea,Anthracothorax nigricollis,Plant,Pollinator,18
+M_PL_074_16,Trichanthera gigantea,Boissonneaua flavescens,Plant,Pollinator,8
+M_PL_074_16,Trichanthera gigantea,Colibri coruscans,Plant,Pollinator,29

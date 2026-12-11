@@ -1,0 +1,300 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_017,Aethusa cynapium,Diptera sp16 M_PL_017,Plant,Pollinator,1
+M_PL_017,Aethusa cynapium,Diptera sp17 M_PL_017,Plant,Pollinator,1
+M_PL_017,Aethusa cynapium,Diptera sp18 M_PL_017,Plant,Pollinator,1
+M_PL_017,Aethusa cynapium,Diptera sp22 M_PL_017,Plant,Pollinator,8
+M_PL_017,Aethusa cynapium,Diptera sp29 M_PL_017,Plant,Pollinator,1
+M_PL_017,Aethusa cynapium,Diptera sp31 M_PL_017,Plant,Pollinator,1
+M_PL_017,Aethusa cynapium,Diptera sp32 M_PL_017,Plant,Pollinator,8
+M_PL_017,Aethusa cynapium,Episyrphus balteatus,Plant,Pollinator,9
+M_PL_017,Aethusa cynapium,Eriothrix rufomaculata,Plant,Pollinator,8
+M_PL_017,Aethusa cynapium,Melanostoma mellinum,Plant,Pollinator,2
+M_PL_017,Aethusa cynapium,Meliscaeva auricollis ,Plant,Pollinator,2
+M_PL_017,Aethusa cynapium,Symphyta sp1 M_PL_017,Plant,Pollinator,1
+M_PL_017,Agrimonia eupatoria,Diptera sp32 M_PL_017,Plant,Pollinator,1
+M_PL_017,Agrimonia eupatoria,Diptera sp33 M_PL_017,Plant,Pollinator,1
+M_PL_017,Agrimonia eupatoria,Episyrphus balteatus,Plant,Pollinator,2
+M_PL_017,Agrimonia eupatoria,Eriothrix rufomaculata,Plant,Pollinator,1
+M_PL_017,Agrimonia eupatoria,Melanostoma mellinum,Plant,Pollinator,1
+M_PL_017,Agrimonia eupatoria,Metasyrphus corollae,Plant,Pollinator,1
+M_PL_017,Agrimonia eupatoria,Platycheirus clypeatus,Plant,Pollinator,2
+M_PL_017,Agrimonia eupatoria,Sphaerophoria scripta,Plant,Pollinator,2
+M_PL_017,Angelica sylvestris,Diptera sp22 M_PL_017,Plant,Pollinator,2
+M_PL_017,Angelica sylvestris,Diptera sp24 M_PL_017,Plant,Pollinator,4
+M_PL_017,Angelica sylvestris,Diptera sp32 M_PL_017,Plant,Pollinator,2
+M_PL_017,Angelica sylvestris,Diptera sp35 M_PL_017,Plant,Pollinator,1
+M_PL_017,Angelica sylvestris,Diptera sp38 M_PL_017,Plant,Pollinator,1
+M_PL_017,Angelica sylvestris,Episyrphus arbustorum,Plant,Pollinator,1
+M_PL_017,Angelica sylvestris,Hymenoptera sp39 M_PL_017,Plant,Pollinator,1
+M_PL_017,Angelica sylvestris,Symphyta sp1 M_PL_017,Plant,Pollinator,1
+M_PL_017,Angelica sylvestris,Syritta pipiens,Plant,Pollinator,1
+M_PL_017,Centaurea nigra,Apis mellifera,Plant,Pollinator,5
+M_PL_017,Centaurea nigra,Bombus lapidarius,Plant,Pollinator,3
+M_PL_017,Centaurea nigra,Bombus pascuorum,Plant,Pollinator,7
+M_PL_017,Centaurea nigra,Bombus terrestris,Plant,Pollinator,4
+M_PL_017,Centaurea nigra,Diptera sp17 M_PL_017,Plant,Pollinator,1
+M_PL_017,Centaurea nigra,Diptera sp22 M_PL_017,Plant,Pollinator,3
+M_PL_017,Centaurea nigra,Diptera sp26 M_PL_017,Plant,Pollinator,1
+M_PL_017,Centaurea nigra,Diptera sp32 M_PL_017,Plant,Pollinator,3
+M_PL_017,Centaurea nigra,Episyrphus balteatus,Plant,Pollinator,9
+M_PL_017,Centaurea nigra,Eriothrix rufomaculata,Plant,Pollinator,3
+M_PL_017,Centaurea nigra,Eristalis tenax,Plant,Pollinator,1
+M_PL_017,Centaurea nigra,Helophilus pendulus,Plant,Pollinator,1
+M_PL_017,Centaurea nigra,Hymenoptera sp41 M_PL_017,Plant,Pollinator,1
+M_PL_017,Centaurea nigra,Hymenoptera sp42 M_PL_017,Plant,Pollinator,3
+M_PL_017,Centaurea nigra,Polyommatus icarus ,Plant,Pollinator,2
+M_PL_017,Centaurea nigra,Psithyrus sp1 M_PL_017,Plant,Pollinator,1
+M_PL_017,Centaurea nigra,Pyonia tithonus,Plant,Pollinator,2
+M_PL_017,Centaurea nigra,Sphaerophoria scripta,Plant,Pollinator,8
+M_PL_017,Centaurea nigra,Unidentified sp14 M_PL_017,Plant,Pollinator,1
+M_PL_017,Centaurea nigra,Unidentified sp8 M_PL_017,Plant,Pollinator,1
+M_PL_017,Chamerion angustifolium,Bombus lapidarius,Plant,Pollinator,1
+M_PL_017,Chamerion angustifolium,Diptera sp18 M_PL_017,Plant,Pollinator,1
+M_PL_017,Chamerion angustifolium,Diptera sp27 M_PL_017,Plant,Pollinator,2
+M_PL_017,Chamerion angustifolium,Diptera sp31 M_PL_017,Plant,Pollinator,1
+M_PL_017,Chamerion angustifolium,Diptera sp32 M_PL_017,Plant,Pollinator,3
+M_PL_017,Chamerion angustifolium,Eriothrix rufomaculata,Plant,Pollinator,8
+M_PL_017,Chamerion angustifolium,Hymenoptera sp42 M_PL_017,Plant,Pollinator,4
+M_PL_017,Chamerion angustifolium,Melanostoma scalare,Plant,Pollinator,1
+M_PL_017,Chamerion angustifolium,Rhingia campestris,Plant,Pollinator,1
+M_PL_017,Chamerion angustifolium,Sphaerophoria scripta,Plant,Pollinator,1
+M_PL_017,Clematis vitalba,Diptera sp31 M_PL_017,Plant,Pollinator,1
+M_PL_017,Clematis vitalba,Diptera sp32 M_PL_017,Plant,Pollinator,1
+M_PL_017,Clematis vitalba,Episyrphus balteatus,Plant,Pollinator,3
+M_PL_017,Clematis vitalba,Hymenoptera sp39 M_PL_017,Plant,Pollinator,1
+M_PL_017,Convolvulus arvensis,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_017,Convolvulus arvensis,Hymenoptera sp42 M_PL_017,Plant,Pollinator,2
+M_PL_017,Convolvulus arvensis,Sphaerophoria scripta,Plant,Pollinator,1
+M_PL_017,Crepis capillaris,Diptera sp15 M_PL_017,Plant,Pollinator,3
+M_PL_017,Crepis capillaris,Diptera sp17 M_PL_017,Plant,Pollinator,1
+M_PL_017,Crepis capillaris,Diptera sp22 M_PL_017,Plant,Pollinator,1
+M_PL_017,Crepis capillaris,Diptera sp31 M_PL_017,Plant,Pollinator,1
+M_PL_017,Crepis capillaris,Diptera sp32 M_PL_017,Plant,Pollinator,10
+M_PL_017,Crepis capillaris,Diptera sp33 M_PL_017,Plant,Pollinator,1
+M_PL_017,Crepis capillaris,Hymenoptera sp39 M_PL_017,Plant,Pollinator,1
+M_PL_017,Crepis capillaris,Hymenoptera sp42 M_PL_017,Plant,Pollinator,4
+M_PL_017,Crepis capillaris,Melanostoma mellinum,Plant,Pollinator,1
+M_PL_017,Crepis capillaris,Melanostoma scalare,Plant,Pollinator,1
+M_PL_017,Crepis capillaris,Sphaerophoria scripta,Plant,Pollinator,5
+M_PL_017,Crepis capillaris,Symphyta sp1 M_PL_017,Plant,Pollinator,1
+M_PL_017,Daucus carota,Bombus lapidarius,Plant,Pollinator,1
+M_PL_017,Daucus carota,Chrysotoxum bicinctum,Plant,Pollinator,5
+M_PL_017,Daucus carota,Diptera sp10 M_PL_017,Plant,Pollinator,5
+M_PL_017,Daucus carota,Diptera sp12 M_PL_017,Plant,Pollinator,3
+M_PL_017,Daucus carota,Diptera sp13 M_PL_017,Plant,Pollinator,13
+M_PL_017,Daucus carota,Diptera sp15 M_PL_017,Plant,Pollinator,31
+M_PL_017,Daucus carota,Diptera sp16 M_PL_017,Plant,Pollinator,9
+M_PL_017,Daucus carota,Diptera sp17 M_PL_017,Plant,Pollinator,45
+M_PL_017,Daucus carota,Diptera sp18 M_PL_017,Plant,Pollinator,32
+M_PL_017,Daucus carota,Diptera sp19 M_PL_017,Plant,Pollinator,6
+M_PL_017,Daucus carota,Diptera sp20 M_PL_017,Plant,Pollinator,1
+M_PL_017,Daucus carota,Diptera sp21 M_PL_017,Plant,Pollinator,1
+M_PL_017,Daucus carota,Diptera sp22 M_PL_017,Plant,Pollinator,97
+M_PL_017,Daucus carota,Diptera sp23 M_PL_017,Plant,Pollinator,1
+M_PL_017,Daucus carota,Diptera sp25 M_PL_017,Plant,Pollinator,3
+M_PL_017,Daucus carota,Diptera sp29 M_PL_017,Plant,Pollinator,10
+M_PL_017,Daucus carota,Diptera sp30 M_PL_017,Plant,Pollinator,1
+M_PL_017,Daucus carota,Diptera sp31 M_PL_017,Plant,Pollinator,107
+M_PL_017,Daucus carota,Diptera sp32 M_PL_017,Plant,Pollinator,125
+M_PL_017,Daucus carota,Diptera sp37 M_PL_017,Plant,Pollinator,1
+M_PL_017,Daucus carota,Diptera sp38 M_PL_017,Plant,Pollinator,9
+M_PL_017,Daucus carota,Episyrphus arbustorum,Plant,Pollinator,12
+M_PL_017,Daucus carota,Episyrphus balteatus,Plant,Pollinator,52
+M_PL_017,Daucus carota,Eriothrix rufomaculata,Plant,Pollinator,88
+M_PL_017,Daucus carota,Eristalis tenax,Plant,Pollinator,5
+M_PL_017,Daucus carota,Hymenoptera sp39 M_PL_017,Plant,Pollinator,63
+M_PL_017,Daucus carota,Hymenoptera sp42 M_PL_017,Plant,Pollinator,6
+M_PL_017,Daucus carota,Maniola jurtina,Plant,Pollinator,1
+M_PL_017,Daucus carota,Melanostoma mellinum,Plant,Pollinator,12
+M_PL_017,Daucus carota,Melanostoma scalare,Plant,Pollinator,4
+M_PL_017,Daucus carota,Meliscaeva auricollis ,Plant,Pollinator,2
+M_PL_017,Daucus carota,Metasyrphus corollae,Plant,Pollinator,4
+M_PL_017,Daucus carota,Platycheirus albimanus,Plant,Pollinator,3
+M_PL_017,Daucus carota,Platycheirus clypeatus,Plant,Pollinator,1
+M_PL_017,Daucus carota,Platycheirus scutatus,Plant,Pollinator,1
+M_PL_017,Daucus carota,Rhingia campestris,Plant,Pollinator,1
+M_PL_017,Daucus carota,Scatophaga stercoraria,Plant,Pollinator,10
+M_PL_017,Daucus carota,Sphaerophoria scripta,Plant,Pollinator,51
+M_PL_017,Daucus carota,Symphyta sp1 M_PL_017,Plant,Pollinator,53
+M_PL_017,Daucus carota,Syritta pipiens,Plant,Pollinator,40
+M_PL_017,Daucus carota,Syrphus ribesii,Plant,Pollinator,6
+M_PL_017,Daucus carota,Syrphus vitripennis.,Plant,Pollinator,6
+M_PL_017,Daucus carota,Unidentified sp36 M_PL_017,Plant,Pollinator,2
+M_PL_017,Daucus carota,Unidentified sp43 M_PL_017,Plant,Pollinator,3
+M_PL_017,Daucus carota,Unidentified sp8 M_PL_017,Plant,Pollinator,3
+M_PL_017,Daucus carota,Xanthogramma pedissequum,Plant,Pollinator,2
+M_PL_017,Eupatorium cannabinum,Aglais urticae,Plant,Pollinator,1
+M_PL_017,Eupatorium cannabinum,Diptera sp11 M_PL_017,Plant,Pollinator,1
+M_PL_017,Eupatorium cannabinum,Diptera sp13 M_PL_017,Plant,Pollinator,4
+M_PL_017,Eupatorium cannabinum,Diptera sp17 M_PL_017,Plant,Pollinator,7
+M_PL_017,Eupatorium cannabinum,Diptera sp18 M_PL_017,Plant,Pollinator,13
+M_PL_017,Eupatorium cannabinum,Diptera sp19 M_PL_017,Plant,Pollinator,5
+M_PL_017,Eupatorium cannabinum,Diptera sp22 M_PL_017,Plant,Pollinator,28
+M_PL_017,Eupatorium cannabinum,Diptera sp32 M_PL_017,Plant,Pollinator,6
+M_PL_017,Eupatorium cannabinum,Diptera sp34 M_PL_017,Plant,Pollinator,1
+M_PL_017,Eupatorium cannabinum,Diptera sp38 M_PL_017,Plant,Pollinator,1
+M_PL_017,Eupatorium cannabinum,Episyrphus arbustorum,Plant,Pollinator,2
+M_PL_017,Eupatorium cannabinum,Episyrphus balteatus,Plant,Pollinator,4
+M_PL_017,Eupatorium cannabinum,Eriothrix rufomaculata,Plant,Pollinator,31
+M_PL_017,Eupatorium cannabinum,Eristalis pertinax,Plant,Pollinator,5
+M_PL_017,Eupatorium cannabinum,Eristalis tenax,Plant,Pollinator,4
+M_PL_017,Eupatorium cannabinum,Helophilus trivittatus,Plant,Pollinator,1
+M_PL_017,Eupatorium cannabinum,Hymenoptera sp39 M_PL_017,Plant,Pollinator,1
+M_PL_017,Eupatorium cannabinum,Hymenoptera sp41 M_PL_017,Plant,Pollinator,1
+M_PL_017,Eupatorium cannabinum,Pyonia tithonus,Plant,Pollinator,4
+M_PL_017,Eupatorium cannabinum,Scaeva pyrastri,Plant,Pollinator,1
+M_PL_017,Eupatorium cannabinum,Sphaerophoria scripta,Plant,Pollinator,16
+M_PL_017,Eupatorium cannabinum,Syritta pipiens,Plant,Pollinator,2
+M_PL_017,Eupatorium cannabinum,Unidentified sp8 M_PL_017,Plant,Pollinator,1
+M_PL_017,Euphrasia officinalis,Eriothrix rufomaculata,Plant,Pollinator,1
+M_PL_017,Euphrasia officinalis,Helophilus pendulus,Plant,Pollinator,1
+M_PL_017,Euphrasia officinalis,Hymenoptera sp39 M_PL_017,Plant,Pollinator,1
+M_PL_017,Euphrasia officinalis,Platycheirus albimanus,Plant,Pollinator,3
+M_PL_017,Hypochoeris radicata,Coleoptera sp3 M_PL_017,Plant,Pollinator,1
+M_PL_017,Hypochoeris radicata,Coleoptera sp6 M_PL_017,Plant,Pollinator,2
+M_PL_017,Hypochoeris radicata,Diptera sp32 M_PL_017,Plant,Pollinator,8
+M_PL_017,Hypochoeris radicata,Diptera sp33 M_PL_017,Plant,Pollinator,1
+M_PL_017,Hypochoeris radicata,Episyrphus balteatus,Plant,Pollinator,3
+M_PL_017,Hypochoeris radicata,Eriothrix rufomaculata,Plant,Pollinator,1
+M_PL_017,Hypochoeris radicata,Hymenoptera sp42 M_PL_017,Plant,Pollinator,3
+M_PL_017,Hypochoeris radicata,Melanostoma mellinum,Plant,Pollinator,2
+M_PL_017,Hypochoeris radicata,Pieris brassicae,Plant,Pollinator,3
+M_PL_017,Hypochoeris radicata,Sphaerophoria scripta,Plant,Pollinator,14
+M_PL_017,Knautia arvensis,Aglais urticae,Plant,Pollinator,1
+M_PL_017,Knautia arvensis,Bombus muscorum,Plant,Pollinator,1
+M_PL_017,Knautia arvensis,Bombus pascuorum,Plant,Pollinator,4
+M_PL_017,Knautia arvensis,Bombus terrestris,Plant,Pollinator,2
+M_PL_017,Knautia arvensis,Coleoptera sp1 M_PL_017,Plant,Pollinator,1
+M_PL_017,Knautia arvensis,Diptera sp17 M_PL_017,Plant,Pollinator,2
+M_PL_017,Knautia arvensis,Diptera sp19 M_PL_017,Plant,Pollinator,1
+M_PL_017,Knautia arvensis,Diptera sp32 M_PL_017,Plant,Pollinator,6
+M_PL_017,Knautia arvensis,Episyrphus arbustorum,Plant,Pollinator,1
+M_PL_017,Knautia arvensis,Eriothrix rufomaculata,Plant,Pollinator,3
+M_PL_017,Knautia arvensis,Eristalis pertinax,Plant,Pollinator,2
+M_PL_017,Knautia arvensis,Eristalis tenax,Plant,Pollinator,10
+M_PL_017,Knautia arvensis,Maniola jurtina,Plant,Pollinator,1
+M_PL_017,Knautia arvensis,Psithyrus sp1 M_PL_017,Plant,Pollinator,1
+M_PL_017,Knautia arvensis,Pyonia tithonus,Plant,Pollinator,1
+M_PL_017,Knautia arvensis,Rhingia campestris,Plant,Pollinator,3
+M_PL_017,Knautia arvensis,Scatophaga stercoraria,Plant,Pollinator,2
+M_PL_017,Knautia arvensis,Sphaerophoria scripta,Plant,Pollinator,2
+M_PL_017,Knautia arvensis,Symphyta sp1 M_PL_017,Plant,Pollinator,1
+M_PL_017,Knautia arvensis,Syritta pipiens,Plant,Pollinator,1
+M_PL_017,Lathyrus pratensis,Bombus pascuorum,Plant,Pollinator,1
+M_PL_017,Lathyrus pratensis,Diptera sp15 M_PL_017,Plant,Pollinator,1
+M_PL_017,Leontodon autumnalis,Coleoptera sp7 M_PL_017,Plant,Pollinator,2
+M_PL_017,Leontodon autumnalis,Diptera sp20 M_PL_017,Plant,Pollinator,1
+M_PL_017,Leontodon autumnalis,Diptera sp22 M_PL_017,Plant,Pollinator,1
+M_PL_017,Leontodon autumnalis,Diptera sp27 M_PL_017,Plant,Pollinator,2
+M_PL_017,Leontodon autumnalis,Diptera sp32 M_PL_017,Plant,Pollinator,20
+M_PL_017,Leontodon autumnalis,Episyrphus arbustorum,Plant,Pollinator,1
+M_PL_017,Leontodon autumnalis,Eriothrix rufomaculata,Plant,Pollinator,1
+M_PL_017,Leontodon autumnalis,Eristalis tenax,Plant,Pollinator,1
+M_PL_017,Leontodon autumnalis,Hymenoptera sp42 M_PL_017,Plant,Pollinator,7
+M_PL_017,Leontodon autumnalis,Metasyrphus corollae,Plant,Pollinator,1
+M_PL_017,Leontodon autumnalis,Pieris brassicae,Plant,Pollinator,1
+M_PL_017,Leontodon autumnalis,Sphaerophoria scripta,Plant,Pollinator,16
+M_PL_017,Leontodon autumnalis,Syritta pipiens,Plant,Pollinator,1
+M_PL_017,Leontodon hispidus,Aglais urticae,Plant,Pollinator,2
+M_PL_017,Leontodon hispidus,Coleoptera sp1 M_PL_017,Plant,Pollinator,1
+M_PL_017,Leontodon hispidus,Coleoptera sp2 M_PL_017,Plant,Pollinator,4
+M_PL_017,Leontodon hispidus,Coleoptera sp3 M_PL_017,Plant,Pollinator,1
+M_PL_017,Leontodon hispidus,Coleoptera sp4 M_PL_017,Plant,Pollinator,1
+M_PL_017,Leontodon hispidus,Coleoptera sp5 M_PL_017,Plant,Pollinator,1
+M_PL_017,Leontodon hispidus,Coleoptera sp7 M_PL_017,Plant,Pollinator,2
+M_PL_017,Leontodon hispidus,Diptera sp12 M_PL_017,Plant,Pollinator,1
+M_PL_017,Leontodon hispidus,Diptera sp15 M_PL_017,Plant,Pollinator,2
+M_PL_017,Leontodon hispidus,Diptera sp17 M_PL_017,Plant,Pollinator,1
+M_PL_017,Leontodon hispidus,Diptera sp20 M_PL_017,Plant,Pollinator,1
+M_PL_017,Leontodon hispidus,Diptera sp22 M_PL_017,Plant,Pollinator,2
+M_PL_017,Leontodon hispidus,Diptera sp27 M_PL_017,Plant,Pollinator,1
+M_PL_017,Leontodon hispidus,Diptera sp28 M_PL_017,Plant,Pollinator,2
+M_PL_017,Leontodon hispidus,Diptera sp31 M_PL_017,Plant,Pollinator,1
+M_PL_017,Leontodon hispidus,Diptera sp32 M_PL_017,Plant,Pollinator,139
+M_PL_017,Leontodon hispidus,Diptera sp33 M_PL_017,Plant,Pollinator,15
+M_PL_017,Leontodon hispidus,Diptera sp38 M_PL_017,Plant,Pollinator,1
+M_PL_017,Leontodon hispidus,Episyrphus arbustorum,Plant,Pollinator,8
+M_PL_017,Leontodon hispidus,Episyrphus balteatus,Plant,Pollinator,35
+M_PL_017,Leontodon hispidus,Eriothrix rufomaculata,Plant,Pollinator,19
+M_PL_017,Leontodon hispidus,Eristalis pertinax,Plant,Pollinator,1
+M_PL_017,Leontodon hispidus,Eristalis tenax,Plant,Pollinator,11
+M_PL_017,Leontodon hispidus,Helophilus pendulus,Plant,Pollinator,5
+M_PL_017,Leontodon hispidus,Hymenoptera sp39 M_PL_017,Plant,Pollinator,2
+M_PL_017,Leontodon hispidus,Hymenoptera sp42 M_PL_017,Plant,Pollinator,58
+M_PL_017,Leontodon hispidus,Melanostoma scalare,Plant,Pollinator,2
+M_PL_017,Leontodon hispidus,Platycheirus albimanus,Plant,Pollinator,2
+M_PL_017,Leontodon hispidus,Rhingia campestris,Plant,Pollinator,1
+M_PL_017,Leontodon hispidus,Scatophaga stercoraria,Plant,Pollinator,1
+M_PL_017,Leontodon hispidus,Sphaerophoria scripta,Plant,Pollinator,101
+M_PL_017,Leontodon hispidus,Symphyta sp1 M_PL_017,Plant,Pollinator,2
+M_PL_017,Leontodon hispidus,Syritta pipiens,Plant,Pollinator,6
+M_PL_017,Leontodon hispidus,Unidentified sp43 M_PL_017,Plant,Pollinator,3
+M_PL_017,Leontodon saxatilis,Coleoptera sp1 M_PL_017,Plant,Pollinator,1
+M_PL_017,Leontodon saxatilis,Diptera sp32 M_PL_017,Plant,Pollinator,7
+M_PL_017,Leontodon saxatilis,Episyrphus balteatus,Plant,Pollinator,2
+M_PL_017,Leontodon saxatilis,Sphaerophoria scripta,Plant,Pollinator,3
+M_PL_017,Linum catharticum,Diptera sp32 M_PL_017,Plant,Pollinator,1
+M_PL_017,Linum catharticum,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_017,Linum catharticum,Eriothrix rufomaculata,Plant,Pollinator,3
+M_PL_017,Linum catharticum,Hymenoptera sp42 M_PL_017,Plant,Pollinator,1
+M_PL_017,Linum catharticum,Melanostoma mellinum,Plant,Pollinator,1
+M_PL_017,Linum catharticum,Sphaerophoria scripta,Plant,Pollinator,16
+M_PL_017,Linum catharticum,Syritta pipiens,Plant,Pollinator,1
+M_PL_017,Lotus corniculatus,Bombus pascuorum,Plant,Pollinator,1
+M_PL_017,Lotus corniculatus,Polyommatus icarus ,Plant,Pollinator,1
+M_PL_017,Medicago lupulina,Hymenoptera sp42 M_PL_017,Plant,Pollinator,1
+M_PL_017,Medicago lupulina,Sphaerophoria scripta,Plant,Pollinator,3
+M_PL_017,Plantago major,Melanostoma mellinum,Plant,Pollinator,4
+M_PL_017,Plantago major,Melanostoma scalare,Plant,Pollinator,2
+M_PL_017,Plantago major,Platycheirus clypeatus,Plant,Pollinator,9
+M_PL_017,Rubus fruticosus,Syritta pipiens,Plant,Pollinator,1
+M_PL_017,Senecio jacobea,Diptera sp15 M_PL_017,Plant,Pollinator,1
+M_PL_017,Senecio jacobea,Diptera sp20 M_PL_017,Plant,Pollinator,1
+M_PL_017,Senecio jacobea,Diptera sp31 M_PL_017,Plant,Pollinator,1
+M_PL_017,Senecio jacobea,Diptera sp32 M_PL_017,Plant,Pollinator,3
+M_PL_017,Senecio jacobea,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_017,Senecio jacobea,Hymenoptera sp42 M_PL_017,Plant,Pollinator,2
+M_PL_017,Senecio jacobea,Melanostoma mellinum,Plant,Pollinator,1
+M_PL_017,Senecio jacobea,Sphaerophoria scripta,Plant,Pollinator,3
+M_PL_017,Torilis japonica,Coleoptera sp6 M_PL_017,Plant,Pollinator,1
+M_PL_017,Torilis japonica,Diptera sp13 M_PL_017,Plant,Pollinator,3
+M_PL_017,Torilis japonica,Diptera sp15 M_PL_017,Plant,Pollinator,1
+M_PL_017,Torilis japonica,Diptera sp16 M_PL_017,Plant,Pollinator,3
+M_PL_017,Torilis japonica,Diptera sp18 M_PL_017,Plant,Pollinator,4
+M_PL_017,Torilis japonica,Diptera sp22 M_PL_017,Plant,Pollinator,22
+M_PL_017,Torilis japonica,Diptera sp25 M_PL_017,Plant,Pollinator,1
+M_PL_017,Torilis japonica,Diptera sp31 M_PL_017,Plant,Pollinator,33
+M_PL_017,Torilis japonica,Diptera sp32 M_PL_017,Plant,Pollinator,43
+M_PL_017,Torilis japonica,Episyrphus balteatus,Plant,Pollinator,36
+M_PL_017,Torilis japonica,Eriothrix rufomaculata,Plant,Pollinator,27
+M_PL_017,Torilis japonica,Eristalis pertinax,Plant,Pollinator,1
+M_PL_017,Torilis japonica,Helophilus pendulus,Plant,Pollinator,1
+M_PL_017,Torilis japonica,Hymenoptera sp39 M_PL_017,Plant,Pollinator,6
+M_PL_017,Torilis japonica,Hymenoptera sp41 M_PL_017,Plant,Pollinator,1
+M_PL_017,Torilis japonica,Melanostoma mellinum,Plant,Pollinator,2
+M_PL_017,Torilis japonica,Melanostoma scalare,Plant,Pollinator,1
+M_PL_017,Torilis japonica,Meliscaeva auricollis ,Plant,Pollinator,2
+M_PL_017,Torilis japonica,Sphaerophoria scripta,Plant,Pollinator,3
+M_PL_017,Torilis japonica,Symphyta sp1 M_PL_017,Plant,Pollinator,8
+M_PL_017,Torilis japonica,Syritta pipiens,Plant,Pollinator,6
+M_PL_017,Torilis japonica,Syrphus vitripennis.,Plant,Pollinator,2
+M_PL_017,Torilis japonica,Unidentified sp14 M_PL_017,Plant,Pollinator,1
+M_PL_017,Torilis japonica,Unidentified sp40 M_PL_017,Plant,Pollinator,2
+M_PL_017,Torilis japonica,Unidentified sp8 M_PL_017,Plant,Pollinator,5
+M_PL_017,Trifolium pratense,Bombus lapidarius,Plant,Pollinator,1
+M_PL_017,Trifolium pratense,Bombus muscorum,Plant,Pollinator,9
+M_PL_017,Trifolium pratense,Bombus pascuorum,Plant,Pollinator,14
+M_PL_017,Trifolium pratense,Coleoptera sp1 M_PL_017,Plant,Pollinator,1
+M_PL_017,Trifolium pratense,Diptera sp17 M_PL_017,Plant,Pollinator,2
+M_PL_017,Trifolium pratense,Diptera sp32 M_PL_017,Plant,Pollinator,1
+M_PL_017,Trifolium pratense,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_017,Trifolium pratense,Eriothrix rufomaculata,Plant,Pollinator,4
+M_PL_017,Trifolium pratense,Eristalis pertinax,Plant,Pollinator,1
+M_PL_017,Trifolium pratense,Eristalis tenax,Plant,Pollinator,1
+M_PL_017,Trifolium pratense,Hymenoptera sp42 M_PL_017,Plant,Pollinator,1
+M_PL_017,Trifolium pratense,Melanostoma scalare,Plant,Pollinator,1
+M_PL_017,Trifolium pratense,Polyommatus icarus ,Plant,Pollinator,3
+M_PL_017,Trifolium pratense,Sphaerophoria scripta,Plant,Pollinator,2
+M_PL_017,Trifolium pratense,Syritta pipiens,Plant,Pollinator,1
+M_PL_017,Trifolium pratense,Thymelicus sylvestris,Plant,Pollinator,1
+M_PL_017,Trifolium pratense,Unidentified sp9 M_PL_017,Plant,Pollinator,2

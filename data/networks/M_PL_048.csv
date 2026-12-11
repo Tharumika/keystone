@@ -1,0 +1,672 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_048,Arnica montana,Andrena haemorrhoa,Plant,Pollinator,1
+M_PL_048,Arnica montana,Andrena tarsata,Plant,Pollinator,1
+M_PL_048,Arnica montana,Aphanthopus hyperanthus,Plant,Pollinator,1
+M_PL_048,Arnica montana,Apis mellifera,Plant,Pollinator,1
+M_PL_048,Arnica montana,Bellardia vulgaris,Plant,Pollinator,1
+M_PL_048,Arnica montana,Bombus bohemicus,Plant,Pollinator,1
+M_PL_048,Arnica montana,Bombus hortorum,Plant,Pollinator,1
+M_PL_048,Arnica montana,Bombus jonellus,Plant,Pollinator,1
+M_PL_048,Arnica montana,Bombus lapidarius,Plant,Pollinator,1
+M_PL_048,Arnica montana,Bombus pascuorum,Plant,Pollinator,1
+M_PL_048,Arnica montana,Bombus pratorum,Plant,Pollinator,1
+M_PL_048,Arnica montana,Botanophila fugax,Plant,Pollinator,1
+M_PL_048,Arnica montana,Calameuta pallipes,Plant,Pollinator,1
+M_PL_048,Arnica montana,Cheilosia bergenstammi,Plant,Pollinator,1
+M_PL_048,Arnica montana,Chrysotoxum bicinctum,Plant,Pollinator,1
+M_PL_048,Arnica montana,Clossiana selene,Plant,Pollinator,1
+M_PL_048,Arnica montana,Coenonympha pamphilus,Plant,Pollinator,1
+M_PL_048,Arnica montana,Cylindromyia brassicaria,Plant,Pollinator,1
+M_PL_048,Arnica montana,Dasytes plumbeus ,Plant,Pollinator,1
+M_PL_048,Arnica montana,Empis aestiva,Plant,Pollinator,1
+M_PL_048,Arnica montana,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_048,Arnica montana,Eristalis lineata,Plant,Pollinator,1
+M_PL_048,Arnica montana,Helophilus pendulus,Plant,Pollinator,1
+M_PL_048,Arnica montana,Hercostomus sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Arnica montana,Lasioglossum albipes,Plant,Pollinator,1
+M_PL_048,Arnica montana,Lasioglossum fratellum,Plant,Pollinator,1
+M_PL_048,Arnica montana,Lasioglossum punctatissimum,Plant,Pollinator,1
+M_PL_048,Arnica montana,Leptura melanura,Plant,Pollinator,1
+M_PL_048,Arnica montana,Maniola jurtina,Plant,Pollinator,1
+M_PL_048,Arnica montana,Meligethes aeneus,Plant,Pollinator,1
+M_PL_048,Arnica montana,Miarus campanulae ,Plant,Pollinator,1
+M_PL_048,Arnica montana,Phaonia incana,Plant,Pollinator,1
+M_PL_048,Arnica montana,Phyllopertha horticola,Plant,Pollinator,1
+M_PL_048,Arnica montana,Pollenia rudis,Plant,Pollinator,1
+M_PL_048,Arnica montana,Prosternon tessellatum,Plant,Pollinator,1
+M_PL_048,Arnica montana,Pyrgus malvae,Plant,Pollinator,1
+M_PL_048,Arnica montana,Scatophaga stercoraria,Plant,Pollinator,1
+M_PL_048,Arnica montana,Sicus ferrugineus,Plant,Pollinator,1
+M_PL_048,Arnica montana,Syritta pipiens,Plant,Pollinator,1
+M_PL_048,Arnica montana,Unidentified sp11 M_PL_048,Plant,Pollinator,1
+M_PL_048,Arnica montana,Unidentified sp18 M_PL_048,Plant,Pollinator,1
+M_PL_048,Arnica montana,Unidentified sp23 M_PL_048,Plant,Pollinator,1
+M_PL_048,Arnica montana,Volucella bombylans,Plant,Pollinator,1
+M_PL_048,Arnica montana,Zygaena trifolii,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Andrena fuscipes,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Apis mellifera,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Autographa bractea,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Bellardia vulgaris,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Bombus bohemicus,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Bombus hypnorum,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Bombus lapidarius,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Bombus lucorum,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Bombus pascuorum,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Bombus terrestris,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Cheilosia longula,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Chrysotoxum bicinctum,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Clossiana selene,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Coenonympha pamphilus,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Colletes succinctus,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Dolichovespula saxonica,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Dolichovespula sylvestris,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Empis sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Eriothrix rufomaculatus,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Eristalis lineata,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Eristalis sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Eristalis tenax,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Formica fusca,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Formica transkaucasica,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Gymnosoma nudifrons,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Helina reversio,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Helophilus pendulus,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Inachis io,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Lasioglossum calceatum,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Lasioglossum fratellum,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Leptura melanura,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Lucilia bufonivora,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Lycaena virgaureae,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Maniola jurtina,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Melanotoma mellinum,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Meliscaeva cinctella,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Mellinus arvensis,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Mesapamea didyma,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Mimesa equestris,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Nomada rufipes,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Phaonia angelicae,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Pieris napi,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Platycheirus cyaneus,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Platycheirus peltatus,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Pollenia angustigena,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Pollenia rudis,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Polyommatus icarus ,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Prosena siberita,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Rhagonycha fulva,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Sarcophaga lasiostyla,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Sarcophaga sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Scaeva selenitica,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Sciara hemerobioides,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Sciara sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Sepsis cynipsea,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Sericomyia silentis,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Sicus ferrugineus,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Siphona genuculata,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Sphaerophoria sp2 M_PL_048,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Syritta pipiens,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Syrphus torvus,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Tachina grossa,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Thymelicus lineola,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Unidentified sp15 M_PL_048,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Unidentified sp22 M_PL_048,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Unidentified sp6 M_PL_048,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Unidentified sp7 M_PL_048,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Unidentified sp8 M_PL_048,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Unidentified sp9 M_PL_048,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Vespula rufa,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Volucella bombylans,Plant,Pollinator,1
+M_PL_048,Calluna vulgaris,Volucella pellucens,Plant,Pollinator,1
+M_PL_048,Campanula rotundifolia,Apis mellifera,Plant,Pollinator,1
+M_PL_048,Campanula rotundifolia,Bombus pratorum,Plant,Pollinator,1
+M_PL_048,Campanula rotundifolia,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_048,Campanula rotundifolia,Eriothrix rufomaculatus,Plant,Pollinator,1
+M_PL_048,Campanula rotundifolia,Formica fusca,Plant,Pollinator,1
+M_PL_048,Campanula rotundifolia,Formica transkaucasica,Plant,Pollinator,1
+M_PL_048,Campanula rotundifolia,Lasioglossum fratellum,Plant,Pollinator,1
+M_PL_048,Campanula rotundifolia,Lasioglossum leucopus,Plant,Pollinator,1
+M_PL_048,Campanula rotundifolia,Leptura melanura,Plant,Pollinator,1
+M_PL_048,Campanula rotundifolia,Macropis europaea,Plant,Pollinator,1
+M_PL_048,Campanula rotundifolia,Megachile willughbiella,Plant,Pollinator,1
+M_PL_048,Campanula rotundifolia,Melitta haemorrhoidalis,Plant,Pollinator,1
+M_PL_048,Campanula rotundifolia,Miarus campanulae ,Plant,Pollinator,1
+M_PL_048,Campanula rotundifolia,Platycheirus cyaneus,Plant,Pollinator,1
+M_PL_048,Campanula rotundifolia,Rhagonycha fulva,Plant,Pollinator,1
+M_PL_048,Campanula rotundifolia,Scaeva selenitica,Plant,Pollinator,1
+M_PL_048,Campanula rotundifolia,Syritta pipiens,Plant,Pollinator,1
+M_PL_048,Campanula rotundifolia,Unidentified sp22 M_PL_048,Plant,Pollinator,1
+M_PL_048,Campanula rotundifolia,Unidentified sp23 M_PL_048,Plant,Pollinator,1
+M_PL_048,Campanula rotundifolia,Vespula rufa,Plant,Pollinator,1
+M_PL_048,Cytisus scoparius,Apis mellifera,Plant,Pollinator,1
+M_PL_048,Cytisus scoparius,Bombus lucorum,Plant,Pollinator,1
+M_PL_048,Cytisus scoparius,Bombus pascuorum,Plant,Pollinator,1
+M_PL_048,Cytisus scoparius,Halictus rubicundus,Plant,Pollinator,1
+M_PL_048,Cytisus scoparius,Meligethes aeneus,Plant,Pollinator,1
+M_PL_048,Cytisus scoparius,Phaonia incana,Plant,Pollinator,1
+M_PL_048,Cytisus scoparius,Phyllopertha horticola,Plant,Pollinator,1
+M_PL_048,Cytisus scoparius,Unidentified sp11 M_PL_048,Plant,Pollinator,1
+M_PL_048,Cytisus scoparius,Unidentified sp22 M_PL_048,Plant,Pollinator,1
+M_PL_048,Cytisus scoparius,Unidentified sp23 M_PL_048,Plant,Pollinator,1
+M_PL_048,Empetrum nigrum,Apis mellifera,Plant,Pollinator,1
+M_PL_048,Epilobium angustifolium,Apis mellifera,Plant,Pollinator,1
+M_PL_048,Epilobium angustifolium,Bellardia vulgaris,Plant,Pollinator,1
+M_PL_048,Epilobium angustifolium,Bombus bohemicus,Plant,Pollinator,1
+M_PL_048,Epilobium angustifolium,Bombus lucorum,Plant,Pollinator,1
+M_PL_048,Epilobium angustifolium,Bombus pascuorum,Plant,Pollinator,1
+M_PL_048,Epilobium angustifolium,Conops flavipes,Plant,Pollinator,1
+M_PL_048,Epilobium angustifolium,Dolichovespula saxonica,Plant,Pollinator,1
+M_PL_048,Epilobium angustifolium,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_048,Epilobium angustifolium,Leptura melanura,Plant,Pollinator,1
+M_PL_048,Epilobium angustifolium,Macropis europaea,Plant,Pollinator,1
+M_PL_048,Epilobium angustifolium,Maniola jurtina,Plant,Pollinator,1
+M_PL_048,Epilobium angustifolium,Mellinus arvensis,Plant,Pollinator,1
+M_PL_048,Epilobium angustifolium,Phaonia angelicae,Plant,Pollinator,1
+M_PL_048,Epilobium angustifolium,Pieris napi,Plant,Pollinator,1
+M_PL_048,Epilobium angustifolium,Platycheirus peltatus,Plant,Pollinator,1
+M_PL_048,Epilobium angustifolium,Prosena siberita,Plant,Pollinator,1
+M_PL_048,Epilobium angustifolium,Sarcophaga sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Epilobium angustifolium,Scaeva selenitica,Plant,Pollinator,1
+M_PL_048,Epilobium angustifolium,Syritta pipiens,Plant,Pollinator,1
+M_PL_048,Epilobium angustifolium,Thymelicus lineola,Plant,Pollinator,1
+M_PL_048,Epilobium angustifolium,Unidentified sp22 M_PL_048,Plant,Pollinator,1
+M_PL_048,Epilobium angustifolium,Unidentified sp23 M_PL_048,Plant,Pollinator,1
+M_PL_048,Epilobium angustifolium,Unidentified sp7 M_PL_048,Plant,Pollinator,1
+M_PL_048,Epilobium angustifolium,Volucella pellucens,Plant,Pollinator,1
+M_PL_048,Epilobium angustifolium,Zygaena trifolii,Plant,Pollinator,1
+M_PL_048,Erica tetralix,Adscita statices,Plant,Pollinator,1
+M_PL_048,Erica tetralix,Anarta myrtilli,Plant,Pollinator,1
+M_PL_048,Erica tetralix,Aphanthopus hyperanthus,Plant,Pollinator,1
+M_PL_048,Erica tetralix,Bombus bohemicus,Plant,Pollinator,1
+M_PL_048,Erica tetralix,Bombus jonellus,Plant,Pollinator,1
+M_PL_048,Erica tetralix,Bombus lucorum,Plant,Pollinator,1
+M_PL_048,Erica tetralix,Bombus pascuorum,Plant,Pollinator,1
+M_PL_048,Erica tetralix,Bombus sylvestris,Plant,Pollinator,1
+M_PL_048,Erica tetralix,Coenonympha pamphilus,Plant,Pollinator,1
+M_PL_048,Erica tetralix,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_048,Erica tetralix,Formica fusca,Plant,Pollinator,1
+M_PL_048,Erica tetralix,Lasioglossum fratellum,Plant,Pollinator,1
+M_PL_048,Erica tetralix,Maniola jurtina,Plant,Pollinator,1
+M_PL_048,Erica tetralix,Oedemera lurida,Plant,Pollinator,1
+M_PL_048,Erica tetralix,Parasyrphus lineola,Plant,Pollinator,1
+M_PL_048,Erica tetralix,Pipizella viduata,Plant,Pollinator,1
+M_PL_048,Erica tetralix,Rhingia campestris,Plant,Pollinator,1
+M_PL_048,Erica tetralix,Unidentified sp22 M_PL_048,Plant,Pollinator,1
+M_PL_048,Erica tetralix,Unidentified sp23 M_PL_048,Plant,Pollinator,1
+M_PL_048,Erica tetralix,Volucella bombylans,Plant,Pollinator,1
+M_PL_048,Galeopsis sp1 M_PL_048,Bombus pascuorum,Plant,Pollinator,1
+M_PL_048,Galeopsis sp1 M_PL_048,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_048,Galeopsis sp1 M_PL_048,Meliscaeva cinctella,Plant,Pollinator,1
+M_PL_048,Galeopsis sp1 M_PL_048,Platycheirus cyaneus,Plant,Pollinator,1
+M_PL_048,Galeopsis sp1 M_PL_048,Platycheirus peltatus,Plant,Pollinator,1
+M_PL_048,Galium saxatile,Aplotarsus incanus,Plant,Pollinator,1
+M_PL_048,Galium saxatile,Coenonympha pamphilus,Plant,Pollinator,1
+M_PL_048,Galium saxatile,Coenosia means,Plant,Pollinator,1
+M_PL_048,Galium saxatile,Formica fusca,Plant,Pollinator,1
+M_PL_048,Galium saxatile,Formica sanguinea,Plant,Pollinator,1
+M_PL_048,Galium saxatile,Formica transkaucasica,Plant,Pollinator,1
+M_PL_048,Galium saxatile,Hercostomus sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Galium saxatile,Micropterix aruncella,Plant,Pollinator,1
+M_PL_048,Galium saxatile,Myrmica ruginodis,Plant,Pollinator,1
+M_PL_048,Galium saxatile,Phyllopertha horticola,Plant,Pollinator,1
+M_PL_048,Galium saxatile,Prosternon tessellatum,Plant,Pollinator,1
+M_PL_048,Genista anglica,Apis mellifera,Plant,Pollinator,1
+M_PL_048,Genista anglica,Bellardia vulgaris,Plant,Pollinator,1
+M_PL_048,Genista anglica,Bibio lanigerus,Plant,Pollinator,1
+M_PL_048,Genista anglica,Bombus lucorum,Plant,Pollinator,1
+M_PL_048,Genista anglica,Bombus pascuorum,Plant,Pollinator,1
+M_PL_048,Genista anglica,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_048,Genista anglica,Formica fusca,Plant,Pollinator,1
+M_PL_048,Genista anglica,Lasioglossum punctatissimum,Plant,Pollinator,1
+M_PL_048,Genista anglica,Lasius niger,Plant,Pollinator,1
+M_PL_048,Genista anglica,Meliscaeva cinctella,Plant,Pollinator,1
+M_PL_048,Genista anglica,Phyllopertha horticola,Plant,Pollinator,1
+M_PL_048,Genista anglica,Platycheirus cyaneus,Plant,Pollinator,1
+M_PL_048,Genista anglica,Sphaerophoria batava,Plant,Pollinator,1
+M_PL_048,Genista anglica,Sphaerophoria sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Genista anglica,Syrphus torvus,Plant,Pollinator,1
+M_PL_048,Genista anglica,Unidentified sp10 M_PL_048,Plant,Pollinator,1
+M_PL_048,Genista anglica,Unidentified sp3 M_PL_048,Plant,Pollinator,1
+M_PL_048,Genista pilosa,Bombus pascuorum,Plant,Pollinator,1
+M_PL_048,Genista pilosa,Formica fusca,Plant,Pollinator,1
+M_PL_048,Genista pilosa,Microgaster sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Genista pilosa,Phyllopertha horticola,Plant,Pollinator,1
+M_PL_048,Hieracium pilosella,Apis mellifera,Plant,Pollinator,1
+M_PL_048,Hieracium pilosella,Bellardia vulgaris,Plant,Pollinator,1
+M_PL_048,Hieracium pilosella,Bibio lanigerus,Plant,Pollinator,1
+M_PL_048,Hieracium pilosella,Bombus pascuorum,Plant,Pollinator,1
+M_PL_048,Hieracium pilosella,Calameuta pallipes,Plant,Pollinator,1
+M_PL_048,Hieracium pilosella,Formica fusca,Plant,Pollinator,1
+M_PL_048,Hieracium pilosella,Heterostylodes nominabilis ,Plant,Pollinator,1
+M_PL_048,Hieracium pilosella,Lasioglossum albipes,Plant,Pollinator,1
+M_PL_048,Hieracium pilosella,Lasioglossum leucopus,Plant,Pollinator,1
+M_PL_048,Hieracium pilosella,Lasioglossum leucozonium,Plant,Pollinator,1
+M_PL_048,Hieracium pilosella,Lasioglossum sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Hieracium pilosella,Lasioglossum villosulum,Plant,Pollinator,1
+M_PL_048,Hieracium pilosella,Meligethes aeneus,Plant,Pollinator,1
+M_PL_048,Hieracium pilosella,Miarus campanulae ,Plant,Pollinator,1
+M_PL_048,Hieracium pilosella,Phyllopertha horticola,Plant,Pollinator,1
+M_PL_048,Hieracium pilosella,Sphaerophoria sp2 M_PL_048,Plant,Pollinator,1
+M_PL_048,Hieracium pilosella,Unidentified sp15 M_PL_048,Plant,Pollinator,1
+M_PL_048,Hieracium pilosella,Unidentified sp26 M_PL_048,Plant,Pollinator,1
+M_PL_048,Hieracium pilosella,Unidentified sp29 M_PL_048,Plant,Pollinator,1
+M_PL_048,Hieracium sp1 M_PL_048,Heterostylodes nominabilis ,Plant,Pollinator,1
+M_PL_048,Hieracium sp1 M_PL_048,Hylaeus confusus,Plant,Pollinator,1
+M_PL_048,Hieracium sp1 M_PL_048,Scatophaga stercoraria,Plant,Pollinator,1
+M_PL_048,Hieracium sp1 M_PL_048,Unidentified sp15 M_PL_048,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Aphanthopus hyperanthus,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Apis mellifera,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Bellardia vulgaris,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Bombus bohemicus,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Bombus hypnorum,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Bombus lapidarius,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Bombus lucorum,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Bombus pascuorum,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Bombus pratorum,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Cheilosia bergenstammi,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Chrysotoxum bicinctum,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Dilophus febrilis,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Empis nuntia,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Empis sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Eriothrix rufomaculatus,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Eristalinus sepulchralis,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Eristalis lineata,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Eristalis tenax,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Formica transkaucasica,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Helophilus pendulus,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Heterostylodes pratensis,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Hylaeus confusus,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Lasioglossum calceatum,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Lasioglossum leucozonium,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Lycaena virgaureae,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Macropis europaea,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Maniola jurtina,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Meligethes aeneus,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Meliscaeva cinctella,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Morellia aenescens,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Panurgus banksianus,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Phaonia angelicae,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Pieris napi,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Platycheirus cyaneus,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Platycheirus peltatus,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Rhagonycha fulva,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Scaeva selenitica,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Sicus ferrugineus,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Siphona pauciseta,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Sphaerophoria scripta,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Sphaerophoria sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Sphaerophoria sp2 M_PL_048,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Syritta pipiens,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Syrphus torvus,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Thymelicus lineola,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Unidentified sp23 M_PL_048,Plant,Pollinator,1
+M_PL_048,Hieracium umbellatum,Zygaena trifolii,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Adscita statices,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Andrena sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Apis mellifera,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Bellardia vulgaris,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Empis aestiva,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Eristalinus sepulchralis,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Eristalis lineata,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Eristalis tenax,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Helophilus pendulus,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Heterostylodes nominabilis ,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Hylaeus confusus,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Hylaeus sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Lasioglossum fratellum,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Lasioglossum leucozonium,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Lasioglossum quadrinotatum,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Meliscaeva cinctella,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Panurgus banksianus,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Phaonia angelicae,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Phaonia incana,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Pieris napi,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Platycheirus cyaneus,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Scaeva selenitica,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Syritta pipiens,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Syrphus torvus,Plant,Pollinator,1
+M_PL_048,Hypochoeris radicata,Unidentified sp15 M_PL_048,Plant,Pollinator,1
+M_PL_048,Knautia arvensis,Zygaena trifolii,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Andrena lapponica,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Andrena sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Andrena tarsata,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Antherophagus nigrocornis,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Athous subfuscus,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Bellardia vulgaris,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Bombus bohemicus,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Bombus lucorum,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Bombus pascuorum,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Bombus sylvestris,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Calameuta pallipes,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Cantharis nigricans,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Cerceris arenaria,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Cheilosia bergenstammi,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Chrysotoxum bicinctum,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Coenonympha pamphilus,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Coenosia means,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Delia florilega,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Empis aestiva,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Empis sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Eriothrix rufomaculatus,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Eristalis tenax,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Formica fusca,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Formica transkaucasica,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Helophilus pendulus,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Hercostomus sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Huebneria affinis,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Hylaeus brevicornis,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Hypera meles,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Lasioglossum fratellum,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Lasioglossum punctatissimum,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Lasioglossum rufitarse,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Lasioglossum sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Leptura melanura,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Melanotoma mellinum,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Meligethes aeneus,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Meliscaeva cinctella,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Miarus campanulae ,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Micropterix aruncella,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Mimesa equestris,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Myrmica ruginodis,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Oedemera lurida,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Parasyrphus lineola,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Phaonia angelicae,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Phaonia incana,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Phyllopertha horticola,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Pieris rapae ,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Pipiza lugubris,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Pipizella viduata,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Platycheirus cyaneus,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Pyrgus malvae,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Rhagonycha limbata,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Sarcophaga carnaria,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Scaeva selenitica,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Scatophaga stercoraria,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Sciara sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Sepsis cynipsea,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Sericomyia silentis,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Sphaerophoria scripta,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Sphaerophoria sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Sphaerophoria sp2 M_PL_048,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Sphaerophoria virgata,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Sphecodes sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Syritta pipiens,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Syrphus torvus,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Unidentified sp15 M_PL_048,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Unidentified sp17 M_PL_048,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Unidentified sp2 M_PL_048,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Unidentified sp22 M_PL_048,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Unidentified sp23 M_PL_048,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Unidentified sp28 M_PL_048,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Unidentified sp4 M_PL_048,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Unidentified sp5 M_PL_048,Plant,Pollinator,1
+M_PL_048,Potentilla erecta,Volucella bombylans,Plant,Pollinator,1
+M_PL_048,Prunus padus,Vespula vulgaris ,Plant,Pollinator,1
+M_PL_048,Prunus serotina,Eristalis lineata,Plant,Pollinator,1
+M_PL_048,Prunus serotina,Phyllopertha horticola,Plant,Pollinator,1
+M_PL_048,Salix cinerea,Andrena praecox,Plant,Pollinator,1
+M_PL_048,Salix cinerea,Bombus pascuorum,Plant,Pollinator,1
+M_PL_048,Salix cinerea,Cheilosia albipila,Plant,Pollinator,1
+M_PL_048,Salix cinerea,Cheilosia bergenstammi,Plant,Pollinator,1
+M_PL_048,Salix repens,Adela cuprella,Plant,Pollinator,1
+M_PL_048,Salix repens,Alliopsis billbergi,Plant,Pollinator,1
+M_PL_048,Salix repens,Amauronematus sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Salix repens,Anarta cordigera,Plant,Pollinator,1
+M_PL_048,Salix repens,Andrena clarkella,Plant,Pollinator,1
+M_PL_048,Salix repens,Andrena fulva,Plant,Pollinator,1
+M_PL_048,Salix repens,Andrena haemorrhoa,Plant,Pollinator,1
+M_PL_048,Salix repens,Andrena praecox,Plant,Pollinator,1
+M_PL_048,Salix repens,Anoplius sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Salix repens,Apis mellifera,Plant,Pollinator,1
+M_PL_048,Salix repens,Bellardia vulgaris,Plant,Pollinator,1
+M_PL_048,Salix repens,Bibio lanigerus,Plant,Pollinator,1
+M_PL_048,Salix repens,Bombus bohemicus,Plant,Pollinator,1
+M_PL_048,Salix repens,Bombus jonellus,Plant,Pollinator,1
+M_PL_048,Salix repens,Bombus lapidarius,Plant,Pollinator,1
+M_PL_048,Salix repens,Bombus lucorum,Plant,Pollinator,1
+M_PL_048,Salix repens,Bombus pascuorum,Plant,Pollinator,1
+M_PL_048,Salix repens,Bombus terrestris,Plant,Pollinator,1
+M_PL_048,Salix repens,Bruchidius villosus,Plant,Pollinator,1
+M_PL_048,Salix repens,Callophrys rubi,Plant,Pollinator,1
+M_PL_048,Salix repens,Cheilosia albipila,Plant,Pollinator,1
+M_PL_048,Salix repens,Cheilosia bergenstammi,Plant,Pollinator,1
+M_PL_048,Salix repens,Cheilosia pagana,Plant,Pollinator,1
+M_PL_048,Salix repens,Cheilosia psilophthalma,Plant,Pollinator,1
+M_PL_048,Salix repens,Chrysomela collaris,Plant,Pollinator,1
+M_PL_048,Salix repens,Chrysomela populi,Plant,Pollinator,1
+M_PL_048,Salix repens,Colletes cunicularius,Plant,Pollinator,1
+M_PL_048,Salix repens,Cynomya mortuorum,Plant,Pollinator,1
+M_PL_048,Salix repens,Delia florilega,Plant,Pollinator,1
+M_PL_048,Salix repens,Dilophus febrilis,Plant,Pollinator,1
+M_PL_048,Salix repens,Empis caudatula,Plant,Pollinator,1
+M_PL_048,Salix repens,Empis chioptera,Plant,Pollinator,1
+M_PL_048,Salix repens,Empis sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Salix repens,Ernestia rudis,Plant,Pollinator,1
+M_PL_048,Salix repens,Formica rufa,Plant,Pollinator,1
+M_PL_048,Salix repens,Gonia picea,Plant,Pollinator,1
+M_PL_048,Salix repens,Inachis io,Plant,Pollinator,1
+M_PL_048,Salix repens,Lasioglossum fratellum,Plant,Pollinator,1
+M_PL_048,Salix repens,Lasioglossum sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Salix repens,Lypha dubia,Plant,Pollinator,1
+M_PL_048,Salix repens,Melanotoma mellinum,Plant,Pollinator,1
+M_PL_048,Salix repens,Meligethes aeneus,Plant,Pollinator,1
+M_PL_048,Salix repens,Meliscaeva cinctella,Plant,Pollinator,1
+M_PL_048,Salix repens,Nomada leucopthalma,Plant,Pollinator,1
+M_PL_048,Salix repens,Oscinella vastator,Plant,Pollinator,1
+M_PL_048,Salix repens,Parasyrphus lineola,Plant,Pollinator,1
+M_PL_048,Salix repens,Paregle audacula,Plant,Pollinator,1
+M_PL_048,Salix repens,Phasia pusilla,Plant,Pollinator,1
+M_PL_048,Salix repens,Platycheirus cyaneus,Plant,Pollinator,1
+M_PL_048,Salix repens,Platycheirus occultus,Plant,Pollinator,1
+M_PL_048,Salix repens,Platycheirus sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Salix repens,Pollenia rudis,Plant,Pollinator,1
+M_PL_048,Salix repens,Rhamphomyia nigripennis,Plant,Pollinator,1
+M_PL_048,Salix repens,Rhamphomyia sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Salix repens,Sarcophaga sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Salix repens,Scatophaga inquinata,Plant,Pollinator,1
+M_PL_048,Salix repens,Scatophaga stercoraria,Plant,Pollinator,1
+M_PL_048,Salix repens,Sciara sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Salix repens,Sicus ferrugineus,Plant,Pollinator,1
+M_PL_048,Salix repens,Sphaerophoria sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Salix repens,Sphaerophoria sp2 M_PL_048,Plant,Pollinator,1
+M_PL_048,Salix repens,Syrphus torvus,Plant,Pollinator,1
+M_PL_048,Salix repens,Unidentified sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Salix repens,Unidentified sp12 M_PL_048,Plant,Pollinator,1
+M_PL_048,Salix repens,Unidentified sp14 M_PL_048,Plant,Pollinator,1
+M_PL_048,Salix repens,Unidentified sp15 M_PL_048,Plant,Pollinator,1
+M_PL_048,Salix repens,Unidentified sp16 M_PL_048,Plant,Pollinator,1
+M_PL_048,Salix repens,Unidentified sp20 M_PL_048,Plant,Pollinator,1
+M_PL_048,Salix repens,Unidentified sp22 M_PL_048,Plant,Pollinator,1
+M_PL_048,Salix repens,Unidentified sp25 M_PL_048,Plant,Pollinator,1
+M_PL_048,Salix repens,Unidentified sp27 M_PL_048,Plant,Pollinator,1
+M_PL_048,Salix repens,Unidentified sp30 M_PL_048,Plant,Pollinator,1
+M_PL_048,Salix repens,Unidentified sp6 M_PL_048,Plant,Pollinator,1
+M_PL_048,Salix repens,Vespula vulgaris ,Plant,Pollinator,1
+M_PL_048,Scorzonea humilis,Formica fusca,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Adscita statices,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Aphanthopus hyperanthus,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Apis mellifera,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Barycnemis sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Bellardia vulgaris,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Bibio sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Bombus bohemicus,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Bombus jonellus,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Bombus pascuorum,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Botanophila fugax,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Bruchidius villosus,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Cantharis figurata,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Cheilosia psilophthalma,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Coenonympha pamphilus,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Coenosia femoralis,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Coenosia means,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Conops flavipes,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Crambus lathoniellus,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Delia diluta,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Dolichovespula sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Ectobius silvestris,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Empis sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Epirrhoetristata sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Eriothrix rufomaculatus,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Eumenes pedunculatus,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Formica exsecta,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Formica fusca,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Formica transkaucasica,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Helophilus pendulus,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Hercostomus sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Lasioglossum calceatum,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Lasioglossum fratellum,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Leptura melanura,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Lucilia bufonivora,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Lycaena virgaureae,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Macropis europaea,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Maniola jurtina,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Melanotoma mellinum,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Meligethes aeneus,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Meliscaeva cinctella,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Miarus campanulae ,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Myrmica ruginodis,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Oedemera lurida,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Paragus haemorrhous,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Phaonia angelicae,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Pollenia rudis,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Prosena siberita,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Prosternon tessellatum,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Rhagonycha fulva,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Rhinophora lepida,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Scatophaga stercoraria,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Sciara sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Sicus ferrugineus,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Siphonella oscinina,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Sphaerophoria scripta,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Sphaerophoria sp2 M_PL_048,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Syritta pipiens,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Syrphus torvus,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Tachina grossa,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Tricholinum sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Unidentified sp22 M_PL_048,Plant,Pollinator,1
+M_PL_048,Solidago virgaurea,Unidentified sp23 M_PL_048,Plant,Pollinator,1
+M_PL_048,Sorbus sp1 M_PL_048,Andrena sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Sorbus sp1 M_PL_048,Apis mellifera,Plant,Pollinator,1
+M_PL_048,Sorbus sp1 M_PL_048,Bellardia vulgaris,Plant,Pollinator,1
+M_PL_048,Sorbus sp1 M_PL_048,Bombus lucorum,Plant,Pollinator,1
+M_PL_048,Sorbus sp1 M_PL_048,Bombus pascuorum,Plant,Pollinator,1
+M_PL_048,Sorbus sp1 M_PL_048,Dalopius marginatus,Plant,Pollinator,1
+M_PL_048,Sorbus sp1 M_PL_048,Empis tessellata,Plant,Pollinator,1
+M_PL_048,Sorbus sp1 M_PL_048,Formica fusca,Plant,Pollinator,1
+M_PL_048,Sorbus sp1 M_PL_048,Platycheirus cyaneus,Plant,Pollinator,1
+M_PL_048,Sorbus sp1 M_PL_048,Platycheirus peltatus,Plant,Pollinator,1
+M_PL_048,Sorbus sp1 M_PL_048,Sarcophaga sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Sorbus sp1 M_PL_048,Unidentified sp11 M_PL_048,Plant,Pollinator,1
+M_PL_048,Sorbus sp1 M_PL_048,Unidentified sp13 M_PL_048,Plant,Pollinator,1
+M_PL_048,Sorbus sp1 M_PL_048,Unidentified sp19 M_PL_048,Plant,Pollinator,1
+M_PL_048,Sorbus sp1 M_PL_048,Unidentified sp6 M_PL_048,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Apis mellifera,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Bellardia vulgaris,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Bombus bohemicus,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Bombus lapidarius,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Bombus pascuorum,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Clossiana selene,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Eristalis abusiva,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Eristalis intricaria,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Eristalis lineata,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Eristalis tenax,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Helophilus pendulus,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Inachis io,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Lasioglossum calceatum,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Lasioglossum fratellum,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Lasioglossum leucozonium,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Lycaena virgaureae,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Melanotoma mellinum,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Meliscaeva cinctella,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Nemophora metallica,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Phaonia angelicae,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Pollenia rudis,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Polyommatus icarus ,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Prosena siberita,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Sciara sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Sericomyia silentis,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Sicus ferrugineus,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Syritta pipiens,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Thymelicus lineola,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Unidentified sp22 M_PL_048,Plant,Pollinator,1
+M_PL_048,Succisa pratensis,Unidentified sp23 M_PL_048,Plant,Pollinator,1
+M_PL_048,Taraxacum sp1 M_PL_048,Bombus lucorum,Plant,Pollinator,1
+M_PL_048,Taraxacum sp1 M_PL_048,Bombus pascuorum,Plant,Pollinator,1
+M_PL_048,Taraxacum sp1 M_PL_048,Sphaerophoria sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Trientalis europaea,Andrena lapponica,Plant,Pollinator,1
+M_PL_048,Trientalis europaea,Coenosia means,Plant,Pollinator,1
+M_PL_048,Trientalis europaea,Coenosia tigrina,Plant,Pollinator,1
+M_PL_048,Trientalis europaea,Eupeodes corollae ,Plant,Pollinator,1
+M_PL_048,Trientalis europaea,Miarus campanulae ,Plant,Pollinator,1
+M_PL_048,Trientalis europaea,Rhagonycha limbata,Plant,Pollinator,1
+M_PL_048,Trientalis europaea,Scaeva selenitica,Plant,Pollinator,1
+M_PL_048,Vaccinium myrtillus,Anaspis frontalis,Plant,Pollinator,1
+M_PL_048,Vaccinium myrtillus,Andrena fulva,Plant,Pollinator,1
+M_PL_048,Vaccinium myrtillus,Andrena haemorrhoa,Plant,Pollinator,1
+M_PL_048,Vaccinium myrtillus,Bellardia vulgaris,Plant,Pollinator,1
+M_PL_048,Vaccinium myrtillus,Bombus lapidarius,Plant,Pollinator,1
+M_PL_048,Vaccinium myrtillus,Bombus lucorum,Plant,Pollinator,1
+M_PL_048,Vaccinium myrtillus,Bombus pascuorum,Plant,Pollinator,1
+M_PL_048,Vaccinium myrtillus,Callophrys rubi,Plant,Pollinator,1
+M_PL_048,Vaccinium myrtillus,Formica rufa,Plant,Pollinator,1
+M_PL_048,Vaccinium myrtillus,Inachis io,Plant,Pollinator,1
+M_PL_048,Vaccinium myrtillus,Lasioglossum sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Vaccinium myrtillus,Lasius niger,Plant,Pollinator,1
+M_PL_048,Vaccinium myrtillus,Myrmica ruginodis,Plant,Pollinator,1
+M_PL_048,Vaccinium myrtillus,Sphecodes sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Vaccinium myrtillus,Unidentified sp10 M_PL_048,Plant,Pollinator,1
+M_PL_048,Vaccinium myrtillus,Unidentified sp22 M_PL_048,Plant,Pollinator,1
+M_PL_048,Vaccinium myrtillus,Unidentified sp24 M_PL_048,Plant,Pollinator,1
+M_PL_048,Vaccinium myrtillus,Vespula vulgaris ,Plant,Pollinator,1
+M_PL_048,Vaccinium uliginosum,Andrena sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Vaccinium uliginosum,Apis mellifera,Plant,Pollinator,1
+M_PL_048,Vaccinium uliginosum,Bellardia vulgaris,Plant,Pollinator,1
+M_PL_048,Vaccinium uliginosum,Bombus jonellus,Plant,Pollinator,1
+M_PL_048,Vaccinium uliginosum,Bombus lapidarius,Plant,Pollinator,1
+M_PL_048,Vaccinium uliginosum,Bombus lucorum,Plant,Pollinator,1
+M_PL_048,Vaccinium uliginosum,Bombus pascuorum,Plant,Pollinator,1
+M_PL_048,Vaccinium uliginosum,Bombus pratorum,Plant,Pollinator,1
+M_PL_048,Vaccinium uliginosum,Bombus sylvestris,Plant,Pollinator,1
+M_PL_048,Vaccinium uliginosum,Callophrys rubi,Plant,Pollinator,1
+M_PL_048,Vaccinium uliginosum,Empis tessellata,Plant,Pollinator,1
+M_PL_048,Vaccinium uliginosum,Eristalis pertinax,Plant,Pollinator,1
+M_PL_048,Vaccinium uliginosum,Formica fusca,Plant,Pollinator,1
+M_PL_048,Vaccinium uliginosum,Inachis io,Plant,Pollinator,1
+M_PL_048,Vaccinium uliginosum,Lasioglossum calceatum,Plant,Pollinator,1
+M_PL_048,Vaccinium uliginosum,Lasioglossum punctatissimum,Plant,Pollinator,1
+M_PL_048,Vaccinium uliginosum,Leucozona lucorum,Plant,Pollinator,1
+M_PL_048,Vaccinium uliginosum,Sarcophaga carnaria,Plant,Pollinator,1
+M_PL_048,Vaccinium uliginosum,Sarcophaga subvicina,Plant,Pollinator,1
+M_PL_048,Vaccinium uliginosum,Sericomyia lappona,Plant,Pollinator,1
+M_PL_048,Vaccinium uliginosum,Unidentified sp12 M_PL_048,Plant,Pollinator,1
+M_PL_048,Vaccinium uliginosum,Unidentified sp21 M_PL_048,Plant,Pollinator,1
+M_PL_048,Vaccinium uliginosum,Vespula vulgaris ,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Anarta cordigera,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Andrena fucata,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Andrena lapponica,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Apis mellifera,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Bellardia vulgaris,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Bombus bohemicus,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Bombus jonellus,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Bombus lucorum,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Bombus pascuorum,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Callophrys rubi,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Coenonympha pamphilus,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Dolichovespula saxonica,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Dolichovespula sp1 M_PL_048,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Dolichovespula sylvestris,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Empis tessellata,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Formica fusca,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Lasioglossum calceatum,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Lasioglossum fratellum,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Leucozona lucorum,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Rhingia campestris,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Sericomyia lappona,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Syritta pipiens,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Unidentified sp22 M_PL_048,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Unidentified sp23 M_PL_048,Plant,Pollinator,1
+M_PL_048,Vaccinium vitis-idaea,Vespula rufa,Plant,Pollinator,1

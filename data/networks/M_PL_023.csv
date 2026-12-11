@@ -1,0 +1,126 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_023,Adesmia retrofracta,Megachile sp2 M_PL_023,Plant,Pollinator,1
+M_PL_023,Arjona patagonica,Tatochila sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Arjona patagonica,Vanessa cardui ,Plant,Pollinator,1
+M_PL_023,Baccharis pingraea,Caenohalictus sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Baccharis pingraea,Carposcalis punctulata,Plant,Pollinator,1
+M_PL_023,Baccharis pingraea,Dialictus sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Baccharis pingraea,Notiphila sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Baccharis pingraea,Oxybelus sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Baccharis pingraea,Prionyx sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Baccharis pingraea,Scaeva occidentalis,Plant,Pollinator,1
+M_PL_023,Baccharis pingraea,Unidentified sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Baccharis pingraea,Unidentified sp16 M_PL_023,Plant,Pollinator,1
+M_PL_023,Baccharis pingraea,Unidentified sp23 M_PL_023,Plant,Pollinator,1
+M_PL_023,Baccharis pingraea,Unidentified sp26 M_PL_023,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Alipumilio sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Augochloropsis sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Caenohalictus sp2 M_PL_023,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Carposcalis punctulata,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Carposcalis saltana,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Compsomyiops fulvicrura ,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Copestylum aricia,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Eristalis tenax,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Hypodinerus sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Microcerella sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Ocyptamus meridionalis,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Scaeva occidentalis,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Thyridanthrax sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Thysanoptera sp29 M_PL_023,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Unidentified sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Unidentified sp10 M_PL_023,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Unidentified sp11 M_PL_023,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Unidentified sp13 M_PL_023,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Unidentified sp14 M_PL_023,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Unidentified sp17 M_PL_023,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Unidentified sp18 M_PL_023,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Unidentified sp19 M_PL_023,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Unidentified sp21 M_PL_023,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Unidentified sp25 M_PL_023,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Unidentified sp26 M_PL_023,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Unidentified sp4 M_PL_023,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Unidentified sp8 M_PL_023,Plant,Pollinator,1
+M_PL_023,Discaria trinervis,Unidentified sp9 M_PL_023,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Alloscirtetica herbsti,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Apis mellifera,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Callonychium mandibulare,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Carposcalis punctulata,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Chalepogenus caeruleus,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Compsomyiops fulvicrura ,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Copestylum aricia,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Copestylum sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Diadasia patagonica,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Dialictus sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Dialictus sp2 M_PL_023,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Entypus sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Eriopis conexa,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Hemiptera sp28 M_PL_023,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Megachile sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Psaenythia rufipes,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Scaeva occidentalis,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Svastrides zebra,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Unidentified sp12 M_PL_023,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Unidentified sp13 M_PL_023,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Unidentified sp14 M_PL_023,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Unidentified sp16 M_PL_023,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Unidentified sp18 M_PL_023,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Unidentified sp2 M_PL_023,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Unidentified sp20 M_PL_023,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Unidentified sp22 M_PL_023,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Unidentified sp24 M_PL_023,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Unidentified sp25 M_PL_023,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Unidentified sp26 M_PL_023,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Unidentified sp5 M_PL_023,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Unidentified sp6 M_PL_023,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Unidentified sp7 M_PL_023,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Unidentified sp9 M_PL_023,Plant,Pollinator,1
+M_PL_023,Grindelia chiloensis,Vanessa cardui ,Plant,Pollinator,1
+M_PL_023,Hysterionica jasionoides,Callonychium mandibulare,Plant,Pollinator,1
+M_PL_023,Hysterionica jasionoides,Copestylum aricia,Plant,Pollinator,1
+M_PL_023,Hysterionica jasionoides,Hemiptera sp27 M_PL_023,Plant,Pollinator,1
+M_PL_023,Hysterionica jasionoides,Psaenythia rufipes,Plant,Pollinator,1
+M_PL_023,Hysterionica jasionoides,Scaeva occidentalis,Plant,Pollinator,1
+M_PL_023,Junellia tonini,Tatochila sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Junellia tonini,Vanessa cardui ,Plant,Pollinator,1
+M_PL_023,Larrea divaricata,Centris muralis,Plant,Pollinator,1
+M_PL_023,Larrea divaricata,Colletes lycii,Plant,Pollinator,1
+M_PL_023,Larrea divaricata,Copestylum aricia,Plant,Pollinator,1
+M_PL_023,Larrea divaricata,Copestylum sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Larrea divaricata,Epicauta sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Larrea divaricata,Svastrides zebra,Plant,Pollinator,1
+M_PL_023,Lathyrus sp1 M_PL_023,Centris sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Lathyrus sp1 M_PL_023,Dialictus sp2 M_PL_023,Plant,Pollinator,1
+M_PL_023,Lathyrus sp1 M_PL_023,Megachile sp2 M_PL_023,Plant,Pollinator,1
+M_PL_023,Lecanophora heterophylla,Megachile sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Mimulus sp1 M_PL_023,Megachile sp2 M_PL_023,Plant,Pollinator,1
+M_PL_023,Mutisia decurrens,Sappho sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Oenothera mendocinensis,Sappho sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Opuntia corrugata,Arhysosage bifasciata,Plant,Pollinator,1
+M_PL_023,Opuntia corrugata,Dialictus sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Opuntia corrugata,Dialictus sp2 M_PL_023,Plant,Pollinator,1
+M_PL_023,Opuntia corrugata,Psaenythia rufipes,Plant,Pollinator,1
+M_PL_023,Oxalis sp1 M_PL_023,Centris sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Oxalis sp1 M_PL_023,Megachile sp2 M_PL_023,Plant,Pollinator,1
+M_PL_023,Phacelia secunda,Anthidium rubriceps,Plant,Pollinator,1
+M_PL_023,Polygala stenophylla,Colletes lycii,Plant,Pollinator,1
+M_PL_023,Pyrrhocactus strausianum,Arhysosage bifasciata,Plant,Pollinator,1
+M_PL_023,Pyrrhocactus strausianum,Megachile sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Pyrrhocactus strausianum,Psaenythia rufipes,Plant,Pollinator,1
+M_PL_023,Rapistrum rugosum,Copestylum aricia,Plant,Pollinator,1
+M_PL_023,Rapistrum rugosum,Eristalis bogotensis,Plant,Pollinator,1
+M_PL_023,Rapistrum rugosum,Scaeva occidentalis,Plant,Pollinator,1
+M_PL_023,Rosa rubiginosa,Apis mellifera,Plant,Pollinator,1
+M_PL_023,Rosa rubiginosa,Copestylum aricia,Plant,Pollinator,1
+M_PL_023,Rosa rubiginosa,Toxomerus sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Rosa rubiginosa,Unidentified sp3 M_PL_023,Plant,Pollinator,1
+M_PL_023,Rosa rubiginosa,Unidentified sp6 M_PL_023,Plant,Pollinator,1
+M_PL_023,Senecio filaginoides,Copestylum aricia,Plant,Pollinator,1
+M_PL_023,Senecio filaginoides,Unidentified sp15 M_PL_023,Plant,Pollinator,1
+M_PL_023,Senecio subulatus,Ammophila sp1 M_PL_023,Plant,Pollinator,1
+M_PL_023,Senecio subulatus,Copestylum aricia,Plant,Pollinator,1
+M_PL_023,Senecio subulatus,Scaeva occidentalis,Plant,Pollinator,1
+M_PL_023,Senecio subulatus,Unidentified sp26 M_PL_023,Plant,Pollinator,1
+M_PL_023,Senecio subulatus,Unidentified sp3 M_PL_023,Plant,Pollinator,1
+M_PL_023,Thelesperma megapotamicum,Callonychium mandibulare,Plant,Pollinator,1
+M_PL_023,Thelesperma megapotamicum,Copestylum aricia,Plant,Pollinator,1
+M_PL_023,Thelesperma megapotamicum,Unidentified sp16 M_PL_023,Plant,Pollinator,1

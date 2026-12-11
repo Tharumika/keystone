@@ -1,0 +1,25 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_03,Canthium bibracteatum,Apis mellifera,Plant,Pollinator,11
+M_PL_061_03,Canthium bibracteatum,Hemipyrellia sp1 M_PL_086,Plant,Pollinator,1
+M_PL_061_03,Canthium bibracteatum,Megachile seychellensis,Plant,Pollinator,1
+M_PL_061_03,Cinnamomum verum,Apis mellifera,Plant,Pollinator,7
+M_PL_061_03,Cinnamomum verum,Hemipyrellia sp1 M_PL_086,Plant,Pollinator,3
+M_PL_061_03,Cinnamomum verum,Lasioglossum mahense,Plant,Pollinator,3
+M_PL_061_03,Cinnamomum verum,Musca domestica,Plant,Pollinator,1
+M_PL_061_03,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,3
+M_PL_061_03,Erythroxylum sechellarum,Lygistorrhina sp1 M_PL_086,Plant,Pollinator,2
+M_PL_061_03,Erythroxylum sechellarum,Megachile seychellensis,Plant,Pollinator,1
+M_PL_061_03,Memecylon eleagni,Apis mellifera,Plant,Pollinator,22
+M_PL_061_03,Memecylon eleagni,Diptera sp1 M_PL_086,Plant,Pollinator,1
+M_PL_061_03,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,41
+M_PL_061_03,Nephrosperma vanhoutteanum,Diptera sp1 M_PL_086,Plant,Pollinator,2
+M_PL_061_03,Nephrosperma vanhoutteanum,Diptera sp3 M_PL_086,Plant,Pollinator,1
+M_PL_061_03,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,30
+M_PL_061_03,Nephrosperma vanhoutteanum,Megachile seychellensis,Plant,Pollinator,5
+M_PL_061_03,Nephrosperma vanhoutteanum,Phelsuma sp1 M_PL_086,Plant,Pollinator,8
+M_PL_061_03,Nephrosperma vanhoutteanum,Physiphoa azurea ,Plant,Pollinator,1
+M_PL_061_03,Nephrosperma vanhoutteanum,Unidentified sp2 M_PL_086,Plant,Pollinator,19
+M_PL_061_03,Paragenipa wrightii,Apis mellifera,Plant,Pollinator,3
+M_PL_061_03,Paragenipa wrightii,Diptera sp4 M_PL_086,Plant,Pollinator,2
+M_PL_061_03,Paragenipa wrightii,Nectarinia dussumieri,Plant,Pollinator,1
+M_PL_061_03,Paragenipa wrightii,Plagiostenopterina cyanosoma,Plant,Pollinator,3

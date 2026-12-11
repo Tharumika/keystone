@@ -1,0 +1,146 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_041,Byrsonima spicata,Anolis oculatus,Plant,Pollinator,1
+M_PL_041,Byrsonima spicata,Unidentified sp1 M_PL_041,Plant,Pollinator,4
+M_PL_041,Calliandra tergemina,Apis mellifera,Plant,Pollinator,1
+M_PL_041,Calliandra tergemina,Ascia monuste,Plant,Pollinator,1
+M_PL_041,Calliandra tergemina,Coereba flaveola ,Plant,Pollinator,1
+M_PL_041,Calliandra tergemina,Eulampis jugularis,Plant,Pollinator,1
+M_PL_041,Calliandra tergemina,Orthorhyncus cristatus,Plant,Pollinator,5
+M_PL_041,Calliandra tergemina,Xylocopa sp1 M_PL_041,Plant,Pollinator,1
+M_PL_041,Centrosema virginianum,Unidentified sp12 M_PL_041,Plant,Pollinator,1
+M_PL_041,Chamaecrista glandulosa,Electrostrymon angerona,Plant,Pollinator,1
+M_PL_041,Chamaecrista glandulosa,Orthorhyncus cristatus,Plant,Pollinator,1
+M_PL_041,Chamaecrista glandulosa,Unidentified sp1 M_PL_041,Plant,Pollinator,21
+M_PL_041,Chamaecrista glandulosa,Unidentified sp2 M_PL_041,Plant,Pollinator,3
+M_PL_041,Chamaecrista glandulosa,Unidentified sp4 M_PL_041,Plant,Pollinator,1
+M_PL_041,Chamaecrista glandulosa,Unidentified sp6 M_PL_041,Plant,Pollinator,14
+M_PL_041,Chamaecrista glandulosa,Xylocopa sp1 M_PL_041,Plant,Pollinator,1
+M_PL_041,Coccoloba sp1 M_PL_041,Xylocopa sp1 M_PL_041,Plant,Pollinator,1
+M_PL_041,Cordia martinicensis,Agraulis vanillae,Plant,Pollinator,1
+M_PL_041,Cordia martinicensis,Allosmaitia piplea,Plant,Pollinator,4
+M_PL_041,Cordia martinicensis,Apis mellifera,Plant,Pollinator,14
+M_PL_041,Cordia martinicensis,Appias drusilla,Plant,Pollinator,12
+M_PL_041,Cordia martinicensis,Ascia monuste,Plant,Pollinator,11
+M_PL_041,Cordia martinicensis,Coereba flaveola ,Plant,Pollinator,1
+M_PL_041,Cordia martinicensis,Dryas iulia,Plant,Pollinator,1
+M_PL_041,Cordia martinicensis,Electrostrymon angerona,Plant,Pollinator,8
+M_PL_041,Cordia martinicensis,Janonia evarete,Plant,Pollinator,6
+M_PL_041,Cordia martinicensis,Marpesia petreus,Plant,Pollinator,4
+M_PL_041,Cordia martinicensis,Orthorhyncus cristatus,Plant,Pollinator,33
+M_PL_041,Cordia martinicensis,Phoebis sp1 M_PL_041,Plant,Pollinator,3
+M_PL_041,Cordia martinicensis,Polygonus sp1 M_PL_041,Plant,Pollinator,10
+M_PL_041,Cordia martinicensis,Unidentified sp1 M_PL_041,Plant,Pollinator,13
+M_PL_041,Cordia martinicensis,Unidentified sp10 M_PL_041,Plant,Pollinator,1
+M_PL_041,Cordia martinicensis,Unidentified sp2 M_PL_041,Plant,Pollinator,28
+M_PL_041,Cordia martinicensis,Unidentified sp20 M_PL_041,Plant,Pollinator,3
+M_PL_041,Cordia martinicensis,Unidentified sp4 M_PL_041,Plant,Pollinator,20
+M_PL_041,Cordia martinicensis,Unidentified sp5 M_PL_041,Plant,Pollinator,9
+M_PL_041,Cordia martinicensis,Unidentified sp7 M_PL_041,Plant,Pollinator,9
+M_PL_041,Cordia martinicensis,Unidentified sp9 M_PL_041,Plant,Pollinator,1
+M_PL_041,Cordia martinicensis,Urbanus sp1 M_PL_041,Plant,Pollinator,1
+M_PL_041,Cordia martinicensis,Xylocopa sp1 M_PL_041,Plant,Pollinator,27
+M_PL_041,Cordia sp1 M_PL_041,Agraulis vanillae,Plant,Pollinator,1
+M_PL_041,Cordia sp1 M_PL_041,Apis mellifera,Plant,Pollinator,5
+M_PL_041,Cordia sp1 M_PL_041,Appias drusilla,Plant,Pollinator,2
+M_PL_041,Cordia sp1 M_PL_041,Coereba flaveola ,Plant,Pollinator,1
+M_PL_041,Cordia sp1 M_PL_041,Dryas iulia,Plant,Pollinator,2
+M_PL_041,Cordia sp1 M_PL_041,Eulampis holosericeus,Plant,Pollinator,4
+M_PL_041,Cordia sp1 M_PL_041,Orthorhyncus cristatus,Plant,Pollinator,28
+M_PL_041,Cordia sp1 M_PL_041,Phoebis sp1 M_PL_041,Plant,Pollinator,1
+M_PL_041,Cordia sp1 M_PL_041,Polygonus sp1 M_PL_041,Plant,Pollinator,1
+M_PL_041,Cordia sp1 M_PL_041,Unidentified sp1 M_PL_041,Plant,Pollinator,14
+M_PL_041,Cordia sp1 M_PL_041,Unidentified sp18 M_PL_041,Plant,Pollinator,4
+M_PL_041,Cordia sp1 M_PL_041,Unidentified sp5 M_PL_041,Plant,Pollinator,1
+M_PL_041,Cornutia pyramidata,Loxigilla noctis,Plant,Pollinator,2
+M_PL_041,Cornutia pyramidata,Orthorhyncus cristatus,Plant,Pollinator,35
+M_PL_041,Cornutia pyramidata,Unidentified sp1 M_PL_041,Plant,Pollinator,7
+M_PL_041,Cornutia pyramidata,Xylocopa sp1 M_PL_041,Plant,Pollinator,14
+M_PL_041,Croton flavens,Polygonus sp1 M_PL_041,Plant,Pollinator,1
+M_PL_041,Croton flavens,Unidentified sp2 M_PL_041,Plant,Pollinator,1
+M_PL_041,Croton flavens,Unidentified sp8 M_PL_041,Plant,Pollinator,46
+M_PL_041,Daphnopsis americana,Apis mellifera,Plant,Pollinator,10
+M_PL_041,Desmodium adscendens,Unidentified sp3 M_PL_041,Plant,Pollinator,1
+M_PL_041,Gonzalagunia hirsuta,Apis mellifera,Plant,Pollinator,1
+M_PL_041,Gonzalagunia hirsuta,Appias drusilla,Plant,Pollinator,1
+M_PL_041,Gonzalagunia hirsuta,Orthorhyncus cristatus,Plant,Pollinator,4
+M_PL_041,Gonzalagunia hirsuta,Unidentified sp1 M_PL_041,Plant,Pollinator,1
+M_PL_041,Gonzalagunia hirsuta,Unidentified sp11 M_PL_041,Plant,Pollinator,1
+M_PL_041,Gonzalagunia hirsuta,Wasmannia auropunctata,Plant,Pollinator,15
+M_PL_041,Guettarda scabra,Coereba flaveola ,Plant,Pollinator,8
+M_PL_041,Guettarda scabra,Cyanophaia bicolor,Plant,Pollinator,2
+M_PL_041,Guettarda scabra,Orthorhyncus cristatus,Plant,Pollinator,12
+M_PL_041,Ipomoea tiliacea,Apis mellifera,Plant,Pollinator,1
+M_PL_041,Ipomoea tiliacea,Coereba flaveola ,Plant,Pollinator,1
+M_PL_041,Ipomoea tiliacea,Eulampis jugularis,Plant,Pollinator,3
+M_PL_041,Ipomoea tiliacea,Orthorhyncus cristatus,Plant,Pollinator,7
+M_PL_041,Lantana camara,Agraulis vanillae,Plant,Pollinator,5
+M_PL_041,Lantana camara,Ascia monuste,Plant,Pollinator,4
+M_PL_041,Lantana camara,Dryas iulia,Plant,Pollinator,4
+M_PL_041,Lantana camara,Orthorhyncus cristatus,Plant,Pollinator,8
+M_PL_041,Lantana camara,Unidentified sp2 M_PL_041,Plant,Pollinator,6
+M_PL_041,Lantana involucrata,Appias drusilla,Plant,Pollinator,2
+M_PL_041,Lantana involucrata,Hemiargus hanno,Plant,Pollinator,1
+M_PL_041,Lantana involucrata,Orthorhyncus cristatus,Plant,Pollinator,3
+M_PL_041,Lantana involucrata,Unidentified sp15 M_PL_041,Plant,Pollinator,1
+M_PL_041,Lantana involucrata,Unidentified sp2 M_PL_041,Plant,Pollinator,3
+M_PL_041,Ludwigia octovalvis,Unidentified sp8 M_PL_041,Plant,Pollinator,1
+M_PL_041,Ludwigia octovalvis,Wasmannia auropunctata,Plant,Pollinator,3
+M_PL_041,Miconia striata,Unidentified sp1 M_PL_041,Plant,Pollinator,3
+M_PL_041,Miconia striata,Unidentified sp3 M_PL_041,Plant,Pollinator,1
+M_PL_041,Miconia striata,Unidentified sp4 M_PL_041,Plant,Pollinator,1
+M_PL_041,Mimosa casta,Apis mellifera,Plant,Pollinator,26
+M_PL_041,Mimosa casta,Unidentified sp1 M_PL_041,Plant,Pollinator,3
+M_PL_041,Mimosa casta,Unidentified sp2 M_PL_041,Plant,Pollinator,1
+M_PL_041,Mimosa casta,Unidentified sp4 M_PL_041,Plant,Pollinator,1
+M_PL_041,Odontonema nitidum,Orthorhyncus cristatus,Plant,Pollinator,3
+M_PL_041,Oxalis barrelieri,Pyrgus oileus,Plant,Pollinator,1
+M_PL_041,Oxalis frutescens,Orthorhyncus cristatus,Plant,Pollinator,1
+M_PL_041,Palicourea crocea,Orthorhyncus cristatus,Plant,Pollinator,3
+M_PL_041,Sida rhombifolia,Unidentified sp13 M_PL_041,Plant,Pollinator,3
+M_PL_041,Sida rhombifolia,Unidentified sp9 M_PL_041,Plant,Pollinator,1
+M_PL_041,Sida rhombifolia,Wasmannia auropunctata,Plant,Pollinator,2
+M_PL_041,Spermacoce assurgens,Unidentified sp6 M_PL_041,Plant,Pollinator,2
+M_PL_041,Spermacoce assurgens,Wasmannia auropunctata,Plant,Pollinator,3
+M_PL_041,Stigmaphyllon diversifolium,Wasmannia auropunctata,Plant,Pollinator,1
+M_PL_041,Tetrazygia angustifolia,Unidentified sp1 M_PL_041,Plant,Pollinator,9
+M_PL_041,Unidentified sp21 M_PL_041,Allosmaitia piplea,Plant,Pollinator,3
+M_PL_041,Unidentified sp21 M_PL_041,Apis mellifera,Plant,Pollinator,3
+M_PL_041,Unidentified sp21 M_PL_041,Electrostrymon angerona,Plant,Pollinator,3
+M_PL_041,Unidentified sp21 M_PL_041,Unidentified sp16 M_PL_041,Plant,Pollinator,3
+M_PL_041,Unidentified sp21 M_PL_041,Unidentified sp17 M_PL_041,Plant,Pollinator,2
+M_PL_041,Unidentified sp21 M_PL_041,Unidentified sp2 M_PL_041,Plant,Pollinator,5
+M_PL_041,Unidentified sp21 M_PL_041,Unidentified sp3 M_PL_041,Plant,Pollinator,14
+M_PL_041,Unidentified sp21 M_PL_041,Unidentified sp4 M_PL_041,Plant,Pollinator,17
+M_PL_041,Unidentified sp21 M_PL_041,Unidentified sp5 M_PL_041,Plant,Pollinator,2
+M_PL_041,Unidentified sp21 M_PL_041,Unidentified sp7 M_PL_041,Plant,Pollinator,1
+M_PL_041,Vernonia sp1 M_PL_041,Apis mellifera,Plant,Pollinator,6
+M_PL_041,Vernonia sp1 M_PL_041,Appias drusilla,Plant,Pollinator,1
+M_PL_041,Vernonia sp1 M_PL_041,Janonia evarete,Plant,Pollinator,1
+M_PL_041,Vernonia sp1 M_PL_041,Phoebis sp1 M_PL_041,Plant,Pollinator,1
+M_PL_041,Vernonia sp1 M_PL_041,Unidentified sp1 M_PL_041,Plant,Pollinator,1
+M_PL_041,Vernonia sp1 M_PL_041,Unidentified sp10 M_PL_041,Plant,Pollinator,3
+M_PL_041,Vernonia sp1 M_PL_041,Unidentified sp2 M_PL_041,Plant,Pollinator,3
+M_PL_041,Vernonia sp1 M_PL_041,Unidentified sp3 M_PL_041,Plant,Pollinator,15
+M_PL_041,Vernonia sp1 M_PL_041,Unidentified sp4 M_PL_041,Plant,Pollinator,3
+M_PL_041,Vernonia sp1 M_PL_041,Unidentified sp5 M_PL_041,Plant,Pollinator,1
+M_PL_041,Vernonia sp1 M_PL_041,Unidentified sp6 M_PL_041,Plant,Pollinator,2
+M_PL_041,Vernonia sp1 M_PL_041,Unidentified sp7 M_PL_041,Plant,Pollinator,5
+M_PL_041,Vernonia sp1 M_PL_041,Urbanus sp1 M_PL_041,Plant,Pollinator,3
+M_PL_041,Vernonia sp1 M_PL_041,Xylocopa sp1 M_PL_041,Plant,Pollinator,1
+M_PL_041,Wedelia calycina,Apis mellifera,Plant,Pollinator,10
+M_PL_041,Wedelia calycina,Appias drusilla,Plant,Pollinator,4
+M_PL_041,Wedelia calycina,Dryas iulia,Plant,Pollinator,1
+M_PL_041,Wedelia calycina,Orthorhyncus cristatus,Plant,Pollinator,1
+M_PL_041,Wedelia calycina,Unidentified sp10 M_PL_041,Plant,Pollinator,1
+M_PL_041,Wedelia calycina,Unidentified sp19 M_PL_041,Plant,Pollinator,2
+M_PL_041,Wedelia calycina,Unidentified sp2 M_PL_041,Plant,Pollinator,7
+M_PL_041,Wedelia calycina,Unidentified sp3 M_PL_041,Plant,Pollinator,6
+M_PL_041,Wedelia calycina,Unidentified sp5 M_PL_041,Plant,Pollinator,1
+M_PL_041,Wedelia calycina,Unidentified sp6 M_PL_041,Plant,Pollinator,3
+M_PL_041,Wedelia calycina,Unidentified sp7 M_PL_041,Plant,Pollinator,1
+M_PL_041,Wedelia calycina,Unidentified sp8 M_PL_041,Plant,Pollinator,2
+M_PL_041,Wedelia calycina,Urbanus sp1 M_PL_041,Plant,Pollinator,3
+M_PL_041,Wedelia trilobata,Anartia jatrophae,Plant,Pollinator,1
+M_PL_041,Wedelia trilobata,Apis mellifera,Plant,Pollinator,1
+M_PL_041,Wedelia trilobata,Janonia evarete,Plant,Pollinator,4
+M_PL_041,Wedelia trilobata,Unidentified sp3 M_PL_041,Plant,Pollinator,2

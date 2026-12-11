@@ -1,0 +1,51 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_45,Dillenia ferruginea,Apis mellifera,Plant,Pollinator,15
+M_PL_061_45,Dillenia ferruginea,Hemipyrellia germana,Plant,Pollinator,2
+M_PL_061_45,Dillenia ferruginea,Nectarinia dussumieri,Plant,Pollinator,1
+M_PL_061_45,Dillenia ferruginea,Ornidia obesa,Plant,Pollinator,6
+M_PL_061_45,Dillenia ferruginea,Rhiparida seychellensis,Plant,Pollinator,2
+M_PL_061_45,Dillenia ferruginea,Xylocopa caffra,Plant,Pollinator,1
+M_PL_061_45,Dillenia suffruticosa,Apis mellifera,Plant,Pollinator,4
+M_PL_061_45,Dillenia suffruticosa,Simosyrphus aegyptius,Plant,Pollinator,1
+M_PL_061_45,Dillenia suffruticosa,Xylocopa caffra,Plant,Pollinator,12
+M_PL_061_45,Erythroxylum sechellarum,Apis mellifera,Plant,Pollinator,10
+M_PL_061_45,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,17
+M_PL_061_45,Erythroxylum sechellarum,Lygistorrhina sp1 M_PL_128,Plant,Pollinator,2
+M_PL_061_45,Excoecaria benthiamiana,Apis mellifera,Plant,Pollinator,17
+M_PL_061_45,Gastonia crassa,Mabuya sechellensis,Plant,Pollinator,6
+M_PL_061_45,Gastonia crassa,Nectarinia dussumieri,Plant,Pollinator,2
+M_PL_061_45,Gastonia crassa,Phelsuma sp1 M_PL_128,Plant,Pollinator,2
+M_PL_061_45,Memecylon eleagni,Apis mellifera,Plant,Pollinator,11
+M_PL_061_45,Memecylon eleagni,Chalcidoma disjunctum,Plant,Pollinator,1
+M_PL_061_45,Memecylon eleagni,Diptera sp1 M_PL_128,Plant,Pollinator,2
+M_PL_061_45,Memecylon eleagni,Lasioglossum mahense,Plant,Pollinator,1
+M_PL_061_45,Memecylon eleagni,Polistes olivaceus,Plant,Pollinator,1
+M_PL_061_45,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,24
+M_PL_061_45,Nephrosperma vanhoutteanum,Cratopus aurostriatus,Plant,Pollinator,2
+M_PL_061_45,Nephrosperma vanhoutteanum,Diptera sp1 M_PL_128,Plant,Pollinator,5
+M_PL_061_45,Nephrosperma vanhoutteanum,Diptera sp2 M_PL_128,Plant,Pollinator,1
+M_PL_061_45,Nephrosperma vanhoutteanum,Forcipomyia sp1 M_PL_128,Plant,Pollinator,2
+M_PL_061_45,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,10
+M_PL_061_45,Nephrosperma vanhoutteanum,Lygistorrhina sp1 M_PL_128,Plant,Pollinator,4
+M_PL_061_45,Nephrosperma vanhoutteanum,Neophyllomyza approximatonervis,Plant,Pollinator,26
+M_PL_061_45,Nephrosperma vanhoutteanum,Phelsuma sp1 M_PL_128,Plant,Pollinator,1
+M_PL_061_45,Phoenicophorium borsigianum,Apis mellifera,Plant,Pollinator,13
+M_PL_061_45,Phoenicophorium borsigianum,Diptera sp7 M_PL_128,Plant,Pollinator,5
+M_PL_061_45,Phoenicophorium borsigianum,Lasioglossum mahense,Plant,Pollinator,27
+M_PL_061_45,Phoenicophorium borsigianum,Lygistorrhina sp1 M_PL_128,Plant,Pollinator,1
+M_PL_061_45,Phoenicophorium borsigianum,Phelsuma sp1 M_PL_128,Plant,Pollinator,3
+M_PL_061_45,Phoenicophorium borsigianum,Unidentified sp3 M_PL_128,Plant,Pollinator,2
+M_PL_061_45,Phoenicophorium borsigianum,Unidentified sp4 M_PL_128,Plant,Pollinator,2
+M_PL_061_45,Phoenicophorium borsigianum,Unidentified sp6 M_PL_128,Plant,Pollinator,15
+M_PL_061_45,Psychotria pervillei,Apis mellifera,Plant,Pollinator,4
+M_PL_061_45,Psychotria pervillei,Lasioglossum mahense,Plant,Pollinator,3
+M_PL_061_45,Psychotria pervillei,Nectarinia dussumieri,Plant,Pollinator,1
+M_PL_061_45,Psychotria pervillei,Neophyllomyza approximatonervis,Plant,Pollinator,1
+M_PL_061_45,Roscheria melanochaetes,Cratopus aurostriatus,Plant,Pollinator,2
+M_PL_061_45,Roscheria melanochaetes,Diptera sp1 M_PL_128,Plant,Pollinator,5
+M_PL_061_45,Roscheria melanochaetes,Forcipomyia sp1 M_PL_128,Plant,Pollinator,15
+M_PL_061_45,Roscheria melanochaetes,Hymenoptera sp5 M_PL_128,Plant,Pollinator,3
+M_PL_061_45,Roscheria melanochaetes,Neophyllomyza approximatonervis,Plant,Pollinator,15
+M_PL_061_45,Syzygium wrightii,Apis mellifera,Plant,Pollinator,1
+M_PL_061_45,Syzygium wrightii,Mabuya sechellensis,Plant,Pollinator,3
+M_PL_061_45,Syzygium wrightii,Nectarinia dussumieri,Plant,Pollinator,5

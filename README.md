@@ -48,13 +48,11 @@ This work has used the Web of Life database (www.web-of-life.es).
 
 ## What the studies show
 
-Latnjajaure, Sweden, 1999. Dryas octopetala has 28 visitors and 9 insects with no other plant. Saxifraga aizoides has 25 visitors and 13 with no other plant. The counts disagree.
+Across the 174 pollination networks in the Web of Life catalog, the plant with the most visitors is a different plant from the one that strands the most insects in 47 networks. When the two answers differ, the extra insects are usually few. The largest gap is at Isenbjerg, Denmark, 2009: Potentilla erecta has 75 visitors and strands 16 insects. Salix repens has 74 visitors and strands 31.
 
-Hazen Camp, Ellesmere Island, 1968. The Dryas in that study has 40 visitors and strands 8 insects. Saxifraga oppositifolia has 24 visitors and strands 12. The counts disagree.
+Sweden, 1999, is the same kind of split with fewer insects. Dryas octopetala has 28 visitors and strands 9. Saxifraga aizoides has 25 visitors and strands 13.
 
-Hickling, Norfolk, 2002. Oxeye daisy has 49 visitors and strands 19, and it leads both lists. The counts agree.
-
-Isenbjerg, Denmark, 2009. Salix repens has 75 visitors and strands 31, and it leads both lists. The counts agree. This is network M_PL_047.
+Norfolk, 2002, is a study where the answers agree. The oxeye daisy has 49 visitors and strands 19, and it leads both lists.
 
 ## Relate, other tools, and AI
 

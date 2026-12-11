@@ -1,0 +1,82 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_003,Acaena pinnatifida,Scaeva melanostoma,Plant,Pollinator,1
+M_PL_003,Adesmia capitellata,Anthidium espinosai,Plant,Pollinator,1
+M_PL_003,Adesmia capitellata,Anthidium sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Adesmia glomerula,Anthidium sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Adesmia glomerula,Faunula leucoglene,Plant,Pollinator,1
+M_PL_003,Azorella madreporica,Dasybasis sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Azorella madreporica,Diptera sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Azorella madreporica,Habromyia lipoflava,Plant,Pollinator,1
+M_PL_003,Azorella madreporica,Scaeva melanostoma,Plant,Pollinator,1
+M_PL_003,Azorella madreporica,Unidentified sp2 M_PL_003,Plant,Pollinator,1
+M_PL_003,Caiophora coronata,Anthidium sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Caiophora coronata,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_003,Caiophora coronata,Unidentified sp3 M_PL_003,Plant,Pollinator,1
+M_PL_003,Calandrinia affinis,Scaeva melanostoma,Plant,Pollinator,1
+M_PL_003,Calandrinia caespitosa,Diptera sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Calandrinia occulta,Diptera sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Calandrinia picta,Diptera sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Calandrinia sericea,Unidentified sp2 M_PL_003,Plant,Pollinator,1
+M_PL_003,Cardamine nivalis,Diptera sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Chaetanthera flabellata,Diptera sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Chaetanthera lycopodioides,Diptera sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Chaetanthera lycopodioides,Phulia nymphula,Plant,Pollinator,1
+M_PL_003,Draba gilliesii,Phulia nymphula,Plant,Pollinator,1
+M_PL_003,Draba gilliesii,Scaeva melanostoma,Plant,Pollinator,1
+M_PL_003,Draba gilliesii,Unidentified sp2 M_PL_003,Plant,Pollinator,1
+M_PL_003,Draba tenuis,Coleoptera sp4 M_PL_003,Plant,Pollinator,1
+M_PL_003,Draba tenuis,Diptera sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Draba tenuis,Unidentified sp6 M_PL_003,Plant,Pollinator,1
+M_PL_003,Draba tenuis,Unidentified sp7 M_PL_003,Plant,Pollinator,1
+M_PL_003,Erigeron andicola,Scaeva melanostoma,Plant,Pollinator,1
+M_PL_003,Junellia uniflora,Diptera sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Junellia uniflora,Phulia nymphula,Plant,Pollinator,1
+M_PL_003,Junellia uniflora,Yramea modesta,Plant,Pollinator,1
+M_PL_003,Laretia acaulis,Diptera sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Laretia acaulis,Habromyia lipoflava,Plant,Pollinator,1
+M_PL_003,Laretia acaulis,Vibrissomyia sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Laretia acaulis,Villa sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Leuceria salina,Unidentified sp2 M_PL_003,Plant,Pollinator,1
+M_PL_003,Loasa caespitosa,Anthidium sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Loasa caespitosa,Megachile sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Nassauvia lagascae,Faunula leucoglene,Plant,Pollinator,1
+M_PL_003,Nassauvia lagascae,Phulia nymphula,Plant,Pollinator,1
+M_PL_003,Nassauvia lagascae,Scaeva melanostoma,Plant,Pollinator,1
+M_PL_003,Nassauvia lagascae,Unidentified sp5 M_PL_003,Plant,Pollinator,1
+M_PL_003,Nassauvia pinnigera,Scaeva melanostoma,Plant,Pollinator,1
+M_PL_003,Nassauvia pungens,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_003,Nassauvia pungens,Unidentified sp2 M_PL_003,Plant,Pollinator,1
+M_PL_003,Nototriche compacta,Coleoptera sp4 M_PL_003,Plant,Pollinator,1
+M_PL_003,Nototriche compacta,Phulia nymphula,Plant,Pollinator,1
+M_PL_003,Nototriche compacta,Unidentified sp2 M_PL_003,Plant,Pollinator,1
+M_PL_003,Nototriche compacta,Yramea modesta,Plant,Pollinator,1
+M_PL_003,Oreopolus glacialis,Phulia nymphula,Plant,Pollinator,1
+M_PL_003,Oreopolus glacialis,Pseudolucia chilensis,Plant,Pollinator,1
+M_PL_003,Oreopolus glacialis,Yramea modesta,Plant,Pollinator,1
+M_PL_003,Oxalis compacta,Andinus venustus,Plant,Pollinator,1
+M_PL_003,Oxalis compacta,Anthidium sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Oxalis compacta,Cynthia terpsichore,Plant,Pollinator,1
+M_PL_003,Oxalis compacta,Hypsochila wagenknechti,Plant,Pollinator,1
+M_PL_003,Oxalis compacta,Phulia nymphula,Plant,Pollinator,1
+M_PL_003,Oxalis compacta,Tatochila mercedis,Plant,Pollinator,1
+M_PL_003,Oxalis compacta,Yramea modesta,Plant,Pollinator,1
+M_PL_003,Oxalis sp1 M_PL_003,Diptera sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Phacelia secunda,Anthidium espinosai,Plant,Pollinator,1
+M_PL_003,Phacelia secunda,Anthidium sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Phacelia secunda,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_003,Phacelia secunda,Megachile semirufa,Plant,Pollinator,1
+M_PL_003,Phacelia secunda,Megachile sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Phacelia secunda,Scaeva melanostoma,Plant,Pollinator,1
+M_PL_003,Pozoa coriacea,Diptera sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Ranunculus peduncularis,Diptera sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Senecio francisci,Unidentified sp2 M_PL_003,Plant,Pollinator,1
+M_PL_003,Tropaeolum polyphyllum,Megachile semirufa,Plant,Pollinator,1
+M_PL_003,Tropaeolum polyphyllum,Megachile sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Tropaeolum polyphyllum,Scaeva melanostoma,Plant,Pollinator,1
+M_PL_003,Tropaeolum polyphyllum,Unidentified sp3 M_PL_003,Plant,Pollinator,1
+M_PL_003,Tropaeolum polyphyllum,Yramea modesta,Plant,Pollinator,1
+M_PL_003,Valeriana radicalis,Diptera sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Viola atropurpurea,Diptera sp1 M_PL_003,Plant,Pollinator,1
+M_PL_003,Viola atropurpurea,Yramea modesta,Plant,Pollinator,1
+M_PL_003,Viola montagnei,Yramea modesta,Plant,Pollinator,1
+M_PL_003,Viola philippii,Yramea modesta,Plant,Pollinator,1

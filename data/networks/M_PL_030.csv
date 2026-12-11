@@ -1,0 +1,110 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_030,Aeschynomene pratensis,Eumenes sp1 M_PL_030,Plant,Pollinator,1
+M_PL_030,Aeschynomene pratensis,Exomalopsis sp1 M_PL_030,Plant,Pollinator,1
+M_PL_030,Aeschynomene pratensis,Megachile sp1 M_PL_030,Plant,Pollinator,1
+M_PL_030,Aeschynomene pratensis,Polybia occidentalis,Plant,Pollinator,1
+M_PL_030,Besmoscelis villosa,Apis mellifera,Plant,Pollinator,1
+M_PL_030,Besmoscelis villosa,Augochlora sp1 M_PL_030,Plant,Pollinator,1
+M_PL_030,Besmoscelis villosa,Augochlorensis callichroa,Plant,Pollinator,1
+M_PL_030,Besmoscelis villosa,Euglossa cordata,Plant,Pollinator,1
+M_PL_030,Besmoscelis villosa,Melipona favosa,Plant,Pollinator,1
+M_PL_030,Besmoscelis villosa,Palpada pusio,Plant,Pollinator,1
+M_PL_030,Caperonia pallustris,Auhochloropsis vesta,Plant,Pollinator,1
+M_PL_030,Caperonia pallustris,Polybia occidentalis,Plant,Pollinator,1
+M_PL_030,Caperonia pallustris,Sarcophagula occidua,Plant,Pollinator,1
+M_PL_030,Clidemia capitellata,Augochloropsis sp1 M_PL_030,Plant,Pollinator,1
+M_PL_030,Clidemia capitellata,Phaenica sp1 M_PL_030,Plant,Pollinator,1
+M_PL_030,Croton hirtus,Auhochloropsis vesta,Plant,Pollinator,1
+M_PL_030,Croton hirtus,Ornidia obesa,Plant,Pollinator,1
+M_PL_030,Croton hirtus,Palpada pusio,Plant,Pollinator,1
+M_PL_030,Cuphea o'donellii,Campsomeris dorsata,Plant,Pollinator,1
+M_PL_030,Cuphea o'donellii,Cogia calchas,Plant,Pollinator,1
+M_PL_030,Cuphea o'donellii,Eurema nise,Plant,Pollinator,1
+M_PL_030,Cuphea o'donellii,Junonia evarete ,Plant,Pollinator,1
+M_PL_030,Cuphea o'donellii,Pyrgus oileus orcus,Plant,Pollinator,1
+M_PL_030,Cuphea o'donellii,Urbanus dorantes dorantes,Plant,Pollinator,1
+M_PL_030,Desmodium barbatum,Anthidiellum sp1 M_PL_030,Plant,Pollinator,1
+M_PL_030,Desmodium barbatum,Auhochloropsis vesta,Plant,Pollinator,1
+M_PL_030,Desmodium barbatum,Campsomeris dorsata,Plant,Pollinator,1
+M_PL_030,Diodia multiflora,Apis mellifera,Plant,Pollinator,1
+M_PL_030,Diodia multiflora,Urbanus dorantes dorantes,Plant,Pollinator,1
+M_PL_030,Heliconia psittacorum,Amazilia fibriata,Plant,Pollinator,1
+M_PL_030,Heliconia psittacorum,Amazilia tovasi,Plant,Pollinator,1
+M_PL_030,Hyptis conferta,Apis mellifera,Plant,Pollinator,1
+M_PL_030,Hyptis conferta,Ceratina sp1 M_PL_030,Plant,Pollinator,1
+M_PL_030,Hyptis conferta,Cerceris sp1 M_PL_030,Plant,Pollinator,1
+M_PL_030,Hyptis conferta,Omicrom ruficolle,Plant,Pollinator,1
+M_PL_030,Hyptis conferta,Polistes subsericeus,Plant,Pollinator,1
+M_PL_030,Hyptis dilatata,Augochlorensis callichroa,Plant,Pollinator,1
+M_PL_030,Hyptis dilatata,Cerceris sp1 M_PL_030,Plant,Pollinator,1
+M_PL_030,Hyptis dilatata,Extemnius sp1 M_PL_030,Plant,Pollinator,1
+M_PL_030,Hyptis dilatata,Palpada pusio,Plant,Pollinator,1
+M_PL_030,Hyptis dilatata,Parancistrocerus sp1 M_PL_030,Plant,Pollinator,1
+M_PL_030,Hyptis dilatata,Pepsis sp1 M_PL_030,Plant,Pollinator,1
+M_PL_030,Hyptis dilatata,Polistes subsericeus,Plant,Pollinator,1
+M_PL_030,Hyptis dilatata,Polybia ignobilis,Plant,Pollinator,1
+M_PL_030,Hyptis dilatata,Pyrgus oileus orcus,Plant,Pollinator,1
+M_PL_030,Hyptis dilatata,Sphex melanopus,Plant,Pollinator,1
+M_PL_030,Ludwigia decurrens,Chrysagria duodecimpuntata,Plant,Pollinator,1
+M_PL_030,Ludwigia decurrens,Pereirapis sp1 M_PL_030,Plant,Pollinator,1
+M_PL_030,Ludwigia decurrens,Toxomerus marginatus,Plant,Pollinator,1
+M_PL_030,Ludwigia nervosa,Apis mellifera,Plant,Pollinator,1
+M_PL_030,Ludwigia nervosa,Athidium sp1 M_PL_030,Plant,Pollinator,1
+M_PL_030,Ludwigia nervosa,Augochlora sp2 M_PL_030,Plant,Pollinator,1
+M_PL_030,Ludwigia nervosa,Augochlorensis callichroa,Plant,Pollinator,1
+M_PL_030,Ludwigia nervosa,Dialictus sp1 M_PL_030,Plant,Pollinator,1
+M_PL_030,Ludwigia nervosa,Eurema nise,Plant,Pollinator,1
+M_PL_030,Ludwigia nervosa,Helicobia morionella,Plant,Pollinator,1
+M_PL_030,Ludwigia nervosa,Ornidia obesa,Plant,Pollinator,1
+M_PL_030,Ludwigia nervosa,Oxyssarcodexia peltata,Plant,Pollinator,1
+M_PL_030,Ludwigia nervosa,Polistes subsericeus,Plant,Pollinator,1
+M_PL_030,Ludwigia nervosa,Polybia occidentalis,Plant,Pollinator,1
+M_PL_030,Ludwigia nervosa,Sphex melanopus,Plant,Pollinator,1
+M_PL_030,Ludwigia nervosa,Tabanus sp1 M_PL_030,Plant,Pollinator,1
+M_PL_030,Ludwigia nervosa,Trigona angustula,Plant,Pollinator,1
+M_PL_030,Ludwigia nervosa,Urbanus dorantes dorantes,Plant,Pollinator,1
+M_PL_030,Ludwigia nervosa,Xylocopa fibriata,Plant,Pollinator,1
+M_PL_030,Melochia villosa,Augochlorensis callichroa,Plant,Pollinator,1
+M_PL_030,Melochia villosa,Heliopetes arsalte,Plant,Pollinator,1
+M_PL_030,Melochia villosa,Urbanus dorantes dorantes,Plant,Pollinator,1
+M_PL_030,Miconia stephananthera,Auhochloropsis vesta,Plant,Pollinator,1
+M_PL_030,Miconia stephananthera,Urbanus simplicius,Plant,Pollinator,1
+M_PL_030,Mimosa camporum,Apis mellifera,Plant,Pollinator,1
+M_PL_030,Mimosa camporum,Melipona favosa,Plant,Pollinator,1
+M_PL_030,Mimosa camporum,Polybia occidentalis,Plant,Pollinator,1
+M_PL_030,Montricharida arborescens,Cyclocephala gravis,Plant,Pollinator,1
+M_PL_030,Pterolepis glomerata,Augochlorensis callichroa,Plant,Pollinator,1
+M_PL_030,Pterolepis glomerata,Dialictus sp1 M_PL_030,Plant,Pollinator,1
+M_PL_030,Pterolepis glomerata,Euglossa cordata,Plant,Pollinator,1
+M_PL_030,Pterolepis glomerata,Pachodunerus brevithorax,Plant,Pollinator,1
+M_PL_030,Pterolepis glomerata,Toxomerus marginatus,Plant,Pollinator,1
+M_PL_030,Rhynchanthera serrulata,Melipona favosa,Plant,Pollinator,1
+M_PL_030,Rhynchanthera serrulata,Palpada pusio,Plant,Pollinator,1
+M_PL_030,Rhynchanthera serrulata,Pompeius amblyspoila,Plant,Pollinator,1
+M_PL_030,Saggitaria quyanensis,Dialictus sp2 M_PL_030,Plant,Pollinator,1
+M_PL_030,Saggitaria quyanensis,Pereirapis sp1 M_PL_030,Plant,Pollinator,1
+M_PL_030,Saggitaria quyanensis,Toxomerus floralis,Plant,Pollinator,1
+M_PL_030,Sauvagesia rubiginosa,Dialictus sp1 M_PL_030,Plant,Pollinator,1
+M_PL_030,Sauvagesia rubiginosa,Heliopetes arsalte,Plant,Pollinator,1
+M_PL_030,Sauvagesia rubiginosa,Pyrgus oileus orcus,Plant,Pollinator,1
+M_PL_030,Sauvagesia rubiginosa,Toxomerus floralis,Plant,Pollinator,1
+M_PL_030,Shultesia brachyptera,Apis mellifera,Plant,Pollinator,1
+M_PL_030,Shultesia brachyptera,Eumenes sp1 M_PL_030,Plant,Pollinator,1
+M_PL_030,Shultesia brachyptera,Polybia ignobilis,Plant,Pollinator,1
+M_PL_030,Sinningia sp1 M_PL_030,Amazilia fibriata,Plant,Pollinator,1
+M_PL_030,Sinningia sp1 M_PL_030,Amazilia tovasi,Plant,Pollinator,1
+M_PL_030,Synqonanthus caulescens,Apis mellifera,Plant,Pollinator,1
+M_PL_030,Synqonanthus caulescens,Euhibus sp1 M_PL_030,Plant,Pollinator,1
+M_PL_030,Synqonanthus caulescens,Pereirapis sp1 M_PL_030,Plant,Pollinator,1
+M_PL_030,Synqonanthus caulescens,Toxomerus floralis,Plant,Pollinator,1
+M_PL_030,Thalia geniculata,Eulaema nigrita,Plant,Pollinator,1
+M_PL_030,Tyttnera scabra,Helicobia morionella,Plant,Pollinator,1
+M_PL_030,Tyttnera scabra,Oxyssarcodexia peltata,Plant,Pollinator,1
+M_PL_030,Tyttnera scabra,Toxomerus floralis,Plant,Pollinator,1
+M_PL_030,Tyttnera scabra,Toxomerus marginatus,Plant,Pollinator,1
+M_PL_030,Xyris laxifolia,Augochlorensis callichroa,Plant,Pollinator,1
+M_PL_030,Xyris laxifolia,Toxomerus floralis,Plant,Pollinator,1
+M_PL_030,Xyris savanensis,Apis mellifera,Plant,Pollinator,1
+M_PL_030,Xyris savanensis,Athidium sp1 M_PL_030,Plant,Pollinator,1
+M_PL_030,Xyris savanensis,Augochlorensis callichroa,Plant,Pollinator,1
+M_PL_030,Xyris savanensis,Toxomerus floralis,Plant,Pollinator,1

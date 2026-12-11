@@ -1,0 +1,34 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_15,Canthium bibracteatum,Apis mellifera,Plant,Pollinator,42
+M_PL_061_15,Canthium bibracteatum,Hemipyrellia germana,Plant,Pollinator,7
+M_PL_061_15,Canthium bibracteatum,Hemipyrellia sp1 M_PL_098,Plant,Pollinator,1
+M_PL_061_15,Canthium bibracteatum,Lasioglossum mahense,Plant,Pollinator,26
+M_PL_061_15,Canthium bibracteatum,Ornidia obesa,Plant,Pollinator,5
+M_PL_061_15,Dillenia ferruginea,Apis mellifera,Plant,Pollinator,17
+M_PL_061_15,Dillenia ferruginea,Hemipyrellia germana,Plant,Pollinator,2
+M_PL_061_15,Dillenia ferruginea,Lasioglossum mahense,Plant,Pollinator,14
+M_PL_061_15,Dillenia ferruginea,Rhiparida seychellensis,Plant,Pollinator,3
+M_PL_061_15,Excoecaria benthiamiana,Apis mellifera,Plant,Pollinator,3
+M_PL_061_15,Excoecaria benthiamiana,Diptera sp7 M_PL_098,Plant,Pollinator,1
+M_PL_061_15,Excoecaria benthiamiana,Hemipyrellia germana,Plant,Pollinator,1
+M_PL_061_15,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,24
+M_PL_061_15,Nephrosperma vanhoutteanum,Hemipyrellia germana,Plant,Pollinator,3
+M_PL_061_15,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,30
+M_PL_061_15,Nephrosperma vanhoutteanum,Melanostoma annulipes,Plant,Pollinator,3
+M_PL_061_15,Nephrosperma vanhoutteanum,Neophyllomyza approximatonervis,Plant,Pollinator,4
+M_PL_061_15,Nephrosperma vanhoutteanum,Phelsuma sp1 M_PL_098,Plant,Pollinator,2
+M_PL_061_15,Nephrosperma vanhoutteanum,Rhiparida seychellensis,Plant,Pollinator,2
+M_PL_061_15,Nephrosperma vanhoutteanum,Unidentified sp1 M_PL_098,Plant,Pollinator,4
+M_PL_061_15,Roscheria melanochaetes,Diptera sp7 M_PL_098,Plant,Pollinator,5
+M_PL_061_15,Roscheria melanochaetes,Forcipomyia sp1 M_PL_098,Plant,Pollinator,3
+M_PL_061_15,Roscheria melanochaetes,Lasioglossum mahense,Plant,Pollinator,1
+M_PL_061_15,Roscheria melanochaetes,Neophyllomyza approximatonervis,Plant,Pollinator,3
+M_PL_061_15,Roscheria melanochaetes,Unidentified sp2 M_PL_098,Plant,Pollinator,1
+M_PL_061_15,Roscheria melanochaetes,Unidentified sp3 M_PL_098,Plant,Pollinator,2
+M_PL_061_15,Roscheria melanochaetes,Unidentified sp4 M_PL_098,Plant,Pollinator,1
+M_PL_061_15,Roscheria melanochaetes,Unidentified sp5 M_PL_098,Plant,Pollinator,1
+M_PL_061_15,Roscheria melanochaetes,Unidentified sp6 M_PL_098,Plant,Pollinator,1
+M_PL_061_15,Soulamea terminaloides,Hemipyrellia germana,Plant,Pollinator,2
+M_PL_061_15,Soulamea terminaloides,Lygistorrhina sp1 M_PL_098,Plant,Pollinator,2
+M_PL_061_15,Soulamea terminaloides,Unidentified sp2 M_PL_098,Plant,Pollinator,1
+M_PL_061_15,Soulamea terminaloides,Unidentified sp6 M_PL_098,Plant,Pollinator,1

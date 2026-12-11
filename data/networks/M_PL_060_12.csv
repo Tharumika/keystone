@@ -1,0 +1,61 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_060_12,Aphloia theiformis,Apis mellifera,Plant,Pollinator,3
+M_PL_060_12,Aphloia theiformis,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_12,Aphloia theiformis,Eristalinus flaveolus,Plant,Pollinator,2
+M_PL_060_12,Aphloia theiformis,Musca domestica,Plant,Pollinator,2
+M_PL_060_12,Aphloia theiformis,Ophyra capensis ,Plant,Pollinator,2
+M_PL_060_12,Aphloia theiformis,Ornidia obesa,Plant,Pollinator,1
+M_PL_060_12,Aphloia theiformis,Paragus borbonicus,Plant,Pollinator,1
+M_PL_060_12,Aphloia theiformis,Scolia carniflex,Plant,Pollinator,1
+M_PL_060_12,Aphloia theiformis,Stomorhina lunata,Plant,Pollinator,5
+M_PL_060_12,Badula insularis,Apis mellifera,Plant,Pollinator,1
+M_PL_060_12,Badula insularis,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_12,Badula insularis,Eristalinus flaveolus,Plant,Pollinator,1
+M_PL_060_12,Badula insularis,Musca domestica,Plant,Pollinator,1
+M_PL_060_12,Badula insularis,Ornidia obesa,Plant,Pollinator,5
+M_PL_060_12,Badula insularis,Phorinia sp1 M_PL_071,Plant,Pollinator,1
+M_PL_060_12,Badula insularis,Stomorhina lunata,Plant,Pollinator,9
+M_PL_060_12,Badula insularis,Trirhithrum sp1 M_PL_071,Plant,Pollinator,1
+M_PL_060_12,Badula insularis,Zizeeria knysa,Plant,Pollinator,1
+M_PL_060_12,Calophyllum eputamen,Apis mellifera,Plant,Pollinator,3
+M_PL_060_12,Calophyllum eputamen,Eristalinus flaveolus,Plant,Pollinator,1
+M_PL_060_12,Calophyllum eputamen,Ophyra capensis ,Plant,Pollinator,1
+M_PL_060_12,Calophyllum eputamen,Polistes hebraeus,Plant,Pollinator,1
+M_PL_060_12,Calophyllum eputamen,Stomorhina lunata,Plant,Pollinator,2
+M_PL_060_12,Diospyros revaughanii,Apis mellifera,Plant,Pollinator,13
+M_PL_060_12,Diospyros revaughanii,Nacoleia sp1 M_PL_071,Plant,Pollinator,1
+M_PL_060_12,Diospyros revaughanii,Ornidia obesa,Plant,Pollinator,1
+M_PL_060_12,Diospyros revaughanii,Stomorhina lunata,Plant,Pollinator,1
+M_PL_060_12,Pandanus rigidifolius,Apis mellifera,Plant,Pollinator,2
+M_PL_060_12,Pandanus rigidifolius,Phelsuma cepediana,Plant,Pollinator,2
+M_PL_060_12,Pandanus rigidifolius,Stomorhina lunata,Plant,Pollinator,2
+M_PL_060_12,Pleurostylia leucocarpa ,Lygistorrhina sp1 M_PL_071,Plant,Pollinator,2
+M_PL_060_12,Pleurostylia leucocarpa ,Musca domestica,Plant,Pollinator,3
+M_PL_060_12,Pleurostylia leucocarpa ,Ophyra capensis ,Plant,Pollinator,1
+M_PL_060_12,Pleurostylia leucocarpa ,Paragus borbonicus,Plant,Pollinator,5
+M_PL_060_12,Pleurostylia leucocarpa ,Simulium sp1 M_PL_071,Plant,Pollinator,1
+M_PL_060_12,Pleurostylia leucocarpa ,Stomorhina lunata,Plant,Pollinator,1
+M_PL_060_12,Pleurostylia leucocarpa ,Syritta sp1 M_PL_071,Plant,Pollinator,2
+M_PL_060_12,Pleurostylia leucocarpa ,Trirhithrum sp1 M_PL_071,Plant,Pollinator,1
+M_PL_060_12,Stillingia lineata,Chrysomya megacephala ,Plant,Pollinator,4
+M_PL_060_12,Stillingia lineata,Graphomya maculata,Plant,Pollinator,3
+M_PL_060_12,Stillingia lineata,Musca domestica,Plant,Pollinator,5
+M_PL_060_12,Stillingia lineata,Ophyra capensis ,Plant,Pollinator,4
+M_PL_060_12,Stillingia lineata,Pachycerina crinicornis ,Plant,Pollinator,1
+M_PL_060_12,Stillingia lineata,Sepsis lateralis ,Plant,Pollinator,4
+M_PL_060_12,Stillingia lineata,Simulium sp2 M_PL_071,Plant,Pollinator,1
+M_PL_060_12,Stillingia lineata,Trirhithrum sp1 M_PL_071,Plant,Pollinator,3
+M_PL_060_12,Syzygium glomeratum,Chrysomya megacephala ,Plant,Pollinator,7
+M_PL_060_12,Syzygium glomeratum,Episyrphus sp1 M_PL_071,Plant,Pollinator,3
+M_PL_060_12,Syzygium glomeratum,Eristalinus flaveolus,Plant,Pollinator,3
+M_PL_060_12,Syzygium glomeratum,Lecithoceridae sp1 M_PL_071,Plant,Pollinator,1
+M_PL_060_12,Syzygium glomeratum,Musca domestica,Plant,Pollinator,6
+M_PL_060_12,Syzygium glomeratum,Paragus borbonicus,Plant,Pollinator,1
+M_PL_060_12,Syzygium glomeratum,Phorinia sp1 M_PL_071,Plant,Pollinator,5
+M_PL_060_12,Syzygium glomeratum,Stomorhina lunata,Plant,Pollinator,4
+M_PL_060_12,Syzygium petrinese,Apis mellifera,Plant,Pollinator,5
+M_PL_060_12,Syzygium petrinese,Paleorhiza sp1 M_PL_071,Plant,Pollinator,1
+M_PL_060_12,Syzygium petrinese,Phelsuma cepediana,Plant,Pollinator,5
+M_PL_060_12,Syzygium petrinese,Polistes hebraeus,Plant,Pollinator,6
+M_PL_060_12,Turraea rigida,Zosterops mauritianus,Plant,Pollinator,1
+M_PL_060_12,Xyris sp1 M_PL_071,Paragus borbonicus,Plant,Pollinator,1

@@ -1,0 +1,52 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_05,Canthium bibracteatum,Apis mellifera,Plant,Pollinator,1
+M_PL_061_05,Canthium bibracteatum,Lasioglossum mahense,Plant,Pollinator,1
+M_PL_061_05,Canthium bibracteatum,Neophyllomyza approximatonervis,Plant,Pollinator,1
+M_PL_061_05,Deckenia nobilis,Apis mellifera,Plant,Pollinator,40
+M_PL_061_05,Deckenia nobilis,Lasioglossum mahense,Plant,Pollinator,4
+M_PL_061_05,Deckenia nobilis,Ornidia obesa,Plant,Pollinator,2
+M_PL_061_05,Deckenia nobilis,Phelsuma sp1 M_PL_088,Plant,Pollinator,4
+M_PL_061_05,Diospyros seychellarum,Apis mellifera,Plant,Pollinator,6
+M_PL_061_05,Diospyros seychellarum,Megachile seychellensis,Plant,Pollinator,2
+M_PL_061_05,Erythroxylum sechellarum,Apis mellifera,Plant,Pollinator,8
+M_PL_061_05,Erythroxylum sechellarum,Geron seychellarum,Plant,Pollinator,1
+M_PL_061_05,Erythroxylum sechellarum,Lampides boeticus ,Plant,Pollinator,1
+M_PL_061_05,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,7
+M_PL_061_05,Medusagyne oppositifolia,Apis mellifera,Plant,Pollinator,36
+M_PL_061_05,Medusagyne oppositifolia,Eristalinus vicarians,Plant,Pollinator,1
+M_PL_061_05,Medusagyne oppositifolia,Hemipyrellia germana,Plant,Pollinator,5
+M_PL_061_05,Medusagyne oppositifolia,Hemipyrellia sp1 M_PL_088,Plant,Pollinator,1
+M_PL_061_05,Medusagyne oppositifolia,Musca domestica,Plant,Pollinator,2
+M_PL_061_05,Medusagyne oppositifolia,Ornidia obesa,Plant,Pollinator,10
+M_PL_061_05,Medusagyne oppositifolia,Parasarcophaga hirticeps,Plant,Pollinator,1
+M_PL_061_05,Medusagyne oppositifolia,Rhynchium brunneum,Plant,Pollinator,2
+M_PL_061_05,Medusagyne oppositifolia,Scaptodrosophila sp1 M_PL_088,Plant,Pollinator,1
+M_PL_061_05,Memecylon eleagni,Apis mellifera,Plant,Pollinator,4
+M_PL_061_05,Memecylon eleagni,Lasioglossum mahense,Plant,Pollinator,2
+M_PL_061_05,Mimusops sechellarum,Nectarinia dussumieri,Plant,Pollinator,2
+M_PL_061_05,Mimusops sechellarum,Phelsuma sp1 M_PL_088,Plant,Pollinator,3
+M_PL_061_05,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,11
+M_PL_061_05,Nephrosperma vanhoutteanum,Diptera sp1 M_PL_088,Plant,Pollinator,1
+M_PL_061_05,Nephrosperma vanhoutteanum,Geron seychellarum,Plant,Pollinator,2
+M_PL_061_05,Nephrosperma vanhoutteanum,Hemipyrellia germana,Plant,Pollinator,2
+M_PL_061_05,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,20
+M_PL_061_05,Nephrosperma vanhoutteanum,Lygistorrhina sp1 M_PL_088,Plant,Pollinator,1
+M_PL_061_05,Nephrosperma vanhoutteanum,Megachile seychellensis,Plant,Pollinator,4
+M_PL_061_05,Nephrosperma vanhoutteanum,Neophyllomyza approximatonervis,Plant,Pollinator,5
+M_PL_061_05,Nephrosperma vanhoutteanum,Ornidia obesa,Plant,Pollinator,3
+M_PL_061_05,Nephrosperma vanhoutteanum,Parasarcophaga hirticeps,Plant,Pollinator,1
+M_PL_061_05,Nephrosperma vanhoutteanum,Phelsuma sp1 M_PL_088,Plant,Pollinator,2
+M_PL_061_05,Nephrosperma vanhoutteanum,Unidentified sp2 M_PL_088,Plant,Pollinator,3
+M_PL_061_05,Phoenicophorium borsigianum,Apis mellifera,Plant,Pollinator,5
+M_PL_061_05,Phoenicophorium borsigianum,Cratopus aurostriatus,Plant,Pollinator,1
+M_PL_061_05,Phoenicophorium borsigianum,Lasioglossum mahense,Plant,Pollinator,7
+M_PL_061_05,Phoenicophorium borsigianum,Neophyllomyza approximatonervis,Plant,Pollinator,2
+M_PL_061_05,Phoenicophorium borsigianum,Phelsuma sp1 M_PL_088,Plant,Pollinator,2
+M_PL_061_05,Phoenicophorium borsigianum,Rhiparida seychellensis,Plant,Pollinator,2
+M_PL_061_05,Psychotria pervillei,Apis mellifera,Plant,Pollinator,20
+M_PL_061_05,Psychotria pervillei,Nectarinia dussumieri,Plant,Pollinator,2
+M_PL_061_05,Psychotria pervillei,Neophyllomyza approximatonervis,Plant,Pollinator,1
+M_PL_061_05,Psychotria pervillei,Ornidia obesa,Plant,Pollinator,2
+M_PL_061_05,Syzygium wrightii,Mabuya sechellensis,Plant,Pollinator,2
+M_PL_061_05,Syzygium wrightii,Nectarinia dussumieri,Plant,Pollinator,10
+M_PL_061_05,Timonius sechellensis,Nectarinia dussumieri,Plant,Pollinator,2

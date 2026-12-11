@@ -1,0 +1,16 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_069_03,Aechmea cylindrata,Amazilia versicolor,Plant,Pollinator,23
+M_PL_069_03,Aechmea cylindrata,Clytolaema rubricauda,Plant,Pollinator,5
+M_PL_069_03,Aechmea cylindrata,Stephanoxis lalandi,Plant,Pollinator,64
+M_PL_069_03,Aechmea cylindrata,Thalurania glaucopis,Plant,Pollinator,42
+M_PL_069_03,Aegiphila obducta,Clytolaema rubricauda,Plant,Pollinator,6
+M_PL_069_03,Fuchsia regia,Clytolaema rubricauda,Plant,Pollinator,337
+M_PL_069_03,Fuchsia regia,Stephanoxis lalandi,Plant,Pollinator,8
+M_PL_069_03,Fuchsia regia,Thalurania glaucopis,Plant,Pollinator,329
+M_PL_069_03,Gaylussacia brasiliensis,Stephanoxis lalandi,Plant,Pollinator,166
+M_PL_069_03,Nematanthus australis,Clytolaema rubricauda,Plant,Pollinator,10
+M_PL_069_03,Nematanthus australis,Stephanoxis lalandi,Plant,Pollinator,11
+M_PL_069_03,Nematanthus australis,Thalurania glaucopis,Plant,Pollinator,110
+M_PL_069_03,Nidularium inocentii,Thalurania glaucopis,Plant,Pollinator,1
+M_PL_069_03,Vriesea altodaserrae,Clytolaema rubricauda,Plant,Pollinator,4
+M_PL_069_03,Vriesea altodaserrae,Thalurania glaucopis,Plant,Pollinator,5

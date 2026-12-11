@@ -1,0 +1,94 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_074_09,Aechmea bromeliifolia,Augastes scutatus,Plant,Pollinator,1
+M_PL_074_09,Aechmea bromeliifolia,Chlorostilbon lucidus,Plant,Pollinator,1
+M_PL_074_09,Aechmea bromeliifolia,Phaethornis pretrei,Plant,Pollinator,1
+M_PL_074_09,Aechmea phanerophlebia,Augastes scutatus,Plant,Pollinator,8
+M_PL_074_09,Aechmea phanerophlebia,Eupetomena macroura,Plant,Pollinator,10
+M_PL_074_09,Aechmea phanerophlebia,Phaethornis pretrei,Plant,Pollinator,3
+M_PL_074_09,Aechmea phanerophlebia,Thalurania furcata,Plant,Pollinator,4
+M_PL_074_09,Agalinis angustifolia,Colibri serrirostris,Plant,Pollinator,1
+M_PL_074_09,Agalinis angustifolia,Phaethornis pretrei,Plant,Pollinator,4
+M_PL_074_09,Aspilia foliosa,Augastes scutatus,Plant,Pollinator,6
+M_PL_074_09,Barbacenia flava,Phaethornis pretrei,Plant,Pollinator,1
+M_PL_074_09,Barbacenia gardneri,Phaethornis pretrei,Plant,Pollinator,2
+M_PL_074_09,Barbacenia longiflora,Phaethornis pretrei,Plant,Pollinator,4
+M_PL_074_09,Caamembeca oleifolia,Eupetomena macroura,Plant,Pollinator,1
+M_PL_074_09,Calolisianthus pulcherrimus,Phaethornis pretrei,Plant,Pollinator,1
+M_PL_074_09,Cipocereus minensis,Phaethornis pretrei,Plant,Pollinator,2
+M_PL_074_09,Cuphea diosmifolia,Augastes scutatus,Plant,Pollinator,3
+M_PL_074_09,Cuphea disperma,Augastes scutatus,Plant,Pollinator,2
+M_PL_074_09,Cuphea ericoides,Augastes scutatus,Plant,Pollinator,12
+M_PL_074_09,Declieuxia fruticosa,Chlorostilbon lucidus,Plant,Pollinator,1
+M_PL_074_09,Encholirium subsecundum,Augastes scutatus,Plant,Pollinator,6
+M_PL_074_09,Eremanthus bicolor,Augastes scutatus,Plant,Pollinator,1
+M_PL_074_09,Esterhazya nanuzae,Augastes scutatus,Plant,Pollinator,3
+M_PL_074_09,Esterhazya nanuzae,Phaethornis pretrei,Plant,Pollinator,2
+M_PL_074_09,Gaylussacia brasiliensis,Augastes scutatus,Plant,Pollinator,5
+M_PL_074_09,Gaylussacia brasiliensis,Chlorostilbon lucidus,Plant,Pollinator,7
+M_PL_074_09,Gaylussacia virgata,Augastes scutatus,Plant,Pollinator,9
+M_PL_074_09,Hyptis passerina,Augastes scutatus,Plant,Pollinator,1
+M_PL_074_09,Lepidaploa lilacina,Augastes scutatus,Plant,Pollinator,42
+M_PL_074_09,Lepidaploa lilacina,Chlorostilbon lucidus,Plant,Pollinator,2
+M_PL_074_09,Lepidaploa rufogrisea,Augastes scutatus,Plant,Pollinator,2
+M_PL_074_09,Lepidaploa sp2 M_PL_074_09,Augastes scutatus,Plant,Pollinator,6
+M_PL_074_09,Lepidaploa sp2 M_PL_074_09,Chlorostilbon lucidus,Plant,Pollinator,1
+M_PL_074_09,Lepidaploa sp2 M_PL_074_09,Eupetomena macroura,Plant,Pollinator,1
+M_PL_074_09,Lippia sp2 M_PL_074_09,Augastes scutatus,Plant,Pollinator,15
+M_PL_074_09,Lippia sp3 M_PL_074_09,Augastes scutatus,Plant,Pollinator,1
+M_PL_074_09,Lychnophora pohlii,Augastes scutatus,Plant,Pollinator,42
+M_PL_074_09,Lychnophora pohlii,Calliphlox amethystina,Plant,Pollinator,3
+M_PL_074_09,Lychnophora pohlii,Colibri serrirostris,Plant,Pollinator,8
+M_PL_074_09,Lychnophora sp1 M_PL_074_09,Augastes scutatus,Plant,Pollinator,1
+M_PL_074_09,Lychnophora tomentosa,Augastes scutatus,Plant,Pollinator,5
+M_PL_074_09,Mandevilla pycnantha,Campylopterus largipennis,Plant,Pollinator,1
+M_PL_074_09,Mandevilla pycnantha,Colibri serrirostris,Plant,Pollinator,6
+M_PL_074_09,Mandevilla pycnantha,Eupetomena macroura,Plant,Pollinator,3
+M_PL_074_09,Mandevilla pycnantha,Phaethornis pretrei,Plant,Pollinator,1
+M_PL_074_09,Mandevilla pycnantha,Thalurania furcata,Plant,Pollinator,1
+M_PL_074_09,Mikania sp1 M_PL_074_09,Augastes scutatus,Plant,Pollinator,1
+M_PL_074_09,Mimosa aurivillus,Augastes scutatus,Plant,Pollinator,2
+M_PL_074_09,Minasia scapigera,Augastes scutatus,Plant,Pollinator,8
+M_PL_074_09,Oocephalus sp1 M_PL_074_09,Anthracothorax nigricollis,Plant,Pollinator,1
+M_PL_074_09,Oocephalus sp1 M_PL_074_09,Calliphlox amethystina,Plant,Pollinator,14
+M_PL_074_09,Oocephalus sp1 M_PL_074_09,Chlorostilbon lucidus,Plant,Pollinator,1
+M_PL_074_09,Oocephalus sp1 M_PL_074_09,Colibri serrirostris,Plant,Pollinator,1
+M_PL_074_09,Oocephalus sp2 M_PL_074_09,Anthracothorax nigricollis,Plant,Pollinator,2
+M_PL_074_09,Oocephalus sp2 M_PL_074_09,Calliphlox amethystina,Plant,Pollinator,4
+M_PL_074_09,Oocephalus sp2 M_PL_074_09,Colibri serrirostris,Plant,Pollinator,3
+M_PL_074_09,Paliavana sericiflora,Augastes scutatus,Plant,Pollinator,18
+M_PL_074_09,Paliavana sericiflora,Campylopterus largipennis,Plant,Pollinator,1
+M_PL_074_09,Paliavana sericiflora,Phaethornis pretrei,Plant,Pollinator,13
+M_PL_074_09,Palicourea marcgravii,Augastes scutatus,Plant,Pollinator,2
+M_PL_074_09,Palicourea rigida,Augastes scutatus,Plant,Pollinator,18
+M_PL_074_09,Palicourea rigida,Campylopterus largipennis,Plant,Pollinator,1
+M_PL_074_09,Palicourea rigida,Eupetomena macroura,Plant,Pollinator,2
+M_PL_074_09,Palicourea rigida,Phaethornis pretrei,Plant,Pollinator,1
+M_PL_074_09,Palicourea rigida,Thalurania furcata,Plant,Pollinator,1
+M_PL_074_09,Pavonia schwackei,Augastes scutatus,Plant,Pollinator,2
+M_PL_074_09,Periandra mediterranea,Phaethornis pretrei,Plant,Pollinator,1
+M_PL_074_09,Physocalyx major,Augastes scutatus,Plant,Pollinator,2
+M_PL_074_09,Piptolepis imbricata,Augastes scutatus,Plant,Pollinator,5
+M_PL_074_09,Proteopsis argentea,Augastes scutatus,Plant,Pollinator,4
+M_PL_074_09,Psyllocarpus laricoides,Augastes scutatus,Plant,Pollinator,9
+M_PL_074_09,Psylocarpus sp1 M_PL_074_09,Augastes scutatus,Plant,Pollinator,1
+M_PL_074_09,Ruellia densa,Augastes scutatus,Plant,Pollinator,12
+M_PL_074_09,Ruellia densa,Chlorostilbon lucidus,Plant,Pollinator,1
+M_PL_074_09,Schwartzia adamantium,Augastes scutatus,Plant,Pollinator,51
+M_PL_074_09,Schwartzia adamantium,Campylopterus largipennis,Plant,Pollinator,3
+M_PL_074_09,Schwartzia adamantium,Eupetomena macroura,Plant,Pollinator,37
+M_PL_074_09,Schwartzia adamantium,Thalurania furcata,Plant,Pollinator,6
+M_PL_074_09,Stachytarpheta sp2 M_PL_074_09,Augastes scutatus,Plant,Pollinator,120
+M_PL_074_09,Stachytarpheta sp2 M_PL_074_09,Colibri serrirostris,Plant,Pollinator,7
+M_PL_074_09,Stachytarpheta sp2 M_PL_074_09,Eupetomena macroura,Plant,Pollinator,10
+M_PL_074_09,Stachytarpheta sp2 M_PL_074_09,Phaethornis pretrei,Plant,Pollinator,1
+M_PL_074_09,Stachytarpheta sp2 M_PL_074_09,Thalurania furcata,Plant,Pollinator,4
+M_PL_074_09,Vellozia hirsuta,Campylopterus largipennis,Plant,Pollinator,2
+M_PL_074_09,Vochysia discolor,Anthracothorax nigricollis,Plant,Pollinator,3
+M_PL_074_09,Vochysia discolor,Augastes scutatus,Plant,Pollinator,15
+M_PL_074_09,Vochysia discolor,Calliphlox amethystina,Plant,Pollinator,2
+M_PL_074_09,Vochysia discolor,Campylopterus largipennis,Plant,Pollinator,4
+M_PL_074_09,Vochysia discolor,Colibri serrirostris,Plant,Pollinator,7
+M_PL_074_09,Vochysia discolor,Eupetomena macroura,Plant,Pollinator,13
+M_PL_074_09,Vochysia discolor,Phaethornis pretrei,Plant,Pollinator,1
+M_PL_074_09,Vochysia discolor,Thalurania furcata,Plant,Pollinator,2
+M_PL_074_09,Waltheria sp1 M_PL_074_09,Augastes scutatus,Plant,Pollinator,2

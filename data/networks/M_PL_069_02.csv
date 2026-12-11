@@ -1,0 +1,17 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_069_02,Aegiphila obducta,Phaethornis eurynome,Plant,Pollinator,20
+M_PL_069_02,Aegiphila obducta,Thalurania glaucopis,Plant,Pollinator,29
+M_PL_069_02,Fuchsia regia,Clytolaema rubricauda,Plant,Pollinator,308
+M_PL_069_02,Fuchsia regia,Thalurania glaucopis,Plant,Pollinator,158
+M_PL_069_02,Heliconia farinosa,Thalurania glaucopis,Plant,Pollinator,3
+M_PL_069_02,Inga sp1 M_PL_069_02,Clytolaema rubricauda,Plant,Pollinator,210
+M_PL_069_02,Inga sp1 M_PL_069_02,Thalurania glaucopis,Plant,Pollinator,24
+M_PL_069_02,Justicia carnea,Phaethornis eurynome,Plant,Pollinator,6
+M_PL_069_02,Nematanthus australis,Clytolaema rubricauda,Plant,Pollinator,3
+M_PL_069_02,Nematanthus australis,Thalurania glaucopis,Plant,Pollinator,5
+M_PL_069_02,Nidularium inocentii,Phaethornis eurynome,Plant,Pollinator,2
+M_PL_069_02,Spirotheca rivieri,Clytolaema rubricauda,Plant,Pollinator,255
+M_PL_069_02,Spirotheca rivieri,Thalurania glaucopis,Plant,Pollinator,6
+M_PL_069_02,Vriesea altodaserrae,Amazilia versicolor,Plant,Pollinator,2
+M_PL_069_02,Vriesea altodaserrae,Clytolaema rubricauda,Plant,Pollinator,3
+M_PL_069_02,Vriesea incurvata,Phaethornis eurynome,Plant,Pollinator,5

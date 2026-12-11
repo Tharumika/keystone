@@ -1,0 +1,104 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_013,Asclepias cucullata,Aspilocoryphus fasciativentris,Plant,Pollinator,1
+M_PL_013,Asclepias cucullata,Lepidoptera sp38 M_PL_013,Plant,Pollinator,2
+M_PL_013,Asclepias cucullata,Unidentified sp28 M_PL_013,Plant,Pollinator,2
+M_PL_013,Asclepias cucullata,Unidentified sp3 M_PL_013,Plant,Pollinator,1
+M_PL_013,Asclepias woodii,Atrichelaphinis tigrina,Plant,Pollinator,15
+M_PL_013,Asclepias woodii,Cyrtothyrea marginalis,Plant,Pollinator,8
+M_PL_013,Asclepias woodii,Diptera sp3 M_PL_013,Plant,Pollinator,1
+M_PL_013,Asclepias woodii,Hymenoptera sp4 M_PL_013,Plant,Pollinator,1
+M_PL_013,Asclepias woodii,Hymenoptera sp6 M_PL_013,Plant,Pollinator,1
+M_PL_013,Asclepias woodii,Sarcophaga sp1 M_PL_013,Plant,Pollinator,1
+M_PL_013,Asclepias woodii,Tiphia sp1 M_PL_013,Plant,Pollinator,1
+M_PL_013,Asclepias woodii,Unidentified sp16 M_PL_013,Plant,Pollinator,2
+M_PL_013,Aspidonepsis diploglossa,Apis mellifera,Plant,Pollinator,1
+M_PL_013,Aspidonepsis diploglossa,Hymenoptera sp4 M_PL_013,Plant,Pollinator,1
+M_PL_013,Aspidonepsis diploglossa,Hymenoptera sp6 M_PL_013,Plant,Pollinator,2
+M_PL_013,Aspidonepsis diploglossa,Musca domestica,Plant,Pollinator,2
+M_PL_013,Aspidonepsis diploglossa,Unidentified sp2 M_PL_013,Plant,Pollinator,2
+M_PL_013,Aspidonepsis diploglossa,Unidentified sp27 M_PL_013,Plant,Pollinator,1
+M_PL_013,Aspidonepsis diploglossa,Unidentified sp30 M_PL_013,Plant,Pollinator,1
+M_PL_013,Miraglossum pilosum,Hemipepsis hilaris,Plant,Pollinator,9
+M_PL_013,Miraglossum verticillare,Aspilocoryphus fasciativentris,Plant,Pollinator,1
+M_PL_013,Miraglossum verticillare,Atrichelaphinis tigrina,Plant,Pollinator,1
+M_PL_013,Miraglossum verticillare,Cyrtothyrea marginalis,Plant,Pollinator,1
+M_PL_013,Miraglossum verticillare,Diptera sp3 M_PL_013,Plant,Pollinator,1
+M_PL_013,Miraglossum verticillare,Hemipepsis hilaris,Plant,Pollinator,18
+M_PL_013,Miraglossum verticillare,Sarcophaga sp1 M_PL_013,Plant,Pollinator,6
+M_PL_013,Miraglossum verticillare,Unidentified sp20 M_PL_013,Plant,Pollinator,1
+M_PL_013,Miraglossum verticillare,Unidentified sp35 M_PL_013,Plant,Pollinator,1
+M_PL_013,Pachycarpus natalensis,Aspilocoryphus fasciativentris,Plant,Pollinator,4
+M_PL_013,Pachycarpus natalensis,Dacus sp1 M_PL_013,Plant,Pollinator,1
+M_PL_013,Pachycarpus natalensis,Diptera sp2 M_PL_013,Plant,Pollinator,1
+M_PL_013,Pachycarpus natalensis,Diptera sp3 M_PL_013,Plant,Pollinator,1
+M_PL_013,Pachycarpus natalensis,Hemipepsis hilaris,Plant,Pollinator,20
+M_PL_013,Pachycarpus natalensis,Homoecerus annulatus,Plant,Pollinator,1
+M_PL_013,Pachycarpus natalensis,Hymenoptera sp6 M_PL_013,Plant,Pollinator,9
+M_PL_013,Pachycarpus natalensis,Microphthalma sp1 M_PL_013,Plant,Pollinator,1
+M_PL_013,Pachycarpus natalensis,Sarcophaga sp1 M_PL_013,Plant,Pollinator,11
+M_PL_013,Pachycarpus natalensis,Spilostethus rivularis,Plant,Pollinator,1
+M_PL_013,Pachycarpus natalensis,Unidentified sp10 M_PL_013,Plant,Pollinator,1
+M_PL_013,Pachycarpus natalensis,Unidentified sp20 M_PL_013,Plant,Pollinator,1
+M_PL_013,Pachycarpus natalensis,Unidentified sp28 M_PL_013,Plant,Pollinator,1
+M_PL_013,Sisyranthus trichostomus,Apis mellifera,Plant,Pollinator,1
+M_PL_013,Sisyranthus trichostomus,Arge sp1 M_PL_013,Plant,Pollinator,1
+M_PL_013,Sisyranthus trichostomus,Aspilocoryphus fasciativentris,Plant,Pollinator,1
+M_PL_013,Sisyranthus trichostomus,Atrichelaphinis tigrina,Plant,Pollinator,35
+M_PL_013,Sisyranthus trichostomus,Coleoptera sp18 M_PL_013,Plant,Pollinator,1
+M_PL_013,Sisyranthus trichostomus,Cyrtothyrea marginalis,Plant,Pollinator,42
+M_PL_013,Sisyranthus trichostomus,Diptera sp1 M_PL_013,Plant,Pollinator,1
+M_PL_013,Sisyranthus trichostomus,Hemipepsis hilaris,Plant,Pollinator,2
+M_PL_013,Sisyranthus trichostomus,Lepidoptera sp37 M_PL_013,Plant,Pollinator,1
+M_PL_013,Sisyranthus trichostomus,Unidentified sp11 M_PL_013,Plant,Pollinator,1
+M_PL_013,Sisyranthus trichostomus,Unidentified sp15 M_PL_013,Plant,Pollinator,10
+M_PL_013,Sisyranthus trichostomus,Unidentified sp25 M_PL_013,Plant,Pollinator,2
+M_PL_013,Xysmalobium gerrardii,Actea sp1 M_PL_013,Plant,Pollinator,1
+M_PL_013,Xysmalobium gerrardii,Apis mellifera,Plant,Pollinator,3
+M_PL_013,Xysmalobium gerrardii,Aspilocoryphus fasciativentris,Plant,Pollinator,139
+M_PL_013,Xysmalobium gerrardii,Atrichelaphinis tigrina,Plant,Pollinator,15
+M_PL_013,Xysmalobium gerrardii,Coleoptera sp17 M_PL_013,Plant,Pollinator,2
+M_PL_013,Xysmalobium gerrardii,Coleoptera sp19 M_PL_013,Plant,Pollinator,4
+M_PL_013,Xysmalobium gerrardii,Coreidae sp21 M_PL_013,Plant,Pollinator,1
+M_PL_013,Xysmalobium gerrardii,Cyrtothyrea marginalis,Plant,Pollinator,6
+M_PL_013,Xysmalobium gerrardii,Diptera sp3 M_PL_013,Plant,Pollinator,15
+M_PL_013,Xysmalobium gerrardii,Hemipepsis hilaris,Plant,Pollinator,41
+M_PL_013,Xysmalobium gerrardii,Heteroptera sp23 M_PL_013,Plant,Pollinator,1
+M_PL_013,Xysmalobium gerrardii,Hymenoptera sp4 M_PL_013,Plant,Pollinator,1
+M_PL_013,Xysmalobium gerrardii,Hymenoptera sp5 M_PL_013,Plant,Pollinator,1
+M_PL_013,Xysmalobium gerrardii,Microphthalma sp2 M_PL_013,Plant,Pollinator,1
+M_PL_013,Xysmalobium gerrardii,Musca domestica,Plant,Pollinator,3
+M_PL_013,Xysmalobium gerrardii,Sarcophaga sp1 M_PL_013,Plant,Pollinator,53
+M_PL_013,Xysmalobium gerrardii,Unidentified sp1 M_PL_013,Plant,Pollinator,1
+M_PL_013,Xysmalobium gerrardii,Unidentified sp11 M_PL_013,Plant,Pollinator,1
+M_PL_013,Xysmalobium gerrardii,Unidentified sp12 M_PL_013,Plant,Pollinator,3
+M_PL_013,Xysmalobium gerrardii,Unidentified sp13 M_PL_013,Plant,Pollinator,3
+M_PL_013,Xysmalobium gerrardii,Unidentified sp14 M_PL_013,Plant,Pollinator,1
+M_PL_013,Xysmalobium gerrardii,Unidentified sp15 M_PL_013,Plant,Pollinator,4
+M_PL_013,Xysmalobium gerrardii,Unidentified sp20 M_PL_013,Plant,Pollinator,8
+M_PL_013,Xysmalobium gerrardii,Unidentified sp22 M_PL_013,Plant,Pollinator,1
+M_PL_013,Xysmalobium gerrardii,Unidentified sp24 M_PL_013,Plant,Pollinator,1
+M_PL_013,Xysmalobium gerrardii,Unidentified sp25 M_PL_013,Plant,Pollinator,6
+M_PL_013,Xysmalobium gerrardii,Unidentified sp26 M_PL_013,Plant,Pollinator,1
+M_PL_013,Xysmalobium gerrardii,Unidentified sp29 M_PL_013,Plant,Pollinator,1
+M_PL_013,Xysmalobium gerrardii,Unidentified sp30 M_PL_013,Plant,Pollinator,1
+M_PL_013,Xysmalobium gerrardii,Unidentified sp31 M_PL_013,Plant,Pollinator,1
+M_PL_013,Xysmalobium gerrardii,Unidentified sp32 M_PL_013,Plant,Pollinator,1
+M_PL_013,Xysmalobium gerrardii,Unidentified sp33 M_PL_013,Plant,Pollinator,3
+M_PL_013,Xysmalobium gerrardii,Unidentified sp36 M_PL_013,Plant,Pollinator,1
+M_PL_013,Xysmalobium gerrardii,Unidentified sp7 M_PL_013,Plant,Pollinator,2
+M_PL_013,Xysmalobium gerrardii,Unidentified sp8 M_PL_013,Plant,Pollinator,2
+M_PL_013,Xysmalobium involucratum,Aspilocoryphus fasciativentris,Plant,Pollinator,1
+M_PL_013,Xysmalobium involucratum,Atrichelaphinis tigrina,Plant,Pollinator,6
+M_PL_013,Xysmalobium involucratum,Coleoptera sp19 M_PL_013,Plant,Pollinator,4
+M_PL_013,Xysmalobium involucratum,Hemipepsis hilaris,Plant,Pollinator,1
+M_PL_013,Xysmalobium involucratum,Hymenoptera sp4 M_PL_013,Plant,Pollinator,3
+M_PL_013,Xysmalobium involucratum,Hymenoptera sp5 M_PL_013,Plant,Pollinator,1
+M_PL_013,Xysmalobium involucratum,Sarcophaga sp1 M_PL_013,Plant,Pollinator,1
+M_PL_013,Xysmalobium involucratum,Unidentified sp10 M_PL_013,Plant,Pollinator,1
+M_PL_013,Xysmalobium involucratum,Unidentified sp11 M_PL_013,Plant,Pollinator,1
+M_PL_013,Xysmalobium involucratum,Unidentified sp13 M_PL_013,Plant,Pollinator,1
+M_PL_013,Xysmalobium involucratum,Unidentified sp15 M_PL_013,Plant,Pollinator,1
+M_PL_013,Xysmalobium involucratum,Unidentified sp20 M_PL_013,Plant,Pollinator,2
+M_PL_013,Xysmalobium involucratum,Unidentified sp33 M_PL_013,Plant,Pollinator,1
+M_PL_013,Xysmalobium involucratum,Unidentified sp34 M_PL_013,Plant,Pollinator,1
+M_PL_013,Xysmalobium involucratum,Unidentified sp9 M_PL_013,Plant,Pollinator,4

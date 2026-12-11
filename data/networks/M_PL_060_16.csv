@@ -1,0 +1,115 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_060_16,Antirhea borbonica,Chaetocnema sp1 M_PL_075,Plant,Pollinator,2
+M_PL_060_16,Antirhea borbonica,Nacoleia sp1 M_PL_075,Plant,Pollinator,3
+M_PL_060_16,Aphloia theiformis,Melanostoma bituberculatum ,Plant,Pollinator,2
+M_PL_060_16,Aphloia theiformis,Ophyra capensis ,Plant,Pollinator,1
+M_PL_060_16,Aphloia theiformis,Polistes hebraeus,Plant,Pollinator,1
+M_PL_060_16,Aphloia theiformis,Stomorhina lunata,Plant,Pollinator,3
+M_PL_060_16,Bertiera zaluzania ,Allograpta nasuta,Plant,Pollinator,2
+M_PL_060_16,Bertiera zaluzania ,Apis mellifera,Plant,Pollinator,16
+M_PL_060_16,Bertiera zaluzania ,Dysauxes florida,Plant,Pollinator,1
+M_PL_060_16,Bertiera zaluzania ,Ischiodon aegyptius ,Plant,Pollinator,1
+M_PL_060_16,Bertiera zaluzania ,Pachycerina crinicornis ,Plant,Pollinator,1
+M_PL_060_16,Bertiera zaluzania ,Stomorhina lunata,Plant,Pollinator,1
+M_PL_060_16,Bertiera zaluzania ,Technomyrmex albipes ,Plant,Pollinator,12
+M_PL_060_16,Chassalia coriacea,Allograpta nasuta,Plant,Pollinator,2
+M_PL_060_16,Chassalia coriacea,Pachycerina crinicornis ,Plant,Pollinator,1
+M_PL_060_16,Chassalia coriacea,Panara naso,Plant,Pollinator,3
+M_PL_060_16,Claoxylon linostachys,Dioxyna sororcula ,Plant,Pollinator,1
+M_PL_060_16,Claoxylon linostachys,Lygistorrhina sp1 M_PL_075,Plant,Pollinator,4
+M_PL_060_16,Claoxylon linostachys,Paragus borbonicus,Plant,Pollinator,4
+M_PL_060_16,Croton fothergillifolius,Cerambycidae sp2 M_PL_075,Plant,Pollinator,1
+M_PL_060_16,Croton fothergillifolius,Chaetocnema sp1 M_PL_075,Plant,Pollinator,10
+M_PL_060_16,Croton fothergillifolius,Dioxyna sororcula ,Plant,Pollinator,2
+M_PL_060_16,Croton fothergillifolius,Dysauxes florida,Plant,Pollinator,1
+M_PL_060_16,Croton fothergillifolius,Eumolpinae sp1 M_PL_075,Plant,Pollinator,1
+M_PL_060_16,Croton fothergillifolius,Nacoleia sp1 M_PL_075,Plant,Pollinator,2
+M_PL_060_16,Croton fothergillifolius,Nacoleia sp2 M_PL_075,Plant,Pollinator,1
+M_PL_060_16,Croton fothergillifolius,Pachycerina crinicornis ,Plant,Pollinator,4
+M_PL_060_16,Croton fothergillifolius,Stomorhina lunata,Plant,Pollinator,2
+M_PL_060_16,Croton fothergillifolius,Technomyrmex albipes ,Plant,Pollinator,1
+M_PL_060_16,Dracaena reflexa,Allograpta nasuta,Plant,Pollinator,6
+M_PL_060_16,Dracaena reflexa,Apis mellifera,Plant,Pollinator,16
+M_PL_060_16,Dracaena reflexa,Chrysomya megacephala ,Plant,Pollinator,3
+M_PL_060_16,Dracaena reflexa,Dysauxes florida,Plant,Pollinator,3
+M_PL_060_16,Dracaena reflexa,Episyrphus sp1 M_PL_075,Plant,Pollinator,1
+M_PL_060_16,Dracaena reflexa,Eristalinus flaveolus,Plant,Pollinator,2
+M_PL_060_16,Dracaena reflexa,Henotesia narcissus,Plant,Pollinator,1
+M_PL_060_16,Dracaena reflexa,Ischiodon aegyptius ,Plant,Pollinator,6
+M_PL_060_16,Dracaena reflexa,Melanostoma annulipes,Plant,Pollinator,1
+M_PL_060_16,Dracaena reflexa,Nacoleia sp1 M_PL_075,Plant,Pollinator,4
+M_PL_060_16,Dracaena reflexa,Pachycerina crinicornis ,Plant,Pollinator,2
+M_PL_060_16,Dracaena reflexa,Stomorhina lunata,Plant,Pollinator,4
+M_PL_060_16,Dracaena reflexa,Stomoxys niger,Plant,Pollinator,1
+M_PL_060_16,Erythroxylum macrocarpum,Allograpta nasuta,Plant,Pollinator,3
+M_PL_060_16,Erythroxylum macrocarpum,Chaetocnema sp1 M_PL_075,Plant,Pollinator,9
+M_PL_060_16,Erythroxylum macrocarpum,Dysauxes florida,Plant,Pollinator,1
+M_PL_060_16,Erythroxylum macrocarpum,Episyrphus sp1 M_PL_075,Plant,Pollinator,1
+M_PL_060_16,Erythroxylum macrocarpum,Eumolpinae sp2 M_PL_075,Plant,Pollinator,1
+M_PL_060_16,Erythroxylum macrocarpum,Gelechioidea sp1 M_PL_075,Plant,Pollinator,1
+M_PL_060_16,Erythroxylum macrocarpum,Ischiodon aegyptius ,Plant,Pollinator,1
+M_PL_060_16,Erythroxylum macrocarpum,Mauritiborium undulatus ,Plant,Pollinator,1
+M_PL_060_16,Erythroxylum macrocarpum,Ornidia obesa,Plant,Pollinator,1
+M_PL_060_16,Erythroxylum macrocarpum,Pachycerina crinicornis ,Plant,Pollinator,1
+M_PL_060_16,Erythroxylum macrocarpum,Panara naso,Plant,Pollinator,1
+M_PL_060_16,Erythroxylum macrocarpum,Phorinia sp1 M_PL_075,Plant,Pollinator,1
+M_PL_060_16,Erythroxylum macrocarpum,Stomorhina lunata,Plant,Pollinator,6
+M_PL_060_16,Erythroxylum macrocarpum,Villa unifasciata,Plant,Pollinator,1
+M_PL_060_16,Faujasiopsis flexuosa,Chaetocnema sp1 M_PL_075,Plant,Pollinator,1
+M_PL_060_16,Faujasiopsis flexuosa,Stomorhina lunata,Plant,Pollinator,10
+M_PL_060_16,Flagellaria indica,Chaetocnema sp1 M_PL_075,Plant,Pollinator,6
+M_PL_060_16,Flagellaria indica,Melanostoma bituberculatum ,Plant,Pollinator,1
+M_PL_060_16,Homalanthus populifolius,Allograpta nasuta,Plant,Pollinator,1
+M_PL_060_16,Homalanthus populifolius,Chaetocnema sp1 M_PL_075,Plant,Pollinator,16
+M_PL_060_16,Homalanthus populifolius,Dioxyna sororcula ,Plant,Pollinator,1
+M_PL_060_16,Homalanthus populifolius,Fannia pusio ,Plant,Pollinator,1
+M_PL_060_16,Homalanthus populifolius,Melanostoma annulipes,Plant,Pollinator,2
+M_PL_060_16,Homalanthus populifolius,Musca domestica,Plant,Pollinator,2
+M_PL_060_16,Homalanthus populifolius,Pachycerina crinicornis ,Plant,Pollinator,1
+M_PL_060_16,Homalanthus populifolius,Stomorhina lunata,Plant,Pollinator,2
+M_PL_060_16,Molinaea alternifolia,Agathidinae sp1 M_PL_075,Plant,Pollinator,1
+M_PL_060_16,Molinaea alternifolia,Allograpta nasuta,Plant,Pollinator,1
+M_PL_060_16,Molinaea alternifolia,Apis mellifera,Plant,Pollinator,3
+M_PL_060_16,Molinaea alternifolia,Chaetocnema sp1 M_PL_075,Plant,Pollinator,2
+M_PL_060_16,Molinaea alternifolia,Ischiodon aegyptius ,Plant,Pollinator,1
+M_PL_060_16,Molinaea alternifolia,Musca domestica,Plant,Pollinator,2
+M_PL_060_16,Molinaea alternifolia,Ophyra capensis ,Plant,Pollinator,6
+M_PL_060_16,Molinaea alternifolia,Polistes hebraeus,Plant,Pollinator,2
+M_PL_060_16,Molinaea alternifolia,Stomorhina lunata,Plant,Pollinator,6
+M_PL_060_16,Molinaea alternifolia,Technomyrmex albipes ,Plant,Pollinator,1
+M_PL_060_16,Myonima violacea,Allograpta nasuta,Plant,Pollinator,1
+M_PL_060_16,Myonima violacea,Apis mellifera,Plant,Pollinator,5
+M_PL_060_16,Myonima violacea,Brachymyrmex sp1 M_PL_075,Plant,Pollinator,5
+M_PL_060_16,Myonima violacea,Dysauxes florida,Plant,Pollinator,12
+M_PL_060_16,Myonima violacea,Leptotes pirithous,Plant,Pollinator,1
+M_PL_060_16,Myonima violacea,Lygistorrhina sp1 M_PL_075,Plant,Pollinator,1
+M_PL_060_16,Myonima violacea,Polistes hebraeus,Plant,Pollinator,1
+M_PL_060_16,Myonima violacea,Stomoxys calcitrans,Plant,Pollinator,2
+M_PL_060_16,Myonima violacea,Technomyrmex albipes ,Plant,Pollinator,13
+M_PL_060_16,Olea lancea,Allograpta nasuta,Plant,Pollinator,1
+M_PL_060_16,Olea lancea,Apis mellifera,Plant,Pollinator,1
+M_PL_060_16,Olea lancea,Chaetocnema sp1 M_PL_075,Plant,Pollinator,16
+M_PL_060_16,Olea lancea,Stomorhina lunata,Plant,Pollinator,1
+M_PL_060_16,Psiadia terebinthina,Cerambycidae sp1 M_PL_075,Plant,Pollinator,1
+M_PL_060_16,Psiadia terebinthina,Chaetocnema sp1 M_PL_075,Plant,Pollinator,4
+M_PL_060_16,Psiadia terebinthina,Dioxyna sororcula ,Plant,Pollinator,10
+M_PL_060_16,Psiadia terebinthina,Dysauxes florida,Plant,Pollinator,7
+M_PL_060_16,Psiadia terebinthina,Ornidia obesa,Plant,Pollinator,1
+M_PL_060_16,Psiadia terebinthina,Pachycerina crinicornis ,Plant,Pollinator,1
+M_PL_060_16,Psiadia terebinthina,Stomorhina lunata,Plant,Pollinator,11
+M_PL_060_16,Psidium cattleianum,Allograpta nasuta,Plant,Pollinator,1
+M_PL_060_16,Psidium cattleianum,Chaetocnema sp1 M_PL_075,Plant,Pollinator,8
+M_PL_060_16,Psidium cattleianum,Dioxyna sororcula ,Plant,Pollinator,1
+M_PL_060_16,Psidium cattleianum,Polistes hebraeus,Plant,Pollinator,1
+M_PL_060_16,Psidium cattleianum,Stomorhina lunata,Plant,Pollinator,1
+M_PL_060_16,Stillingia lineata,Allograpta nasuta,Plant,Pollinator,5
+M_PL_060_16,Stillingia lineata,Cerambycidae sp1 M_PL_075,Plant,Pollinator,1
+M_PL_060_16,Stillingia lineata,Chaetocnema sp1 M_PL_075,Plant,Pollinator,17
+M_PL_060_16,Stillingia lineata,Fannia pusio ,Plant,Pollinator,2
+M_PL_060_16,Stillingia lineata,Melanostoma bituberculatum ,Plant,Pollinator,1
+M_PL_060_16,Stillingia lineata,Musca domestica,Plant,Pollinator,1
+M_PL_060_16,Stillingia lineata,Ophyra capensis ,Plant,Pollinator,10
+M_PL_060_16,Stillingia lineata,Pachycerina crinicornis ,Plant,Pollinator,3
+M_PL_060_16,Stillingia lineata,Stomorhina lunata,Plant,Pollinator,2
+M_PL_060_16,Stillingia lineata,Syritta sp1 M_PL_075,Plant,Pollinator,1
+M_PL_060_16,Stillingia lineata,Technomyrmex albipes ,Plant,Pollinator,4

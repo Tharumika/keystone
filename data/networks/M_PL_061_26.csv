@@ -1,0 +1,29 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_26,Canthium bibracteatum,Apis mellifera,Plant,Pollinator,9
+M_PL_061_26,Canthium bibracteatum,Hemipyrellia germana,Plant,Pollinator,4
+M_PL_061_26,Canthium bibracteatum,Lasioglossum mahense,Plant,Pollinator,18
+M_PL_061_26,Canthium bibracteatum,Ornidia obesa,Plant,Pollinator,2
+M_PL_061_26,Cinnamomum verum,Hemipyrellia sp1 M_PL_109,Plant,Pollinator,1
+M_PL_061_26,Cinnamomum verum,Lasioglossum mahense,Plant,Pollinator,13
+M_PL_061_26,Cinnamomum verum,Ornidia obesa,Plant,Pollinator,1
+M_PL_061_26,Cinnamomum verum,Parasarcophaga hirticeps,Plant,Pollinator,1
+M_PL_061_26,Cinnamomum verum,Plagiostenopterina cyanosoma,Plant,Pollinator,2
+M_PL_061_26,Erythroxylum sechellarum,Apis mellifera,Plant,Pollinator,3
+M_PL_061_26,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,13
+M_PL_061_26,Erythroxylum sechellarum,Lygistorrhina sp1 M_PL_109,Plant,Pollinator,2
+M_PL_061_26,Erythroxylum sechellarum,Pachycerina seychellensis,Plant,Pollinator,1
+M_PL_061_26,Memecylon eleagni,Apis mellifera,Plant,Pollinator,2
+M_PL_061_26,Memecylon eleagni,Simosyrphus aegyptius,Plant,Pollinator,1
+M_PL_061_26,Ochna kirkii,Xylocopa caffra,Plant,Pollinator,5
+M_PL_061_26,Premna serratifolia,Dichaetomyia fasciculifera,Plant,Pollinator,2
+M_PL_061_26,Premna serratifolia,Hemipyrellia germana,Plant,Pollinator,1
+M_PL_061_26,Premna serratifolia,Hemipyrellia sp1 M_PL_109,Plant,Pollinator,1
+M_PL_061_26,Premna serratifolia,Hymenoptera sp1 M_PL_109,Plant,Pollinator,6
+M_PL_061_26,Premna serratifolia,Lasioglossum mahense,Plant,Pollinator,4
+M_PL_061_26,Premna serratifolia,Ornidia obesa,Plant,Pollinator,4
+M_PL_061_26,Premna serratifolia,Pachycerina seychellensis,Plant,Pollinator,2
+M_PL_061_26,Premna serratifolia,Parasarcophaga hirticeps,Plant,Pollinator,3
+M_PL_061_26,Psidium cattleianum,Apis mellifera,Plant,Pollinator,20
+M_PL_061_26,Psidium cattleianum,Ornidia obesa,Plant,Pollinator,3
+M_PL_061_26,Psidium cattleianum,Parasarcophaga hirticeps,Plant,Pollinator,5
+M_PL_061_26,Psidium cattleianum,Xylocopa caffra,Plant,Pollinator,1

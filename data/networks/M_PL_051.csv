@@ -1,0 +1,165 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_051,Alstroemeria aurea,Allograpta hortensis,Plant,Pollinator,7
+M_PL_051,Alstroemeria aurea,Anthaxia sp1 M_PL_051,Plant,Pollinator,40
+M_PL_051,Alstroemeria aurea,Bombus dahlbomii,Plant,Pollinator,583
+M_PL_051,Alstroemeria aurea,Bombus ruderatus,Plant,Pollinator,173
+M_PL_051,Alstroemeria aurea,Chilicola sp1 M_PL_051,Plant,Pollinator,7
+M_PL_051,Alstroemeria aurea,Chilicola sp2 M_PL_051,Plant,Pollinator,2
+M_PL_051,Alstroemeria aurea,Chilicola sp3 M_PL_051,Plant,Pollinator,1
+M_PL_051,Alstroemeria aurea,Coleoptera sp24 M_PL_051,Plant,Pollinator,2
+M_PL_051,Alstroemeria aurea,Coleoptera sp35 M_PL_051,Plant,Pollinator,1
+M_PL_051,Alstroemeria aurea,Coleoptera sp36 M_PL_051,Plant,Pollinator,1
+M_PL_051,Alstroemeria aurea,Corynura prothysteres,Plant,Pollinator,3
+M_PL_051,Alstroemeria aurea,Diptera sp42 M_PL_051,Plant,Pollinator,1
+M_PL_051,Alstroemeria aurea,Diptera sp43 M_PL_051,Plant,Pollinator,1
+M_PL_051,Alstroemeria aurea,Diptera sp44 M_PL_051,Plant,Pollinator,1
+M_PL_051,Alstroemeria aurea,Evylaeus sp1 M_PL_051,Plant,Pollinator,6
+M_PL_051,Alstroemeria aurea,Heteroptera sp45 M_PL_051,Plant,Pollinator,1
+M_PL_051,Alstroemeria aurea,Heterosarus sp1 M_PL_051,Plant,Pollinator,22
+M_PL_051,Alstroemeria aurea,Hymenoptera sp51 M_PL_051,Plant,Pollinator,1
+M_PL_051,Alstroemeria aurea,Hymenoptera sp52 M_PL_051,Plant,Pollinator,1
+M_PL_051,Alstroemeria aurea,Manuelia gayi,Plant,Pollinator,101
+M_PL_051,Alstroemeria aurea,Manuelia postica,Plant,Pollinator,11
+M_PL_051,Alstroemeria aurea,Megachile sp1 M_PL_051,Plant,Pollinator,17
+M_PL_051,Alstroemeria aurea,Megachile sp2 M_PL_051,Plant,Pollinator,6
+M_PL_051,Alstroemeria aurea,Ocyptamus melanorrhinus,Plant,Pollinator,8
+M_PL_051,Alstroemeria aurea,Phthiria sp1 M_PL_051,Plant,Pollinator,39
+M_PL_051,Alstroemeria aurea,Phthiria sp2 M_PL_051,Plant,Pollinator,11
+M_PL_051,Alstroemeria aurea,Platycheirus sp1 M_PL_051,Plant,Pollinator,2
+M_PL_051,Alstroemeria aurea,Ruizantheda mutabilis,Plant,Pollinator,17
+M_PL_051,Alstroemeria aurea,Ruizantheda nigrocaerulea,Plant,Pollinator,5
+M_PL_051,Alstroemeria aurea,Ruizantheda proxima,Plant,Pollinator,4
+M_PL_051,Alstroemeria aurea,Sapromyza fulvicornis,Plant,Pollinator,11
+M_PL_051,Alstroemeria aurea,Sephanoides galeritus,Plant,Pollinator,1
+M_PL_051,Alstroemeria aurea,Svastrides melanura,Plant,Pollinator,8
+M_PL_051,Alstroemeria aurea,Syrphus octomaculatus,Plant,Pollinator,28
+M_PL_051,Alstroemeria aurea,Trichophthalma jaffueli,Plant,Pollinator,69
+M_PL_051,Alstroemeria aurea,Unidentified sp10 M_PL_051,Plant,Pollinator,6
+M_PL_051,Alstroemeria aurea,Unidentified sp11 M_PL_051,Plant,Pollinator,5
+M_PL_051,Alstroemeria aurea,Unidentified sp12 M_PL_051,Plant,Pollinator,5
+M_PL_051,Alstroemeria aurea,Unidentified sp14 M_PL_051,Plant,Pollinator,4
+M_PL_051,Alstroemeria aurea,Unidentified sp16 M_PL_051,Plant,Pollinator,3
+M_PL_051,Alstroemeria aurea,Unidentified sp2 M_PL_051,Plant,Pollinator,2
+M_PL_051,Alstroemeria aurea,Unidentified sp22 M_PL_051,Plant,Pollinator,1
+M_PL_051,Alstroemeria aurea,Unidentified sp26 M_PL_051,Plant,Pollinator,1
+M_PL_051,Alstroemeria aurea,Unidentified sp27 M_PL_051,Plant,Pollinator,2
+M_PL_051,Alstroemeria aurea,Unidentified sp29 M_PL_051,Plant,Pollinator,2
+M_PL_051,Alstroemeria aurea,Unidentified sp3 M_PL_051,Plant,Pollinator,11
+M_PL_051,Alstroemeria aurea,Unidentified sp30 M_PL_051,Plant,Pollinator,1
+M_PL_051,Alstroemeria aurea,Unidentified sp37 M_PL_051,Plant,Pollinator,1
+M_PL_051,Alstroemeria aurea,Unidentified sp39 M_PL_051,Plant,Pollinator,1
+M_PL_051,Alstroemeria aurea,Unidentified sp49 M_PL_051,Plant,Pollinator,1
+M_PL_051,Alstroemeria aurea,Vespula germanica,Plant,Pollinator,8
+M_PL_051,Aristotelia chilensis,Corynura prothysteres,Plant,Pollinator,1
+M_PL_051,Aristotelia chilensis,Platycheirus sp1 M_PL_051,Plant,Pollinator,6
+M_PL_051,Aristotelia chilensis,Policana albopilosa,Plant,Pollinator,1069
+M_PL_051,Aristotelia chilensis,Ruizantheda mutabilis,Plant,Pollinator,172
+M_PL_051,Aristotelia chilensis,Unidentified sp20 M_PL_051,Plant,Pollinator,3
+M_PL_051,Aristotelia chilensis,Unidentified sp4 M_PL_051,Plant,Pollinator,1
+M_PL_051,Berberis buxifolia,Allograpta hortensis,Plant,Pollinator,1
+M_PL_051,Berberis buxifolia,Bombus dahlbomii,Plant,Pollinator,2
+M_PL_051,Berberis buxifolia,Colletes seminitidus,Plant,Pollinator,8
+M_PL_051,Berberis buxifolia,Trichophthalma amoena,Plant,Pollinator,75
+M_PL_051,Berberis darwinii,Allograpta hortensis,Plant,Pollinator,9
+M_PL_051,Berberis darwinii,Bombus dahlbomii,Plant,Pollinator,265
+M_PL_051,Berberis darwinii,Caenohalictus sp1 M_PL_051,Plant,Pollinator,48
+M_PL_051,Berberis darwinii,Colletes seminitidus,Plant,Pollinator,77
+M_PL_051,Berberis darwinii,Manuelia gayi,Plant,Pollinator,1
+M_PL_051,Berberis darwinii,Manuelia postica,Plant,Pollinator,5
+M_PL_051,Berberis darwinii,Platycheirus sp1 M_PL_051,Plant,Pollinator,1
+M_PL_051,Berberis darwinii,Ruizantheda mutabilis,Plant,Pollinator,9
+M_PL_051,Berberis darwinii,Syrphus octomaculatus,Plant,Pollinator,5
+M_PL_051,Berberis darwinii,Trichophthalma amoena,Plant,Pollinator,108
+M_PL_051,Berberis darwinii,Unidentified sp17 M_PL_051,Plant,Pollinator,3
+M_PL_051,Calceolaria crenatiflora,Allograpta hortensis,Plant,Pollinator,2
+M_PL_051,Calceolaria crenatiflora,Bombus dahlbomii,Plant,Pollinator,4
+M_PL_051,Calceolaria crenatiflora,Chalepogenus caeruleus,Plant,Pollinator,14
+M_PL_051,Cynanchum diemii,Coleoptera sp8 M_PL_051,Plant,Pollinator,1
+M_PL_051,Cynanchum diemii,Colletes seminitidus,Plant,Pollinator,32
+M_PL_051,Cynanchum diemii,Unidentified sp1 M_PL_051,Plant,Pollinator,19
+M_PL_051,Cynanchum diemii,Unidentified sp13 M_PL_051,Plant,Pollinator,1
+M_PL_051,Cynanchum diemii,Unidentified sp2 M_PL_051,Plant,Pollinator,8
+M_PL_051,Cynanchum diemii,Unidentified sp32 M_PL_051,Plant,Pollinator,1
+M_PL_051,Cynanchum diemii,Unidentified sp48 M_PL_051,Plant,Pollinator,1
+M_PL_051,Cynanchum diemii,Unidentified sp6 M_PL_051,Plant,Pollinator,15
+M_PL_051,Cynanchum diemii,Unidentified sp7 M_PL_051,Plant,Pollinator,12
+M_PL_051,Digitalis purpurea,Bombus dahlbomii,Plant,Pollinator,66
+M_PL_051,Digitalis purpurea,Bombus ruderatus,Plant,Pollinator,13
+M_PL_051,Digitalis purpurea,Corynura prothysteres,Plant,Pollinator,2
+M_PL_051,Digitalis purpurea,Ruizantheda mutabilis,Plant,Pollinator,8
+M_PL_051,Digitalis purpurea,Unidentified sp11 M_PL_051,Plant,Pollinator,1
+M_PL_051,Digitalis purpurea,Vespula germanica,Plant,Pollinator,1
+M_PL_051,Gavilea odoratissima,Unidentified sp10 M_PL_051,Plant,Pollinator,1
+M_PL_051,Mutisia decurrens,Anthaxia sp1 M_PL_051,Plant,Pollinator,13
+M_PL_051,Mutisia decurrens,Bombus dahlbomii,Plant,Pollinator,19
+M_PL_051,Mutisia decurrens,Caenohalictus sp2 M_PL_051,Plant,Pollinator,1
+M_PL_051,Mutisia decurrens,Coleoptera sp23 M_PL_051,Plant,Pollinator,1
+M_PL_051,Mutisia decurrens,Evylaeus sp1 M_PL_051,Plant,Pollinator,1
+M_PL_051,Mutisia decurrens,Heterosarus sp1 M_PL_051,Plant,Pollinator,8
+M_PL_051,Mutisia decurrens,Manuelia gayi,Plant,Pollinator,6
+M_PL_051,Mutisia decurrens,Ocyptamus melanorrhinus,Plant,Pollinator,2
+M_PL_051,Mutisia decurrens,Phthiria sp1 M_PL_051,Plant,Pollinator,5
+M_PL_051,Mutisia decurrens,Sapromyza fulvicornis,Plant,Pollinator,6
+M_PL_051,Mutisia decurrens,Sephanoides galeritus,Plant,Pollinator,3
+M_PL_051,Mutisia decurrens,Vespula germanica,Plant,Pollinator,3
+M_PL_051,Ribes magellanicum,Allograpta hortensis,Plant,Pollinator,3
+M_PL_051,Ribes magellanicum,Colletes seminitidus,Plant,Pollinator,5
+M_PL_051,Ribes magellanicum,Trichophthalma amoena,Plant,Pollinator,70
+M_PL_051,Ribes magellanicum,Unidentified sp1 M_PL_051,Plant,Pollinator,3
+M_PL_051,Ribes magellanicum,Unidentified sp13 M_PL_051,Plant,Pollinator,1
+M_PL_051,Ribes magellanicum,Unidentified sp2 M_PL_051,Plant,Pollinator,8
+M_PL_051,Rosa eglanteria,Allograpta exotica,Plant,Pollinator,1
+M_PL_051,Rosa eglanteria,Allograpta hortensis,Plant,Pollinator,33
+M_PL_051,Rosa eglanteria,Bombus dahlbomii,Plant,Pollinator,24
+M_PL_051,Rosa eglanteria,Corynura sp1 M_PL_051,Plant,Pollinator,1
+M_PL_051,Rosa eglanteria,Diptera sp41 M_PL_051,Plant,Pollinator,1
+M_PL_051,Rosa eglanteria,Ocyptamus melanorrhinus,Plant,Pollinator,1
+M_PL_051,Rosa eglanteria,Phthiria sp1 M_PL_051,Plant,Pollinator,1
+M_PL_051,Rosa eglanteria,Platycheirus sp1 M_PL_051,Plant,Pollinator,10
+M_PL_051,Rosa eglanteria,Platycherius fenestratus,Plant,Pollinator,3
+M_PL_051,Rosa eglanteria,Ruizantheda mutabilis,Plant,Pollinator,10
+M_PL_051,Rosa eglanteria,Ruizantheda nigrocaerulea,Plant,Pollinator,3
+M_PL_051,Rosa eglanteria,Sapromyza fulvicornis,Plant,Pollinator,11
+M_PL_051,Rosa eglanteria,Syrphus octomaculatus,Plant,Pollinator,34
+M_PL_051,Rosa eglanteria,Trichophthalma jaffueli,Plant,Pollinator,1
+M_PL_051,Rosa eglanteria,Unidentified sp15 M_PL_051,Plant,Pollinator,3
+M_PL_051,Rosa eglanteria,Unidentified sp2 M_PL_051,Plant,Pollinator,3
+M_PL_051,Rosa eglanteria,Unidentified sp22 M_PL_051,Plant,Pollinator,1
+M_PL_051,Rosa eglanteria,Unidentified sp25 M_PL_051,Plant,Pollinator,2
+M_PL_051,Rosa eglanteria,Unidentified sp26 M_PL_051,Plant,Pollinator,1
+M_PL_051,Rosa eglanteria,Unidentified sp3 M_PL_051,Plant,Pollinator,7
+M_PL_051,Rosa eglanteria,Unidentified sp47 M_PL_051,Plant,Pollinator,1
+M_PL_051,Rosa eglanteria,Vespula germanica,Plant,Pollinator,2
+M_PL_051,Schinus patagonicus,Allograpta hortensis,Plant,Pollinator,43
+M_PL_051,Schinus patagonicus,Bombus dahlbomii,Plant,Pollinator,16
+M_PL_051,Schinus patagonicus,Camponotus sp1 M_PL_051,Plant,Pollinator,27
+M_PL_051,Schinus patagonicus,Coleoptera sp23 M_PL_051,Plant,Pollinator,1
+M_PL_051,Schinus patagonicus,Coleoptera sp33 M_PL_051,Plant,Pollinator,1
+M_PL_051,Schinus patagonicus,Coleoptera sp34 M_PL_051,Plant,Pollinator,1
+M_PL_051,Schinus patagonicus,Coleoptera sp8 M_PL_051,Plant,Pollinator,9
+M_PL_051,Schinus patagonicus,Diptera sp19 M_PL_051,Plant,Pollinator,3
+M_PL_051,Schinus patagonicus,Diptera sp28 M_PL_051,Plant,Pollinator,2
+M_PL_051,Schinus patagonicus,Manuelia postica,Plant,Pollinator,12
+M_PL_051,Schinus patagonicus,Platycheirus sp1 M_PL_051,Plant,Pollinator,16
+M_PL_051,Schinus patagonicus,Policana albopilosa,Plant,Pollinator,690
+M_PL_051,Schinus patagonicus,Ruizantheda mutabilis,Plant,Pollinator,240
+M_PL_051,Schinus patagonicus,Scaeva melanostoma,Plant,Pollinator,3
+M_PL_051,Schinus patagonicus,Syrphus octomaculatus,Plant,Pollinator,49
+M_PL_051,Schinus patagonicus,Trichophthalma amoena,Plant,Pollinator,3
+M_PL_051,Schinus patagonicus,Unidentified sp13 M_PL_051,Plant,Pollinator,2
+M_PL_051,Schinus patagonicus,Unidentified sp18 M_PL_051,Plant,Pollinator,3
+M_PL_051,Schinus patagonicus,Unidentified sp21 M_PL_051,Plant,Pollinator,3
+M_PL_051,Schinus patagonicus,Unidentified sp3 M_PL_051,Plant,Pollinator,1
+M_PL_051,Schinus patagonicus,Unidentified sp31 M_PL_051,Plant,Pollinator,1
+M_PL_051,Schinus patagonicus,Unidentified sp38 M_PL_051,Plant,Pollinator,1
+M_PL_051,Schinus patagonicus,Unidentified sp4 M_PL_051,Plant,Pollinator,15
+M_PL_051,Schinus patagonicus,Unidentified sp40 M_PL_051,Plant,Pollinator,1
+M_PL_051,Schinus patagonicus,Unidentified sp46 M_PL_051,Plant,Pollinator,1
+M_PL_051,Schinus patagonicus,Unidentified sp50 M_PL_051,Plant,Pollinator,1
+M_PL_051,Schinus patagonicus,Unidentified sp9 M_PL_051,Plant,Pollinator,10
+M_PL_051,Tristerix corymbosus,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_051,Tristerix corymbosus,Manuelia postica,Plant,Pollinator,4
+M_PL_051,Tristerix corymbosus,Sephanoides galeritus,Plant,Pollinator,1
+M_PL_051,Vicia nigricans,Bombus dahlbomii,Plant,Pollinator,469
+M_PL_051,Vicia nigricans,Bombus ruderatus,Plant,Pollinator,10
+M_PL_051,Vicia nigricans,Lepidoptera sp5 M_PL_051,Plant,Pollinator,16

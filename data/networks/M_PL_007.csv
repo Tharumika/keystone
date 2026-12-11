@@ -1,0 +1,86 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_007,Centaurea nigra,Apis mellifera,Plant,Pollinator,14
+M_PL_007,Centaurea nigra,Bombus hortorum,Plant,Pollinator,1
+M_PL_007,Centaurea nigra,Bombus lapidarius,Plant,Pollinator,469
+M_PL_007,Centaurea nigra,Bombus pascuorum,Plant,Pollinator,35
+M_PL_007,Centaurea nigra,Bombus pratorum,Plant,Pollinator,8
+M_PL_007,Centaurea nigra,Bombus terrestris/lucorum,Plant,Pollinator,8
+M_PL_007,Centaurea nigra,Bombus vestalis,Plant,Pollinator,12
+M_PL_007,Centaurea nigra,Calocoris bipunctatus,Plant,Pollinator,36
+M_PL_007,Centaurea nigra,Empis livida,Plant,Pollinator,11
+M_PL_007,Centaurea nigra,Episyrphus balteatus,Plant,Pollinator,8
+M_PL_007,Centaurea nigra,Eristalis tenax,Plant,Pollinator,3
+M_PL_007,Centaurea nigra,Helophilus sp1 M_PL_007,Plant,Pollinator,2
+M_PL_007,Centaurea nigra,Maniola jurtina,Plant,Pollinator,110
+M_PL_007,Centaurea nigra,Platycheirus sp1 M_PL_007,Plant,Pollinator,2
+M_PL_007,Centaurea nigra,Syrphus sp1 M_PL_007,Plant,Pollinator,7
+M_PL_007,Cerastium fontanum,Lycaena phlaeas ,Plant,Pollinator,1
+M_PL_007,Cirsium arvense,Bombus lapidarius,Plant,Pollinator,2
+M_PL_007,Cirsium arvense,Calocoris bipunctatus,Plant,Pollinator,1
+M_PL_007,Cirsium arvense,Empis livida,Plant,Pollinator,1
+M_PL_007,Cirsium arvense,Eriothrix rufomaculatus,Plant,Pollinator,3
+M_PL_007,Cirsium arvense,Maniola jurtina,Plant,Pollinator,6
+M_PL_007,Cirsium palustre,Bombus lapidarius,Plant,Pollinator,8
+M_PL_007,Cirsium palustre,Bombus pascuorum,Plant,Pollinator,3
+M_PL_007,Cirsium palustre,Bombus pratorum,Plant,Pollinator,4
+M_PL_007,Cirsium palustre,Bombus vestalis,Plant,Pollinator,8
+M_PL_007,Filipendula ulmaria,Bombus lapidarius,Plant,Pollinator,2
+M_PL_007,Filipendula ulmaria,Episyrphus balteatus,Plant,Pollinator,4
+M_PL_007,Filipendula ulmaria,Eristalis tenax,Plant,Pollinator,1
+M_PL_007,Filipendula ulmaria,Melanostoma sp1 M_PL_007,Plant,Pollinator,1
+M_PL_007,Filipendula ulmaria,Platycheirus sp1 M_PL_007,Plant,Pollinator,1
+M_PL_007,Filipendula ulmaria,Sphaerophoria sp1 M_PL_007,Plant,Pollinator,1
+M_PL_007,Filipendula ulmaria,Syrphus sp1 M_PL_007,Plant,Pollinator,2
+M_PL_007,Galium verum,Episyrphus balteatus,Plant,Pollinator,6
+M_PL_007,Galium verum,Sphaerophoria sp1 M_PL_007,Plant,Pollinator,2
+M_PL_007,Hypochoeris radicata,Bombus lapidarius,Plant,Pollinator,4
+M_PL_007,Hypochoeris radicata,Episyrphus balteatus,Plant,Pollinator,2
+M_PL_007,Hypochoeris radicata,Lasioglossum villosulum,Plant,Pollinator,1
+M_PL_007,Hypochoeris radicata,Syrphus sp1 M_PL_007,Plant,Pollinator,1
+M_PL_007,Lathyrus pratensis,Bombus pascuorum,Plant,Pollinator,4
+M_PL_007,Leucanthemum vulgare,Andrena chrysosceles,Plant,Pollinator,2
+M_PL_007,Leucanthemum vulgare,Bombus lapidarius,Plant,Pollinator,36
+M_PL_007,Leucanthemum vulgare,Bombus pratorum,Plant,Pollinator,5
+M_PL_007,Leucanthemum vulgare,Bombus terrestris/lucorum,Plant,Pollinator,5
+M_PL_007,Leucanthemum vulgare,Bombus vestalis,Plant,Pollinator,3
+M_PL_007,Leucanthemum vulgare,Empis livida,Plant,Pollinator,20
+M_PL_007,Leucanthemum vulgare,Eristalis nemorum,Plant,Pollinator,3
+M_PL_007,Leucanthemum vulgare,Eristalis tenax,Plant,Pollinator,9
+M_PL_007,Leucanthemum vulgare,Helophilus sp1 M_PL_007,Plant,Pollinator,10
+M_PL_007,Leucanthemum vulgare,Lucilia sp1 M_PL_007,Plant,Pollinator,4
+M_PL_007,Leucanthemum vulgare,Maniola jurtina,Plant,Pollinator,31
+M_PL_007,Leucanthemum vulgare,Melanostoma sp1 M_PL_007,Plant,Pollinator,2
+M_PL_007,Leucanthemum vulgare,Meliscaeva sp1 M_PL_007,Plant,Pollinator,1
+M_PL_007,Leucanthemum vulgare,Platycheirus sp1 M_PL_007,Plant,Pollinator,1
+M_PL_007,Leucanthemum vulgare,Pollenia sp1 M_PL_007,Plant,Pollinator,2
+M_PL_007,Leucanthemum vulgare,Sarcophaga sp1 M_PL_007,Plant,Pollinator,1
+M_PL_007,Leucanthemum vulgare,Scathophaga stercoraria,Plant,Pollinator,5
+M_PL_007,Leucanthemum vulgare,Sphaerophoria sp1 M_PL_007,Plant,Pollinator,2
+M_PL_007,Leucanthemum vulgare,Syrphus sp1 M_PL_007,Plant,Pollinator,2
+M_PL_007,Leucanthemum vulgare,Tropidia scitta,Plant,Pollinator,1
+M_PL_007,Leucanthemum vulgare,Volucella bombylans,Plant,Pollinator,1
+M_PL_007,Lotus corniculatus,Bombus lapidarius,Plant,Pollinator,3
+M_PL_007,Lotus corniculatus,Bombus pascuorum,Plant,Pollinator,2
+M_PL_007,Orchis morio,Bombus pascuorum,Plant,Pollinator,1
+M_PL_007,Orchis morio,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_007,Orchis morio,Sphaerophoria sp1 M_PL_007,Plant,Pollinator,1
+M_PL_007,Primula veris,Anthophora plumipes,Plant,Pollinator,5
+M_PL_007,Primula veris,Bombus lapidarius,Plant,Pollinator,1
+M_PL_007,Primula veris,Bombus terrestris/lucorum,Plant,Pollinator,1
+M_PL_007,Primula veris,Eristalis intricarius,Plant,Pollinator,1
+M_PL_007,Ranunculus acris,Andrena pubescens,Plant,Pollinator,1
+M_PL_007,Ranunculus acris,Bombus lapidarius,Plant,Pollinator,2
+M_PL_007,Ranunculus acris,Bombus pascuorum,Plant,Pollinator,1
+M_PL_007,Ranunculus acris,Cephus pygmaeus,Plant,Pollinator,1
+M_PL_007,Ranunculus acris,Cheilosia bergenstammi,Plant,Pollinator,4
+M_PL_007,Ranunculus acris,Helophilus sp1 M_PL_007,Plant,Pollinator,1
+M_PL_007,Ranunculus acris,Lasioglossum calceatum,Plant,Pollinator,1
+M_PL_007,Ranunculus acris,Maniola jurtina,Plant,Pollinator,1
+M_PL_007,Ranunculus acris,Melanostoma sp1 M_PL_007,Plant,Pollinator,1
+M_PL_007,Ranunculus acris,Meliscaeva sp1 M_PL_007,Plant,Pollinator,2
+M_PL_007,Ranunculus acris,Scathophaga stercoraria,Plant,Pollinator,2
+M_PL_007,Taraxacum officinale,Panameria tenebrata,Plant,Pollinator,1
+M_PL_007,Taraxacum officinale,Scathophaga stercoraria,Plant,Pollinator,1
+M_PL_007,Taraxacum officinale,Sphaerophoria sp1 M_PL_007,Plant,Pollinator,1
+M_PL_007,Trifolium dubium,Bombus lapidarius,Plant,Pollinator,1
+M_PL_007,Trifolium repens,Bombus pascuorum,Plant,Pollinator,2

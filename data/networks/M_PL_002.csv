@@ -1,0 +1,197 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_002,Acaena pinnatifida,Scaeva melanostom,Plant,Pollinator,1
+M_PL_002,Anarthrophyllum cumingii,Alloscirtetica rufitarsis,Plant,Pollinator,1
+M_PL_002,Anarthrophyllum cumingii,Centris cineraria,Plant,Pollinator,1
+M_PL_002,Anarthrophyllum cumingii,Gayella reedi,Plant,Pollinator,1
+M_PL_002,Anarthrophyllum cumingii,Hypodynerus sp2 M_PL_002,Plant,Pollinator,1
+M_PL_002,Anarthrophyllum cumingii,Megachile sp3 M_PL_002,Plant,Pollinator,1
+M_PL_002,Anarthrophyllum gayanum,Alloscirtetica sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Anarthrophyllum gayanum,Centris cineraria,Plant,Pollinator,1
+M_PL_002,Anarthrophyllum gayanum,Hymenoptera sp4 M_PL_002,Plant,Pollinator,1
+M_PL_002,Anarthrophyllum gayanum,Hypodynerus sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Anarthrophyllum gayanum,Pseudolucia chilensis,Plant,Pollinator,1
+M_PL_002,Astragalus curvicaulis,Alloscirtetica sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Astragalus curvicaulis,Caenohalictus sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Astragalus curvicaulis,Centris cineraria,Plant,Pollinator,1
+M_PL_002,Astragalus curvicaulis,Colletes fulvipes,Plant,Pollinator,1
+M_PL_002,Astragalus curvicaulis,Colletes sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Astragalus curvicaulis,Gayella reedi,Plant,Pollinator,1
+M_PL_002,Astragalus curvicaulis,Hypodynerus sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Astragalus curvicaulis,Megachile semirufa,Plant,Pollinator,1
+M_PL_002,Astragalus curvicaulis,Megachile sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Astragalus curvicaulis,Unidentified sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Azorella bolacina,Diptera sp2 M_PL_002,Plant,Pollinator,1
+M_PL_002,Azorella bolacina,Unidentified sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Azorella bolacina,Unidentified sp3 M_PL_002,Plant,Pollinator,1
+M_PL_002,Azorella monantha,Diptera sp2 M_PL_002,Plant,Pollinator,1
+M_PL_002,Azorella monantha,Habromyia lipoflava,Plant,Pollinator,1
+M_PL_002,Azorella monantha,Prosopochaeta sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Azorella monantha,Unidentified sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Azorella monantha,Unidentified sp3 M_PL_002,Plant,Pollinator,1
+M_PL_002,Berberis empetrifolia,Caenohalictus sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Berberis empetrifolia,Lyophlaeba lugubris,Plant,Pollinator,1
+M_PL_002,Berberis empetrifolia,Unidentified sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Berberis empetrifolia,Unidentified sp6 M_PL_002,Plant,Pollinator,1
+M_PL_002,Calandrinia affinis,Caenohalictus sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Calandrinia affinis,Diptera sp2 M_PL_002,Plant,Pollinator,1
+M_PL_002,Calandrinia affinis,Habromyia lipoflava,Plant,Pollinator,1
+M_PL_002,Calandrinia affinis,Hymenoptera sp4 M_PL_002,Plant,Pollinator,1
+M_PL_002,Calandrinia affinis,Hypodynerus sp2 M_PL_002,Plant,Pollinator,1
+M_PL_002,Calandrinia affinis,Phulia nymphula,Plant,Pollinator,1
+M_PL_002,Calandrinia affinis,Prosopochaeta sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Calandrinia affinis,Scaeva melanostom,Plant,Pollinator,1
+M_PL_002,Calandrinia affinis,Unidentified sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Calandrinia affinis,Unidentified sp14 M_PL_002,Plant,Pollinator,1
+M_PL_002,Calandrinia affinis,Unidentified sp16 M_PL_002,Plant,Pollinator,1
+M_PL_002,Calandrinia affinis,Unidentified sp9 M_PL_002,Plant,Pollinator,1
+M_PL_002,Calandrinia affinis,Villa hypoxantha,Plant,Pollinator,1
+M_PL_002,Calandrinia dianthoides,Diptera sp2 M_PL_002,Plant,Pollinator,1
+M_PL_002,Calandrinia sericea,Scaeva melanostom,Plant,Pollinator,1
+M_PL_002,Calandrinia sericea,Unidentified sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Calceolaria arachnoides,Centris nigerrima,Plant,Pollinator,1
+M_PL_002,Calceolaria biflora,Centris cana,Plant,Pollinator,1
+M_PL_002,Calceolaria biflora,Centris nigerrima,Plant,Pollinator,1
+M_PL_002,Cardamine nivalis,Diptera sp2 M_PL_002,Plant,Pollinator,1
+M_PL_002,Cerastium arvense,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_002,Cerastium arvense,Caenohalictus sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Cerastium arvense,Faunula leucoglene,Plant,Pollinator,1
+M_PL_002,Cerastium arvense,Hypodynerus sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Cerastium arvense,Unidentified sp5 M_PL_002,Plant,Pollinator,1
+M_PL_002,Cerastium arvense,Unidentified sp6 M_PL_002,Plant,Pollinator,1
+M_PL_002,Cerastium arvense,Vibrissomyia sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Cerastium arvense,Villa gayi,Plant,Pollinator,1
+M_PL_002,Cerastium arvense,Villa verdensis,Plant,Pollinator,1
+M_PL_002,Cerastium arvense,Yramea modesta,Plant,Pollinator,1
+M_PL_002,Cerastium montioides,Vibrissomyia sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Cerastium montioides,Yramea modesta,Plant,Pollinator,1
+M_PL_002,Chaetanthera apiculata ,Lepidoptera sp7 M_PL_002,Plant,Pollinator,1
+M_PL_002,Chaetanthera euphrasioides,Caenohalictus sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Chaetanthera euphrasioides,Dasybasis sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Chaetanthera euphrasioides,Scaeva melanostom,Plant,Pollinator,1
+M_PL_002,Chaetanthera euphrasioides,Unidentified sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Chaetanthera euphrasioides,Vibrissomyia sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Chaetanthera euphrasioides,Villa arenari,Plant,Pollinator,1
+M_PL_002,Chaetanthera euphrasioides,Villa flavicura,Plant,Pollinator,1
+M_PL_002,Chaetanthera euphrasioides,Villa gayi,Plant,Pollinator,1
+M_PL_002,Chaetanthera euphrasioides,Villa hypoxantha,Plant,Pollinator,1
+M_PL_002,Chaetanthera euphrasioides,Villa verdensis,Plant,Pollinator,1
+M_PL_002,Chaetanthera pusilla,Etcheverrius chilensis,Plant,Pollinator,1
+M_PL_002,Chaetanthera pusilla,Spathipalpus philippii,Plant,Pollinator,1
+M_PL_002,Chaetanthera pusilla,Tatochila sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Chuquiraga oppositifolia,Andinus venustus,Plant,Pollinator,1
+M_PL_002,Chuquiraga oppositifolia,Auca coctei,Plant,Pollinator,1
+M_PL_002,Chuquiraga oppositifolia,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_002,Chuquiraga oppositifolia,Diptera sp2 M_PL_002,Plant,Pollinator,1
+M_PL_002,Chuquiraga oppositifolia,Etcheverrius chilensis,Plant,Pollinator,1
+M_PL_002,Chuquiraga oppositifolia,Unidentified sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Discaria nana,Ateloglutus sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Discaria nana,Habromyia lipoflava,Plant,Pollinator,1
+M_PL_002,Discaria nana,Lepidoptera sp7 M_PL_002,Plant,Pollinator,1
+M_PL_002,Discaria nana,Prosopochaeta sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Discaria nana,Unidentified sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Discaria nana,Unidentified sp3 M_PL_002,Plant,Pollinator,1
+M_PL_002,Erigeron andicola,Villa sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Euphorbia portulacoides,Diptera sp2 M_PL_002,Plant,Pollinator,1
+M_PL_002,Euphorbia portulacoides,Scaeva melanostom,Plant,Pollinator,1
+M_PL_002,Euphorbia portulacoides,Unidentified sp12 M_PL_002,Plant,Pollinator,1
+M_PL_002,Euphorbia portulacoides,Unidentified sp3 M_PL_002,Plant,Pollinator,1
+M_PL_002,Euphorbia portulacoides,Unidentified sp6 M_PL_002,Plant,Pollinator,1
+M_PL_002,Laretia acaulis,Diptera sp2 M_PL_002,Plant,Pollinator,1
+M_PL_002,Laretia acaulis,Habromyia lipoflava,Plant,Pollinator,1
+M_PL_002,Laretia acaulis,Prosopochaeta caliginosa,Plant,Pollinator,1
+M_PL_002,Laretia acaulis,Scaeva melanostom,Plant,Pollinator,1
+M_PL_002,Laretia acaulis,Unidentified sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Laretia acaulis,Unidentified sp3 M_PL_002,Plant,Pollinator,1
+M_PL_002,Loasa caespitosa,Anthidium sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Loasa caespitosa,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_002,Loasa caespitosa,Megachile sp2 M_PL_002,Plant,Pollinator,1
+M_PL_002,Loasa caespitosa,Megachile sp4 M_PL_002,Plant,Pollinator,1
+M_PL_002,Loasa caespitosa,Megachile sp5 M_PL_002,Plant,Pollinator,1
+M_PL_002,Mutisia sinuata,Auca coctei,Plant,Pollinator,1
+M_PL_002,Mutisia sinuata,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_002,Nassauvia axillaris,Hypodynerus sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Nassauvia axillaris,Lyophlaeba lugubris,Plant,Pollinator,1
+M_PL_002,Nassauvia axillaris,Unidentified sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Nassauvia axillaris,Unidentified sp5 M_PL_002,Plant,Pollinator,1
+M_PL_002,Nassauvia heterophylla,Unidentified sp10 M_PL_002,Plant,Pollinator,1
+M_PL_002,Nassauvia heterophylla,Unidentified sp3 M_PL_002,Plant,Pollinator,1
+M_PL_002,Nassauvia heterophylla,Unidentified sp5 M_PL_002,Plant,Pollinator,1
+M_PL_002,Nassauvia heterophylla,Villa semifuscata,Plant,Pollinator,1
+M_PL_002,Nassauvia heterophylla,Villa verdensis,Plant,Pollinator,1
+M_PL_002,Nassauvia pungens,Coleoptera sp8 M_PL_002,Plant,Pollinator,1
+M_PL_002,Nothoscordum andinum,Hypodynerus sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Oxalis cinerea,Coleoptera sp8 M_PL_002,Plant,Pollinator,1
+M_PL_002,Oxalis cinerea,Hymenoptera sp4 M_PL_002,Plant,Pollinator,1
+M_PL_002,Oxalis compacta,Andinus venustus,Plant,Pollinator,1
+M_PL_002,Oxalis compacta,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_002,Oxalis compacta,Faunula leucoglene,Plant,Pollinator,1
+M_PL_002,Oxalis compacta,Habromyia lipoflava,Plant,Pollinator,1
+M_PL_002,Oxalis compacta,Lepidoptera sp7 M_PL_002,Plant,Pollinator,1
+M_PL_002,Oxalis compacta,Megachile sp2 M_PL_002,Plant,Pollinator,1
+M_PL_002,Oxalis compacta,Phulia nymphula,Plant,Pollinator,1
+M_PL_002,Oxalis compacta,Prosopochaeta caliginosa,Plant,Pollinator,1
+M_PL_002,Oxalis compacta,Tatochila mercedis,Plant,Pollinator,1
+M_PL_002,Oxalis compacta,Unidentified sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Oxalis compacta,Yramea lathonoides,Plant,Pollinator,1
+M_PL_002,Oxalis compacta,Yramea modesta,Plant,Pollinator,1
+M_PL_002,Oxalis geminata,Coleoptera sp8 M_PL_002,Plant,Pollinator,1
+M_PL_002,Oxalis geminata,Diptera sp2 M_PL_002,Plant,Pollinator,1
+M_PL_002,Oxalis geminata,Hymenoptera sp4 M_PL_002,Plant,Pollinator,1
+M_PL_002,Ranunculus peduncularis,Caenohalictus sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Ranunculus peduncularis,Diptera sp2 M_PL_002,Plant,Pollinator,1
+M_PL_002,Sanicula graveolens,Diptera sp2 M_PL_002,Plant,Pollinator,1
+M_PL_002,Sanicula graveolens,Prosopochaeta caliginosa,Plant,Pollinator,1
+M_PL_002,Sanicula graveolens,Scaeva melanostom,Plant,Pollinator,1
+M_PL_002,Sanicula graveolens,Unidentified sp9 M_PL_002,Plant,Pollinator,1
+M_PL_002,Senecio bustillosianus,Andinus venustus,Plant,Pollinator,1
+M_PL_002,Senecio bustillosianus,Anthidium funereum,Plant,Pollinator,1
+M_PL_002,Senecio bustillosianus,Auca coctei,Plant,Pollinator,1
+M_PL_002,Senecio bustillosianus,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_002,Senecio bustillosianus,Lyophlaeba lugubris,Plant,Pollinator,1
+M_PL_002,Senecio bustillosianus,Megachile semirufa,Plant,Pollinator,1
+M_PL_002,Senecio bustillosianus,Megachile sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Senecio bustillosianus,Unidentified sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Senecio bustillosianus,Unidentified sp6 M_PL_002,Plant,Pollinator,1
+M_PL_002,Senecio bustillosianus,Villa sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Senecio erucaeformis,Andinus venustus,Plant,Pollinator,1
+M_PL_002,Senecio erucaeformis,Anthidium funereum,Plant,Pollinator,1
+M_PL_002,Senecio erucaeformis,Auca coctei,Plant,Pollinator,1
+M_PL_002,Senecio erucaeformis,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_002,Senecio erucaeformis,Caenohalictus sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Senecio erucaeformis,Chilicola sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Senecio erucaeformis,Diptera sp2 M_PL_002,Plant,Pollinator,1
+M_PL_002,Senecio erucaeformis,Hypodynerus sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Senecio erucaeformis,Hypodynerus sp3 M_PL_002,Plant,Pollinator,1
+M_PL_002,Senecio erucaeformis,Megachile semirufa,Plant,Pollinator,1
+M_PL_002,Senecio erucaeformis,Megachile sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Senecio erucaeformis,Pseudolucia chilensis,Plant,Pollinator,1
+M_PL_002,Senecio erucaeformis,Unidentified sp11 M_PL_002,Plant,Pollinator,1
+M_PL_002,Senecio erucaeformis,Villa sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Senecio francisci,Auca coctei,Plant,Pollinator,1
+M_PL_002,Senecio francisci,Etcheverrius chilensis,Plant,Pollinator,1
+M_PL_002,Senecio francisci,Unidentified sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Senecio francisci,Unidentified sp3 M_PL_002,Plant,Pollinator,1
+M_PL_002,Senecio francisci,Villa verdensis,Plant,Pollinator,1
+M_PL_002,Senecio francisci,Yramea modesta,Plant,Pollinator,1
+M_PL_002,Senecio sp1 M_PL_002,Anthidium funereum,Plant,Pollinator,1
+M_PL_002,Senecio sp1 M_PL_002,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_002,Senecio sp1 M_PL_002,Diptera sp2 M_PL_002,Plant,Pollinator,1
+M_PL_002,Senecio sp1 M_PL_002,Etcheverrius chilensis,Plant,Pollinator,1
+M_PL_002,Senecio sp1 M_PL_002,Faunula leucoglene,Plant,Pollinator,1
+M_PL_002,Senecio sp1 M_PL_002,Pseudolucia chilensis,Plant,Pollinator,1
+M_PL_002,Senecio sp1 M_PL_002,Scaeva melanostom,Plant,Pollinator,1
+M_PL_002,Senecio sp1 M_PL_002,Unidentified sp10 M_PL_002,Plant,Pollinator,1
+M_PL_002,Senecio sp1 M_PL_002,Unidentified sp3 M_PL_002,Plant,Pollinator,1
+M_PL_002,Senecio sp1 M_PL_002,Unidentified sp5 M_PL_002,Plant,Pollinator,1
+M_PL_002,Senecio sp1 M_PL_002,Villa sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Stenodraba stenophylla,Diptera sp2 M_PL_002,Plant,Pollinator,1
+M_PL_002,Stenodraba stenophylla,Unidentified sp15 M_PL_002,Plant,Pollinator,1
+M_PL_002,Tristagma bivalve,Unidentified sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Tropaeolum polyph,Anthidium sp1 M_PL_002,Plant,Pollinator,1
+M_PL_002,Tropaeolum polyph,Megachile sp2 M_PL_002,Plant,Pollinator,1
+M_PL_002,Tropaeolum polyph,Scaeva melanostom,Plant,Pollinator,1
+M_PL_002,Tropaeolum polyph,Unidentified sp13 M_PL_002,Plant,Pollinator,1
+M_PL_002,Tropaeolum polyph,Yramea modesta,Plant,Pollinator,1
+M_PL_002,Viola philippii,Yramea modesta,Plant,Pollinator,1
+M_PL_002,Werneria pygmaea,Diptera sp2 M_PL_002,Plant,Pollinator,1
+M_PL_002,Werneria pygmaea,Unidentified sp1 M_PL_002,Plant,Pollinator,1

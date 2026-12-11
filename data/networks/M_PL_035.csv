@@ -1,0 +1,179 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_035,Alternanthera ficoidea,Apis mellifera,Plant,Pollinator,1
+M_PL_035,Alternanthera ficoidea,Thysanoptera sp2 M_PL_035,Plant,Pollinator,1
+M_PL_035,Alternanthera ficoidea,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Argythamnia candicans,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Ascleptas curassavica,Danaus gilippus,Plant,Pollinator,1
+M_PL_035,Ascleptas curassavica,Oncopeltus piltus,Plant,Pollinator,1
+M_PL_035,Avicennia germinans,Apis mellifera,Plant,Pollinator,1
+M_PL_035,Bauhinia divaricata,Apis mellifera,Plant,Pollinator,1
+M_PL_035,Bauhinia divaricata,Eristalis vinatorum,Plant,Pollinator,1
+M_PL_035,Bauhinia divaricata,Papilio polydamas,Plant,Pollinator,1
+M_PL_035,Bauhinia divaricata,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Blechum pyramidatum,Agraulis vanillae,Plant,Pollinator,1
+M_PL_035,Blechum pyramidatum,Oncopeltus piltus,Plant,Pollinator,1
+M_PL_035,Blechum pyramidatum,Papilio polydamas,Plant,Pollinator,1
+M_PL_035,Blechum pyramidatum,Polygonus leo,Plant,Pollinator,1
+M_PL_035,Blechum pyramidatum,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Borreria laevis,Apis mellifera,Plant,Pollinator,1
+M_PL_035,Borreria laevis,Eristalis vinatorum,Plant,Pollinator,1
+M_PL_035,Borreria laevis,Eurema sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Borreria laevis,Exomalopsis sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Borreria laevis,Junonia sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Borreria laevis,Leptotes cassius,Plant,Pollinator,1
+M_PL_035,Borreria laevis,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Bourreria succulenta,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Broughtonia sanguinea,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Bunchosia media,Centris dirrhoda,Plant,Pollinator,1
+M_PL_035,Bunchosia media,Centris sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Bursera simaruba ,Apis mellifera,Plant,Pollinator,1
+M_PL_035,Bursera simaruba ,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Bursera simaruba ,Xylocopa sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Byrsonia coriacea,Unidentified sp4 M_PL_035,Plant,Pollinator,1
+M_PL_035,Capparis ferruginea,Apis mellifera,Plant,Pollinator,1
+M_PL_035,Capraria biflora,Apis mellifera,Plant,Pollinator,1
+M_PL_035,Capraria biflora,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Capraria biflora,Unidentified sp3 M_PL_035,Plant,Pollinator,1
+M_PL_035,Cassia occidentalis,Coleoptera sp5 M_PL_035,Plant,Pollinator,1
+M_PL_035,Cassia occidentalis,Coleoptera sp6 M_PL_035,Plant,Pollinator,1
+M_PL_035,Cassia occidentalis,Euglossa cordata,Plant,Pollinator,1
+M_PL_035,Cassia occidentalis,Unidentified sp4 M_PL_035,Plant,Pollinator,1
+M_PL_035,Cassia sp1 M_PL_035,Coleoptera sp5 M_PL_035,Plant,Pollinator,1
+M_PL_035,Cassia sp1 M_PL_035,Coleoptera sp6 M_PL_035,Plant,Pollinator,1
+M_PL_035,Cassia sp1 M_PL_035,Euglossa cordata,Plant,Pollinator,1
+M_PL_035,Cassia sp1 M_PL_035,Unidentified sp4 M_PL_035,Plant,Pollinator,1
+M_PL_035,Cissus sicycoides,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Conocarpus erectus,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Conocarpus erectus,Unidentified sp3 M_PL_035,Plant,Pollinator,1
+M_PL_035,Cordia brownei,Thysanoptera sp2 M_PL_035,Plant,Pollinator,1
+M_PL_035,Cordia brownei,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Cordia gerascanthus,Apis mellifera,Plant,Pollinator,1
+M_PL_035,Cordia gerascanthus,Coereba flaveola ,Plant,Pollinator,1
+M_PL_035,Cordia gerascanthus,Dielis dorsata,Plant,Pollinator,1
+M_PL_035,Cordia gerascanthus,Mellisuga humilis,Plant,Pollinator,1
+M_PL_035,Cordia gerascanthus,Papilio polydamas,Plant,Pollinator,1
+M_PL_035,Cordia gerascanthus,Urbanus proteus,Plant,Pollinator,1
+M_PL_035,Cordia globosa,Apis mellifera,Plant,Pollinator,1
+M_PL_035,Cordia globosa,Dielis dorsata,Plant,Pollinator,1
+M_PL_035,Cordia globosa,Diptera sp8 M_PL_035,Plant,Pollinator,1
+M_PL_035,Cordia globosa,Eristalis vinatorum,Plant,Pollinator,1
+M_PL_035,Cordia globosa,Junonia sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Cordia globosa,Mellisuga humilis,Plant,Pollinator,1
+M_PL_035,Cordia globosa,Microbembex monadonta,Plant,Pollinator,1
+M_PL_035,Cordia globosa,Polygonus leo,Plant,Pollinator,1
+M_PL_035,Cordia globosa,Thysanoptera sp2 M_PL_035,Plant,Pollinator,1
+M_PL_035,Cordia globosa,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Cordia globosa,Unidentified sp3 M_PL_035,Plant,Pollinator,1
+M_PL_035,Cordia sebestena,Coereba flaveola ,Plant,Pollinator,1
+M_PL_035,Cordia sebestena,Phoebis sennae,Plant,Pollinator,1
+M_PL_035,Cordia sebestena,Trochilus polytmus,Plant,Pollinator,1
+M_PL_035,Cordia sebestena,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Crotalaria verrucosa,Centris sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Crotalaria verrucosa,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Ehretia tinifolia,Apis mellifera,Plant,Pollinator,1
+M_PL_035,Ehretia tinifolia,Oncopeltus piltus,Plant,Pollinator,1
+M_PL_035,Ehretia tinifolia,Thysanoptera sp2 M_PL_035,Plant,Pollinator,1
+M_PL_035,Ehretia tinifolia,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Eupatorium odoratum,Dielis dorsata,Plant,Pollinator,1
+M_PL_035,Eupatorium odoratum,Hylephila phyleus,Plant,Pollinator,1
+M_PL_035,Eupatorium odoratum,Microbembex monadonta,Plant,Pollinator,1
+M_PL_035,Eupatorium odoratum,Oncopeltus piltus,Plant,Pollinator,1
+M_PL_035,Eupatorium odoratum,Thysanoptera sp2 M_PL_035,Plant,Pollinator,1
+M_PL_035,Eupatorium odoratum,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Euphorbia heterophylla,Coleoptera sp5 M_PL_035,Plant,Pollinator,1
+M_PL_035,Euphorbia hyssopifolia,Unidentified sp3 M_PL_035,Plant,Pollinator,1
+M_PL_035,Evolvulus nummularius,Apis mellifera,Plant,Pollinator,1
+M_PL_035,Evolvulus nummularius,Strymon columella,Plant,Pollinator,1
+M_PL_035,Evolvulus nummularius,Thysanoptera sp2 M_PL_035,Plant,Pollinator,1
+M_PL_035,Guazuma ulmifolia,Thysanoptera sp2 M_PL_035,Plant,Pollinator,1
+M_PL_035,Guazuma ulmifolia,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Indigofera tinctoria,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Indigofera tinctoria,Unidentified sp3 M_PL_035,Plant,Pollinator,1
+M_PL_035,Ipomoea acuminata,Thysanoptera sp2 M_PL_035,Plant,Pollinator,1
+M_PL_035,Ipomoea acuminata,Trochilus polytmus,Plant,Pollinator,1
+M_PL_035,Ipomoea acuminata,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Ipomoea tiliacea,Dielis dorsata,Plant,Pollinator,1
+M_PL_035,Jacquinia arborea,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Lantana camara,Papilio polydamas,Plant,Pollinator,1
+M_PL_035,Lantana involucrata,Apis mellifera,Plant,Pollinator,1
+M_PL_035,Lantana involucrata,Dielis dorsata,Plant,Pollinator,1
+M_PL_035,Lantana involucrata,Thysanoptera sp2 M_PL_035,Plant,Pollinator,1
+M_PL_035,Lantana involucrata,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Lippia nodiflora,Thysanoptera sp2 M_PL_035,Plant,Pollinator,1
+M_PL_035,Malpighia glabra,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Melochia nodiflora,Anartia jatrophae,Plant,Pollinator,1
+M_PL_035,Melochia nodiflora,Junonia sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Melochia nodiflora,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Merremia umbellata,Mellisuga humilis,Plant,Pollinator,1
+M_PL_035,Merremia umbellata,Phoebis sennae,Plant,Pollinator,1
+M_PL_035,Mikania micrantha,Apis mellifera,Plant,Pollinator,1
+M_PL_035,Mikania micrantha,Dielis dorsata,Plant,Pollinator,1
+M_PL_035,Mikania micrantha,Eristalis vinatorum,Plant,Pollinator,1
+M_PL_035,Mikania micrantha,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Mimosa pudica,Exomalopsis sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Momordica charantia ,Thysanoptera sp2 M_PL_035,Plant,Pollinator,1
+M_PL_035,Morinda royoc,Apis mellifera,Plant,Pollinator,1
+M_PL_035,Morinda royoc,Ascia josephina,Plant,Pollinator,1
+M_PL_035,Morinda royoc,Centris dirrhoda,Plant,Pollinator,1
+M_PL_035,Morinda royoc,Culex sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Morinda royoc,Dielis dorsata,Plant,Pollinator,1
+M_PL_035,Morinda royoc,Mellisuga humilis,Plant,Pollinator,1
+M_PL_035,Morinda royoc,Papilio polydamas,Plant,Pollinator,1
+M_PL_035,Morinda royoc,Trochilus polytmus,Plant,Pollinator,1
+M_PL_035,Morinda royoc,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Philoxerus vermicularis,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Physalis angulata,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Piscidia piscipula,Apis mellifera,Plant,Pollinator,1
+M_PL_035,Piscidia piscipula,Coereba flaveola ,Plant,Pollinator,1
+M_PL_035,Piscidia piscipula,Leptotes cassius,Plant,Pollinator,1
+M_PL_035,Piscidia piscipula,Mellisuga humilis,Plant,Pollinator,1
+M_PL_035,Piscidia piscipula,Thysanoptera sp2 M_PL_035,Plant,Pollinator,1
+M_PL_035,Piscidia piscipula,Trochilus polytmus,Plant,Pollinator,1
+M_PL_035,Piscidia piscipula,Unidentified sp3 M_PL_035,Plant,Pollinator,1
+M_PL_035,Piscidia piscipula,Unidentified sp4 M_PL_035,Plant,Pollinator,1
+M_PL_035,Rhabdadenia biflora,Thysanoptera sp2 M_PL_035,Plant,Pollinator,1
+M_PL_035,Sarcostemma clausum,Apis mellifera,Plant,Pollinator,1
+M_PL_035,Sesuvium portulacastrum,Exomalopsis sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Solanum erianthum,Euglossa cordata,Plant,Pollinator,1
+M_PL_035,Solanum havanense,Euglossa cordata,Plant,Pollinator,1
+M_PL_035,Solanum torvum,Thysanoptera sp2 M_PL_035,Plant,Pollinator,1
+M_PL_035,Spilanthes urens,Agraulis vanillae,Plant,Pollinator,1
+M_PL_035,Spilanthes urens,Anartia jatrophae,Plant,Pollinator,1
+M_PL_035,Spilanthes urens,Apis mellifera,Plant,Pollinator,1
+M_PL_035,Spilanthes urens,Danaus gilippus,Plant,Pollinator,1
+M_PL_035,Spilanthes urens,Dielis dorsata,Plant,Pollinator,1
+M_PL_035,Spilanthes urens,Eristalis vinatorum,Plant,Pollinator,1
+M_PL_035,Spilanthes urens,Eurema sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Spilanthes urens,Exomalopsis sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Spilanthes urens,Junonia sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Spilanthes urens,Leptotes cassius,Plant,Pollinator,1
+M_PL_035,Spilanthes urens,Papilio polydamas,Plant,Pollinator,1
+M_PL_035,Spilanthes urens,Strymon columella,Plant,Pollinator,1
+M_PL_035,Spilanthes urens,Urbanus proteus,Plant,Pollinator,1
+M_PL_035,Stachytarpheta jamaicensis,Agraulis vanillae,Plant,Pollinator,1
+M_PL_035,Stachytarpheta jamaicensis,Anartia jatrophae,Plant,Pollinator,1
+M_PL_035,Stachytarpheta jamaicensis,Apis mellifera,Plant,Pollinator,1
+M_PL_035,Stachytarpheta jamaicensis,Ascia josephina,Plant,Pollinator,1
+M_PL_035,Stachytarpheta jamaicensis,Danaus eresimus,Plant,Pollinator,1
+M_PL_035,Stachytarpheta jamaicensis,Danaus gilippus,Plant,Pollinator,1
+M_PL_035,Stachytarpheta jamaicensis,Junonia sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Stachytarpheta jamaicensis,Mellisuga humilis,Plant,Pollinator,1
+M_PL_035,Stachytarpheta jamaicensis,Papilio polydamas,Plant,Pollinator,1
+M_PL_035,Stachytarpheta jamaicensis,Phoebis sennae,Plant,Pollinator,1
+M_PL_035,Stachytarpheta jamaicensis,Polygonus leo,Plant,Pollinator,1
+M_PL_035,Stachytarpheta jamaicensis,Urbanus proteus,Plant,Pollinator,1
+M_PL_035,Stylosanthes hamata,Thysanoptera sp2 M_PL_035,Plant,Pollinator,1
+M_PL_035,Thunbergia fragrans,Thysanoptera sp2 M_PL_035,Plant,Pollinator,1
+M_PL_035,Thunbergia fragrans,Unidentified sp3 M_PL_035,Plant,Pollinator,1
+M_PL_035,Tribulus cistoides,Apis mellifera,Plant,Pollinator,1
+M_PL_035,Turnera ulmifolia,Trochilus polytmus,Plant,Pollinator,1
+M_PL_035,Turnera ulmifolia,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Urechites lutea,Thysanoptera sp2 M_PL_035,Plant,Pollinator,1
+M_PL_035,Urechites lutea,Trochilus polytmus,Plant,Pollinator,1
+M_PL_035,Urechites lutea,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Urechites lutea,Unidentified sp3 M_PL_035,Plant,Pollinator,1
+M_PL_035,Vernonia cinerea,Eurema sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Waltheria indica,Microbembex monadonta,Plant,Pollinator,1
+M_PL_035,Waltheria indica,Polygonus leo,Plant,Pollinator,1
+M_PL_035,Waltheria indica,Unidentified sp1 M_PL_035,Plant,Pollinator,1
+M_PL_035,Waltheria indica,Unidentified sp7 M_PL_035,Plant,Pollinator,1

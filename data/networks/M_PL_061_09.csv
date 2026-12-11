@@ -1,0 +1,16 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_09,Cinnamomum verum,Hymenoptera sp4 M_PL_092,Plant,Pollinator,8
+M_PL_061_09,Dillenia ferruginea,Apis mellifera,Plant,Pollinator,2
+M_PL_061_09,Erythroxylum sechellarum,Diptera sp1 M_PL_092,Plant,Pollinator,4
+M_PL_061_09,Erythroxylum sechellarum,Hymenoptera sp4 M_PL_092,Plant,Pollinator,2
+M_PL_061_09,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,8
+M_PL_061_09,Erythroxylum sechellarum,Lygistorrhina sp1 M_PL_092,Plant,Pollinator,1
+M_PL_061_09,Memecylon eleagni,Apis mellifera,Plant,Pollinator,3
+M_PL_061_09,Memecylon eleagni,Cratopus aurostriatus,Plant,Pollinator,1
+M_PL_061_09,Memecylon eleagni,Eristalinus vicarians,Plant,Pollinator,1
+M_PL_061_09,Memecylon eleagni,Lasioglossum mahense,Plant,Pollinator,2
+M_PL_061_09,Memecylon eleagni,Unidentified sp3 M_PL_092,Plant,Pollinator,1
+M_PL_061_09,Roscheria melanochaetes,Diptera sp1 M_PL_092,Plant,Pollinator,2
+M_PL_061_09,Soulamea terminaloides,Amblypsilopus sp1 M_PL_092,Plant,Pollinator,1
+M_PL_061_09,Soulamea terminaloides,Lygistorrhina sp1 M_PL_092,Plant,Pollinator,1
+M_PL_061_09,Soulamea terminaloides,Unidentified sp2 M_PL_092,Plant,Pollinator,1

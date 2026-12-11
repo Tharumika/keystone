@@ -1,0 +1,80 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_038,Angelica sylvestris,Anaspis rufilabris ,Plant,Pollinator,1
+M_PL_038,Angelica sylvestris,Aphantopus hyperantus,Plant,Pollinator,1
+M_PL_038,Angelica sylvestris,Byturus aestivus,Plant,Pollinator,1
+M_PL_038,Angelica sylvestris,Chrysogaster solstitialis,Plant,Pollinator,1
+M_PL_038,Angelica sylvestris,Crambus pratella,Plant,Pollinator,1
+M_PL_038,Angelica sylvestris,Dasytes plumbeus ,Plant,Pollinator,1
+M_PL_038,Angelica sylvestris,Epuraea depressa Illiger,Plant,Pollinator,1
+M_PL_038,Angelica sylvestris,Grammoptera ruficornis ,Plant,Pollinator,1
+M_PL_038,Angelica sylvestris,Leptura rubra,Plant,Pollinator,1
+M_PL_038,Angelica sylvestris,Meligethes sp1 M_PL_038,Plant,Pollinator,1
+M_PL_038,Angelica sylvestris,Unidentified sp1 M_PL_038,Plant,Pollinator,1
+M_PL_038,Angelica sylvestris,Unidentified sp10 M_PL_038,Plant,Pollinator,1
+M_PL_038,Angelica sylvestris,Unidentified sp2 M_PL_038,Plant,Pollinator,1
+M_PL_038,Angelica sylvestris,Unidentified sp3 M_PL_038,Plant,Pollinator,1
+M_PL_038,Angelica sylvestris,Unidentified sp5 M_PL_038,Plant,Pollinator,1
+M_PL_038,Angelica sylvestris,Unidentified sp8 M_PL_038,Plant,Pollinator,1
+M_PL_038,Angelica sylvestris,Volucella pellucens,Plant,Pollinator,1
+M_PL_038,Chaerophyllum temulentum,Anaspis flava,Plant,Pollinator,1
+M_PL_038,Chaerophyllum temulentum,Anaspis rufilabris ,Plant,Pollinator,1
+M_PL_038,Chaerophyllum temulentum,Apocrita sp1 M_PL_038,Plant,Pollinator,1
+M_PL_038,Chaerophyllum temulentum,Chrysogaster solstitialis,Plant,Pollinator,1
+M_PL_038,Chaerophyllum temulentum,Crambus pratella,Plant,Pollinator,1
+M_PL_038,Chaerophyllum temulentum,Dasytes plumbeus ,Plant,Pollinator,1
+M_PL_038,Chaerophyllum temulentum,Leptura rubra,Plant,Pollinator,1
+M_PL_038,Chaerophyllum temulentum,Meligethes sp1 M_PL_038,Plant,Pollinator,1
+M_PL_038,Chaerophyllum temulentum,Nemophora degeerella,Plant,Pollinator,1
+M_PL_038,Chaerophyllum temulentum,Unidentified sp1 M_PL_038,Plant,Pollinator,1
+M_PL_038,Chaerophyllum temulentum,Unidentified sp14 M_PL_038,Plant,Pollinator,1
+M_PL_038,Chaerophyllum temulentum,Unidentified sp2 M_PL_038,Plant,Pollinator,1
+M_PL_038,Chaerophyllum temulentum,Unidentified sp3 M_PL_038,Plant,Pollinator,1
+M_PL_038,Chaerophyllum temulentum,Unidentified sp5 M_PL_038,Plant,Pollinator,1
+M_PL_038,Chaerophyllum temulentum,Unidentified sp6 M_PL_038,Plant,Pollinator,1
+M_PL_038,Geranium robertianum,Adscita statices,Plant,Pollinator,1
+M_PL_038,Geranium robertianum,Bombus hortorum,Plant,Pollinator,1
+M_PL_038,Geranium robertianum,Byturus aestivus,Plant,Pollinator,1
+M_PL_038,Geranium robertianum,Olibrus aeneus ,Plant,Pollinator,1
+M_PL_038,Geranium robertianum,Unidentified sp2 M_PL_038,Plant,Pollinator,1
+M_PL_038,Geranium robertianum,Unidentified sp7 M_PL_038,Plant,Pollinator,1
+M_PL_038,Lapsana communis,Anaspis flava,Plant,Pollinator,1
+M_PL_038,Lapsana communis,Ceuthorrhynchus pollinarius Forster,Plant,Pollinator,1
+M_PL_038,Lapsana communis,Melanostoma scalare,Plant,Pollinator,1
+M_PL_038,Lapsana communis,Meligethes sp1 M_PL_038,Plant,Pollinator,1
+M_PL_038,Lapsana communis,Unidentified sp1 M_PL_038,Plant,Pollinator,1
+M_PL_038,Lapsana communis,Unidentified sp11 M_PL_038,Plant,Pollinator,1
+M_PL_038,Lapsana communis,Unidentified sp3 M_PL_038,Plant,Pollinator,1
+M_PL_038,Lapsana communis,Unidentified sp4 M_PL_038,Plant,Pollinator,1
+M_PL_038,Lapsana communis,Unidentified sp6 M_PL_038,Plant,Pollinator,1
+M_PL_038,Silene dioica,Adscita statices,Plant,Pollinator,1
+M_PL_038,Silene dioica,Anaspis flava,Plant,Pollinator,1
+M_PL_038,Silene dioica,Apocrita sp1 M_PL_038,Plant,Pollinator,1
+M_PL_038,Silene dioica,Byturus aestivus,Plant,Pollinator,1
+M_PL_038,Silene dioica,Coleoptera sp13 M_PL_038,Plant,Pollinator,1
+M_PL_038,Silene dioica,Dasytes plumbeus ,Plant,Pollinator,1
+M_PL_038,Silene dioica,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_038,Silene dioica,Maniola jurtina,Plant,Pollinator,1
+M_PL_038,Silene dioica,Olibrus aeneus ,Plant,Pollinator,1
+M_PL_038,Silene dioica,Polyommatus icarus ,Plant,Pollinator,1
+M_PL_038,Silene dioica,Rhynchites germanicus ,Plant,Pollinator,1
+M_PL_038,Silene dioica,Strophosomus capitatus de Geer,Plant,Pollinator,1
+M_PL_038,Silene dioica,Unidentified sp12 M_PL_038,Plant,Pollinator,1
+M_PL_038,Stachys sylvatica,Anaspis frontalis,Plant,Pollinator,1
+M_PL_038,Stachys sylvatica,Apocrita sp1 M_PL_038,Plant,Pollinator,1
+M_PL_038,Stachys sylvatica,Bombus hortorum,Plant,Pollinator,1
+M_PL_038,Stachys sylvatica,Bombus pascuorum,Plant,Pollinator,1
+M_PL_038,Stachys sylvatica,Crambus pratella,Plant,Pollinator,1
+M_PL_038,Stachys sylvatica,Meligethes sp1 M_PL_038,Plant,Pollinator,1
+M_PL_038,Stachys sylvatica,Nemophora degeerella,Plant,Pollinator,1
+M_PL_038,Stachys sylvatica,Rhingia campestris,Plant,Pollinator,1
+M_PL_038,Stachys sylvatica,Unidentified sp1 M_PL_038,Plant,Pollinator,1
+M_PL_038,Stachys sylvatica,Unidentified sp2 M_PL_038,Plant,Pollinator,1
+M_PL_038,Stachys sylvatica,Unidentified sp4 M_PL_038,Plant,Pollinator,1
+M_PL_038,Veronica agrestis,Unidentified sp4 M_PL_038,Plant,Pollinator,1
+M_PL_038,Veronica agrestis,Unidentified sp7 M_PL_038,Plant,Pollinator,1
+M_PL_038,Vicia sepium,Adscita statices,Plant,Pollinator,1
+M_PL_038,Vicia sepium,Anaspis flava,Plant,Pollinator,1
+M_PL_038,Vicia sepium,Bombus pascuorum,Plant,Pollinator,1
+M_PL_038,Vicia sepium,Eumerus tuberculatus ,Plant,Pollinator,1
+M_PL_038,Vicia sepium,Unidentified sp1 M_PL_038,Plant,Pollinator,1
+M_PL_038,Vicia sepium,Unidentified sp9 M_PL_038,Plant,Pollinator,1

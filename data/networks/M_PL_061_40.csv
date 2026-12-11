@@ -1,0 +1,59 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_40,Chrysobalanus icaco,Apis mellifera,Plant,Pollinator,60
+M_PL_061_40,Chrysobalanus icaco,Eagris sabadius,Plant,Pollinator,1
+M_PL_061_40,Chrysobalanus icaco,Hemipyrellia germana,Plant,Pollinator,6
+M_PL_061_40,Chrysobalanus icaco,Lasioglossum mahense,Plant,Pollinator,1
+M_PL_061_40,Chrysobalanus icaco,Nectarinia dussumieri,Plant,Pollinator,3
+M_PL_061_40,Chrysobalanus icaco,Ornidia obesa,Plant,Pollinator,2
+M_PL_061_40,Chrysobalanus icaco,Polistes olivaceus,Plant,Pollinator,2
+M_PL_061_40,Chrysobalanus icaco,Rhynchium brunneum,Plant,Pollinator,3
+M_PL_061_40,Dillenia ferruginea,Apis mellifera,Plant,Pollinator,18
+M_PL_061_40,Dillenia ferruginea,Lasioglossum mahense,Plant,Pollinator,11
+M_PL_061_40,Dillenia ferruginea,Nectarinia dussumieri,Plant,Pollinator,2
+M_PL_061_40,Dillenia ferruginea,Ornidia obesa,Plant,Pollinator,2
+M_PL_061_40,Dillenia ferruginea,Rhiparida seychellensis,Plant,Pollinator,1
+M_PL_061_40,Erythroxylum sechellarum,Apis mellifera,Plant,Pollinator,15
+M_PL_061_40,Erythroxylum sechellarum,Chalcidoma disjunctum,Plant,Pollinator,1
+M_PL_061_40,Erythroxylum sechellarum,Diptera sp2 M_PL_123,Plant,Pollinator,2
+M_PL_061_40,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,18
+M_PL_061_40,Erythroxylum sechellarum,Unidentified sp1 M_PL_123,Plant,Pollinator,1
+M_PL_061_40,Ixora pudica,Scaptodrosophila sp1 M_PL_123,Plant,Pollinator,1
+M_PL_061_40,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,22
+M_PL_061_40,Nephrosperma vanhoutteanum,Cratopus aurostriatus,Plant,Pollinator,3
+M_PL_061_40,Nephrosperma vanhoutteanum,Dichaetomyia fasciculifera,Plant,Pollinator,1
+M_PL_061_40,Nephrosperma vanhoutteanum,Hemipyrellia sp1 M_PL_123,Plant,Pollinator,1
+M_PL_061_40,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,27
+M_PL_061_40,Nephrosperma vanhoutteanum,Megachile seychellensis,Plant,Pollinator,4
+M_PL_061_40,Nephrosperma vanhoutteanum,Neophyllomyza approximatonervis,Plant,Pollinator,4
+M_PL_061_40,Nephrosperma vanhoutteanum,Phelsuma sp1 M_PL_123,Plant,Pollinator,2
+M_PL_061_40,Nephrosperma vanhoutteanum,Rhiparida seychellensis,Plant,Pollinator,4
+M_PL_061_40,Nephrosperma vanhoutteanum,Tricimba seychellensis,Plant,Pollinator,2
+M_PL_061_40,Nephrosperma vanhoutteanum,Unidentified sp3 M_PL_123,Plant,Pollinator,21
+M_PL_061_40,Nephrosperma vanhoutteanum,Unidentified sp5 M_PL_123,Plant,Pollinator,2
+M_PL_061_40,Northea hornei,Apis mellifera,Plant,Pollinator,7
+M_PL_061_40,Northea hornei,Hemipyrellia germana,Plant,Pollinator,1
+M_PL_061_40,Northea hornei,Nectarinia dussumieri,Plant,Pollinator,10
+M_PL_061_40,Northea hornei,Neophyllomyza approximatonervis,Plant,Pollinator,2
+M_PL_061_40,Northea hornei,Phelsuma sp1 M_PL_123,Plant,Pollinator,5
+M_PL_061_40,Paragenipa wrightii,Apis mellifera,Plant,Pollinator,14
+M_PL_061_40,Paragenipa wrightii,Lasioglossum mahense,Plant,Pollinator,15
+M_PL_061_40,Paragenipa wrightii,Nectarinia dussumieri,Plant,Pollinator,2
+M_PL_061_40,Paragenipa wrightii,Phelsuma sp1 M_PL_123,Plant,Pollinator,1
+M_PL_061_40,Phoenicophorium borsigianum,Apis mellifera,Plant,Pollinator,2
+M_PL_061_40,Phoenicophorium borsigianum,Cratopus aurostriatus,Plant,Pollinator,1
+M_PL_061_40,Phoenicophorium borsigianum,Lasioglossum mahense,Plant,Pollinator,5
+M_PL_061_40,Phoenicophorium borsigianum,Phelsuma sp1 M_PL_123,Plant,Pollinator,1
+M_PL_061_40,Phoenicophorium borsigianum,Rhiparida seychellensis,Plant,Pollinator,5
+M_PL_061_40,Phoenicophorium borsigianum,Unidentified sp4 M_PL_123,Plant,Pollinator,1
+M_PL_061_40,Phoenicophorium borsigianum,Unidentified sp5 M_PL_123,Plant,Pollinator,1
+M_PL_061_40,Pittosporum senacia,Apis mellifera,Plant,Pollinator,49
+M_PL_061_40,Pittosporum senacia,Diptera sp2 M_PL_123,Plant,Pollinator,2
+M_PL_061_40,Pittosporum senacia,Eristalinus vicarians,Plant,Pollinator,1
+M_PL_061_40,Pittosporum senacia,Hemipyrellia germana,Plant,Pollinator,5
+M_PL_061_40,Pittosporum senacia,Lampides boeticus ,Plant,Pollinator,1
+M_PL_061_40,Pittosporum senacia,Lasioglossum mahense,Plant,Pollinator,6
+M_PL_061_40,Pittosporum senacia,Mabuya sechellensis,Plant,Pollinator,1
+M_PL_061_40,Pittosporum senacia,Megachile seychellensis,Plant,Pollinator,5
+M_PL_061_40,Pittosporum senacia,Nectarinia dussumieri,Plant,Pollinator,1
+M_PL_061_40,Pittosporum senacia,Ornidia obesa,Plant,Pollinator,9
+M_PL_061_40,Pittosporum senacia,Rhiparida seychellensis,Plant,Pollinator,1

@@ -1,0 +1,58 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_060_23,Aphloia theiformis,Apis mellifera,Plant,Pollinator,5
+M_PL_060_23,Aphloia theiformis,Brachymyrmex sp1 M_PL_082,Plant,Pollinator,2
+M_PL_060_23,Aphloia theiformis,Chaetocnema sp1 M_PL_082,Plant,Pollinator,2
+M_PL_060_23,Aphloia theiformis,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_23,Aphloia theiformis,Eristalinus flaveolus,Plant,Pollinator,4
+M_PL_060_23,Aphloia theiformis,Lygaeidae sp1 M_PL_082,Plant,Pollinator,1
+M_PL_060_23,Aphloia theiformis,Macroglossum milvus,Plant,Pollinator,1
+M_PL_060_23,Aphloia theiformis,Melanostoma annulipes,Plant,Pollinator,2
+M_PL_060_23,Aphloia theiformis,Mordellidae sp1 M_PL_082,Plant,Pollinator,1
+M_PL_060_23,Aphloia theiformis,Musca domestica,Plant,Pollinator,8
+M_PL_060_23,Aphloia theiformis,Panara naso,Plant,Pollinator,3
+M_PL_060_23,Aphloia theiformis,Stomorhina lunata,Plant,Pollinator,2
+M_PL_060_23,Aphloia theiformis,Technomyrmex albipes ,Plant,Pollinator,4
+M_PL_060_23,Aphloia theiformis,Villa unifasciata,Plant,Pollinator,3
+M_PL_060_23,Casearia coriacea,Apis mellifera,Plant,Pollinator,12
+M_PL_060_23,Casearia coriacea,Eristalinus flaveolus,Plant,Pollinator,6
+M_PL_060_23,Casearia coriacea,Ornidia obesa,Plant,Pollinator,1
+M_PL_060_23,Casearia coriacea,Villa unifasciata,Plant,Pollinator,1
+M_PL_060_23,Cordemoya integrifolia,Chaetocnema sp1 M_PL_082,Plant,Pollinator,5
+M_PL_060_23,Croton grangeroides,Chaetocnema sp1 M_PL_082,Plant,Pollinator,5
+M_PL_060_23,Croton grangeroides,Dysauxes florida,Plant,Pollinator,4
+M_PL_060_23,Croton grangeroides,Musca domestica,Plant,Pollinator,1
+M_PL_060_23,Erythroxylum macrocarpum,Chaetocnema sp1 M_PL_082,Plant,Pollinator,1
+M_PL_060_23,Erythroxylum macrocarpum,Musca domestica,Plant,Pollinator,2
+M_PL_060_23,Erythroxylum macrocarpum,Nacoleia sp1 M_PL_082,Plant,Pollinator,1
+M_PL_060_23,Gaertnera sp1 M_PL_082,Apis mellifera,Plant,Pollinator,2
+M_PL_060_23,Gaertnera sp1 M_PL_082,Chaetocnema sp1 M_PL_082,Plant,Pollinator,4
+M_PL_060_23,Gaertnera sp1 M_PL_082,Episyrphus sp1 M_PL_082,Plant,Pollinator,1
+M_PL_060_23,Gaertnera sp1 M_PL_082,Hippotion eson,Plant,Pollinator,1
+M_PL_060_23,Gaertnera sp1 M_PL_082,Musca domestica,Plant,Pollinator,3
+M_PL_060_23,Gaertnera sp1 M_PL_082,Nacoleia sp1 M_PL_082,Plant,Pollinator,1
+M_PL_060_23,Gaertnera sp1 M_PL_082,Stomoxys calcitrans,Plant,Pollinator,1
+M_PL_060_23,Labourdonnaisia callophylloides,Apis mellifera,Plant,Pollinator,8
+M_PL_060_23,Labourdonnaisia callophylloides,Paragus borbonicus,Plant,Pollinator,1
+M_PL_060_23,Molinaea macrantha,Technomyrmex albipes ,Plant,Pollinator,21
+M_PL_060_23,Phyllanthus phillyreifolius,Chaetocnema sp1 M_PL_082,Plant,Pollinator,1
+M_PL_060_23,Phyllanthus phillyreifolius,Dysauxes florida,Plant,Pollinator,1
+M_PL_060_23,Phyllanthus phillyreifolius,Musca domestica,Plant,Pollinator,2
+M_PL_060_23,Phyllanthus phillyreifolius,Phorinia sp1 M_PL_082,Plant,Pollinator,1
+M_PL_060_23,Phyllanthus phillyreifolius,Technomyrmex albipes ,Plant,Pollinator,1
+M_PL_060_23,Stillingia lineata,Allograpta nasuta,Plant,Pollinator,1
+M_PL_060_23,Stillingia lineata,Chrysomya megacephala ,Plant,Pollinator,7
+M_PL_060_23,Stillingia lineata,Eristalinus flaveolus,Plant,Pollinator,2
+M_PL_060_23,Stillingia lineata,Leptotes pirithous,Plant,Pollinator,1
+M_PL_060_23,Stillingia lineata,Musca domestica,Plant,Pollinator,17
+M_PL_060_23,Stillingia lineata,Orthellia albigena ,Plant,Pollinator,1
+M_PL_060_23,Stillingia lineata,Paragus borbonicus,Plant,Pollinator,2
+M_PL_060_23,Stillingia lineata,Phorinia sp1 M_PL_082,Plant,Pollinator,1
+M_PL_060_23,Stillingia lineata,Sarcophaga arno ,Plant,Pollinator,1
+M_PL_060_23,Stillingia lineata,Syritta sp1 M_PL_082,Plant,Pollinator,1
+M_PL_060_23,Syzygium coriaceum,Brachymyrmex sp1 M_PL_082,Plant,Pollinator,16
+M_PL_060_23,Syzygium coriaceum,Eristalinus flaveolus,Plant,Pollinator,1
+M_PL_060_23,Syzygium coriaceum,Musca domestica,Plant,Pollinator,6
+M_PL_060_23,Syzygium petrinese,Apis mellifera,Plant,Pollinator,8
+M_PL_060_23,Syzygium petrinese,Musca domestica,Plant,Pollinator,2
+M_PL_060_23,Syzygium petrinese,Sarcophaga arno ,Plant,Pollinator,1
+M_PL_060_23,Syzygium petrinese,Stomorhina lunata,Plant,Pollinator,1

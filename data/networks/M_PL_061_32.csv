@@ -1,0 +1,29 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_32,Canthium bibracteatum,Apis mellifera,Plant,Pollinator,11
+M_PL_061_32,Canthium bibracteatum,Ceratina tabescens,Plant,Pollinator,2
+M_PL_061_32,Canthium bibracteatum,Hemipyrellia germana,Plant,Pollinator,1
+M_PL_061_32,Canthium bibracteatum,Hemipyrellia sp1 M_PL_115,Plant,Pollinator,2
+M_PL_061_32,Canthium bibracteatum,Lasioglossum mahense,Plant,Pollinator,12
+M_PL_061_32,Canthium bibracteatum,Megachile seychellensis,Plant,Pollinator,10
+M_PL_061_32,Canthium bibracteatum,Ornidia obesa,Plant,Pollinator,1
+M_PL_061_32,Erythroxylum sechellarum,Apis mellifera,Plant,Pollinator,9
+M_PL_061_32,Erythroxylum sechellarum,Diptera sp1 M_PL_115,Plant,Pollinator,2
+M_PL_061_32,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,17
+M_PL_061_32,Erythroxylum sechellarum,Lygistorrhina sp1 M_PL_115,Plant,Pollinator,1
+M_PL_061_32,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,29
+M_PL_061_32,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,31
+M_PL_061_32,Nephrosperma vanhoutteanum,Lygistorrhina sp1 M_PL_115,Plant,Pollinator,1
+M_PL_061_32,Nephrosperma vanhoutteanum,Neophyllomyza approximatonervis,Plant,Pollinator,4
+M_PL_061_32,Nephrosperma vanhoutteanum,Phelsuma sp1 M_PL_115,Plant,Pollinator,1
+M_PL_061_32,Nephrosperma vanhoutteanum,Rhiparida seychellensis,Plant,Pollinator,21
+M_PL_061_32,Nephrosperma vanhoutteanum,Tricimba seychellensis,Plant,Pollinator,2
+M_PL_061_32,Nephrosperma vanhoutteanum,Unidentified sp2 M_PL_115,Plant,Pollinator,3
+M_PL_061_32,Nephrosperma vanhoutteanum,Unidentified sp4 M_PL_115,Plant,Pollinator,2
+M_PL_061_32,Ochna kirkii,Xylocopa caffra,Plant,Pollinator,2
+M_PL_061_32,Paragenipa wrightii,Apis mellifera,Plant,Pollinator,6
+M_PL_061_32,Paragenipa wrightii,Diptera sp1 M_PL_115,Plant,Pollinator,1
+M_PL_061_32,Paragenipa wrightii,Lasioglossum mahense,Plant,Pollinator,13
+M_PL_061_32,Paragenipa wrightii,Unidentified sp3 M_PL_115,Plant,Pollinator,1
+M_PL_061_32,Premna serratifolia,Lasioglossum mahense,Plant,Pollinator,2
+M_PL_061_32,Premna serratifolia,Megachile seychellensis,Plant,Pollinator,1
+M_PL_061_32,Premna serratifolia,Rhynchium brunneum,Plant,Pollinator,7

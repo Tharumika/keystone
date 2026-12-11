@@ -1,0 +1,774 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_054,Abelia grandiflora,Sphaerophoria macrogaster ,Plant,Pollinator,6
+M_PL_054,Abelia grandiflora,Sphaerophoria menthastri,Plant,Pollinator,1
+M_PL_054,Abelia grandiflora,Unidentified sp116 M_PL_054,Plant,Pollinator,1
+M_PL_054,Abelia grandiflora,Unidentified sp83 M_PL_054,Plant,Pollinator,1
+M_PL_054,Abelia sp1 M_PL_054,Lasioglossum occidens,Plant,Pollinator,8
+M_PL_054,Abelia sp1 M_PL_054,Parnara guttata ,Plant,Pollinator,1
+M_PL_054,Aesculus camea,Bombus ardens,Plant,Pollinator,3
+M_PL_054,Aesculus camea,Episyrphus balteatus,Plant,Pollinator,2
+M_PL_054,Aesculus camea,Lasioglossum japonicum,Plant,Pollinator,2
+M_PL_054,Aesculus camea,Philopota nigroaenea ,Plant,Pollinator,3
+M_PL_054,Aesculus camea,Unidentified sp74 M_PL_054,Plant,Pollinator,1
+M_PL_054,Aesculus camea,Xylocopa appendiculata circumvolan ,Plant,Pollinator,3
+M_PL_054,Aster ageratoides,Campsomeris grossa matsumurai ,Plant,Pollinator,1
+M_PL_054,Aster ageratoides,Eristalis cerealis ,Plant,Pollinator,1
+M_PL_054,Aster ageratoides,Oxycetonia jucunda ,Plant,Pollinator,4
+M_PL_054,Aster ageratoides,Sphaerophoria macrogaster ,Plant,Pollinator,1
+M_PL_054,Astragalus sinicus,Apis mellifera,Plant,Pollinator,2
+M_PL_054,Astragalus sinicus,Osmia orientalis ,Plant,Pollinator,2
+M_PL_054,Astragalus sinicus,Unidentified sp105 M_PL_054,Plant,Pollinator,1
+M_PL_054,Astragalus sinicus,Unidentified sp6 M_PL_054,Plant,Pollinator,1
+M_PL_054,Astragalus sinicus,Unidentified sp65 M_PL_054,Plant,Pollinator,1
+M_PL_054,Aucuba japonica,Unidentified sp32 M_PL_054,Plant,Pollinator,1
+M_PL_054,Baccharis trimera,Apis cerana japonica ,Plant,Pollinator,1
+M_PL_054,Baccharis trimera,Araneidae sp41 M_PL_054,Plant,Pollinator,1
+M_PL_054,Baccharis trimera,Araneidae sp50 M_PL_054,Plant,Pollinator,1
+M_PL_054,Baccharis trimera,Arge similis ,Plant,Pollinator,2
+M_PL_054,Baccharis trimera,Aulacophora nigripennis ,Plant,Pollinator,1
+M_PL_054,Baccharis trimera,Campsomeris primatica ,Plant,Pollinator,1
+M_PL_054,Baccharis trimera,Ceratina flavipes ,Plant,Pollinator,1
+M_PL_054,Baccharis trimera,Eristalis cerealis ,Plant,Pollinator,2
+M_PL_054,Baccharis trimera,Helophilus virgatus ,Plant,Pollinator,1
+M_PL_054,Baccharis trimera,Lasioglossum occidens,Plant,Pollinator,6
+M_PL_054,Baccharis trimera,Nonartha cyaneum ,Plant,Pollinator,1
+M_PL_054,Baccharis trimera,Unidentified sp1 M_PL_054,Plant,Pollinator,13
+M_PL_054,Baccharis trimera,Unidentified sp110 M_PL_054,Plant,Pollinator,1
+M_PL_054,Baccharis trimera,Unidentified sp114 M_PL_054,Plant,Pollinator,1
+M_PL_054,Baccharis trimera,Unidentified sp130 M_PL_054,Plant,Pollinator,1
+M_PL_054,Baccharis trimera,Unidentified sp17 M_PL_054,Plant,Pollinator,3
+M_PL_054,Baccharis trimera,Unidentified sp2 M_PL_054,Plant,Pollinator,2
+M_PL_054,Baccharis trimera,Unidentified sp3 M_PL_054,Plant,Pollinator,2
+M_PL_054,Baccharis trimera,Unidentified sp31 M_PL_054,Plant,Pollinator,1
+M_PL_054,Baccharis trimera,Ypthima argus ,Plant,Pollinator,1
+M_PL_054,Berberis thunbergii,Apis mellifera,Plant,Pollinator,1
+M_PL_054,Berberis thunbergii,Eristalis cerealis ,Plant,Pollinator,2
+M_PL_054,Berberis thunbergii,Lasioglossum exiliceps,Plant,Pollinator,1
+M_PL_054,Berberis thunbergii,Unidentified sp32 M_PL_054,Plant,Pollinator,1
+M_PL_054,Besella rubra,Anthrenus verbasci ,Plant,Pollinator,47
+M_PL_054,Besella rubra,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_054,Besella rubra,Formica japonica ,Plant,Pollinator,5
+M_PL_054,Besella rubra,Macrophya falsifica ,Plant,Pollinator,1
+M_PL_054,Besella rubra,Mordellina sp1 M_PL_054,Plant,Pollinator,1
+M_PL_054,Besella rubra,Nonartha cyaneum ,Plant,Pollinator,1
+M_PL_054,Besella rubra,Unidentified sp124 M_PL_054,Plant,Pollinator,1
+M_PL_054,Besella rubra,Unidentified sp5 M_PL_054,Plant,Pollinator,1
+M_PL_054,Buddleia davidii,Xylocopa appendiculata circumvolan ,Plant,Pollinator,3
+M_PL_054,Callicarpa japonica,Protaetia orientalis ,Plant,Pollinator,1
+M_PL_054,Calystegia japonica,Metasyrphus nintens ,Plant,Pollinator,1
+M_PL_054,Camellia japonica,Lasioglossum duplex,Plant,Pollinator,1
+M_PL_054,Camellia sasanqua,Apis cerana japonica ,Plant,Pollinator,3
+M_PL_054,Camellia sasanqua,Syrphus japonica ,Plant,Pollinator,1
+M_PL_054,Campsis grandiflora,Lasius niger,Plant,Pollinator,1
+M_PL_054,Campsis grandiflora,Pristomyrmex punger ,Plant,Pollinator,4
+M_PL_054,Cardamine regeliana,Athalia japonica ,Plant,Pollinator,1
+M_PL_054,Cayratia japonica,Apis cerana japonica ,Plant,Pollinator,8
+M_PL_054,Cayratia japonica,Apis mellifera,Plant,Pollinator,1
+M_PL_054,Cayratia japonica,Araneidae sp47 M_PL_054,Plant,Pollinator,1
+M_PL_054,Cayratia japonica,Arge similis ,Plant,Pollinator,1
+M_PL_054,Cayratia japonica,Callosobruchus chinensis ,Plant,Pollinator,1
+M_PL_054,Cayratia japonica,Cerceris japonica ,Plant,Pollinator,2
+M_PL_054,Cayratia japonica,Graphium sarpedon nipponum ,Plant,Pollinator,1
+M_PL_054,Cayratia japonica,Lasioglossum occidens,Plant,Pollinator,1
+M_PL_054,Cayratia japonica,Lasioglossum scitulum ,Plant,Pollinator,1
+M_PL_054,Cayratia japonica,Oxycetonia jucunda ,Plant,Pollinator,1
+M_PL_054,Cayratia japonica,Polistes jadwigae ,Plant,Pollinator,3
+M_PL_054,Cayratia japonica,Polistes mandarinus ,Plant,Pollinator,7
+M_PL_054,Cayratia japonica,Polistes snelleni ,Plant,Pollinator,2
+M_PL_054,Cayratia japonica,Popillia japonica ,Plant,Pollinator,2
+M_PL_054,Cayratia japonica,Sphex diabolicus flammitrichus ,Plant,Pollinator,2
+M_PL_054,Cayratia japonica,Unidentified sp109 M_PL_054,Plant,Pollinator,1
+M_PL_054,Cayratia japonica,Unidentified sp127 M_PL_054,Plant,Pollinator,1
+M_PL_054,Cayratia japonica,Vespa analis insularis ,Plant,Pollinator,2
+M_PL_054,Cayratia japonica,Vespa xanthoptera ,Plant,Pollinator,9
+M_PL_054,Cercis siliquastrum,Xylocopa appendiculata circumvolan ,Plant,Pollinator,3
+M_PL_054,Cinnamomum camphora,Anthrenus verbasci ,Plant,Pollinator,1
+M_PL_054,Cinnamomum camphora,Dermestes haemorrhoidalis ,Plant,Pollinator,1
+M_PL_054,Cinnamomum camphora,Neuroptera sp132 M_PL_054,Plant,Pollinator,1
+M_PL_054,Cinnamomum camphora,Trichoptera sp139 M_PL_054,Plant,Pollinator,1
+M_PL_054,Cinnamomum camphora,Unidentified sp13 M_PL_054,Plant,Pollinator,1
+M_PL_054,Cinnamomum camphora,Unidentified sp23 M_PL_054,Plant,Pollinator,1
+M_PL_054,Cinnamomum camphora,Unidentified sp24 M_PL_054,Plant,Pollinator,1
+M_PL_054,Cinnamomum camphora,Unidentified sp28 M_PL_054,Plant,Pollinator,1
+M_PL_054,Cinnamomum camphora,Unidentified sp4 M_PL_054,Plant,Pollinator,10
+M_PL_054,Cinnamomum camphora,Unidentified sp6 M_PL_054,Plant,Pollinator,2
+M_PL_054,Cinnamomum camphora,Unidentified sp63 M_PL_054,Plant,Pollinator,1
+M_PL_054,Cinnamomum camphora,Unidentified sp7 M_PL_054,Plant,Pollinator,3
+M_PL_054,Cirsium nipponica,Ceratina japonica ,Plant,Pollinator,1
+M_PL_054,Cirsium nipponica,Lasioglossum occidens,Plant,Pollinator,1
+M_PL_054,Cirsium nipponica,Megachile subalbuta ,Plant,Pollinator,1
+M_PL_054,Cirsium nipponica,Nonartha cyaneum ,Plant,Pollinator,1
+M_PL_054,Cirsium nipponica,Parnara guttata ,Plant,Pollinator,1
+M_PL_054,Cirsium nipponica,Polistes jadwigae ,Plant,Pollinator,1
+M_PL_054,Cirsium nipponica,Xylocopa appendiculata circumvolan ,Plant,Pollinator,1
+M_PL_054,Citrus tachibana,Anthrenus verbasci ,Plant,Pollinator,2
+M_PL_054,Citrus tachibana,Blitopertha conspurcata ,Plant,Pollinator,1
+M_PL_054,Citrus tachibana,Bombus ardens,Plant,Pollinator,1
+M_PL_054,Citrus tachibana,Bombus hypocrita hypocrita,Plant,Pollinator,3
+M_PL_054,Citrus tachibana,Bombus ignitus,Plant,Pollinator,1
+M_PL_054,Citrus tachibana,Eucetonia pilifera,Plant,Pollinator,1
+M_PL_054,Citrus tachibana,Lasius niger,Plant,Pollinator,1
+M_PL_054,Citrus tachibana,Osmia imaii ,Plant,Pollinator,1
+M_PL_054,Citrus tachibana,Oxycetonia jucunda ,Plant,Pollinator,1
+M_PL_054,Citrus tachibana,Papilio xuthus ,Plant,Pollinator,1
+M_PL_054,Citrus tachibana,Pristomyrmex punger ,Plant,Pollinator,3
+M_PL_054,Citrus tachibana,Tetralonia nipponens ,Plant,Pollinator,1
+M_PL_054,Citrus tachibana,Xylocopa appendiculata circumvolan ,Plant,Pollinator,2
+M_PL_054,Cladrastis sikokiana,Sphaerophoria menthastri,Plant,Pollinator,1
+M_PL_054,Cladrastis sikokiana,Xylocopa appendiculata circumvolan ,Plant,Pollinator,2
+M_PL_054,Clerodendron trichotomum,Chalicodoma disjunctiformis ,Plant,Pollinator,1
+M_PL_054,Coreopsis basalis,Ceratina flavipes ,Plant,Pollinator,1
+M_PL_054,Coreopsis basalis,Lasioglossum occidens,Plant,Pollinator,1
+M_PL_054,Coreopsis basalis,Xptocopa appendiculata circumvolan ,Plant,Pollinator,1
+M_PL_054,Desmodium padocarpum,Byasa alcinous ,Plant,Pollinator,1
+M_PL_054,Deutzia crenata,Andrena protomias ,Plant,Pollinator,18
+M_PL_054,Deutzia crenata,Anthaxia Proteus ,Plant,Pollinator,1
+M_PL_054,Deutzia crenata,Apis cerana japonica ,Plant,Pollinator,1
+M_PL_054,Deutzia crenata,Ceratina flavipes ,Plant,Pollinator,1
+M_PL_054,Deutzia crenata,Eucetonia pilifera,Plant,Pollinator,2
+M_PL_054,Deutzia crenata,Formica japonica ,Plant,Pollinator,10
+M_PL_054,Deutzia crenata,Graphium sarpedon nipponum ,Plant,Pollinator,1
+M_PL_054,Deutzia crenata,Ivela auripes,Plant,Pollinator,1
+M_PL_054,Deutzia crenata,Lasius niger,Plant,Pollinator,1
+M_PL_054,Deutzia crenata,Linotetis coeruleipennis ,Plant,Pollinator,1
+M_PL_054,Deutzia crenata,Oxycetonia jucunda ,Plant,Pollinator,1
+M_PL_054,Deutzia crenata,Pieris rapae ,Plant,Pollinator,1
+M_PL_054,Deutzia crenata,Polistes jadwigae ,Plant,Pollinator,2
+M_PL_054,Deutzia crenata,Pristomyrmex punger ,Plant,Pollinator,1
+M_PL_054,Deutzia crenata,Sphaerophoria macrogaster ,Plant,Pollinator,1
+M_PL_054,Deutzia crenata,Sphaerophoria menthastri,Plant,Pollinator,1
+M_PL_054,Deutzia crenata,Unidentified sp69 M_PL_054,Plant,Pollinator,1
+M_PL_054,Deutzia crenata,Xylocopa appendiculata circumvolan ,Plant,Pollinator,2
+M_PL_054,Deutzia crenata,Ypthima argus ,Plant,Pollinator,1
+M_PL_054,Deutzia gracilis,Ypthima argus ,Plant,Pollinator,1
+M_PL_054,Deutzia maximowicziana,Anthrenus verbasci ,Plant,Pollinator,2
+M_PL_054,Deutzia maximowicziana,Unidentified sp21 M_PL_054,Plant,Pollinator,1
+M_PL_054,Deutzia scabra,Andrena protomias ,Plant,Pollinator,9
+M_PL_054,Deutzia scabra,Anthrenus verbasci ,Plant,Pollinator,31
+M_PL_054,Deutzia scabra,Aulacophora nigripennis ,Plant,Pollinator,28
+M_PL_054,Deutzia scabra,Formica japonica ,Plant,Pollinator,13
+M_PL_054,Deutzia scabra,Lasioglossum sp1 M_PL_054,Plant,Pollinator,1
+M_PL_054,Deutzia scabra,Lasioglossum taniolellum,Plant,Pollinator,1
+M_PL_054,Deutzia scabra,Nipponovalgus angusticollis ,Plant,Pollinator,1
+M_PL_054,Deutzia scabra,Pristomyrmex punger ,Plant,Pollinator,1
+M_PL_054,Deutzia scabra,Unidentified sp13 M_PL_054,Plant,Pollinator,1
+M_PL_054,Deutzia scabra,Unidentified sp54 M_PL_054,Plant,Pollinator,1
+M_PL_054,Deutzia scabra,Unidentified sp6 M_PL_054,Plant,Pollinator,1
+M_PL_054,Edgeworthia chrysantha,Asclera nigrocya ,Plant,Pollinator,3
+M_PL_054,Edgeworthia chrysantha,Mordellistena sp1 M_PL_054,Plant,Pollinator,6
+M_PL_054,Edgeworthia chrysantha,Nomada ginran ,Plant,Pollinator,1
+M_PL_054,Elaeagnus multiflora,Apis mellifera,Plant,Pollinator,4
+M_PL_054,Elaeagnus multiflora,Tetralonia nipponens ,Plant,Pollinator,2
+M_PL_054,Elaeagnus multiflora,Xylocopa appendiculata circumvolan ,Plant,Pollinator,1
+M_PL_054,Enkianthus perulatus,Bombylius major,Plant,Pollinator,1
+M_PL_054,Enkianthus perulatus,Tetralonia nipponens ,Plant,Pollinator,6
+M_PL_054,Euonymus fo rtunei,Anthrenus verbasci ,Plant,Pollinator,4
+M_PL_054,Fatsia japonica,Unidentified sp16 M_PL_054,Plant,Pollinator,2
+M_PL_054,Fatsia japonica,Unidentified sp85 M_PL_054,Plant,Pollinator,1
+M_PL_054,Fatsia japonica,Vespula flaviceps lewisi ,Plant,Pollinator,1
+M_PL_054,Forsythia suspensa,Pachyprotasis sp1 M_PL_054,Plant,Pollinator,2
+M_PL_054,Forsythia suspensa,Unidentified sp128 M_PL_054,Plant,Pollinator,1
+M_PL_054,Fraxinus griffithii,Polistes jadwigae ,Plant,Pollinator,1
+M_PL_054,Fraxinus griffithii,Xylocopa appendiculata circumvolan ,Plant,Pollinator,1
+M_PL_054,Hibiscus syriacus,Lasioglossum occidens,Plant,Pollinator,1
+M_PL_054,Hibiscus syriacus,Lithurgus collaris ,Plant,Pollinator,1
+M_PL_054,Hibiscus syriacus,Nonartha cyaneum ,Plant,Pollinator,3
+M_PL_054,Hibiscus syriacus,Unidentified sp21 M_PL_054,Plant,Pollinator,1
+M_PL_054,Hydrangea macrophylla,Apis cerana japonica ,Plant,Pollinator,1
+M_PL_054,Hydrangea macrophylla,Bombus hypocrita hypocrita,Plant,Pollinator,1
+M_PL_054,Hydrangea macrophylla,Halictus aerarius ,Plant,Pollinator,1
+M_PL_054,Hydrangea macrophylla,Stenodynerus chinensis simillimus ,Plant,Pollinator,1
+M_PL_054,Hypericum patulum,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_054,Idesia polycarpa,Apis cerana japonica ,Plant,Pollinator,2
+M_PL_054,Ilex serrata,Formica japonica ,Plant,Pollinator,1
+M_PL_054,Ilex serrata,Lasioglossum occidens,Plant,Pollinator,1
+M_PL_054,Indigofera tinctoria,Lasioglossum sp1 M_PL_054,Plant,Pollinator,2
+M_PL_054,Indigofera tinctoria,Megachile kobensis ,Plant,Pollinator,2
+M_PL_054,Indigofera tinctoria,Megachile subalbuta ,Plant,Pollinator,1
+M_PL_054,Indigofera tinctoria,Oracistrocerus drewseni drewseni ,Plant,Pollinator,1
+M_PL_054,Indigofera tinctoria,Orthoptera sp133 M_PL_054,Plant,Pollinator,1
+M_PL_054,Indigofera tinctoria,Unidentified sp25 M_PL_054,Plant,Pollinator,1
+M_PL_054,Iris japonica,Unidentified sp102 M_PL_054,Plant,Pollinator,1
+M_PL_054,Iris pseudacorus,Apis mellifera,Plant,Pollinator,4
+M_PL_054,Iris pseudacorus,Lasioglossum occidens,Plant,Pollinator,1
+M_PL_054,Iris pseudacorus,Melanostoma scalare,Plant,Pollinator,1
+M_PL_054,Iris pseudacorus,Nomada japonica,Plant,Pollinator,1
+M_PL_054,Iris pseudacorus,Xylocopa appendiculata circumvolan ,Plant,Pollinator,2
+M_PL_054,Itea parviflora,Andrena opacifovea opacifovea,Plant,Pollinator,1
+M_PL_054,Itea parviflora,Andrena protomias ,Plant,Pollinator,1
+M_PL_054,Itea parviflora,Anthrenus verbasci ,Plant,Pollinator,2
+M_PL_054,Itea parviflora,Apis cerana japonica ,Plant,Pollinator,5
+M_PL_054,Itea parviflora,Eucetonia pilifera,Plant,Pollinator,2
+M_PL_054,Itea parviflora,Eurystylus coelestialium ,Plant,Pollinator,4
+M_PL_054,Itea parviflora,Lasioglossum occidens,Plant,Pollinator,3
+M_PL_054,Itea parviflora,Lasioglossum proximatum,Plant,Pollinator,1
+M_PL_054,Itea parviflora,Lasioglossum taniolellum,Plant,Pollinator,1
+M_PL_054,Itea parviflora,Melanostoma scalare,Plant,Pollinator,1
+M_PL_054,Itea parviflora,Mordellistena sp1 M_PL_054,Plant,Pollinator,5
+M_PL_054,Itea parviflora,Nonartha cyaneum ,Plant,Pollinator,1
+M_PL_054,Itea parviflora,Oxycetonia jucunda ,Plant,Pollinator,1
+M_PL_054,Itea parviflora,Sphaerophoria macrogaster ,Plant,Pollinator,2
+M_PL_054,Itea parviflora,Stenodryas clavigera ,Plant,Pollinator,1
+M_PL_054,Itea parviflora,Unidentified sp1 M_PL_054,Plant,Pollinator,1
+M_PL_054,Itea parviflora,Unidentified sp30 M_PL_054,Plant,Pollinator,2
+M_PL_054,Itea parviflora,Unidentified sp7 M_PL_054,Plant,Pollinator,2
+M_PL_054,Itea parviflora,Unidentified sp93 M_PL_054,Plant,Pollinator,1
+M_PL_054,Itea parviflora,Unidentified sp96 M_PL_054,Plant,Pollinator,1
+M_PL_054,Itea parviflora,Vespa xanthoptera ,Plant,Pollinator,1
+M_PL_054,Ixeris debilis,Araneidae sp51 M_PL_054,Plant,Pollinator,1
+M_PL_054,Ixeris debilis,Stenodynerus frauenfeldi ,Plant,Pollinator,1
+M_PL_054,Ixeris dentata,Andrena Knuthi,Plant,Pollinator,1
+M_PL_054,Ixeris dentata,Metasyrphus nintens ,Plant,Pollinator,1
+M_PL_054,Justicia procumbens,Apis cerana japonica ,Plant,Pollinator,2
+M_PL_054,Justicia procumbens,Bombus diversus diversus,Plant,Pollinator,1
+M_PL_054,Justicia procumbens,Campsomeris grossa matsumurai ,Plant,Pollinator,1
+M_PL_054,Justicia procumbens,Eurema hecabe ,Plant,Pollinator,4
+M_PL_054,Justicia procumbens,Helophilus virgatus ,Plant,Pollinator,1
+M_PL_054,Justicia procumbens,Lasioglossum occidens,Plant,Pollinator,3
+M_PL_054,Justicia procumbens,Pieris melete,Plant,Pollinator,1
+M_PL_054,Justicia procumbens,Unidentified sp3 M_PL_054,Plant,Pollinator,2
+M_PL_054,Justicia procumbens,Zizeeria maha ,Plant,Pollinator,3
+M_PL_054,Kerria japonica,Ceratina flavipes ,Plant,Pollinator,1
+M_PL_054,Kerria japonica,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_054,Lespedeza thunbergii,Chalicodoma sp1 M_PL_054,Plant,Pollinator,2
+M_PL_054,Lespedeza thunbergii,Lasioglossum sp1 M_PL_054,Plant,Pollinator,1
+M_PL_054,Lespedeza thunbergii,Megachile kobensis ,Plant,Pollinator,5
+M_PL_054,Lespedeza thunbergii,Megachile nipponica ,Plant,Pollinator,8
+M_PL_054,Lespedeza thunbergii,Megachile remota sakagamii ,Plant,Pollinator,2
+M_PL_054,Lespedeza thunbergii,Megachile subalbuta ,Plant,Pollinator,4
+M_PL_054,Lespedeza thunbergii,Megachile tsurugensis ,Plant,Pollinator,1
+M_PL_054,Lespedeza thunbergii,Tetralonia mitsukurii ,Plant,Pollinator,10
+M_PL_054,Lespedeza thunbergii,Unidentified sp33 M_PL_054,Plant,Pollinator,1
+M_PL_054,Lespedeza thunbergii,Unidentified sp52 M_PL_054,Plant,Pollinator,1
+M_PL_054,Ligustrum japonicum,Anomala albopilosa ,Plant,Pollinator,1
+M_PL_054,Ligustrum japonicum,Apis cerana japonica ,Plant,Pollinator,2
+M_PL_054,Ligustrum japonicum,Apis mellifera,Plant,Pollinator,1
+M_PL_054,Ligustrum japonicum,Ceratina flavipes ,Plant,Pollinator,1
+M_PL_054,Ligustrum japonicum,Chlorophorus japonicus ,Plant,Pollinator,1
+M_PL_054,Ligustrum japonicum,Dybowskia reticulata ,Plant,Pollinator,2
+M_PL_054,Ligustrum japonicum,Eristalis cerealis ,Plant,Pollinator,1
+M_PL_054,Ligustrum japonicum,Eucetonia pilifera,Plant,Pollinator,4
+M_PL_054,Ligustrum japonicum,Lasioglossum duplex,Plant,Pollinator,1
+M_PL_054,Ligustrum japonicum,Lasioglossum mutilum ,Plant,Pollinator,1
+M_PL_054,Ligustrum japonicum,Lasioglossum occidens,Plant,Pollinator,2
+M_PL_054,Ligustrum japonicum,Megachile tsurugensis ,Plant,Pollinator,2
+M_PL_054,Ligustrum japonicum,Unidentified sp67 M_PL_054,Plant,Pollinator,1
+M_PL_054,Ligustrum japonicum,Unidentified sp75 M_PL_054,Plant,Pollinator,1
+M_PL_054,Ligustrum japonicum,Unidentified sp92 M_PL_054,Plant,Pollinator,1
+M_PL_054,Ligustrum japonicum,Xylocopa appendiculata circumvolan ,Plant,Pollinator,1
+M_PL_054,Ligustrum obtusifolium,Apis mellifera,Plant,Pollinator,1
+M_PL_054,Ligustrum obtusifolium,Bombus hypocrita hypocrita,Plant,Pollinator,4
+M_PL_054,Ligustrum obtusifolium,Bombus ignitus,Plant,Pollinator,5
+M_PL_054,Ligustrum obtusifolium,Episyrphus balteatus,Plant,Pollinator,4
+M_PL_054,Ligustrum obtusifolium,Graphium sarpedon nipponum ,Plant,Pollinator,1
+M_PL_054,Ligustrum obtusifolium,Gymnosoma rotundatum ,Plant,Pollinator,1
+M_PL_054,Ligustrum obtusifolium,Polistes jadwigae ,Plant,Pollinator,1
+M_PL_054,Ligustrum obtusifolium,Vespa xanthoptera ,Plant,Pollinator,1
+M_PL_054,Ligustrum obtusifolium,Vollucella tabanoides ,Plant,Pollinator,1
+M_PL_054,Ligustrum obtusifolium,Xylocopa appendiculata circumvolan ,Plant,Pollinator,10
+M_PL_054,Liriope platyphylla,Bombus ignitus,Plant,Pollinator,1
+M_PL_054,Liriope platyphylla,Lasioglossum japonicum,Plant,Pollinator,2
+M_PL_054,Liriope platyphylla,Nonartha cyaneum ,Plant,Pollinator,2
+M_PL_054,Lonicera morrowii,Andrena yamamotoi ,Plant,Pollinator,1
+M_PL_054,Lonicera morrowii,Anthophora pilipes villosula ,Plant,Pollinator,2
+M_PL_054,Lonicera morrowii,Eucetonia pilifera,Plant,Pollinator,1
+M_PL_054,Lonicera morrowii,Lasioglossum scitulum ,Plant,Pollinator,1
+M_PL_054,Lonicera morrowii,Osmia imaii ,Plant,Pollinator,1
+M_PL_054,Lonicera morrowii,Philopota nigroaenea ,Plant,Pollinator,1
+M_PL_054,Lonicera morrowii,Tetralonia nipponens ,Plant,Pollinator,2
+M_PL_054,Lonicera morrowii,Xylocopa appendiculata circumvolan ,Plant,Pollinator,1
+M_PL_054,Lyonia ovalifolia,Anterhynchium flavomarginatum micado ,Plant,Pollinator,1
+M_PL_054,Lyonia ovalifolia,Cyphononyx dorsalis ,Plant,Pollinator,1
+M_PL_054,Lyonia ovalifolia,Psocoptera sp138 M_PL_054,Plant,Pollinator,1
+M_PL_054,Lyonia ovalifolia,Unidentified sp81 M_PL_054,Plant,Pollinator,1
+M_PL_054,Lythrum anceps,Anthidium septemspinosum ,Plant,Pollinator,20
+M_PL_054,Lythrum anceps,Apis cerana japonica ,Plant,Pollinator,2
+M_PL_054,Lythrum anceps,Apis mellifera,Plant,Pollinator,2
+M_PL_054,Lythrum anceps,Bombus ignitus,Plant,Pollinator,1
+M_PL_054,Lythrum anceps,Campsomeris grossa matsumurai ,Plant,Pollinator,11
+M_PL_054,Lythrum anceps,Campsomeris primatica ,Plant,Pollinator,1
+M_PL_054,Lythrum anceps,Campsomeris testaceipes ,Plant,Pollinator,2
+M_PL_054,Lythrum anceps,Coelioxys yanonis ,Plant,Pollinator,1
+M_PL_054,Lythrum anceps,Megachile nipponica ,Plant,Pollinator,1
+M_PL_054,Lythrum anceps,Megachile subalbuta ,Plant,Pollinator,1
+M_PL_054,Lythrum anceps,Megachile tsurugensis ,Plant,Pollinator,1
+M_PL_054,Lythrum anceps,Megaspis zonata ,Plant,Pollinator,1
+M_PL_054,Lythrum anceps,Nonartha cyaneum ,Plant,Pollinator,3
+M_PL_054,Lythrum anceps,Oxycetonia jucunda ,Plant,Pollinator,1
+M_PL_054,Lythrum anceps,Parnara guttata ,Plant,Pollinator,2
+M_PL_054,Lythrum anceps,Pieris rapae ,Plant,Pollinator,3
+M_PL_054,Lythrum anceps,Popillia japonica ,Plant,Pollinator,2
+M_PL_054,Lythrum anceps,Stenodynerus chinensis simillimus ,Plant,Pollinator,1
+M_PL_054,Lythrum anceps,Unidentified sp1 M_PL_054,Plant,Pollinator,1
+M_PL_054,Lythrum anceps,Vespa xanthoptera ,Plant,Pollinator,1
+M_PL_054,Mahonia japonica,Apis cerana japonica ,Plant,Pollinator,3
+M_PL_054,Mahonia japonica,Eristalis cerealis ,Plant,Pollinator,1
+M_PL_054,Mahonia japonica,Osmia taurus ,Plant,Pollinator,1
+M_PL_054,Mahonia japonica,Unidentified sp6 M_PL_054,Plant,Pollinator,1
+M_PL_054,Mahonia japonica,Vespa xanthoptera ,Plant,Pollinator,1
+M_PL_054,Malus halliana,Bombylius major,Plant,Pollinator,1
+M_PL_054,Malus halliana,Dasytes vulgaris ,Plant,Pollinator,1
+M_PL_054,Malus halliana,Eucetonia pilifera,Plant,Pollinator,1
+M_PL_054,Malus halliana,Mordellistena sp1 M_PL_054,Plant,Pollinator,1
+M_PL_054,Malus halliana,Panurginus crawfordi ,Plant,Pollinator,1
+M_PL_054,Malus halliana,Philopota nigroaenea ,Plant,Pollinator,2
+M_PL_054,Nandina domestica,Bombus ignitus,Plant,Pollinator,1
+M_PL_054,Nandina domestica,Lasioglossum japonicum,Plant,Pollinator,1
+M_PL_054,Nandina domestica,Nonartha cyaneum ,Plant,Pollinator,1
+M_PL_054,Nandina domestica,Xylocopa appendiculata circumvolan ,Plant,Pollinator,1
+M_PL_054,Oxalis corniculata,Lasioglossum sp1 M_PL_054,Plant,Pollinator,1
+M_PL_054,Oxalis corymbosa,Araneidae sp37 M_PL_054,Plant,Pollinator,1
+M_PL_054,Oxalis corymbosa,Ceratina flavipes ,Plant,Pollinator,1
+M_PL_054,Oxalis corymbosa,Lasioglossum sp1 M_PL_054,Plant,Pollinator,1
+M_PL_054,Oxalis corymbosa,Orthoptera sp134 M_PL_054,Plant,Pollinator,1
+M_PL_054,Oxalis corymbosa,Philopota nigroaenea ,Plant,Pollinator,1
+M_PL_054,Oxalis corymbosa,Pieris rapae ,Plant,Pollinator,2
+M_PL_054,Oxalis corymbosa,Tetralonia nipponens ,Plant,Pollinator,1
+M_PL_054,Oxalis corymbosa,Unidentified sp119 M_PL_054,Plant,Pollinator,1
+M_PL_054,Oxalis corymbosa,Unidentified sp98 M_PL_054,Plant,Pollinator,1
+M_PL_054,Paederia scandens,Lasioglossum taniolellum,Plant,Pollinator,1
+M_PL_054,Persicaria thunbergii,Apis cerana japonica ,Plant,Pollinator,14
+M_PL_054,Persicaria thunbergii,Apis mellifera,Plant,Pollinator,1
+M_PL_054,Persicaria thunbergii,Campsomeris primatica ,Plant,Pollinator,1
+M_PL_054,Persicaria thunbergii,Cheilosia sp1 M_PL_054,Plant,Pollinator,1
+M_PL_054,Persicaria thunbergii,Didea fasciata ,Plant,Pollinator,1
+M_PL_054,Persicaria thunbergii,Episyrphus balteatus,Plant,Pollinator,3
+M_PL_054,Persicaria thunbergii,Eristalis cerealis ,Plant,Pollinator,18
+M_PL_054,Persicaria thunbergii,Eurema hecabe ,Plant,Pollinator,5
+M_PL_054,Persicaria thunbergii,Graphium sarpedon nipponum ,Plant,Pollinator,1
+M_PL_054,Persicaria thunbergii,Hylaeus floralis ,Plant,Pollinator,1
+M_PL_054,Persicaria thunbergii,Lathrophthalmus ocularis ,Plant,Pollinator,1
+M_PL_054,Persicaria thunbergii,Melanostoma scalare,Plant,Pollinator,2
+M_PL_054,Persicaria thunbergii,Parnara guttata ,Plant,Pollinator,5
+M_PL_054,Persicaria thunbergii,Pieris melete,Plant,Pollinator,1
+M_PL_054,Persicaria thunbergii,Pieris rapae ,Plant,Pollinator,2
+M_PL_054,Persicaria thunbergii,Pseudomerdon takasaqoensis ,Plant,Pollinator,1
+M_PL_054,Persicaria thunbergii,Sphaerophoria macrogaster ,Plant,Pollinator,1
+M_PL_054,Persicaria thunbergii,Unidentified sp10 M_PL_054,Plant,Pollinator,3
+M_PL_054,Persicaria thunbergii,Unidentified sp101 M_PL_054,Plant,Pollinator,1
+M_PL_054,Persicaria thunbergii,Unidentified sp107 M_PL_054,Plant,Pollinator,1
+M_PL_054,Persicaria thunbergii,Unidentified sp11 M_PL_054,Plant,Pollinator,2
+M_PL_054,Persicaria thunbergii,Unidentified sp112 M_PL_054,Plant,Pollinator,1
+M_PL_054,Persicaria thunbergii,Unidentified sp3 M_PL_054,Plant,Pollinator,4
+M_PL_054,Persicaria thunbergii,Unidentified sp34 M_PL_054,Plant,Pollinator,1
+M_PL_054,Persicaria thunbergii,Unidentified sp62 M_PL_054,Plant,Pollinator,1
+M_PL_054,Persicaria thunbergii,Unidentified sp71 M_PL_054,Plant,Pollinator,1
+M_PL_054,Persicaria thunbergii,Unidentified sp73 M_PL_054,Plant,Pollinator,1
+M_PL_054,Persicaria thunbergii,Unidentified sp97 M_PL_054,Plant,Pollinator,1
+M_PL_054,Persicaria thunbergii,Vespa analis insularis ,Plant,Pollinator,1
+M_PL_054,Persicaria thunbergii,Zizeeria maha ,Plant,Pollinator,4
+M_PL_054,Persicaria yokusaiana,Cheilosia sp1 M_PL_054,Plant,Pollinator,1
+M_PL_054,Persicaria yokusaiana,Lasioglossum occidens,Plant,Pollinator,1
+M_PL_054,Persicaria yokusaiana,Tiphia sp1 M_PL_054,Plant,Pollinator,1
+M_PL_054,Philadelphus coronarius,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_054,Philadelphus coronarius,Lasius niger,Plant,Pollinator,1
+M_PL_054,Philadelphus coronarius,Pristomyrmex punger ,Plant,Pollinator,1
+M_PL_054,Philadelphus coronarius,Sphaerophoria macrogaster ,Plant,Pollinator,1
+M_PL_054,Phlox subulata,Papilio xuthus ,Plant,Pollinator,1
+M_PL_054,Photinia glabra,Anthrenus verbasci ,Plant,Pollinator,93
+M_PL_054,Photinia glabra,Camponotus japonicus,Plant,Pollinator,2
+M_PL_054,Photinia glabra,Dermestes haemorrhoidalis ,Plant,Pollinator,3
+M_PL_054,Photinia glabra,Formica japonica ,Plant,Pollinator,1
+M_PL_054,Photinia glabra,Mordellistena sp1 M_PL_054,Plant,Pollinator,1
+M_PL_054,Photinia glabra,Parnara guttata ,Plant,Pollinator,1
+M_PL_054,Photinia glabra,Sphaerophoria macrogaster ,Plant,Pollinator,1
+M_PL_054,Photinia glabra,Unidentified sp22 M_PL_054,Plant,Pollinator,1
+M_PL_054,Phytolacca americana,Lasioglossum taniolellum,Plant,Pollinator,1
+M_PL_054,Pieris japonica,Apis mellifera,Plant,Pollinator,13
+M_PL_054,Pieris japonica,Unidentified sp103 M_PL_054,Plant,Pollinator,1
+M_PL_054,Pieris japonica,Xylocopa appendiculata circumvolan ,Plant,Pollinator,1
+M_PL_054,Pollia japonica,Bombus diversus diversus,Plant,Pollinator,2
+M_PL_054,Pollia japonica,Lasioglossum occidens,Plant,Pollinator,2
+M_PL_054,Pollia japonica,Pristomyrmex punger ,Plant,Pollinator,1
+M_PL_054,Pollia japonica,Xylocopa appendiculata circumvolan ,Plant,Pollinator,1
+M_PL_054,Polygonum aubertii,Unidentified sp111 M_PL_054,Plant,Pollinator,1
+M_PL_054,Prunus sp1 M_PL_054,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_054,Prunus sp1 M_PL_054,Eristalis cerealis ,Plant,Pollinator,1
+M_PL_054,Prunus sp1 M_PL_054,Eurema hecabe ,Plant,Pollinator,1
+M_PL_054,Prunus sp1 M_PL_054,Helophilus virgatus ,Plant,Pollinator,1
+M_PL_054,Prunus sp1 M_PL_054,Libythea celtis ,Plant,Pollinator,1
+M_PL_054,Prunus sp1 M_PL_054,Loderus insulicola ,Plant,Pollinator,16
+M_PL_054,Prunus sp1 M_PL_054,Polistes mandarinus ,Plant,Pollinator,1
+M_PL_054,Prunus sp1 M_PL_054,Priophorus nigricans ,Plant,Pollinator,5
+M_PL_054,Prunus sp1 M_PL_054,Unidentified sp11 M_PL_054,Plant,Pollinator,1
+M_PL_054,Prunus sp1 M_PL_054,Unidentified sp2 M_PL_054,Plant,Pollinator,1
+M_PL_054,Prunus sp1 M_PL_054,Unidentified sp78 M_PL_054,Plant,Pollinator,1
+M_PL_054,Prunus tomentosa,Helophilus virgatus ,Plant,Pollinator,1
+M_PL_054,Prunus tomentosa,Nonartha cyaneum ,Plant,Pollinator,1
+M_PL_054,Pyracantha angustifolia,Anthrenus verbasci ,Plant,Pollinator,5
+M_PL_054,Pyracantha angustifolia,Bombus ignitus,Plant,Pollinator,1
+M_PL_054,Pyracantha angustifolia,Callosobruchus chinensis ,Plant,Pollinator,1
+M_PL_054,Pyracantha angustifolia,Cletus trigonus ,Plant,Pollinator,1
+M_PL_054,Pyracantha angustifolia,Eucetonia pilifera,Plant,Pollinator,1
+M_PL_054,Pyracantha angustifolia,Lasioglossum japonicum,Plant,Pollinator,1
+M_PL_054,Pyracantha angustifolia,Lasioglossum sp2 M_PL_054,Plant,Pollinator,1
+M_PL_054,Pyracantha angustifolia,Linotetis coeruleipennis ,Plant,Pollinator,1
+M_PL_054,Pyracantha angustifolia,Lycaena phlaeas ,Plant,Pollinator,1
+M_PL_054,Pyracantha angustifolia,Macrophya falsifica ,Plant,Pollinator,1
+M_PL_054,Pyracantha angustifolia,Nonartha cyaneum ,Plant,Pollinator,1
+M_PL_054,Pyracantha angustifolia,Oxycetonia jucunda ,Plant,Pollinator,12
+M_PL_054,Pyracantha angustifolia,Panurginus crawfordi ,Plant,Pollinator,1
+M_PL_054,Pyracantha angustifolia,Pipiza inornata ,Plant,Pollinator,1
+M_PL_054,Pyracantha angustifolia,Sphaerophoria macrogaster ,Plant,Pollinator,2
+M_PL_054,Pyracantha angustifolia,Unidentified sp2 M_PL_054,Plant,Pollinator,1
+M_PL_054,Pyracantha angustifolia,Unidentified sp5 M_PL_054,Plant,Pollinator,1
+M_PL_054,Pyracantha angustifolia,Unidentified sp89 M_PL_054,Plant,Pollinator,1
+M_PL_054,Pyracantha crenulata,Andrena benefica,Plant,Pollinator,1
+M_PL_054,Pyracantha crenulata,Andrena brassicae ,Plant,Pollinator,1
+M_PL_054,Pyracantha crenulata,Arge similis ,Plant,Pollinator,1
+M_PL_054,Pyracantha crenulata,Colletes sp1 M_PL_054,Plant,Pollinator,1
+M_PL_054,Pyracantha crenulata,Eristalis cerealis ,Plant,Pollinator,2
+M_PL_054,Pyracantha crenulata,Eucetonia pilifera,Plant,Pollinator,1
+M_PL_054,Pyracantha crenulata,Oxycetonia jucunda ,Plant,Pollinator,1
+M_PL_054,Pyracantha crenulata,Syrphus vitripennis ,Plant,Pollinator,1
+M_PL_054,Ranunculus silerifolius,Anthocris scolymus ,Plant,Pollinator,1
+M_PL_054,Ranunculus silerifolius,Orthoptera sp136 M_PL_054,Plant,Pollinator,1
+M_PL_054,Rhododendron macrosepalum,Bombus hypocrita hypocrita,Plant,Pollinator,1
+M_PL_054,Rhododendron macrosepalum,Xylocopa appendiculata circumvolan ,Plant,Pollinator,1
+M_PL_054,Rhododendron mucronata,Apis cerana japonica ,Plant,Pollinator,1
+M_PL_054,Rhododendron mucronata,Philopota nigroaenea ,Plant,Pollinator,3
+M_PL_054,Rhododendron mucronata,Tetralonia nipponens ,Plant,Pollinator,5
+M_PL_054,Rhododendron mucronata,Unidentified sp104 M_PL_054,Plant,Pollinator,1
+M_PL_054,Rhododendron oomurasalei,Anthophora pilipes villosula ,Plant,Pollinator,1
+M_PL_054,Rhododendron oomurasalei,Apis cerana japonica ,Plant,Pollinator,8
+M_PL_054,Rhododendron oomurasalei,Apis mellifera,Plant,Pollinator,3
+M_PL_054,Rhododendron oomurasalei,Arge similis ,Plant,Pollinator,1
+M_PL_054,Rhododendron oomurasalei,Bombus ardens,Plant,Pollinator,6
+M_PL_054,Rhododendron oomurasalei,Bombus hypocrita hypocrita,Plant,Pollinator,5
+M_PL_054,Rhododendron oomurasalei,Bombus ignitus,Plant,Pollinator,4
+M_PL_054,Rhododendron oomurasalei,Bombylius major,Plant,Pollinator,1
+M_PL_054,Rhododendron oomurasalei,Lasioglossum baleicum,Plant,Pollinator,1
+M_PL_054,Rhododendron oomurasalei,Lasioglossum sp1 M_PL_054,Plant,Pollinator,1
+M_PL_054,Rhododendron oomurasalei,Megachile tsurugensis ,Plant,Pollinator,1
+M_PL_054,Rhododendron oomurasalei,Oxycetonia jucunda ,Plant,Pollinator,1
+M_PL_054,Rhododendron oomurasalei,Papilio xuthus ,Plant,Pollinator,4
+M_PL_054,Rhododendron oomurasalei,Papilix Protenor demetrius ,Plant,Pollinator,1
+M_PL_054,Rhododendron oomurasalei,Philopota nigroaenea ,Plant,Pollinator,1
+M_PL_054,Rhododendron oomurasalei,Stenodynerus frauenfeldi ,Plant,Pollinator,2
+M_PL_054,Rhododendron oomurasalei,Tetralonia nipponens ,Plant,Pollinator,24
+M_PL_054,Rhododendron oomurasalei,Unidentified sp100 M_PL_054,Plant,Pollinator,1
+M_PL_054,Rhododendron oomurasalei,Unidentified sp11 M_PL_054,Plant,Pollinator,1
+M_PL_054,Rhododendron oomurasalei,Unidentified sp118 M_PL_054,Plant,Pollinator,1
+M_PL_054,Rhododendron oomurasalei,Xylocopa appendiculata circumvolan ,Plant,Pollinator,11
+M_PL_054,Rhus javanica,Apis cerana japonica ,Plant,Pollinator,1
+M_PL_054,Rhus javanica,Graphium sarpedon nipponum ,Plant,Pollinator,1
+M_PL_054,Rhus javanica,Parnara guttata ,Plant,Pollinator,1
+M_PL_054,Rhus javanica,Unidentified sp3 M_PL_054,Plant,Pollinator,2
+M_PL_054,Rhus javanica,Vespa xanthoptera ,Plant,Pollinator,5
+M_PL_054,Rhus sylvestris,Agrypnus binodulusllis ,Plant,Pollinator,1
+M_PL_054,Rhus sylvestris,Anthrenus verbasci ,Plant,Pollinator,5
+M_PL_054,Rhus sylvestris,Apis cerana japonica ,Plant,Pollinator,2
+M_PL_054,Rhus sylvestris,Camponotus japonicus,Plant,Pollinator,2
+M_PL_054,Rhus sylvestris,Carpophilus chalybeus ,Plant,Pollinator,1
+M_PL_054,Rhus sylvestris,Mordellistena sp1 M_PL_054,Plant,Pollinator,9
+M_PL_054,Rhus sylvestris,Phyllopertha irregularis ,Plant,Pollinator,1
+M_PL_054,Rhus sylvestris,Unidentified sp10 M_PL_054,Plant,Pollinator,1
+M_PL_054,Rhus sylvestris,Unidentified sp123 M_PL_054,Plant,Pollinator,1
+M_PL_054,Rhus sylvestris,Unidentified sp129 M_PL_054,Plant,Pollinator,1
+M_PL_054,Rhus sylvestris,Unidentified sp22 M_PL_054,Plant,Pollinator,1
+M_PL_054,Rhus sylvestris,Unidentified sp70 M_PL_054,Plant,Pollinator,1
+M_PL_054,Rhus sylvestris,Unidentified sp99 M_PL_054,Plant,Pollinator,1
+M_PL_054,Rhus sylvestris,Vespa xanthoptera ,Plant,Pollinator,1
+M_PL_054,Rorippa indica,Ceratina esakii ,Plant,Pollinator,1
+M_PL_054,Rosa borboniana,Anthaxia Proteus ,Plant,Pollinator,14
+M_PL_054,Rosa borboniana,Anthrenus verbasci ,Plant,Pollinator,3
+M_PL_054,Rosa borboniana,Blitopertha conspurcata ,Plant,Pollinator,4
+M_PL_054,Rosa borboniana,Blitopertha orientalis ,Plant,Pollinator,1
+M_PL_054,Rosa borboniana,Formica japonica ,Plant,Pollinator,1
+M_PL_054,Rosa borboniana,Lasioglossum japonicum,Plant,Pollinator,1
+M_PL_054,Rosa borboniana,Lasioglossum taniolellum,Plant,Pollinator,1
+M_PL_054,Rosa borboniana,Linoetis coeruleipennis ,Plant,Pollinator,1
+M_PL_054,Rosa borboniana,Linotetis coeruleipennis ,Plant,Pollinator,1
+M_PL_054,Rosa borboniana,Nonartha cyaneum ,Plant,Pollinator,9
+M_PL_054,Rosa borboniana,Oxycetonia jucunda ,Plant,Pollinator,9
+M_PL_054,Rosa borboniana,Papilio xuthus ,Plant,Pollinator,1
+M_PL_054,Rosa borboniana,Protaetia orientalis ,Plant,Pollinator,2
+M_PL_054,Rosa borboniana,Sphaerophoria macrogaster ,Plant,Pollinator,1
+M_PL_054,Rosa borboniana,Tetralonia nipponens ,Plant,Pollinator,1
+M_PL_054,Rosa borboniana,Trichius japonicus ,Plant,Pollinator,1
+M_PL_054,Rosa borboniana,Unidentified sp1 M_PL_054,Plant,Pollinator,1
+M_PL_054,Rosa borboniana,Unidentified sp53 M_PL_054,Plant,Pollinator,1
+M_PL_054,Securinega suffruticosa,Andrena japonica ,Plant,Pollinator,1
+M_PL_054,Securinega suffruticosa,Apis cerana japonica ,Plant,Pollinator,15
+M_PL_054,Securinega suffruticosa,Apis mellifera,Plant,Pollinator,1
+M_PL_054,Securinega suffruticosa,Unidentified sp1 M_PL_054,Plant,Pollinator,2
+M_PL_054,Securinega suffruticosa,Unidentified sp90 M_PL_054,Plant,Pollinator,1
+M_PL_054,Serissa japonica,Tetralonia nipponens ,Plant,Pollinator,1
+M_PL_054,Spiraea blumei,Anthrenus verbasci ,Plant,Pollinator,10
+M_PL_054,Spiraea blumei,Cletus rusticus ,Plant,Pollinator,1
+M_PL_054,Spiraea blumei,Mordellina sp1 M_PL_054,Plant,Pollinator,1
+M_PL_054,Spiraea blumei,Mordellistena sp1 M_PL_054,Plant,Pollinator,4
+M_PL_054,Spiraea cantoniensis,Andrena opacifovea opacifovea,Plant,Pollinator,2
+M_PL_054,Spiraea cantoniensis,Lasioglossum japonicum,Plant,Pollinator,1
+M_PL_054,Spiraea cantoniensis,Metasyrphus corollae,Plant,Pollinator,1
+M_PL_054,Spiraea thunbergii,Bruchidius dorsalis ,Plant,Pollinator,1
+M_PL_054,Spiraea thunbergii,Nomada ginran ,Plant,Pollinator,1
+M_PL_054,Spiraea thunbergii,Nonartha cyaneum ,Plant,Pollinator,5
+M_PL_054,Spiraea tossensis,Anthrenus verbasci ,Plant,Pollinator,12
+M_PL_054,Spiraea tossensis,Mordellistena sp1 M_PL_054,Plant,Pollinator,1
+M_PL_054,Spiranthes sinensis,Anthidium septemspinosum ,Plant,Pollinator,1
+M_PL_054,Spiranthes sinensis,Pieris rapae ,Plant,Pollinator,5
+M_PL_054,Spiranthes sinensis,Ypthima argus ,Plant,Pollinator,2
+M_PL_054,Stellaria media,Andrena komachi ,Plant,Pollinator,2
+M_PL_054,Stellaria media,Strogylogaster onocleae ,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Andrena Knuthi,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Anthrenus verbasci ,Plant,Pollinator,15
+M_PL_054,Stenactis annuus,Araneidae sp18 M_PL_054,Plant,Pollinator,2
+M_PL_054,Stenactis annuus,Araneidae sp19 M_PL_054,Plant,Pollinator,2
+M_PL_054,Stenactis annuus,Araneidae sp20 M_PL_054,Plant,Pollinator,2
+M_PL_054,Stenactis annuus,Araneidae sp36 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Araneidae sp38 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Araneidae sp39 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Araneidae sp40 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Araneidae sp42 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Araneidae sp43 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Araneidae sp44 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Araneidae sp45 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Araneidae sp46 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Araneidae sp49 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Araneidae sp9 M_PL_054,Plant,Pollinator,4
+M_PL_054,Stenactis annuus,Brachymeria fiskei ,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Bruchidius urbanus ,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Ceratina flavipes ,Plant,Pollinator,7
+M_PL_054,Stenactis annuus,Cerceris japonica ,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Dere thoracica ,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Eristalis cerealis ,Plant,Pollinator,2
+M_PL_054,Stenactis annuus,Eristalomya tenax ,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Graphium sarpedon nipponum ,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Gymnosoma rotundatum ,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Halictus aerarius ,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Lasioglossum japonicum,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Lasioglossum occidens,Plant,Pollinator,5
+M_PL_054,Stenactis annuus,Lasioglossum sibiriacum,Plant,Pollinator,2
+M_PL_054,Stenactis annuus,Lasioglossum sp1 M_PL_054,Plant,Pollinator,4
+M_PL_054,Stenactis annuus,Lasius niger,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Leptocorixa corbetti ,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Lycaena phlaeas ,Plant,Pollinator,2
+M_PL_054,Stenactis annuus,Megachile nipponica ,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Nomada shepparadana okubira ,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Nonartha cyaneum ,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Nysius sp1 M_PL_054,Plant,Pollinator,4
+M_PL_054,Stenactis annuus,Orthoptera sp135 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Oxycetonia jucunda ,Plant,Pollinator,8
+M_PL_054,Stenactis annuus,Pieris rapae ,Plant,Pollinator,2
+M_PL_054,Stenactis annuus,Pristomyrmex punger ,Plant,Pollinator,2
+M_PL_054,Stenactis annuus,Sphaerophoria macrogaster ,Plant,Pollinator,19
+M_PL_054,Stenactis annuus,Stenodynerus tokyanus tokyanus ,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Syritta pipiens,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Trichoptera sp140 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Unidentified sp1 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Unidentified sp106 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Unidentified sp108 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Unidentified sp113 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Unidentified sp12 M_PL_054,Plant,Pollinator,3
+M_PL_054,Stenactis annuus,Unidentified sp121 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Unidentified sp122 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Unidentified sp137 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Unidentified sp2 M_PL_054,Plant,Pollinator,18
+M_PL_054,Stenactis annuus,Unidentified sp23 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Unidentified sp25 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Unidentified sp26 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Unidentified sp31 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Unidentified sp5 M_PL_054,Plant,Pollinator,3
+M_PL_054,Stenactis annuus,Unidentified sp66 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Unidentified sp68 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Unidentified sp82 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Unidentified sp87 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Unidentified sp88 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Unidentified sp91 M_PL_054,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Ypthima argus ,Plant,Pollinator,1
+M_PL_054,Stenactis annuus,Zizeeria maha ,Plant,Pollinator,1
+M_PL_054,Stewartia monadelpha,Bombus ardens,Plant,Pollinator,4
+M_PL_054,Stewartia monadelpha,Eucetonia pilifera,Plant,Pollinator,1
+M_PL_054,Stewartia monadelpha,Lasiogiossum japonicum ,Plant,Pollinator,1
+M_PL_054,Stewartia monadelpha,Megachile tsurugensis ,Plant,Pollinator,1
+M_PL_054,Stewartia monadelpha,Polistes mandarinus ,Plant,Pollinator,1
+M_PL_054,Stewartia monadelpha,Polistes rothoneyi iwatai ,Plant,Pollinator,1
+M_PL_054,Stewartia monadelpha,Vespa xanthoptera ,Plant,Pollinator,1
+M_PL_054,Stewartia monadelpha,Xylocopa appendiculata circumvolan ,Plant,Pollinator,3
+M_PL_054,Swida macrophylla,Andrena yamamotoi ,Plant,Pollinator,1
+M_PL_054,Swida macrophylla,Anthrenus verbasci ,Plant,Pollinator,11
+M_PL_054,Swida macrophylla,Apis cerana japonica ,Plant,Pollinator,5
+M_PL_054,Swida macrophylla,Arge similis ,Plant,Pollinator,1
+M_PL_054,Swida macrophylla,Ectemnius rubicola,Plant,Pollinator,1
+M_PL_054,Swida macrophylla,Eucetonia pilifera,Plant,Pollinator,4
+M_PL_054,Swida macrophylla,Eusphalerum parallelum ,Plant,Pollinator,1
+M_PL_054,Swida macrophylla,Graphium sarpedon nipponum ,Plant,Pollinator,1
+M_PL_054,Swida macrophylla,Lasioglossum occidens,Plant,Pollinator,3
+M_PL_054,Swida macrophylla,Oracistrocerus drewseni drewseni ,Plant,Pollinator,1
+M_PL_054,Swida macrophylla,Oxycetonia jucunda ,Plant,Pollinator,5
+M_PL_054,Swida macrophylla,Syritta pipiens,Plant,Pollinator,1
+M_PL_054,Swida macrophylla,Unidentified sp1 M_PL_054,Plant,Pollinator,3
+M_PL_054,Swida macrophylla,Unidentified sp117 M_PL_054,Plant,Pollinator,1
+M_PL_054,Swida macrophylla,Unidentified sp120 M_PL_054,Plant,Pollinator,1
+M_PL_054,Swida macrophylla,Unidentified sp125 M_PL_054,Plant,Pollinator,1
+M_PL_054,Swida macrophylla,Unidentified sp15 M_PL_054,Plant,Pollinator,3
+M_PL_054,Swida macrophylla,Unidentified sp16 M_PL_054,Plant,Pollinator,1
+M_PL_054,Swida macrophylla,Unidentified sp27 M_PL_054,Plant,Pollinator,1
+M_PL_054,Swida macrophylla,Unidentified sp58 M_PL_054,Plant,Pollinator,1
+M_PL_054,Swida macrophylla,Unidentified sp59 M_PL_054,Plant,Pollinator,1
+M_PL_054,Swida macrophylla,Unidentified sp60 M_PL_054,Plant,Pollinator,1
+M_PL_054,Swida macrophylla,Unidentified sp72 M_PL_054,Plant,Pollinator,1
+M_PL_054,Swida macrophylla,Vespa xanthoptera ,Plant,Pollinator,1
+M_PL_054,Swida macrophylla,Xylocopa appendicuiata circumvolan ,Plant,Pollinator,3
+M_PL_054,Swida macrophylla,Ypthima argus ,Plant,Pollinator,1
+M_PL_054,Swida stlonifera,Anthrenus verbasci ,Plant,Pollinator,24
+M_PL_054,Swida stlonifera,Apis mellifera,Plant,Pollinator,2
+M_PL_054,Swida stlonifera,Neuroptera sp35 M_PL_054,Plant,Pollinator,1
+M_PL_054,Swida stlonifera,Nonartha cyaneum ,Plant,Pollinator,1
+M_PL_054,Syringa vulgaris,Anthrenus verbasci ,Plant,Pollinator,22
+M_PL_054,Syringa vulgaris,Bruchidius dorsalis ,Plant,Pollinator,1
+M_PL_054,Syringa vulgaris,Carpophilus chalybeus ,Plant,Pollinator,2
+M_PL_054,Syringa vulgaris,Eurystylus coelestialium ,Plant,Pollinator,2
+M_PL_054,Syringa vulgaris,Mordellistena sp1 M_PL_054,Plant,Pollinator,15
+M_PL_054,Syringa vulgaris,Nonartha cyaneum ,Plant,Pollinator,1
+M_PL_054,Syringa vulgaris,Oxycetonia jucunda ,Plant,Pollinator,2
+M_PL_054,Syringa vulgaris,Unidentified sp12 M_PL_054,Plant,Pollinator,1
+M_PL_054,Syringa vulgaris,Unidentified sp57 M_PL_054,Plant,Pollinator,1
+M_PL_054,Taraxacum japonicum,Andrena Knuthi,Plant,Pollinator,13
+M_PL_054,Taraxacum japonicum,Ceratina flavipes ,Plant,Pollinator,4
+M_PL_054,Taraxacum japonicum,Ceratina iwatai,Plant,Pollinator,2
+M_PL_054,Taraxacum japonicum,Halictus aerarius ,Plant,Pollinator,1
+M_PL_054,Taraxacum japonicum,Lasioglossum occidens,Plant,Pollinator,1
+M_PL_054,Taraxacum japonicum,Sphaerophoria macrogaster ,Plant,Pollinator,5
+M_PL_054,Taraxacum japonicum,Sphaerophoria menthastri,Plant,Pollinator,2
+M_PL_054,Taraxacum japonicum,Tetralonia nipponens ,Plant,Pollinator,2
+M_PL_054,Taraxacum japonicum,Unidentified sp5 M_PL_054,Plant,Pollinator,1
+M_PL_054,Taraxacum japonicum,Unidentified sp64 M_PL_054,Plant,Pollinator,1
+M_PL_054,Taraxacum japonicum,Unidentified sp80 M_PL_054,Plant,Pollinator,1
+M_PL_054,Taraxacum japonicum,Unidentified sp86 M_PL_054,Plant,Pollinator,1
+M_PL_054,Tilia japonica,Apis cerana japonica ,Plant,Pollinator,1
+M_PL_054,Tilia japonica,Bombus ardens,Plant,Pollinator,3
+M_PL_054,Tilia japonica,Bombus ignitus,Plant,Pollinator,1
+M_PL_054,Tilia japonica,Lasioglossum occidens,Plant,Pollinator,2
+M_PL_054,Tilia japonica,Oracistrocerus drewseni drewseni ,Plant,Pollinator,1
+M_PL_054,Tilia japonica,Unidentified sp13 M_PL_054,Plant,Pollinator,1
+M_PL_054,Tilia japonica,Unidentified sp55 M_PL_054,Plant,Pollinator,1
+M_PL_054,Tilia japonica,Unidentified sp94 M_PL_054,Plant,Pollinator,1
+M_PL_054,Tilia japonica,Xylocopa appendiculata circumvolan ,Plant,Pollinator,3
+M_PL_054,Tilia miqueliana,Andrena japonica ,Plant,Pollinator,1
+M_PL_054,Tilia miqueliana,Apis cerana japonica ,Plant,Pollinator,7
+M_PL_054,Tilia miqueliana,Apis mellifera,Plant,Pollinator,6
+M_PL_054,Tilia miqueliana,Bombus ardens,Plant,Pollinator,3
+M_PL_054,Tilia miqueliana,Eristalis cerealis ,Plant,Pollinator,1
+M_PL_054,Tilia miqueliana,Helophilus virgatus ,Plant,Pollinator,1
+M_PL_054,Tilia miqueliana,Lasioglossum occidens,Plant,Pollinator,2
+M_PL_054,Tilia miqueliana,Scolia oculata ,Plant,Pollinator,1
+M_PL_054,Tilia miqueliana,Unidentified sp79 M_PL_054,Plant,Pollinator,1
+M_PL_054,Tilia miqueliana,Unidentified sp8 M_PL_054,Plant,Pollinator,5
+M_PL_054,Tilia miqueliana,Vespa xanthoptera ,Plant,Pollinator,1
+M_PL_054,Tilia miqueliana,Xylocopa appendiculata circumvolan ,Plant,Pollinator,9
+M_PL_054,Torilis japonica,Sphaerophoria macrogaster ,Plant,Pollinator,1
+M_PL_054,Tradescantia ohiensis,Apis cerana japonica ,Plant,Pollinator,1
+M_PL_054,Tradescantia ohiensis,Bombus ardens,Plant,Pollinator,5
+M_PL_054,Tradescantia ohiensis,Bombus hypocrita hypocrita,Plant,Pollinator,1
+M_PL_054,Tradescantia ohiensis,Lasioglossum duplex,Plant,Pollinator,1
+M_PL_054,Tradescantia ohiensis,Lasioglossum japonicum,Plant,Pollinator,1
+M_PL_054,Trifolium repens,Araneidae sp48 M_PL_054,Plant,Pollinator,1
+M_PL_054,Trifolium repens,Bombus hypocrita hypocrita,Plant,Pollinator,1
+M_PL_054,Trifolium repens,Campsomeris testaceipes ,Plant,Pollinator,1
+M_PL_054,Trifolium repens,Ceratina flavipes ,Plant,Pollinator,8
+M_PL_054,Trifolium repens,Everes argiades ,Plant,Pollinator,1
+M_PL_054,Trifolium repens,Formica japonica ,Plant,Pollinator,1
+M_PL_054,Trifolium repens,Paragus tibialis ,Plant,Pollinator,1
+M_PL_054,Trifolium repens,Sphaerophoria macrogaster ,Plant,Pollinator,3
+M_PL_054,Trifolium repens,Zizeeria maha ,Plant,Pollinator,2
+M_PL_054,Ulmus davidiana,Andrena opacifovea opacifovea,Plant,Pollinator,1
+M_PL_054,Ulmus davidiana,Apis cerana japonica ,Plant,Pollinator,1
+M_PL_054,Vaccinium oldhami,Bombus ardens,Plant,Pollinator,1
+M_PL_054,Vaccinium oldhami,Vespa xanthoptera ,Plant,Pollinator,1
+M_PL_054,Veronica persica,Sphaerophoria macrogaster ,Plant,Pollinator,1
+M_PL_054,Veronicastrum sibiricum,Campsomeris annulata ,Plant,Pollinator,1
+M_PL_054,Veronicastrum sibiricum,Campsomeris grossa matsumurai ,Plant,Pollinator,8
+M_PL_054,Veronicastrum sibiricum,Campsomeris primatica ,Plant,Pollinator,1
+M_PL_054,Veronicastrum sibiricum,Campsomeris testaceipes ,Plant,Pollinator,3
+M_PL_054,Veronicastrum sibiricum,Colletes sp2 M_PL_054,Plant,Pollinator,1
+M_PL_054,Veronicastrum sibiricum,Hylaeus nippon ,Plant,Pollinator,1
+M_PL_054,Veronicastrum sibiricum,Megaspis zonata ,Plant,Pollinator,1
+M_PL_054,Veronicastrum sibiricum,Parnara guttata ,Plant,Pollinator,1
+M_PL_054,Veronicastrum sibiricum,Scolia oculata ,Plant,Pollinator,1
+M_PL_054,Viburnum dilatatum,Episyrphus balteatus,Plant,Pollinator,2
+M_PL_054,Viburnum dilatatum,Eristalis cerealis ,Plant,Pollinator,1
+M_PL_054,Viburnum dilatatum,Osmia imaii ,Plant,Pollinator,1
+M_PL_054,Viburnum dilatatum,Unidentified sp1 M_PL_054,Plant,Pollinator,1
+M_PL_054,Viburnum erosum,Andrena opacifovea opacifovea,Plant,Pollinator,1
+M_PL_054,Viburnum erosum,Athalia japonica ,Plant,Pollinator,1
+M_PL_054,Viburnum erosum,Mordellina sp1 M_PL_054,Plant,Pollinator,1
+M_PL_054,Viburnum erosum,Mordellistena sp1 M_PL_054,Plant,Pollinator,5
+M_PL_054,Viburnum erosum,Unidentified sp115 M_PL_054,Plant,Pollinator,1
+M_PL_054,Viburnum erosum,Xylocopa appendiculata circumvolan ,Plant,Pollinator,1
+M_PL_054,Viburnum suspensum,Anthophora pilipes villosula ,Plant,Pollinator,1
+M_PL_054,Viburnum suspensum,Nomada ginran ,Plant,Pollinator,1
+M_PL_054,Viola mandshurica,Tetralonia nipponens ,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Ammophila clavus ,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Andrena protomias ,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Anterhynchium flavomarginatum micado ,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Anthidium septemspinosum ,Plant,Pollinator,52
+M_PL_054,Vitex cannabifolia,Anthrenus verbasci ,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Apis cerana japonica ,Plant,Pollinator,6
+M_PL_054,Vitex cannabifolia,Apis mellifera,Plant,Pollinator,5
+M_PL_054,Vitex cannabifolia,Bombus ignitus,Plant,Pollinator,2
+M_PL_054,Vitex cannabifolia,Bruchidius urbanus ,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Callosobruchus chinensis ,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Campsomeris grossa matsumurai ,Plant,Pollinator,2
+M_PL_054,Vitex cannabifolia,Campsomeris primatica ,Plant,Pollinator,2
+M_PL_054,Vitex cannabifolia,Ceratina flavipes ,Plant,Pollinator,9
+M_PL_054,Vitex cannabifolia,Ceratina japonica ,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Cerceris albofasciata ,Plant,Pollinator,5
+M_PL_054,Vitex cannabifolia,Cerceris japonica ,Plant,Pollinator,3
+M_PL_054,Vitex cannabifolia,Chalicodoma disjunctiformis ,Plant,Pollinator,17
+M_PL_054,Vitex cannabifolia,Chalicodoma sculpturalis ,Plant,Pollinator,11
+M_PL_054,Vitex cannabifolia,Chalicodoma sp1 M_PL_054,Plant,Pollinator,80
+M_PL_054,Vitex cannabifolia,Coelioxys fenestrata ,Plant,Pollinator,2
+M_PL_054,Vitex cannabifolia,Euapis basalis ,Plant,Pollinator,5
+M_PL_054,Vitex cannabifolia,Eumenes decorata ,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Eumenes rubronotatus ,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Eurystylus coelestialium ,Plant,Pollinator,3
+M_PL_054,Vitex cannabifolia,Halictus aerarius ,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Lasioglossum mutilum ,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Lasioglossum occidens,Plant,Pollinator,11
+M_PL_054,Vitex cannabifolia,Megachile kobensis ,Plant,Pollinator,9
+M_PL_054,Vitex cannabifolia,Megachile nipponica ,Plant,Pollinator,2
+M_PL_054,Vitex cannabifolia,Megachile pseudomonticola ,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Megachile remota sakagamii ,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Megachile subalbuta ,Plant,Pollinator,6
+M_PL_054,Vitex cannabifolia,Megachile tsurugensis ,Plant,Pollinator,4
+M_PL_054,Vitex cannabifolia,Megaspis zonata ,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Nonartha cyaneum ,Plant,Pollinator,6
+M_PL_054,Vitex cannabifolia,Oxycetonia jucunda ,Plant,Pollinator,6
+M_PL_054,Vitex cannabifolia,Papilio xuthus ,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Papilix Protenor demetrius ,Plant,Pollinator,2
+M_PL_054,Vitex cannabifolia,Pieris rapae ,Plant,Pollinator,2
+M_PL_054,Vitex cannabifolia,Polistes jadwigae ,Plant,Pollinator,2
+M_PL_054,Vitex cannabifolia,Protaetia orientalis ,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Sastragala scutellata ,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Scolia historionica japonica ,Plant,Pollinator,2
+M_PL_054,Vitex cannabifolia,Scolia oculata ,Plant,Pollinator,3
+M_PL_054,Vitex cannabifolia,Syritta pipiens,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Unidentified sp1 M_PL_054,Plant,Pollinator,18
+M_PL_054,Vitex cannabifolia,Unidentified sp126 M_PL_054,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Unidentified sp131 M_PL_054,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Unidentified sp14 M_PL_054,Plant,Pollinator,3
+M_PL_054,Vitex cannabifolia,Unidentified sp24 M_PL_054,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Unidentified sp26 M_PL_054,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Unidentified sp27 M_PL_054,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Unidentified sp28 M_PL_054,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Unidentified sp29 M_PL_054,Plant,Pollinator,2
+M_PL_054,Vitex cannabifolia,Unidentified sp33 M_PL_054,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Unidentified sp34 M_PL_054,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Unidentified sp56 M_PL_054,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Unidentified sp76 M_PL_054,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Unidentified sp77 M_PL_054,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Unidentified sp84 M_PL_054,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Unidentified sp95 M_PL_054,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Vespa analis insularis ,Plant,Pollinator,1
+M_PL_054,Vitex cannabifolia,Vespa xanthoptera ,Plant,Pollinator,2
+M_PL_054,Vitex cannabifolia,Xylocopa appendiculata circumvolan ,Plant,Pollinator,27
+M_PL_054,Weigela hortensis,Ceratina flavipes ,Plant,Pollinator,2
+M_PL_054,Weigela hortensis,Lasiogiossum Proximatum ,Plant,Pollinator,2
+M_PL_054,Weigela hortensis,Neuroptera sp35 M_PL_054,Plant,Pollinator,1
+M_PL_054,Weigela hortensis,Philopota nigroaenea ,Plant,Pollinator,1
+M_PL_054,Weigela hortensis,Tiphia sp1 M_PL_054,Plant,Pollinator,1
+M_PL_054,Weigela hortensis,Unidentified sp61 M_PL_054,Plant,Pollinator,1
+M_PL_054,Wisteria floribunda,Xylocopa appendiculata circumvolan ,Plant,Pollinator,5

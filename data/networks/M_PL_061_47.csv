@@ -1,0 +1,58 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_47,Alstonia macrophylla,Apis mellifera,Plant,Pollinator,13
+M_PL_061_47,Alstonia macrophylla,Hemipyrellia germana,Plant,Pollinator,6
+M_PL_061_47,Alstonia macrophylla,Hemipyrellia sp1 M_PL_130,Plant,Pollinator,3
+M_PL_061_47,Alstonia macrophylla,Lasioglossum mahense,Plant,Pollinator,5
+M_PL_061_47,Alstonia macrophylla,Nectarinia dussumieri,Plant,Pollinator,2
+M_PL_061_47,Alstonia macrophylla,Neophyllomyza approximatonervis,Plant,Pollinator,1
+M_PL_061_47,Alstonia macrophylla,Ornidia obesa,Plant,Pollinator,2
+M_PL_061_47,Alstonia macrophylla,Polistes olivaceus,Plant,Pollinator,1
+M_PL_061_47,Alstonia macrophylla,Rhynchium brunneum,Plant,Pollinator,3
+M_PL_061_47,Alstonia macrophylla,Simosyrphus aegyptius,Plant,Pollinator,3
+M_PL_061_47,Chrysobalanus icaco,Apis mellifera,Plant,Pollinator,14
+M_PL_061_47,Chrysobalanus icaco,Lasioglossum mahense,Plant,Pollinator,1
+M_PL_061_47,Chrysobalanus icaco,Rhynchium brunneum,Plant,Pollinator,3
+M_PL_061_47,Erythroxylum sechellarum,Apis mellifera,Plant,Pollinator,8
+M_PL_061_47,Erythroxylum sechellarum,Diptera sp1 M_PL_130,Plant,Pollinator,2
+M_PL_061_47,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,21
+M_PL_061_47,Erythroxylum sechellarum,Lygistorrhina sp1 M_PL_130,Plant,Pollinator,2
+M_PL_061_47,Excoecaria benthiamiana,Megachile seychellensis,Plant,Pollinator,1
+M_PL_061_47,Gastonia crassa,Apis mellifera,Plant,Pollinator,11
+M_PL_061_47,Gastonia crassa,Hemipyrellia germana,Plant,Pollinator,1
+M_PL_061_47,Gastonia crassa,Lasioglossum mahense,Plant,Pollinator,5
+M_PL_061_47,Gastonia crassa,Mabuya sechellensis,Plant,Pollinator,5
+M_PL_061_47,Gastonia crassa,Nectarinia dussumieri,Plant,Pollinator,4
+M_PL_061_47,Gastonia crassa,Phelsuma sp1 M_PL_130,Plant,Pollinator,8
+M_PL_061_47,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,16
+M_PL_061_47,Nephrosperma vanhoutteanum,Diptera sp1 M_PL_130,Plant,Pollinator,1
+M_PL_061_47,Nephrosperma vanhoutteanum,Forcipomyia sp1 M_PL_130,Plant,Pollinator,2
+M_PL_061_47,Nephrosperma vanhoutteanum,Hemipyrellia germana,Plant,Pollinator,3
+M_PL_061_47,Nephrosperma vanhoutteanum,Hemipyrellia sp1 M_PL_130,Plant,Pollinator,1
+M_PL_061_47,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,20
+M_PL_061_47,Nephrosperma vanhoutteanum,Lygistorrhina sp1 M_PL_130,Plant,Pollinator,1
+M_PL_061_47,Nephrosperma vanhoutteanum,Neophyllomyza approximatonervis,Plant,Pollinator,2
+M_PL_061_47,Nephrosperma vanhoutteanum,Ornidia obesa,Plant,Pollinator,1
+M_PL_061_47,Nephrosperma vanhoutteanum,Scaptodrosophila sp1 M_PL_130,Plant,Pollinator,3
+M_PL_061_47,Nephrosperma vanhoutteanum,Simosyrphus aegyptius,Plant,Pollinator,1
+M_PL_061_47,Nephrosperma vanhoutteanum,Unidentified sp2 M_PL_130,Plant,Pollinator,8
+M_PL_061_47,Paragenipa wrightii,Apis mellifera,Plant,Pollinator,8
+M_PL_061_47,Paragenipa wrightii,Ceratina tabescens,Plant,Pollinator,1
+M_PL_061_47,Paragenipa wrightii,Lasioglossum mahense,Plant,Pollinator,8
+M_PL_061_47,Phoenicophorium borsigianum,Apis mellifera,Plant,Pollinator,3
+M_PL_061_47,Phoenicophorium borsigianum,Cratopus aurostriatus,Plant,Pollinator,1
+M_PL_061_47,Phoenicophorium borsigianum,Diptera sp1 M_PL_130,Plant,Pollinator,4
+M_PL_061_47,Phoenicophorium borsigianum,Diptera sp6 M_PL_130,Plant,Pollinator,3
+M_PL_061_47,Phoenicophorium borsigianum,Forcipomyia sp1 M_PL_130,Plant,Pollinator,1
+M_PL_061_47,Phoenicophorium borsigianum,Hemipyrellia germana,Plant,Pollinator,2
+M_PL_061_47,Phoenicophorium borsigianum,Hemipyrellia sp1 M_PL_130,Plant,Pollinator,1
+M_PL_061_47,Phoenicophorium borsigianum,Lasioglossum mahense,Plant,Pollinator,6
+M_PL_061_47,Phoenicophorium borsigianum,Neophyllomyza approximatonervis,Plant,Pollinator,2
+M_PL_061_47,Phoenicophorium borsigianum,Ornidia obesa,Plant,Pollinator,1
+M_PL_061_47,Phoenicophorium borsigianum,Unidentified sp3 M_PL_130,Plant,Pollinator,10
+M_PL_061_47,Phoenicophorium borsigianum,Unidentified sp4 M_PL_130,Plant,Pollinator,3
+M_PL_061_47,Phoenicophorium borsigianum,Unidentified sp5 M_PL_130,Plant,Pollinator,7
+M_PL_061_47,Roscheria melanochaetes,Diptera sp6 M_PL_130,Plant,Pollinator,3
+M_PL_061_47,Roscheria melanochaetes,Diptera sp7 M_PL_130,Plant,Pollinator,6
+M_PL_061_47,Roscheria melanochaetes,Neophyllomyza approximatonervis,Plant,Pollinator,1
+M_PL_061_47,Roscheria melanochaetes,Rhiparida seychellensis,Plant,Pollinator,3
+M_PL_061_47,Roscheria melanochaetes,Unidentified sp4 M_PL_130,Plant,Pollinator,2

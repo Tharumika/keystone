@@ -1,0 +1,347 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_029,Aciphylla scott-thompsoni,Cyphon sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Aciphylla scott-thompsoni,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Aciphylla scott-thompsoni,Rygmodus cyaneus,Plant,Pollinator,1
+M_PL_029,Aciphylla scott-thompsoni,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Anisotome aromatica,Cheilosia sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Anisotome aromatica,Eulalia sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Anisotome aromatica,Mallochomacquartia setiventris,Plant,Pollinator,1
+M_PL_029,Anisotome aromatica,Melangyna novaezelandiae,Plant,Pollinator,1
+M_PL_029,Anisotome flexuosus,Melangyna novaezelandiae,Plant,Pollinator,1
+M_PL_029,Brachycome sinlcairii,Lasioglossum sordidum,Plant,Pollinator,1
+M_PL_029,Brachycome sinlcairii,Lasioglossum sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Brachycome sinlcairii,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Brachycome sinlcairii,Orocrambus crenaeus,Plant,Pollinator,1
+M_PL_029,Brachycome sinlcairii,Pseudofoenus pedunculatus,Plant,Pollinator,1
+M_PL_029,Cassinia vauvilliersii,Erythronychia aliena,Plant,Pollinator,1
+M_PL_029,Cassinia vauvilliersii,Helophilus hochstetteri,Plant,Pollinator,1
+M_PL_029,Cassinia vauvilliersii,Leioproctus maritimus,Plant,Pollinator,1
+M_PL_029,Cassinia vauvilliersii,Leioproctus sp2 M_PL_029,Plant,Pollinator,1
+M_PL_029,Cassinia vauvilliersii,Lepidomyia decessum,Plant,Pollinator,1
+M_PL_029,Cassinia vauvilliersii,Lycaena salustius,Plant,Pollinator,1
+M_PL_029,Cassinia vauvilliersii,Melangyna novaezelandiae,Plant,Pollinator,1
+M_PL_029,Cassinia vauvilliersii,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Cassinia vauvilliersii,Occisor versutus,Plant,Pollinator,1
+M_PL_029,Cassinia vauvilliersii,Peremptor modica,Plant,Pollinator,1
+M_PL_029,Cassinia vauvilliersii,Zealandotachina nigrifemorata,Plant,Pollinator,1
+M_PL_029,Cassinia vauvilliersii,Zealandotachina varipes,Plant,Pollinator,1
+M_PL_029,Celmisia discolor,Adoxia obscura,Plant,Pollinator,1
+M_PL_029,Celmisia discolor,Calliphora stygia,Plant,Pollinator,1
+M_PL_029,Celmisia discolor,Cyphon sp2 M_PL_029,Plant,Pollinator,1
+M_PL_029,Celmisia discolor,Eristalis tenax,Plant,Pollinator,1
+M_PL_029,Celmisia discolor,Eulalia sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Celmisia discolor,Hylaeus sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Celmisia discolor,Lasioglossum sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Celmisia discolor,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Celmisia discolor,Pasiphila nereis,Plant,Pollinator,1
+M_PL_029,Celmisia discolor,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Celmisia discolor,Unidentified sp3 M_PL_029,Plant,Pollinator,1
+M_PL_029,Celmisia discolor,Veluta albicincta,Plant,Pollinator,1
+M_PL_029,Celmisia gracilenta,Lasioglossum sordidum,Plant,Pollinator,1
+M_PL_029,Celmisia gracilenta,Lasioglossum sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Celmisia gracilenta,Leioproctus sp2 M_PL_029,Plant,Pollinator,1
+M_PL_029,Celmisia gracilenta,Lycaena boldenarium,Plant,Pollinator,1
+M_PL_029,Celmisia gracilenta,Pasiphila nereis,Plant,Pollinator,1
+M_PL_029,Celmisia gracilenta,Protohystirica huttoni,Plant,Pollinator,1
+M_PL_029,Celmisia gracilenta,Unidentified sp8 M_PL_029,Plant,Pollinator,1
+M_PL_029,Celmisia gracilenta,Zorion minutum,Plant,Pollinator,1
+M_PL_029,Celmisia laricifolia,Adoxia cheesemani,Plant,Pollinator,1
+M_PL_029,Celmisia laricifolia,Asaphodes clarata,Plant,Pollinator,1
+M_PL_029,Celmisia laricifolia,Melangyna novaezelandiae,Plant,Pollinator,1
+M_PL_029,Celmisia laricifolia,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Celmisia lyalii,Adoxia obscura,Plant,Pollinator,1
+M_PL_029,Celmisia lyalii,Avibrissina isolata,Plant,Pollinator,1
+M_PL_029,Celmisia petiolata,Adoxia cheesemani,Plant,Pollinator,1
+M_PL_029,Celmisia petiolata,Adoxia obscura,Plant,Pollinator,1
+M_PL_029,Celmisia petiolata,Avibrissina brevivalpis,Plant,Pollinator,1
+M_PL_029,Celmisia petiolata,Avibrissina isolata,Plant,Pollinator,1
+M_PL_029,Celmisia petiolata,Lasioglossum sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Celmisia petiolata,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Celmisia petiolata,Proscission sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Celmisia petiolata,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Celmisia petiolata,Unidentified sp3 M_PL_029,Plant,Pollinator,1
+M_PL_029,Celmisia petiolata,Veluta albicincta,Plant,Pollinator,1
+M_PL_029,Celmisia sessiliflora,Hoplocneme sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Celmisia sessiliflora,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Celmisia spectabilis,Adoxia obscura,Plant,Pollinator,1
+M_PL_029,Celmisia spectabilis,Avibrissina brevivalpis,Plant,Pollinator,1
+M_PL_029,Celmisia spectabilis,Avibrissina isolata,Plant,Pollinator,1
+M_PL_029,Celmisia spectabilis,Calliphora stygia,Plant,Pollinator,1
+M_PL_029,Celmisia spectabilis,Chelaner antarcticus,Plant,Pollinator,1
+M_PL_029,Celmisia spectabilis,Dasytes subcyaneus,Plant,Pollinator,1
+M_PL_029,Celmisia spectabilis,Lasioglossum sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Celmisia spectabilis,Leioproctus fulvescens,Plant,Pollinator,1
+M_PL_029,Celmisia spectabilis,Leioproctus sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Celmisia spectabilis,Melangyna novaezelandiae,Plant,Pollinator,1
+M_PL_029,Celmisia spectabilis,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Celmisia spectabilis,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Celmisia spectabilis,Unidentified sp3 M_PL_029,Plant,Pollinator,1
+M_PL_029,Celmisia spectabilis,Xylota montana,Plant,Pollinator,1
+M_PL_029,Chrysanthemum leucanthemum,Lasioglossum sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Chrysanthemum leucanthemum,Leioproctus fulvescens,Plant,Pollinator,1
+M_PL_029,Chrysanthemum leucanthemum,Leioproctus sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Chrysanthemum leucanthemum,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Chrysanthemum leucanthemum,Neotachina sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Chrysanthemum leucanthemum,Peremptor modica,Plant,Pollinator,1
+M_PL_029,Chrysanthemum leucanthemum,Proscissio lateralis,Plant,Pollinator,1
+M_PL_029,Cotula pyrethrifolia,Avibrissina isolata,Plant,Pollinator,1
+M_PL_029,Cotula pyrethrifolia,Peristoreus sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Cotula pyrethrifolia,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Cotula pyrethrifolia,Unidentified sp2 M_PL_029,Plant,Pollinator,1
+M_PL_029,Craspedia uniflora,Argirophenga sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Craspedia uniflora,Avibrissina isolata,Plant,Pollinator,1
+M_PL_029,Craspedia uniflora,Cheilosia sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Craspedia uniflora,Leioproctus fulvescens,Plant,Pollinator,1
+M_PL_029,Craspedia uniflora,Leioproctus sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Craspedia uniflora,Lycaena salustius,Plant,Pollinator,1
+M_PL_029,Craspedia uniflora,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Donatia novae-zelandiae,Neotachina sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Donatia novae-zelandiae,Peremptor modica,Plant,Pollinator,1
+M_PL_029,Donatia novae-zelandiae,Proscissio lateralis,Plant,Pollinator,1
+M_PL_029,Donatia novae-zelandiae,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Dracophyllum pronum,Avibrissina isolata,Plant,Pollinator,1
+M_PL_029,Dracophyllum pronum,Dasyuris anceps,Plant,Pollinator,1
+M_PL_029,Dracophyllum pronum,Neotachina sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Dracophyllum pronum,Notoreas anthracias,Plant,Pollinator,1
+M_PL_029,Dracophyllum pronum,Plagiomyia turbidum,Plant,Pollinator,1
+M_PL_029,Dracophyllum pronum,Unidentified sp2 M_PL_029,Plant,Pollinator,1
+M_PL_029,Dracophyllum pronum,Veluta albicincta,Plant,Pollinator,1
+M_PL_029,Drapetes dieffenbachii,Melangyna novaezelandiae,Plant,Pollinator,1
+M_PL_029,Drapetes dieffenbachii,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Drapetes dieffenbachii,Notoreas mechanitis,Plant,Pollinator,1
+M_PL_029,Drapetes dieffenbachii,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Drapetes dieffenbachii,Veluta albicincta,Plant,Pollinator,1
+M_PL_029,Epilobium sp1 M_PL_029,Avibrissina isolata,Plant,Pollinator,1
+M_PL_029,Epilobium sp1 M_PL_029,Hylaeus sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Epilobium sp1 M_PL_029,Hymenoptera sp4 M_PL_029,Plant,Pollinator,1
+M_PL_029,Epilobium sp1 M_PL_029,Leioproctus sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Epilobium sp1 M_PL_029,Unidentified sp2 M_PL_029,Plant,Pollinator,1
+M_PL_029,Euphrasia revoluta,Avibrissina isolata,Plant,Pollinator,1
+M_PL_029,Euphrasia revoluta,Cheilosia captalis,Plant,Pollinator,1
+M_PL_029,Euphrasia revoluta,Leioproctus sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Euphrasia revoluta,Melangyna novaezelandiae,Plant,Pollinator,1
+M_PL_029,Euphrasia revoluta,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Euphrasia revoluta,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Euphrasia revoluta,Unidentified sp5 M_PL_029,Plant,Pollinator,1
+M_PL_029,Euphrasia zelandica,Erythronychia aliena,Plant,Pollinator,1
+M_PL_029,Euphrasia zelandica,Leioproctus fulvescens,Plant,Pollinator,1
+M_PL_029,Galium perpusillum,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Galium perpusillum,Unidentified sp2 M_PL_029,Plant,Pollinator,1
+M_PL_029,Galium perpusillum,Veluta albicincta,Plant,Pollinator,1
+M_PL_029,Galium propinquum,Heteria appendiculata,Plant,Pollinator,1
+M_PL_029,Galium propinquum,Heteria plebeia,Plant,Pollinator,1
+M_PL_029,Galium propinquum,Hymenoptera sp4 M_PL_029,Plant,Pollinator,1
+M_PL_029,Galium propinquum,Lepidoptera sp6 M_PL_029,Plant,Pollinator,1
+M_PL_029,Galium propinquum,Occisor sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Galium propinquum,Peremptor modica,Plant,Pollinator,1
+M_PL_029,Galium propinquum,Proscissio cana,Plant,Pollinator,1
+M_PL_029,Galium propinquum,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Galium propinquum,Unidentified sp2 M_PL_029,Plant,Pollinator,1
+M_PL_029,Galium propinquum,Unidentified sp7 M_PL_029,Plant,Pollinator,1
+M_PL_029,Gentiana montana,Leioproctus sp3 M_PL_029,Plant,Pollinator,1
+M_PL_029,Geum uniflorum,Leioproctus sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Geum uniflorum,Melangyna novaezelandiae,Plant,Pollinator,1
+M_PL_029,Geum uniflorum,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Geum uniflorum,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Geum uniflorum,Unidentified sp3 M_PL_029,Plant,Pollinator,1
+M_PL_029,Hebe epacridea,Leioproctus sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Hebe epacridea,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Hebe epacridea,Neotachina obtusa,Plant,Pollinator,1
+M_PL_029,Hebe epacridea,Neotachina sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Hebe epacridea,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Hebe epacridea,Unidentified sp10 M_PL_029,Plant,Pollinator,1
+M_PL_029,Hebe odora,Cheilosia fulvipes,Plant,Pollinator,1
+M_PL_029,Hebe odora,Erythronychia aliena,Plant,Pollinator,1
+M_PL_029,Hebe odora,Proscissio lateralis,Plant,Pollinator,1
+M_PL_029,Hebe odora,Rhopalomerus sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Hebe odora,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Hebe pinguifolia,Asaphodes clarata,Plant,Pollinator,1
+M_PL_029,Hebe pinguifolia,Dasyuris anceps,Plant,Pollinator,1
+M_PL_029,Hebe pinguifolia,Erythronychia aliena,Plant,Pollinator,1
+M_PL_029,Hebe pinguifolia,Gelophaula aenea,Plant,Pollinator,1
+M_PL_029,Hebe pinguifolia,Mallochomacquartia setiventris,Plant,Pollinator,1
+M_PL_029,Hebe pinguifolia,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Hebe pinguifolia,Neotachina sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Hebe pinguifolia,Peremptor modica,Plant,Pollinator,1
+M_PL_029,Hebe pinguifolia,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Hebe pinguifolia,Veluta albicincta,Plant,Pollinator,1
+M_PL_029,Hebe subalpina,Argirophenga sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Hebe subalpina,Avibrissina brevivalpis,Plant,Pollinator,1
+M_PL_029,Hebe subalpina,Avibrissina isolata,Plant,Pollinator,1
+M_PL_029,Hebe subalpina,Calcager nudum,Plant,Pollinator,1
+M_PL_029,Hebe subalpina,Calliphora quadrimaculata,Plant,Pollinator,1
+M_PL_029,Hebe subalpina,Hymenoptera sp4 M_PL_029,Plant,Pollinator,1
+M_PL_029,Hebe subalpina,Leioproctus fulvescens,Plant,Pollinator,1
+M_PL_029,Hebe subalpina,Leioproctus sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Hebe subalpina,Lepidomyia decessum,Plant,Pollinator,1
+M_PL_029,Hebe subalpina,Lycaena salustius,Plant,Pollinator,1
+M_PL_029,Hebe subalpina,Medinella flavotemorata,Plant,Pollinator,1
+M_PL_029,Hebe subalpina,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Hebe subalpina,Neotachina obtusa,Plant,Pollinator,1
+M_PL_029,Hebe subalpina,Neotachina sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Hebe subalpina,Peremptor sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Hebe subalpina,Proscissio kumarensis,Plant,Pollinator,1
+M_PL_029,Hebe subalpina,Protohystricia huttoni,Plant,Pollinator,1
+M_PL_029,Hebe subalpina,Rygmodus cyaneus,Plant,Pollinator,1
+M_PL_029,Hebe subalpina,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Hebe subalpina,Veluta albicincta,Plant,Pollinator,1
+M_PL_029,Hebe subalpina,Xenorhynchia peeli,Plant,Pollinator,1
+M_PL_029,Hebe subalpina,Zealandotachina nigrifemorata,Plant,Pollinator,1
+M_PL_029,Helichrysum bellidioides,Adoxia obscura,Plant,Pollinator,1
+M_PL_029,Helichrysum bellidioides,Asilis pilicomis,Plant,Pollinator,1
+M_PL_029,Helichrysum bellidioides,Mallochomacquartia setiventris,Plant,Pollinator,1
+M_PL_029,Helichrysum bellidioides,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Helichrysum bellidioides,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Helichrysum bellidioides,Unidentified sp2 M_PL_029,Plant,Pollinator,1
+M_PL_029,Helichrysum bellidioides,Unidentified sp3 M_PL_029,Plant,Pollinator,1
+M_PL_029,Helichrysum bellidioides,Veluta albicincta,Plant,Pollinator,1
+M_PL_029,Helichrysum selago,Avibrissina brevivalpis,Plant,Pollinator,1
+M_PL_029,Helichrysum selago,Cyphon sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Helichrysum selago,Eudonia sabulosella,Plant,Pollinator,1
+M_PL_029,Helichrysum selago,Gelechia lithodes,Plant,Pollinator,1
+M_PL_029,Helichrysum selago,Lepidomyia decessum,Plant,Pollinator,1
+M_PL_029,Helichrysum selago,Melangyna novaezelandiae,Plant,Pollinator,1
+M_PL_029,Helichrysum selago,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Helichrysum selago,Pareromene pyrsophanes,Plant,Pollinator,1
+M_PL_029,Helichrysum selago,Pasiphila nereis,Plant,Pollinator,1
+M_PL_029,Helichrysum selago,Scoparia rotuella,Plant,Pollinator,1
+M_PL_029,Helichrysum selago,Scoparia submarginalis,Plant,Pollinator,1
+M_PL_029,Helichrysum selago,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Hieracium pilosella,Leioproctus fulvescens,Plant,Pollinator,1
+M_PL_029,Hieracium pilosella,Leioproctus sp4 M_PL_029,Plant,Pollinator,1
+M_PL_029,Hieracium pilosella,Melangyna novaezelandiae,Plant,Pollinator,1
+M_PL_029,Hieracium praealtum,Avibrissina brevivalpis,Plant,Pollinator,1
+M_PL_029,Hieracium praealtum,Cheilosia sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Hieracium praealtum,Eristalis tenax,Plant,Pollinator,1
+M_PL_029,Hieracium praealtum,Leioproctus fulvescens,Plant,Pollinator,1
+M_PL_029,Hieracium praealtum,Lycaena salustius,Plant,Pollinator,1
+M_PL_029,Hieracium praealtum,Melangyna novaezelandiae,Plant,Pollinator,1
+M_PL_029,Hypochaeris radicata,Argirophenga sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Hypochaeris radicata,Leioproctus fulvescens,Plant,Pollinator,1
+M_PL_029,Hypochaeris radicata,Lycaena boldenarium,Plant,Pollinator,1
+M_PL_029,Hypochaeris radicata,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Apis mellifera,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Austrocidaria similata,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Bombus terrestris,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Calliphora icela,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Calliphora quadrimaculata,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Calliphora quadrimaculata_1,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Declana junctilinea,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Eulalia sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Graphania omoplaca,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Helastia cineraria,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Homodotis megaspilata,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Hydriomena deltoidata,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Hylaeus relegatus,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Hymenoptera sp4 M_PL_029,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Leioproctus boltonii,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Leioproctus imitatus,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Leioproctus sp5 M_PL_029,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Lycaena salustius,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Melangyna novaezelandiae,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Melangyna ortas,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Mordella detracta,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Musc. sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Neotachina sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Pareromene pyrsophanes,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Pasiphila inductata,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Pasiphila sandycias,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Pasiphila sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Peremptor modica,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Perrissina brunniceps,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Proscissio cana,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Protohystricia huttoni,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Rictonis comma,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Scaptia adrel,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Scaptia brevipalpis,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Scoparia minisculalis,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Scoparia philerga,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Scoparia submarginalis,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Sestra flexata,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Zealandotachina nigrifemorata,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Zealandotachina quadrivittata,Plant,Pollinator,1
+M_PL_029,Leptospermum scoparium,Zealandotachina subtilis,Plant,Pollinator,1
+M_PL_029,Leucogenes grandiceps,Adoxia obscura,Plant,Pollinator,1
+M_PL_029,Leucogenes grandiceps,Mallochomacquartia setiventris,Plant,Pollinator,1
+M_PL_029,Leucogenes grandiceps,Melangyna novaezelandiae,Plant,Pollinator,1
+M_PL_029,Leucogenes grandiceps,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Leucogenes grandiceps,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Leucogenes grandiceps,Veluta albicincta,Plant,Pollinator,1
+M_PL_029,Muehlenbeckia axillaris,Heteria appendiculata,Plant,Pollinator,1
+M_PL_029,Muehlenbeckia axillaris,Hylaeus sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Muehlenbeckia axillaris,Lycaena boldenarium,Plant,Pollinator,1
+M_PL_029,Muehlenbeckia axillaris,Pales tecta,Plant,Pollinator,1
+M_PL_029,Muehlenbeckia axillaris,Plagiomyia turbidum,Plant,Pollinator,1
+M_PL_029,Muehlenbeckia axillaris,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Muehlenbeckia axillaris,Unidentified sp2 M_PL_029,Plant,Pollinator,1
+M_PL_029,Ourisia caespitosa,Lasioglossum sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Ourisia caespitosa,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Parahebe decora,Avibrissina brevivalpis,Plant,Pollinator,1
+M_PL_029,Parahebe decora,Eulalia sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Parahebe decora,Leioproctus sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Parahebe decora,Lycaena salustius,Plant,Pollinator,1
+M_PL_029,Parahebe decora,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Parahebe decora,Unidentified sp2 M_PL_029,Plant,Pollinator,1
+M_PL_029,Phyllachne colensoi,Heteria atripes,Plant,Pollinator,1
+M_PL_029,Phyllachne colensoi,Melangyna novaezelandiae,Plant,Pollinator,1
+M_PL_029,Phyllachne colensoi,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Phyllachne colensoi,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Phyllachne colensoi,Unidentified sp3 M_PL_029,Plant,Pollinator,1
+M_PL_029,Phyllachne colensoi,Unidentified sp5 M_PL_029,Plant,Pollinator,1
+M_PL_029,Phyllachne colensoi,Veluta albicincta,Plant,Pollinator,1
+M_PL_029,Pimelea traversii,Lasioglossum sordidum,Plant,Pollinator,1
+M_PL_029,Pimelea traversii,Lasioglossum sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Pimelea traversii,Leioproctus sp2 M_PL_029,Plant,Pollinator,1
+M_PL_029,Pimelea traversii,Leioproctus sp3 M_PL_029,Plant,Pollinator,1
+M_PL_029,Pimelea traversii,Lepidoptera sp6 M_PL_029,Plant,Pollinator,1
+M_PL_029,Pimelea traversii,Lycaena boldenarium,Plant,Pollinator,1
+M_PL_029,Pimelea traversii,Lycaena salustius,Plant,Pollinator,1
+M_PL_029,Pimelea traversii,Occisor sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Pimelea traversii,Proscissio cana,Plant,Pollinator,1
+M_PL_029,Pratia angulata,Argirophenga sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Pratia angulata,Eudonia sabulosella,Plant,Pollinator,1
+M_PL_029,Pratia angulata,Gracilicera setosa,Plant,Pollinator,1
+M_PL_029,Pratia angulata,Heteria plebeia,Plant,Pollinator,1
+M_PL_029,Pratia angulata,Lepidoptera sp6 M_PL_029,Plant,Pollinator,1
+M_PL_029,Pratia angulata,Lepidoptera sp9 M_PL_029,Plant,Pollinator,1
+M_PL_029,Pratia angulata,Melangyna novaezelandiae,Plant,Pollinator,1
+M_PL_029,Pratia angulata,Occisor sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Pratia angulata,Proscissio cana,Plant,Pollinator,1
+M_PL_029,Pratia angulata,Protohystirica huttoni,Plant,Pollinator,1
+M_PL_029,Pratia angulata,Protohystricia huttoni,Plant,Pollinator,1
+M_PL_029,Pratia angulata,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Pratia macrodon,Dasyuris anceps,Plant,Pollinator,1
+M_PL_029,Ranunculus enysii,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Ranunculus enysii,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Ranunculus enysii,Unidentified sp2 M_PL_029,Plant,Pollinator,1
+M_PL_029,Raoulia grandiflora,Melangyna novaezelandiae,Plant,Pollinator,1
+M_PL_029,Raoulia grandiflora,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Raoulia grandiflora,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Raoulia grandiflora,Unidentified sp5 M_PL_029,Plant,Pollinator,1
+M_PL_029,Raoulia subsericea,Heteria appendiculata,Plant,Pollinator,1
+M_PL_029,Raoulia subsericea,Heteria plebeia,Plant,Pollinator,1
+M_PL_029,Raoulia subsericea,Leioproctus sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Raoulia subsericea,Leioproctus sp2 M_PL_029,Plant,Pollinator,1
+M_PL_029,Raoulia subsericea,Lycaena boldenarium,Plant,Pollinator,1
+M_PL_029,Raoulia subsericea,Lycaena salustius,Plant,Pollinator,1
+M_PL_029,Raoulia subsericea,Notoreas cataphyrrha,Plant,Pollinator,1
+M_PL_029,Raoulia subsericea,Proscissio albiceps,Plant,Pollinator,1
+M_PL_029,Raoulia subsericea,Unidentified sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Raoulia subsericea,Zealandotachina nigrifemorata,Plant,Pollinator,1
+M_PL_029,Senecio scorzoneroides,Musc. sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Viola cunninghamii,Avibrissina isolata,Plant,Pollinator,1
+M_PL_029,Viola cunninghamii,Erythronychia aliena,Plant,Pollinator,1
+M_PL_029,Viola cunninghamii,Unidentified sp7 M_PL_029,Plant,Pollinator,1
+M_PL_029,Viola cunninghamii,Veluta albicincta,Plant,Pollinator,1
+M_PL_029,Wahlenbergia albomarginata,Avibrissina isolata,Plant,Pollinator,1
+M_PL_029,Wahlenbergia albomarginata,Eulalia sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Wahlenbergia albomarginata,Lasioglossum sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Wahlenbergia albomarginata,Leioproctus fulvescens,Plant,Pollinator,1
+M_PL_029,Wahlenbergia albomarginata,Leioproctus sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Wahlenbergia albomarginata,Leioproctus sp2 M_PL_029,Plant,Pollinator,1
+M_PL_029,Wahlenbergia albomarginata,Melangyna novaezelandiae,Plant,Pollinator,1
+M_PL_029,Wahlenbergia albomarginata,Melangyna sp1 M_PL_029,Plant,Pollinator,1
+M_PL_029,Wahlenbergia albomarginata,Mordella detracta,Plant,Pollinator,1
+M_PL_029,Wahlenbergia albomarginata,Unidentified sp3 M_PL_029,Plant,Pollinator,1

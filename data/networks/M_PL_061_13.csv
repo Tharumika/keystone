@@ -1,0 +1,40 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_13,Dillenia ferruginea,Apis mellifera,Plant,Pollinator,11
+M_PL_061_13,Dillenia ferruginea,Lasioglossum mahense,Plant,Pollinator,7
+M_PL_061_13,Dillenia ferruginea,Nectarinia dussumieri,Plant,Pollinator,1
+M_PL_061_13,Dillenia ferruginea,Ornidia obesa,Plant,Pollinator,1
+M_PL_061_13,Dillenia ferruginea,Rhiparida seychellensis,Plant,Pollinator,4
+M_PL_061_13,Dillenia ferruginea,Unidentified sp4 M_PL_096,Plant,Pollinator,1
+M_PL_061_13,Erythroxylum sechellarum,Apis mellifera,Plant,Pollinator,3
+M_PL_061_13,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,10
+M_PL_061_13,Erythroxylum sechellarum,Lygistorrhina sp1 M_PL_096,Plant,Pollinator,2
+M_PL_061_13,Erythroxylum sechellarum,Unidentified sp4 M_PL_096,Plant,Pollinator,8
+M_PL_061_13,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,7
+M_PL_061_13,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,32
+M_PL_061_13,Nephrosperma vanhoutteanum,Phelsuma sp1 M_PL_096,Plant,Pollinator,1
+M_PL_061_13,Nephrosperma vanhoutteanum,Unidentified sp4 M_PL_096,Plant,Pollinator,1
+M_PL_061_13,Northea hornei,Nectarinia dussumieri,Plant,Pollinator,2
+M_PL_061_13,Northea hornei,Phelsuma sp1 M_PL_096,Plant,Pollinator,2
+M_PL_061_13,Paragenipa wrightii,Apis mellifera,Plant,Pollinator,3
+M_PL_061_13,Paragenipa wrightii,Lasioglossum mahense,Plant,Pollinator,5
+M_PL_061_13,Paragenipa wrightii,Unidentified sp4 M_PL_096,Plant,Pollinator,2
+M_PL_061_13,Phoenicophorium borsigianum,Apis mellifera,Plant,Pollinator,3
+M_PL_061_13,Phoenicophorium borsigianum,Cratopus aurostriatus,Plant,Pollinator,1
+M_PL_061_13,Phoenicophorium borsigianum,Diptera sp1 M_PL_096,Plant,Pollinator,1
+M_PL_061_13,Phoenicophorium borsigianum,Diptera sp7 M_PL_096,Plant,Pollinator,4
+M_PL_061_13,Phoenicophorium borsigianum,Forcipomyia sp1 M_PL_096,Plant,Pollinator,25
+M_PL_061_13,Phoenicophorium borsigianum,Hemipyrellia germana,Plant,Pollinator,2
+M_PL_061_13,Phoenicophorium borsigianum,Lasioglossum mahense,Plant,Pollinator,17
+M_PL_061_13,Phoenicophorium borsigianum,Lygistorrhina sp1 M_PL_096,Plant,Pollinator,3
+M_PL_061_13,Phoenicophorium borsigianum,Neophyllomyza approximatonervis,Plant,Pollinator,3
+M_PL_061_13,Phoenicophorium borsigianum,Rhiparida seychellensis,Plant,Pollinator,2
+M_PL_061_13,Phoenicophorium borsigianum,Scaptodrosophila sp1 M_PL_096,Plant,Pollinator,6
+M_PL_061_13,Phoenicophorium borsigianum,Unidentified sp2 M_PL_096,Plant,Pollinator,1
+M_PL_061_13,Phoenicophorium borsigianum,Unidentified sp3 M_PL_096,Plant,Pollinator,1
+M_PL_061_13,Phoenicophorium borsigianum,Unidentified sp4 M_PL_096,Plant,Pollinator,2
+M_PL_061_13,Phoenicophorium borsigianum,Unidentified sp5 M_PL_096,Plant,Pollinator,12
+M_PL_061_13,Phoenicophorium borsigianum,Unidentified sp6 M_PL_096,Plant,Pollinator,29
+M_PL_061_13,Psychotria pervillei,Apis mellifera,Plant,Pollinator,5
+M_PL_061_13,Psychotria pervillei,Lasioglossum mahense,Plant,Pollinator,7
+M_PL_061_13,Psychotria pervillei,Nectarinia dussumieri,Plant,Pollinator,2
+M_PL_061_13,Psychotria pervillei,Neophyllomyza approximatonervis,Plant,Pollinator,1

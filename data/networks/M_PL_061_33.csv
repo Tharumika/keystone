@@ -1,0 +1,7 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_33,Chrysobalanus icaco,Apis mellifera,Plant,Pollinator,6
+M_PL_061_33,Chrysobalanus icaco,Eristalinus vicarians,Plant,Pollinator,1
+M_PL_061_33,Chrysobalanus icaco,Ornidia obesa,Plant,Pollinator,1
+M_PL_061_33,Chrysobalanus icaco,Polistes olivaceus,Plant,Pollinator,4
+M_PL_061_33,Chrysobalanus icaco,Trypoxylon errans,Plant,Pollinator,3
+M_PL_061_33,Dillenia ferruginea,Cratopus aurostriatus,Plant,Pollinator,3

@@ -1,0 +1,192 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_074_01,Abutilon darwinii,Aglaiocercus coelestis,Plant,Pollinator,2
+M_PL_074_01,Abutilon darwinii,Amazilia franciae,Plant,Pollinator,1
+M_PL_074_01,Abutilon darwinii,Amazilia tzacatl,Plant,Pollinator,13
+M_PL_074_01,Abutilon darwinii,Coeligena wilsoni,Plant,Pollinator,2
+M_PL_074_01,Alloplectus sp1 M_PL_074_01,Ocreatus underwoodii,Plant,Pollinator,1
+M_PL_074_01,Besleria solanoides,Aglaiocercus coelestis,Plant,Pollinator,10
+M_PL_074_01,Besleria solanoides,Amazilia tzacatl,Plant,Pollinator,1
+M_PL_074_01,Besleria solanoides,Calliphlox mitchellii,Plant,Pollinator,1
+M_PL_074_01,Besleria solanoides,Coeligena wilsoni,Plant,Pollinator,2
+M_PL_074_01,Besleria solanoides,Ocreatus underwoodii,Plant,Pollinator,33
+M_PL_074_01,Besleria solanoides,Urosticte benjamini,Plant,Pollinator,1
+M_PL_074_01,Bomarea pardina,Calliphlox mitchellii,Plant,Pollinator,2
+M_PL_074_01,Bomarea pardina,Coeligena wilsoni,Plant,Pollinator,1
+M_PL_074_01,Bougainvillea sp1 M_PL_074_01,Coeligena wilsoni,Plant,Pollinator,1
+M_PL_074_01,Brugmansia arborea,Urosticte benjamini,Plant,Pollinator,1
+M_PL_074_01,Burmeistera cyclostigmata,Phaethornis syrmatophorus,Plant,Pollinator,1
+M_PL_074_01,Burmeistera sp1 M_PL_074_01,Aglaiocercus coelestis,Plant,Pollinator,19
+M_PL_074_01,Burmeistera sp1 M_PL_074_01,Coeligena wilsoni,Plant,Pollinator,7
+M_PL_074_01,Canna sp1 M_PL_074_01,Coeligena wilsoni,Plant,Pollinator,1
+M_PL_074_01,Cavendishia grandifolia,Aglaiocercus coelestis,Plant,Pollinator,1
+M_PL_074_01,Cavendishia grandifolia,Coeligena wilsoni,Plant,Pollinator,1
+M_PL_074_01,Cavendishia grandifolia,Doryfera ludovicae,Plant,Pollinator,2
+M_PL_074_01,Cavendishia tarapotana,Amazilia tzacatl,Plant,Pollinator,21
+M_PL_074_01,Cavendishia tarapotana,Boissonneaua jardini,Plant,Pollinator,4
+M_PL_074_01,Cavendishia tarapotana,Coeligena wilsoni,Plant,Pollinator,43
+M_PL_074_01,Cavendishia tarapotana,Colibri delphinae,Plant,Pollinator,6
+M_PL_074_01,Cavendishia tarapotana,Doryfera ludovicae,Plant,Pollinator,15
+M_PL_074_01,Cavendishia tarapotana,Ocreatus underwoodii,Plant,Pollinator,7
+M_PL_074_01,Cavendishia tarapotana,Phaethornis syrmatophorus,Plant,Pollinator,16
+M_PL_074_01,Cavendishia tarapotana,Urosticte benjamini,Plant,Pollinator,8
+M_PL_074_01,Centropogon sp3 M_PL_074_01,Aglaiocercus coelestis,Plant,Pollinator,4
+M_PL_074_01,Centropogon sp3 M_PL_074_01,Amazilia tzacatl,Plant,Pollinator,1
+M_PL_074_01,Centropogon sp3 M_PL_074_01,Coeligena wilsoni,Plant,Pollinator,6
+M_PL_074_01,Centropogon sp3 M_PL_074_01,Phaethornis syrmatophorus,Plant,Pollinator,3
+M_PL_074_01,Cestrum sp1 M_PL_074_01,Ocreatus underwoodii,Plant,Pollinator,1
+M_PL_074_01,Clusia sp4 M_PL_074_01,Aglaiocercus coelestis,Plant,Pollinator,4
+M_PL_074_01,Clusia sp4 M_PL_074_01,Heliodoxa rubinoides,Plant,Pollinator,1
+M_PL_074_01,Clusia sp4 M_PL_074_01,Ocreatus underwoodii,Plant,Pollinator,5
+M_PL_074_01,Columnea ciliata,Aglaiocercus coelestis,Plant,Pollinator,1
+M_PL_074_01,Columnea medicinalis,Phaethornis syrmatophorus,Plant,Pollinator,5
+M_PL_074_01,Columnea strigosa,Aglaiocercus coelestis,Plant,Pollinator,3
+M_PL_074_01,Columnea strigosa,Amazilia tzacatl,Plant,Pollinator,1
+M_PL_074_01,Columnea strigosa,Coeligena wilsoni,Plant,Pollinator,2
+M_PL_074_01,Ericaceae sp1 M_PL_074_01,Aglaiocercus coelestis,Plant,Pollinator,1
+M_PL_074_01,Ericaceae sp1 M_PL_074_01,Amazilia tzacatl,Plant,Pollinator,5
+M_PL_074_01,Ericaceae sp1 M_PL_074_01,Boissonneaua jardini,Plant,Pollinator,2
+M_PL_074_01,Ericaceae sp1 M_PL_074_01,Coeligena wilsoni,Plant,Pollinator,15
+M_PL_074_01,Ericaceae sp1 M_PL_074_01,Doryfera ludovicae,Plant,Pollinator,1
+M_PL_074_01,Ericaceae sp1 M_PL_074_01,Ocreatus underwoodii,Plant,Pollinator,1
+M_PL_074_01,Erythrina sp1 M_PL_074_01,Amazilia tzacatl,Plant,Pollinator,1
+M_PL_074_01,Fuchsia macrostigma,Phaethornis syrmatophorus,Plant,Pollinator,1
+M_PL_074_01,Furcraea sp1 M_PL_074_01,Amazilia franciae,Plant,Pollinator,1
+M_PL_074_01,Gasteranthus sp1 M_PL_074_01,Coeligena wilsoni,Plant,Pollinator,9
+M_PL_074_01,Gasteranthus sp1 M_PL_074_01,Phaethornis syrmatophorus,Plant,Pollinator,3
+M_PL_074_01,Gesneriaceae sp1 M_PL_074_01,Aglaiocercus coelestis,Plant,Pollinator,1
+M_PL_074_01,Gesneriaceae sp1 M_PL_074_01,Doryfera ludovicae,Plant,Pollinator,1
+M_PL_074_01,Gesneriaceae sp1 M_PL_074_01,Ocreatus underwoodii,Plant,Pollinator,9
+M_PL_074_01,Gesneriaceae sp2 M_PL_074_01,Phaethornis syrmatophorus,Plant,Pollinator,4
+M_PL_074_01,Gesneriaceae sp3 M_PL_074_01,Aglaiocercus coelestis,Plant,Pollinator,1
+M_PL_074_01,Gesneriaceae sp3 M_PL_074_01,Ocreatus underwoodii,Plant,Pollinator,2
+M_PL_074_01,Glossoloma bolivianum,Amazilia franciae,Plant,Pollinator,8
+M_PL_074_01,Glossoloma bolivianum,Amazilia tzacatl,Plant,Pollinator,33
+M_PL_074_01,Glossoloma bolivianum,Coeligena wilsoni,Plant,Pollinator,30
+M_PL_074_01,Glossoloma bolivianum,Heliodoxa rubinoides,Plant,Pollinator,10
+M_PL_074_01,Glossoloma bolivianum,Ocreatus underwoodii,Plant,Pollinator,2
+M_PL_074_01,Glossoloma bolivianum,Phaethornis syrmatophorus,Plant,Pollinator,7
+M_PL_074_01,Glossoloma bolivianum,Urosticte benjamini,Plant,Pollinator,4
+M_PL_074_01,Guzmania danielii,Aglaiocercus coelestis,Plant,Pollinator,2
+M_PL_074_01,Guzmania danielii,Boissonneaua jardini,Plant,Pollinator,1
+M_PL_074_01,Guzmania danielii,Coeligena wilsoni,Plant,Pollinator,3
+M_PL_074_01,Guzmania danielii,Ocreatus underwoodii,Plant,Pollinator,1
+M_PL_074_01,Guzmania jaramilloi,Aglaiocercus coelestis,Plant,Pollinator,1
+M_PL_074_01,Guzmania jaramilloi,Coeligena wilsoni,Plant,Pollinator,2
+M_PL_074_01,Guzmania jaramilloi,Ocreatus underwoodii,Plant,Pollinator,3
+M_PL_074_01,Guzmania sp1 M_PL_074_01,Amazilia franciae,Plant,Pollinator,2
+M_PL_074_01,Guzmania sp1 M_PL_074_01,Amazilia tzacatl,Plant,Pollinator,7
+M_PL_074_01,Guzmania sp1 M_PL_074_01,Coeligena wilsoni,Plant,Pollinator,25
+M_PL_074_01,Guzmania sp1 M_PL_074_01,Ocreatus underwoodii,Plant,Pollinator,1
+M_PL_074_01,Guzmania sp1 M_PL_074_01,Phaethornis syrmatophorus,Plant,Pollinator,9
+M_PL_074_01,Guzmania sp2 M_PL_074_01,Aglaiocercus coelestis,Plant,Pollinator,1
+M_PL_074_01,Guzmania sp2 M_PL_074_01,Amazilia tzacatl,Plant,Pollinator,1
+M_PL_074_01,Guzmania sp2 M_PL_074_01,Coeligena wilsoni,Plant,Pollinator,3
+M_PL_074_01,Guzmania sp2 M_PL_074_01,Phaethornis syrmatophorus,Plant,Pollinator,1
+M_PL_074_01,Guzmania teuscheri,Aglaiocercus coelestis,Plant,Pollinator,11
+M_PL_074_01,Guzmania teuscheri,Amazilia tzacatl,Plant,Pollinator,2
+M_PL_074_01,Guzmania teuscheri,Boissonneaua jardini,Plant,Pollinator,5
+M_PL_074_01,Guzmania teuscheri,Coeligena wilsoni,Plant,Pollinator,5
+M_PL_074_01,Heliconia burleana,Coeligena wilsoni,Plant,Pollinator,1
+M_PL_074_01,Heliconia sp2 M_PL_074_01,Aglaiocercus coelestis,Plant,Pollinator,3
+M_PL_074_01,Hibiscus rosa-sinensis,Amazilia franciae,Plant,Pollinator,1
+M_PL_074_01,Impatiens sp1 M_PL_074_01,Amazilia tzacatl,Plant,Pollinator,15
+M_PL_074_01,Impatiens sp1 M_PL_074_01,Boissonneaua jardini,Plant,Pollinator,1
+M_PL_074_01,Impatiens sp1 M_PL_074_01,Calliphlox mitchellii,Plant,Pollinator,1
+M_PL_074_01,Impatiens sp1 M_PL_074_01,Coeligena wilsoni,Plant,Pollinator,4
+M_PL_074_01,Impatiens sp1 M_PL_074_01,Colibri coruscans,Plant,Pollinator,1
+M_PL_074_01,Impatiens sp1 M_PL_074_01,Heliodoxa imperatrix,Plant,Pollinator,2
+M_PL_074_01,Impatiens sp1 M_PL_074_01,Heliodoxa rubinoides,Plant,Pollinator,2
+M_PL_074_01,Impatiens sp1 M_PL_074_01,Ocreatus underwoodii,Plant,Pollinator,18
+M_PL_074_01,Impatiens sp1 M_PL_074_01,Phaethornis syrmatophorus,Plant,Pollinator,1
+M_PL_074_01,Inga sp2 M_PL_074_01,Adelomyia melanogenys,Plant,Pollinator,1
+M_PL_074_01,Inga sp2 M_PL_074_01,Aglaiocercus coelestis,Plant,Pollinator,141
+M_PL_074_01,Inga sp2 M_PL_074_01,Amazilia franciae,Plant,Pollinator,45
+M_PL_074_01,Inga sp2 M_PL_074_01,Amazilia tzacatl,Plant,Pollinator,172
+M_PL_074_01,Inga sp2 M_PL_074_01,Boissonneaua flavescens,Plant,Pollinator,1
+M_PL_074_01,Inga sp2 M_PL_074_01,Boissonneaua jardini,Plant,Pollinator,42
+M_PL_074_01,Inga sp2 M_PL_074_01,Calliphlox mitchellii,Plant,Pollinator,25
+M_PL_074_01,Inga sp2 M_PL_074_01,Coeligena wilsoni,Plant,Pollinator,16
+M_PL_074_01,Inga sp2 M_PL_074_01,Colibri coruscans,Plant,Pollinator,16
+M_PL_074_01,Inga sp2 M_PL_074_01,Colibri cyanotus,Plant,Pollinator,2
+M_PL_074_01,Inga sp2 M_PL_074_01,Colibri delphinae,Plant,Pollinator,250
+M_PL_074_01,Inga sp2 M_PL_074_01,Florisuga mellivora,Plant,Pollinator,1
+M_PL_074_01,Inga sp2 M_PL_074_01,Heliodoxa imperatrix,Plant,Pollinator,3
+M_PL_074_01,Inga sp2 M_PL_074_01,Heliodoxa rubinoides,Plant,Pollinator,30
+M_PL_074_01,Inga sp2 M_PL_074_01,Ocreatus underwoodii,Plant,Pollinator,145
+M_PL_074_01,Inga sp2 M_PL_074_01,Thalurania colombica,Plant,Pollinator,3
+M_PL_074_01,Inga sp2 M_PL_074_01,Urosticte benjamini,Plant,Pollinator,18
+M_PL_074_01,Iridaceae sp1 M_PL_074_01,Phaethornis syrmatophorus,Plant,Pollinator,1
+M_PL_074_01,Kalanchoe sp1 M_PL_074_01,Coeligena wilsoni,Plant,Pollinator,1
+M_PL_074_01,Kohleria spicata,Aglaiocercus coelestis,Plant,Pollinator,3
+M_PL_074_01,Kohleria spicata,Amazilia tzacatl,Plant,Pollinator,2
+M_PL_074_01,Kohleria spicata,Ocreatus underwoodii,Plant,Pollinator,5
+M_PL_074_01,Lamiaceae sp1 M_PL_074_01,Ocreatus underwoodii,Plant,Pollinator,13
+M_PL_074_01,Lecythidaceae sp1 M_PL_074_01,Aglaiocercus coelestis,Plant,Pollinator,1
+M_PL_074_01,Leguminosae sp1 M_PL_074_01,Aglaiocercus coelestis,Plant,Pollinator,3
+M_PL_074_01,Leguminosae sp1 M_PL_074_01,Amazilia tzacatl,Plant,Pollinator,1
+M_PL_074_01,Macleania pentaptera,Ocreatus underwoodii,Plant,Pollinator,1
+M_PL_074_01,Macleania recumbens,Aglaiocercus coelestis,Plant,Pollinator,15
+M_PL_074_01,Macleania recumbens,Amazilia tzacatl,Plant,Pollinator,8
+M_PL_074_01,Macleania recumbens,Calliphlox mitchellii,Plant,Pollinator,3
+M_PL_074_01,Macleania recumbens,Coeligena wilsoni,Plant,Pollinator,5
+M_PL_074_01,Macleania recumbens,Doryfera ludovicae,Plant,Pollinator,1
+M_PL_074_01,Malvaviscus arboreus,Amazilia tzacatl,Plant,Pollinator,3
+M_PL_074_01,Melastomataceae sp1 M_PL_074_01,Aglaiocercus coelestis,Plant,Pollinator,2
+M_PL_074_01,Melastomataceae sp1 M_PL_074_01,Coeligena wilsoni,Plant,Pollinator,1
+M_PL_074_01,Melastomataceae sp1 M_PL_074_01,Ocreatus underwoodii,Plant,Pollinator,26
+M_PL_074_01,Musa sp2 M_PL_074_01,Aglaiocercus coelestis,Plant,Pollinator,6
+M_PL_074_01,Orchidaceae sp1 M_PL_074_01,Ocreatus underwoodii,Plant,Pollinator,19
+M_PL_074_01,Palicourea anderssoniana,Aglaiocercus coelestis,Plant,Pollinator,4
+M_PL_074_01,Palicourea anderssoniana,Coeligena wilsoni,Plant,Pollinator,6
+M_PL_074_01,Palicourea anderssoniana,Ocreatus underwoodii,Plant,Pollinator,11
+M_PL_074_01,Palicourea demissa,Aglaiocercus coelestis,Plant,Pollinator,29
+M_PL_074_01,Palicourea demissa,Amazilia tzacatl,Plant,Pollinator,2
+M_PL_074_01,Palicourea demissa,Boissonneaua jardini,Plant,Pollinator,3
+M_PL_074_01,Palicourea demissa,Coeligena wilsoni,Plant,Pollinator,2
+M_PL_074_01,Palicourea demissa,Colibri coruscans,Plant,Pollinator,2
+M_PL_074_01,Palicourea demissa,Colibri delphinae,Plant,Pollinator,1
+M_PL_074_01,Palicourea demissa,Ocreatus underwoodii,Plant,Pollinator,77
+M_PL_074_01,Palicourea demissa,Urosticte benjamini,Plant,Pollinator,2
+M_PL_074_01,Palicourea sodiroi,Adelomyia melanogenys,Plant,Pollinator,1
+M_PL_074_01,Palicourea sodiroi,Coeligena wilsoni,Plant,Pollinator,2
+M_PL_074_01,Palicourea sodiroi,Doryfera ludovicae,Plant,Pollinator,17
+M_PL_074_01,Palicourea sodiroi,Ocreatus underwoodii,Plant,Pollinator,1
+M_PL_074_01,Palicourea sodiroi,Urosticte benjamini,Plant,Pollinator,1
+M_PL_074_01,Passifloraceae sp1 M_PL_074_01,Aglaiocercus coelestis,Plant,Pollinator,4
+M_PL_074_01,Passifloraceae sp1 M_PL_074_01,Amazilia tzacatl,Plant,Pollinator,3
+M_PL_074_01,Pitcairnia nigra,Coeligena wilsoni,Plant,Pollinator,1
+M_PL_074_01,Pitcairnia nigra,Phaethornis syrmatophorus,Plant,Pollinator,3
+M_PL_074_01,Psammisia aberrans,Coeligena wilsoni,Plant,Pollinator,15
+M_PL_074_01,Psammisia ecuadorensis,Aglaiocercus coelestis,Plant,Pollinator,6
+M_PL_074_01,Psammisia ecuadorensis,Coeligena wilsoni,Plant,Pollinator,37
+M_PL_074_01,Psammisia ecuadorensis,Doryfera ludovicae,Plant,Pollinator,9
+M_PL_074_01,Psammisia ecuadorensis,Ocreatus underwoodii,Plant,Pollinator,1
+M_PL_074_01,Psammisia oreogenes,Aglaiocercus coelestis,Plant,Pollinator,14
+M_PL_074_01,Psammisia pauciflora,Aglaiocercus coelestis,Plant,Pollinator,8
+M_PL_074_01,Psammisia pauciflora,Coeligena wilsoni,Plant,Pollinator,2
+M_PL_074_01,Psammisia sodiroi,Aglaiocercus coelestis,Plant,Pollinator,1
+M_PL_074_01,Psammisia sodiroi,Ocreatus underwoodii,Plant,Pollinator,2
+M_PL_074_01,Psammisia ulbrichiana,Aglaiocercus coelestis,Plant,Pollinator,1
+M_PL_074_01,Psammisia ulbrichiana,Coeligena wilsoni,Plant,Pollinator,45
+M_PL_074_01,Psammisia ulbrichiana,Doryfera ludovicae,Plant,Pollinator,12
+M_PL_074_01,Psammisia ulbrichiana,Ocreatus underwoodii,Plant,Pollinator,29
+M_PL_074_01,Psammisia ulbrichiana,Urosticte benjamini,Plant,Pollinator,59
+M_PL_074_01,Renealmia sessilifolia,Aglaiocercus coelestis,Plant,Pollinator,20
+M_PL_074_01,Renealmia sessilifolia,Coeligena wilsoni,Plant,Pollinator,2
+M_PL_074_01,Renealmia sessilifolia,Ocreatus underwoodii,Plant,Pollinator,2
+M_PL_074_01,Renealmia sessilifolia,Phaethornis syrmatophorus,Plant,Pollinator,3
+M_PL_074_01,Rubiaceae sp3 M_PL_074_01,Ocreatus underwoodii,Plant,Pollinator,1
+M_PL_074_01,Rutaceae sp1 M_PL_074_01,Aglaiocercus coelestis,Plant,Pollinator,4
+M_PL_074_01,Rutaceae sp1 M_PL_074_01,Amazilia tzacatl,Plant,Pollinator,1
+M_PL_074_01,Rutaceae sp1 M_PL_074_01,Ocreatus underwoodii,Plant,Pollinator,14
+M_PL_074_01,Salvia sp1 M_PL_074_01,Ocreatus underwoodii,Plant,Pollinator,6
+M_PL_074_01,Sambucus sp1 M_PL_074_01,Ocreatus underwoodii,Plant,Pollinator,4
+M_PL_074_01,Sarcopera sp1 M_PL_074_01,Aglaiocercus coelestis,Plant,Pollinator,17
+M_PL_074_01,Sarcopera sp1 M_PL_074_01,Amazilia tzacatl,Plant,Pollinator,3
+M_PL_074_01,Sarcopera sp1 M_PL_074_01,Boissonneaua flavescens,Plant,Pollinator,1
+M_PL_074_01,Sarcopera sp1 M_PL_074_01,Boissonneaua jardini,Plant,Pollinator,33
+M_PL_074_01,Sarcopera sp1 M_PL_074_01,Coeligena wilsoni,Plant,Pollinator,3
+M_PL_074_01,Sarcopera sp1 M_PL_074_01,Colibri coruscans,Plant,Pollinator,23
+M_PL_074_01,Sarcopera sp1 M_PL_074_01,Colibri delphinae,Plant,Pollinator,2
+M_PL_074_01,Sarcopera sp1 M_PL_074_01,Ocreatus underwoodii,Plant,Pollinator,21
+M_PL_074_01,Sarcopera sp1 M_PL_074_01,Urosticte benjamini,Plant,Pollinator,9

@@ -1,0 +1,413 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_016,Armeria velutina,Andrena hispania,Plant,Pollinator,1
+M_PL_016,Armeria velutina,Anthrenus sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Armeria velutina,Coleoptera sp5 M_PL_016,Plant,Pollinator,1
+M_PL_016,Armeria velutina,Colletes acutus,Plant,Pollinator,1
+M_PL_016,Armeria velutina,Crematogaster auberti,Plant,Pollinator,1
+M_PL_016,Armeria velutina,Dasypoda cingulata,Plant,Pollinator,1
+M_PL_016,Armeria velutina,Diptera sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Armeria velutina,Eristalis tenax,Plant,Pollinator,1
+M_PL_016,Armeria velutina,Eristalodes taeniops,Plant,Pollinator,1
+M_PL_016,Armeria velutina,Hymenoplia sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Armeria velutina,Lasioglossum immunitum,Plant,Pollinator,1
+M_PL_016,Armeria velutina,Lasioglossum littorale,Plant,Pollinator,1
+M_PL_016,Armeria velutina,Lasioglossum prasinum,Plant,Pollinator,1
+M_PL_016,Armeria velutina,Lasius niger,Plant,Pollinator,1
+M_PL_016,Armeria velutina,Mordellistena sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Armeria velutina,Nustera distigma,Plant,Pollinator,1
+M_PL_016,Armeria velutina,Palleira femorata,Plant,Pollinator,1
+M_PL_016,Armeria velutina,Stelis signata,Plant,Pollinator,1
+M_PL_016,Armeria velutina,Tapinoma sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Armeria velutina,Tychius sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Asparagus aphyllus,Amegilla fasciata,Plant,Pollinator,1
+M_PL_016,Asparagus aphyllus,Cataglyphis viatica,Plant,Pollinator,1
+M_PL_016,Asparagus aphyllus,Ceratina cyanea,Plant,Pollinator,1
+M_PL_016,Asparagus aphyllus,Colletes caspicus,Plant,Pollinator,1
+M_PL_016,Asparagus aphyllus,Diptera sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Asparagus aphyllus,Diptera sp2 M_PL_016,Plant,Pollinator,1
+M_PL_016,Asparagus aphyllus,Halictus smaragdulus,Plant,Pollinator,1
+M_PL_016,Asparagus aphyllus,Hymenoptera sp6 M_PL_016,Plant,Pollinator,1
+M_PL_016,Asparagus aphyllus,Lasioglossum littorale,Plant,Pollinator,1
+M_PL_016,Asparagus aphyllus,Lasioglossum prasinum,Plant,Pollinator,1
+M_PL_016,Asparagus aphyllus,Lasioglossum punctatissimum,Plant,Pollinator,1
+M_PL_016,Asparagus aphyllus,Lasioglossum sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Asparagus aphyllus,Lasius niger,Plant,Pollinator,1
+M_PL_016,Asparagus aphyllus,Phthiria sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Asparagus aphyllus,Syntarucus pirithous,Plant,Pollinator,1
+M_PL_016,Asparagus aphyllus,Syritta pipiens,Plant,Pollinator,1
+M_PL_016,Calluna vulgaris,Apis mellifera,Plant,Pollinator,1
+M_PL_016,Calluna vulgaris,Aricia cramera ,Plant,Pollinator,1
+M_PL_016,Calluna vulgaris,Ceratina cucurbitina,Plant,Pollinator,1
+M_PL_016,Calluna vulgaris,Cerceris arenaria,Plant,Pollinator,1
+M_PL_016,Calluna vulgaris,Colletes caspicus,Plant,Pollinator,1
+M_PL_016,Calluna vulgaris,Colletes succintus,Plant,Pollinator,1
+M_PL_016,Calluna vulgaris,Diptera sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Calluna vulgaris,Diptera sp2 M_PL_016,Plant,Pollinator,1
+M_PL_016,Calluna vulgaris,Epeolus fallax,Plant,Pollinator,1
+M_PL_016,Calluna vulgaris,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_016,Calluna vulgaris,Eristalis pratorum,Plant,Pollinator,1
+M_PL_016,Calluna vulgaris,Eristalis tenax,Plant,Pollinator,1
+M_PL_016,Calluna vulgaris,Eristalodes taeniops,Plant,Pollinator,1
+M_PL_016,Calluna vulgaris,Hymenoptera sp6 M_PL_016,Plant,Pollinator,1
+M_PL_016,Calluna vulgaris,Lasioglossum littorale,Plant,Pollinator,1
+M_PL_016,Calluna vulgaris,Lasioglossum prasinum,Plant,Pollinator,1
+M_PL_016,Calluna vulgaris,Lasioglossum punctatissimum,Plant,Pollinator,1
+M_PL_016,Calluna vulgaris,Lathyrophthalmus quinquelineatus,Plant,Pollinator,1
+M_PL_016,Calluna vulgaris,Mellinus arvensis,Plant,Pollinator,1
+M_PL_016,Calluna vulgaris,Phthiria sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Calluna vulgaris,Sphaerophoria scripta,Plant,Pollinator,1
+M_PL_016,Calluna vulgaris,Syntarucus pirithous,Plant,Pollinator,1
+M_PL_016,Calluna vulgaris,Xylocopa cantabrita,Plant,Pollinator,1
+M_PL_016,Chamaerops humilis,Camponotus lateralis,Plant,Pollinator,1
+M_PL_016,Chamaerops humilis,Coleoptera sp11 M_PL_016,Plant,Pollinator,1
+M_PL_016,Chamaerops humilis,Coleoptera sp8 M_PL_016,Plant,Pollinator,1
+M_PL_016,Chamaerops humilis,Lasius niger,Plant,Pollinator,1
+M_PL_016,Chamaerops humilis,Tapinoma erraticum,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Andrena nigroaenea,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Anthaxia parallela,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Anthrenus sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Apis mellifera,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Bombylius ater,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Cardiophorus bipunctatus,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Chasmatopterus sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Coleoptera sp4 M_PL_016,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Coleoptera sp9 M_PL_016,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Conophorus fuminervis,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Dasypoda iberica,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Deilus sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Diptera sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Gonepteryx cleopatra,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Heliotaurus ruficollis,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Lasioglossum immunitum,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Lasioglossum littorale,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Lasioglossum punctatissimum,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Lasius niger,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Lindenius luteiventris ,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Lobonyx aeneus,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Lomatia infernalis,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Malachius sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Mordellistena sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Nustera distigma,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Phthiria sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Tiphia morio,Plant,Pollinator,1
+M_PL_016,Cistus libanotis,Xylocopa cantabrita,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Andrena nigroaenea,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Andrena sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Anthrenus sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Apis mellifera,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Camponotus lateralis,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Ceratina cucurbitina,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Coleoptera sp12 M_PL_016,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Coleoptera sp4 M_PL_016,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Coleoptera sp8 M_PL_016,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Coleoptera sp9 M_PL_016,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Colletes acutus,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Conophorus fuminervis,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Deilus sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Diodontus insidiosus,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Diptera sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Eristalis pratorum,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Halictus quadricinctus,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Lasioglossum immunitum,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Lobonyx aeneus,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Malachius sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Malthodes sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Mordellistena sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Panurgus sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Sphaerophoria scripta,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Sphecodes pellucidus,Plant,Pollinator,1
+M_PL_016,Cistus salvifolius,Tropinota squalida,Plant,Pollinator,1
+M_PL_016,Cytisus grandiflorus,Apis mellifera,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Acrobasis porphyrella,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Agrotis puta,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Amegilla fasciata,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Ammophila heydeni,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Anthidiellum strigatum,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Aricia cramera ,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Autographa gamma,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Bembix flavescens,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Bembix olivacea,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Ceratina cucurbitina,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Ceratina cyanea,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Ceratina mocsaryi,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Cerocala scapulosa,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Colias croceus,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Colletes caspicus,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Colletes succintus,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Dasypoda cingulata,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Diptera sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Diptera sp2 M_PL_016,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Diptera sp3 M_PL_016,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Discestra sodae,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Edema complana,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Ells cillosa,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Episyrphus aurcollis,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Eristalis arbustorum,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Eristalis pratorum,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Eristalis tenax,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Eristalodes taeniops,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Eumenes dubius,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Evergestis politalis,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Gegenes sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Gorytes sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Halictus fulvipes,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Halictus gemmeus,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Halictus quadricinctus,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Halictus scabiosae,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Heliothis armigera,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Heliothis nubigera,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Heliothis peltigera,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Heriades crenudatus,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Hoplodrina ambigua,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Hymenoptera sp6 M_PL_016,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Lampides baeticus,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Lasioglossum aegyptiellun,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Lasioglossum albocinctum,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Lasioglossum callizonium,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Lasioglossum immunitum,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Lasioglossum littorale,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Lasioglossum prasinum,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Lasioglossum punctatissimum,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Lasioglossum sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Lathyrophthalmus aeneus,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Lathyrophthalmus quinquelineatus,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Lepidoptera sp14 M_PL_016,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Macroglossum stellatarum,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Mecyna sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Megachile pilidens,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Meria sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Meria tripunctata,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Metachrostis dardouinii,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Metachrostis velox,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Metasyrphus corollae,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Mythimma vittellina,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Odynerus sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Osmia sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Palpita unionalis,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Pechipogo plumigeralis,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Pempeliella plufnbella,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Petrorossia sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Phthiria sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Pieris brassicae,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Pieris rapae ,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Polyommatus icarus ,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Pontia daplidice ,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Pryonix kirbii,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Psorosa brehiella,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Psorosa genistella,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Pyronia ceciia,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Rhodometra sacraria,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Sphaerophoria scripta,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Spodoptera exigua,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Stelis signata,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Udaea martialis,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Volucella elegans,Plant,Pollinator,1
+M_PL_016,Daphne gnidium,Xylocopa cantabrita,Plant,Pollinator,1
+M_PL_016,Erica ciliaris,Amegilla fasciata,Plant,Pollinator,1
+M_PL_016,Erica ciliaris,Amegilla quadrifasciata,Plant,Pollinator,1
+M_PL_016,Erica ciliaris,Ceratina cyanea,Plant,Pollinator,1
+M_PL_016,Erica ciliaris,Ceratina mocsaryi,Plant,Pollinator,1
+M_PL_016,Erica ciliaris,Eristalis tenax,Plant,Pollinator,1
+M_PL_016,Erica ciliaris,Gegenes sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Erica ciliaris,Lasioglossum immunitum,Plant,Pollinator,1
+M_PL_016,Erica ciliaris,Lasioglossum punctatissimum,Plant,Pollinator,1
+M_PL_016,Erica ciliaris,Megachile maritima,Plant,Pollinator,1
+M_PL_016,Erica ciliaris,Megachile pilidens,Plant,Pollinator,1
+M_PL_016,Erica ciliaris,Phthiria sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Erica ciliaris,Syntarucus pirithous,Plant,Pollinator,1
+M_PL_016,Erica ciliaris,Xylocopa cantabrita,Plant,Pollinator,1
+M_PL_016,Halimium commutatum,Andrena squalida,Plant,Pollinator,1
+M_PL_016,Halimium commutatum,Anthaxia dimidiata,Plant,Pollinator,1
+M_PL_016,Halimium commutatum,Apis mellifera,Plant,Pollinator,1
+M_PL_016,Halimium commutatum,Attagenus sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Halimium commutatum,Diptera sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Halimium commutatum,Eristalis tenax,Plant,Pollinator,1
+M_PL_016,Halimium commutatum,Lasioglossum immunitum,Plant,Pollinator,1
+M_PL_016,Halimium commutatum,Lasioglossum prasinum,Plant,Pollinator,1
+M_PL_016,Halimium commutatum,Lathyrophthalmus aeneus,Plant,Pollinator,1
+M_PL_016,Halimium commutatum,Lobonyx aeneus,Plant,Pollinator,1
+M_PL_016,Halimium commutatum,Malachius sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Halimium commutatum,Phthiria sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Halimium halimifolium,Acmaeodera sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Halimium halimifolium,Anthaxia dimidiata,Plant,Pollinator,1
+M_PL_016,Halimium halimifolium,Anthrenus sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Halimium halimifolium,Apis mellifera,Plant,Pollinator,1
+M_PL_016,Halimium halimifolium,Chasmatopterus sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Halimium halimifolium,Coleoptera sp10 M_PL_016,Plant,Pollinator,1
+M_PL_016,Halimium halimifolium,Coleoptera sp13 M_PL_016,Plant,Pollinator,1
+M_PL_016,Halimium halimifolium,Coleoptera sp4 M_PL_016,Plant,Pollinator,1
+M_PL_016,Halimium halimifolium,Coleoptera sp5 M_PL_016,Plant,Pollinator,1
+M_PL_016,Halimium halimifolium,Coptocephala scopolina,Plant,Pollinator,1
+M_PL_016,Halimium halimifolium,Coptocephala unifasciata,Plant,Pollinator,1
+M_PL_016,Halimium halimifolium,Halictus quadricinctus,Plant,Pollinator,1
+M_PL_016,Halimium halimifolium,Heliotaurus ruficollis,Plant,Pollinator,1
+M_PL_016,Halimium halimifolium,Lasioglossum immunitum,Plant,Pollinator,1
+M_PL_016,Halimium halimifolium,Lasioglossum prasinum,Plant,Pollinator,1
+M_PL_016,Halimium halimifolium,Lobonyx aeneus,Plant,Pollinator,1
+M_PL_016,Halimium halimifolium,Mylabrix sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Halimium halimifolium,Phthiria sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Helianthemum croceum,Anthrenus sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Helianthemum croceum,Lobonyx aeneus,Plant,Pollinator,1
+M_PL_016,Helianthemum croceum,Mordellistena sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Helichrysum picardii,Acmaeodera sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Helichrysum picardii,Anthrenus sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Helichrysum picardii,Ceratina cyanea,Plant,Pollinator,1
+M_PL_016,Helichrysum picardii,Colletes caspicus,Plant,Pollinator,1
+M_PL_016,Helichrysum picardii,Colletes fodiens,Plant,Pollinator,1
+M_PL_016,Helichrysum picardii,Diptera sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Helichrysum picardii,Ells cillosa,Plant,Pollinator,1
+M_PL_016,Helichrysum picardii,Exoprosopa italica,Plant,Pollinator,1
+M_PL_016,Helichrysum picardii,Halictus quadricinctus,Plant,Pollinator,1
+M_PL_016,Helichrysum picardii,Hymenoptera sp7 M_PL_016,Plant,Pollinator,1
+M_PL_016,Helichrysum picardii,Lasioglossum albocinctum,Plant,Pollinator,1
+M_PL_016,Helichrysum picardii,Lasioglossum punctatissimum,Plant,Pollinator,1
+M_PL_016,Helichrysum picardii,Lasius niger,Plant,Pollinator,1
+M_PL_016,Helichrysum picardii,Lindenius luteiventris ,Plant,Pollinator,1
+M_PL_016,Helichrysum picardii,Meria tripunctata,Plant,Pollinator,1
+M_PL_016,Helichrysum picardii,Paragus tibialis ,Plant,Pollinator,1
+M_PL_016,Helichrysum picardii,Phthiria sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Helichrysum picardii,Plebejus argus,Plant,Pollinator,1
+M_PL_016,Helichrysum picardii,Sphaerophoria scripta,Plant,Pollinator,1
+M_PL_016,Lavandula stoechas,Anthophora acervorum,Plant,Pollinator,1
+M_PL_016,Lavandula stoechas,Anthophora dispar,Plant,Pollinator,1
+M_PL_016,Lavandula stoechas,Apis mellifera,Plant,Pollinator,1
+M_PL_016,Lavandula stoechas,Bombus lucorum,Plant,Pollinator,1
+M_PL_016,Lavandula stoechas,Bombylius argentifrons,Plant,Pollinator,1
+M_PL_016,Lavandula stoechas,Bombylius ater,Plant,Pollinator,1
+M_PL_016,Lavandula stoechas,Bombylius sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Lavandula stoechas,Ceratina cucurbitina,Plant,Pollinator,1
+M_PL_016,Lavandula stoechas,Diptera sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Lavandula stoechas,Dischistus senex,Plant,Pollinator,1
+M_PL_016,Lavandula stoechas,Eristalis tenax,Plant,Pollinator,1
+M_PL_016,Lavandula stoechas,Eucera hispaliensis,Plant,Pollinator,1
+M_PL_016,Lavandula stoechas,Halictus quadricinctus,Plant,Pollinator,1
+M_PL_016,Lavandula stoechas,Lasioglossum albocinctum,Plant,Pollinator,1
+M_PL_016,Lavandula stoechas,Polyommatus icarus ,Plant,Pollinator,1
+M_PL_016,Lavandula stoechas,Tetralonia berlandi,Plant,Pollinator,1
+M_PL_016,Lonicera periclymenum,Amegilla quadrifasciata,Plant,Pollinator,1
+M_PL_016,Lonicera periclymenum,Macroglossum stellatarum,Plant,Pollinator,1
+M_PL_016,Lonicera periclymenum,Megachile maritima,Plant,Pollinator,1
+M_PL_016,Lonicera periclymenum,Xylocopa cantabrita,Plant,Pollinator,1
+M_PL_016,Lonicera periclymenum,Xylocopa violacea,Plant,Pollinator,1
+M_PL_016,Myrtus communis,Amegilla fasciata,Plant,Pollinator,1
+M_PL_016,Myrtus communis,Ceratina cucurbitina,Plant,Pollinator,1
+M_PL_016,Myrtus communis,Coleoptera sp4 M_PL_016,Plant,Pollinator,1
+M_PL_016,Myrtus communis,Megachile leachella,Plant,Pollinator,1
+M_PL_016,Myrtus communis,Megachile pilidens,Plant,Pollinator,1
+M_PL_016,Myrtus communis,Petrorossia sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Osyris alba,Anthrenus sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Osyris alba,Diptera sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Osyris alba,Diptera sp3 M_PL_016,Plant,Pollinator,1
+M_PL_016,Osyris alba,Lasioglossum pallens,Plant,Pollinator,1
+M_PL_016,Osyris alba,Mordellistena sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Osyris quadripartita,Andrena bimaculata,Plant,Pollinator,1
+M_PL_016,Osyris quadripartita,Apis mellifera,Plant,Pollinator,1
+M_PL_016,Osyris quadripartita,Camponotus lateralis,Plant,Pollinator,1
+M_PL_016,Osyris quadripartita,Camponotus sicheli,Plant,Pollinator,1
+M_PL_016,Osyris quadripartita,Cerceris rybiensis,Plant,Pollinator,1
+M_PL_016,Osyris quadripartita,Colletes acutus,Plant,Pollinator,1
+M_PL_016,Osyris quadripartita,Diptera sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Osyris quadripartita,Diptera sp2 M_PL_016,Plant,Pollinator,1
+M_PL_016,Osyris quadripartita,Eristalis tenax,Plant,Pollinator,1
+M_PL_016,Osyris quadripartita,Hymenoptera sp7 M_PL_016,Plant,Pollinator,1
+M_PL_016,Osyris quadripartita,Lasioglossum prasinum,Plant,Pollinator,1
+M_PL_016,Osyris quadripartita,Lasioglossum sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Osyris quadripartita,Meria sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Osyris quadripartita,Metasyrphus corollae,Plant,Pollinator,1
+M_PL_016,Osyris quadripartita,Philanthus triangulum,Plant,Pollinator,1
+M_PL_016,Osyris quadripartita,Sphecodes hirtellus,Plant,Pollinator,1
+M_PL_016,Osyris quadripartita,Tiphia morio,Plant,Pollinator,1
+M_PL_016,Phillyrea angustifolia,Apis mellifera,Plant,Pollinator,1
+M_PL_016,Rosmarinus officinalis,Andrena bicolor,Plant,Pollinator,1
+M_PL_016,Rosmarinus officinalis,Andrena hispania,Plant,Pollinator,1
+M_PL_016,Rosmarinus officinalis,Andrena squalida,Plant,Pollinator,1
+M_PL_016,Rosmarinus officinalis,Anthophora dispar,Plant,Pollinator,1
+M_PL_016,Rosmarinus officinalis,Apis mellifera,Plant,Pollinator,1
+M_PL_016,Rosmarinus officinalis,Ceratina mocsaryi,Plant,Pollinator,1
+M_PL_016,Rosmarinus officinalis,Diptera sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Rosmarinus officinalis,Diptera sp2 M_PL_016,Plant,Pollinator,1
+M_PL_016,Rosmarinus officinalis,Diptera sp3 M_PL_016,Plant,Pollinator,1
+M_PL_016,Rosmarinus officinalis,Episyrphus aurcollis,Plant,Pollinator,1
+M_PL_016,Rosmarinus officinalis,Eristalis tenax,Plant,Pollinator,1
+M_PL_016,Rosmarinus officinalis,Lasioglossum littorale,Plant,Pollinator,1
+M_PL_016,Rosmarinus officinalis,Lasioglossum sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Rosmarinus officinalis,Lycaena phlaeas ,Plant,Pollinator,1
+M_PL_016,Rosmarinus officinalis,Metasyrphus corollae,Plant,Pollinator,1
+M_PL_016,Rosmarinus officinalis,Nomada mutabilis,Plant,Pollinator,1
+M_PL_016,Rosmarinus officinalis,Phthiria sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Rosmarinus officinalis,Podalonia tydei ,Plant,Pollinator,1
+M_PL_016,Rosmarinus officinalis,Tetralonia berlandi,Plant,Pollinator,1
+M_PL_016,Rosmarinus officinalis,Tropinota squalida,Plant,Pollinator,1
+M_PL_016,Rosmarinus officinalis,Xylocopa cantabrita,Plant,Pollinator,1
+M_PL_016,Rubus ulmifolius,Andrena assimilis,Plant,Pollinator,1
+M_PL_016,Rubus ulmifolius,Andrena hispania,Plant,Pollinator,1
+M_PL_016,Rubus ulmifolius,Anthrenus sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Rubus ulmifolius,Apis mellifera,Plant,Pollinator,1
+M_PL_016,Rubus ulmifolius,Bombus lucorum,Plant,Pollinator,1
+M_PL_016,Rubus ulmifolius,Ceratina cucurbitina,Plant,Pollinator,1
+M_PL_016,Rubus ulmifolius,Coleoptera sp5 M_PL_016,Plant,Pollinator,1
+M_PL_016,Rubus ulmifolius,Dasypoda cingulata,Plant,Pollinator,1
+M_PL_016,Rubus ulmifolius,Diptera sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Rubus ulmifolius,Eristalis tenax,Plant,Pollinator,1
+M_PL_016,Rubus ulmifolius,Laeosopis roboris,Plant,Pollinator,1
+M_PL_016,Rubus ulmifolius,Lasioglossum albocinctum,Plant,Pollinator,1
+M_PL_016,Rubus ulmifolius,Lasioglossum prasinum,Plant,Pollinator,1
+M_PL_016,Rubus ulmifolius,Lasius niger,Plant,Pollinator,1
+M_PL_016,Rubus ulmifolius,Megachile maritima,Plant,Pollinator,1
+M_PL_016,Rubus ulmifolius,Phthiria sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Rubus ulmifolius,Pieris rapae ,Plant,Pollinator,1
+M_PL_016,Rubus ulmifolius,Plebejus argus,Plant,Pollinator,1
+M_PL_016,Rubus ulmifolius,Xylocopa cantabrita,Plant,Pollinator,1
+M_PL_016,Smilax aspera,Cerceris arenaria,Plant,Pollinator,1
+M_PL_016,Smilax aspera,Chrysotoxum intermedium,Plant,Pollinator,1
+M_PL_016,Smilax aspera,Colletes sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Smilax aspera,Diptera sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Smilax aspera,Diptera sp2 M_PL_016,Plant,Pollinator,1
+M_PL_016,Smilax aspera,Diptera sp3 M_PL_016,Plant,Pollinator,1
+M_PL_016,Smilax aspera,Episyrphus aurcollis,Plant,Pollinator,1
+M_PL_016,Smilax aspera,Episyrphus balteatus,Plant,Pollinator,1
+M_PL_016,Smilax aspera,Lasioglossum littorale,Plant,Pollinator,1
+M_PL_016,Smilax aspera,Lasioglossum prasinum,Plant,Pollinator,1
+M_PL_016,Smilax aspera,Lasioglossum villosulum,Plant,Pollinator,1
+M_PL_016,Smilax aspera,Lasius niger,Plant,Pollinator,1
+M_PL_016,Smilax aspera,Melanostoma mellinum,Plant,Pollinator,1
+M_PL_016,Smilax aspera,Metasyrphus corollae,Plant,Pollinator,1
+M_PL_016,Smilax aspera,Syntarucus pirithous,Plant,Pollinator,1
+M_PL_016,Stauracanthus genistoides,Anthophora sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Stauracanthus genistoides,Apis mellifera,Plant,Pollinator,1
+M_PL_016,Stauracanthus genistoides,Colletes sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Stauracanthus genistoides,Lasioglossum sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Thymus mastichina,Andrena hispania,Plant,Pollinator,1
+M_PL_016,Thymus mastichina,Anthidiellum strigatum,Plant,Pollinator,1
+M_PL_016,Thymus mastichina,Anthrenus sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Thymus mastichina,Ceratina cucurbitina,Plant,Pollinator,1
+M_PL_016,Thymus mastichina,Cerceris rybiensis,Plant,Pollinator,1
+M_PL_016,Thymus mastichina,Coleoptera sp5 M_PL_016,Plant,Pollinator,1
+M_PL_016,Thymus mastichina,Coptocephala unifasciata,Plant,Pollinator,1
+M_PL_016,Thymus mastichina,Dasypoda cingulata,Plant,Pollinator,1
+M_PL_016,Thymus mastichina,Diptera sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Thymus mastichina,Ells cillosa,Plant,Pollinator,1
+M_PL_016,Thymus mastichina,Halictus quadricinctus,Plant,Pollinator,1
+M_PL_016,Thymus mastichina,Hymenoptera sp7 M_PL_016,Plant,Pollinator,1
+M_PL_016,Thymus mastichina,Lasioglossum immunitum,Plant,Pollinator,1
+M_PL_016,Thymus mastichina,Lasioglossum punctatissimum,Plant,Pollinator,1
+M_PL_016,Thymus mastichina,Lomatia infernalis,Plant,Pollinator,1
+M_PL_016,Thymus mastichina,Meria sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Thymus mastichina,Meria tripunctata,Plant,Pollinator,1
+M_PL_016,Thymus mastichina,Philanthus venustus,Plant,Pollinator,1
+M_PL_016,Thymus mastichina,Phthiria sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Thymus mastichina,Plebejus argus,Plant,Pollinator,1
+M_PL_016,Thymus mastichina,Sphaerophoria rueppelli,Plant,Pollinator,1
+M_PL_016,Thymus mastichina,Sphaerophoria scripta,Plant,Pollinator,1
+M_PL_016,Ulex minor,Apis mellifera,Plant,Pollinator,1
+M_PL_016,Ulex minor,Colletes succintus,Plant,Pollinator,1
+M_PL_016,Ulex minor,Diptera sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Ulex minor,Diptera sp2 M_PL_016,Plant,Pollinator,1
+M_PL_016,Ulex minor,Episyrphus aurcollis,Plant,Pollinator,1
+M_PL_016,Ulex minor,Lasioglossum sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Ulex minor,Metasyrphus corollae,Plant,Pollinator,1
+M_PL_016,Ulex parviflorus,Apis mellifera,Plant,Pollinator,1
+M_PL_016,Ulex parviflorus,Diptera sp1 M_PL_016,Plant,Pollinator,1
+M_PL_016,Ulex parviflorus,Diptera sp3 M_PL_016,Plant,Pollinator,1
+M_PL_016,Ulex parviflorus,Eristalis tenax,Plant,Pollinator,1

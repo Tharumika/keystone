@@ -1,0 +1,44 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_37,Chrysobalanus icaco,Apis mellifera,Plant,Pollinator,11
+M_PL_061_37,Chrysobalanus icaco,Nectarinia dussumieri,Plant,Pollinator,3
+M_PL_061_37,Chrysobalanus icaco,Ornidia obesa,Plant,Pollinator,3
+M_PL_061_37,Dillenia ferruginea,Apis mellifera,Plant,Pollinator,17
+M_PL_061_37,Dillenia ferruginea,Hemipyrellia germana,Plant,Pollinator,1
+M_PL_061_37,Dillenia ferruginea,Lasioglossum mahense,Plant,Pollinator,2
+M_PL_061_37,Dracaena reflexa,Dichaetomyia fasciculifera,Plant,Pollinator,3
+M_PL_061_37,Dracaena reflexa,Lasioglossum mahense,Plant,Pollinator,3
+M_PL_061_37,Dracaena reflexa,Neophyllomyza approximatonervis,Plant,Pollinator,3
+M_PL_061_37,Erythroxylum sechellarum,Apis mellifera,Plant,Pollinator,15
+M_PL_061_37,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,11
+M_PL_061_37,Erythroxylum sechellarum,Rhynchium brunneum,Plant,Pollinator,1
+M_PL_061_37,Erythroxylum sechellarum,Scaptodrosophila sp1 M_PL_120,Plant,Pollinator,1
+M_PL_061_37,Mimusops sechellarum,Nectarinia dussumieri,Plant,Pollinator,8
+M_PL_061_37,Mimusops sechellarum,Phelsuma sp1 M_PL_120,Plant,Pollinator,4
+M_PL_061_37,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,21
+M_PL_061_37,Nephrosperma vanhoutteanum,Dichaetomyia fasciculifera,Plant,Pollinator,2
+M_PL_061_37,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,19
+M_PL_061_37,Nephrosperma vanhoutteanum,Megachile seychellensis,Plant,Pollinator,1
+M_PL_061_37,Nephrosperma vanhoutteanum,Phelsuma sp1 M_PL_120,Plant,Pollinator,2
+M_PL_061_37,Nephrosperma vanhoutteanum,Unidentified sp2 M_PL_120,Plant,Pollinator,8
+M_PL_061_37,Northea hornei,Phelsuma sp1 M_PL_120,Plant,Pollinator,3
+M_PL_061_37,Paragenipa wrightii,Lasioglossum mahense,Plant,Pollinator,6
+M_PL_061_37,Paragenipa wrightii,Phelsuma sp1 M_PL_120,Plant,Pollinator,1
+M_PL_061_37,Phoenicophorium borsigianum,Apis mellifera,Plant,Pollinator,6
+M_PL_061_37,Phoenicophorium borsigianum,Cratopus aurostriatus,Plant,Pollinator,1
+M_PL_061_37,Phoenicophorium borsigianum,Lasioglossum mahense,Plant,Pollinator,10
+M_PL_061_37,Phoenicophorium borsigianum,Lygistorrhina sp1 M_PL_120,Plant,Pollinator,3
+M_PL_061_37,Phoenicophorium borsigianum,Phelsuma sp1 M_PL_120,Plant,Pollinator,2
+M_PL_061_37,Phoenicophorium borsigianum,Unidentified sp4 M_PL_120,Plant,Pollinator,9
+M_PL_061_37,Roscheria melanochaetes,Apis mellifera,Plant,Pollinator,2
+M_PL_061_37,Roscheria melanochaetes,Lasioglossum mahense,Plant,Pollinator,1
+M_PL_061_37,Roscheria melanochaetes,Neophyllomyza approximatonervis,Plant,Pollinator,3
+M_PL_061_37,Roscheria melanochaetes,Unidentified sp1 M_PL_120,Plant,Pollinator,1
+M_PL_061_37,Roscheria melanochaetes,Unidentified sp2 M_PL_120,Plant,Pollinator,1
+M_PL_061_37,Roscheria melanochaetes,Unidentified sp3 M_PL_120,Plant,Pollinator,2
+M_PL_061_37,Syzygium wrightii,Apis mellifera,Plant,Pollinator,8
+M_PL_061_37,Syzygium wrightii,Eagris sabadius,Plant,Pollinator,2
+M_PL_061_37,Syzygium wrightii,Hemipyrellia germana,Plant,Pollinator,1
+M_PL_061_37,Syzygium wrightii,Lasioglossum mahense,Plant,Pollinator,2
+M_PL_061_37,Syzygium wrightii,Nectarinia dussumieri,Plant,Pollinator,4
+M_PL_061_37,Syzygium wrightii,Ornidia obesa,Plant,Pollinator,1
+M_PL_061_37,Syzygium wrightii,Xylocopa caffra,Plant,Pollinator,6

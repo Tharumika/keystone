@@ -1,0 +1,47 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_060_24,Aphloia theiformis,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_24,Aphloia theiformis,Eristalinus flaveolus,Plant,Pollinator,3
+M_PL_060_24,Aphloia theiformis,Musca domestica,Plant,Pollinator,3
+M_PL_060_24,Aphloia theiformis,Orthellia albigena ,Plant,Pollinator,3
+M_PL_060_24,Aphloia theiformis,Paragus borbonicus,Plant,Pollinator,1
+M_PL_060_24,Aphloia theiformis,Technomyrmex albipes ,Plant,Pollinator,1
+M_PL_060_24,Badula insularis,Chaetocnema sp1 M_PL_083,Plant,Pollinator,3
+M_PL_060_24,Badula insularis,Technomyrmex albipes ,Plant,Pollinator,6
+M_PL_060_24,Calophyllum eputamen,Apis mellifera,Plant,Pollinator,8
+M_PL_060_24,Calophyllum eputamen,Stomorhina lunata,Plant,Pollinator,1
+M_PL_060_24,Croton grangeroides,Chaetocnema sp1 M_PL_083,Plant,Pollinator,3
+M_PL_060_24,Croton grangeroides,Chrysomya megacephala ,Plant,Pollinator,2
+M_PL_060_24,Croton grangeroides,Dysauxes florida,Plant,Pollinator,4
+M_PL_060_24,Croton grangeroides,Paragus borbonicus,Plant,Pollinator,1
+M_PL_060_24,Croton grangeroides,Sapromyza sp1 M_PL_083,Plant,Pollinator,1
+M_PL_060_24,Croton grangeroides,Syritta sp1 M_PL_083,Plant,Pollinator,1
+M_PL_060_24,Diospyros revaughanii,Apis mellifera,Plant,Pollinator,5
+M_PL_060_24,Diospyros revaughanii,Macroglossum milvus,Plant,Pollinator,1
+M_PL_060_24,Diospyros revaughanii,Ornidia obesa,Plant,Pollinator,1
+M_PL_060_24,Embelia angustifolia,Musca domestica,Plant,Pollinator,1
+M_PL_060_24,Embelia angustifolia,Paragus borbonicus,Plant,Pollinator,1
+M_PL_060_24,Molinaea macrantha,Technomyrmex albipes ,Plant,Pollinator,4
+M_PL_060_24,Phyllanthus phillyreifolius,Ophyra capensis ,Plant,Pollinator,1
+M_PL_060_24,Phyllanthus phillyreifolius,Pheidole megacephala,Plant,Pollinator,3
+M_PL_060_24,Phyllanthus phillyreifolius,Technomyrmex albipes ,Plant,Pollinator,8
+M_PL_060_24,Psiadia terebinthina,Brachymyrmex sp1 M_PL_083,Plant,Pollinator,10
+M_PL_060_24,Psiadia terebinthina,Ophyra capensis ,Plant,Pollinator,1
+M_PL_060_24,Psidium cattleianum,Apis mellifera,Plant,Pollinator,1
+M_PL_060_24,Psidium cattleianum,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_24,Psidium cattleianum,Stomorhina lunata,Plant,Pollinator,1
+M_PL_060_24,Rubus alcefolius,Apis mellifera,Plant,Pollinator,2
+M_PL_060_24,Rubus alcefolius,Polistes hebraeus,Plant,Pollinator,2
+M_PL_060_24,Stillingia lineata,Chaetocnema sp1 M_PL_083,Plant,Pollinator,1
+M_PL_060_24,Stillingia lineata,Chrysomya megacephala ,Plant,Pollinator,3
+M_PL_060_24,Stillingia lineata,Musca confiscata,Plant,Pollinator,1
+M_PL_060_24,Stillingia lineata,Musca domestica,Plant,Pollinator,7
+M_PL_060_24,Stillingia lineata,Orthellia albigena ,Plant,Pollinator,1
+M_PL_060_24,Stillingia lineata,Sarcophaga arno ,Plant,Pollinator,1
+M_PL_060_24,Stillingia lineata,Simulium sp1 M_PL_083,Plant,Pollinator,1
+M_PL_060_24,Syzygium petrinese,Apis mellifera,Plant,Pollinator,4
+M_PL_060_24,Syzygium petrinese,Fannia pusio ,Plant,Pollinator,1
+M_PL_060_24,Syzygium petrinese,Musca domestica,Plant,Pollinator,2
+M_PL_060_24,Syzygium petrinese,Ophyra capensis ,Plant,Pollinator,1
+M_PL_060_24,Syzygium petrinese,Ornidia obesa,Plant,Pollinator,1
+M_PL_060_24,Syzygium petrinese,Phelsuma cepediana,Plant,Pollinator,1
+M_PL_060_24,Tabernaemontana persicarifolia,Nacoleia sp1 M_PL_083,Plant,Pollinator,2

@@ -1,0 +1,36 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_18,Aphloia theiformis,Apis mellifera,Plant,Pollinator,1
+M_PL_061_18,Aphloia theiformis,Diptera sp5 M_PL_101,Plant,Pollinator,1
+M_PL_061_18,Aphloia theiformis,Lasioglossum mahense,Plant,Pollinator,2
+M_PL_061_18,Aphloia theiformis,Ornidia obesa,Plant,Pollinator,1
+M_PL_061_18,Aphloia theiformis,Unidentified sp4 M_PL_101,Plant,Pollinator,2
+M_PL_061_18,Craterispermum microdon,Lasioglossum mahense,Plant,Pollinator,3
+M_PL_061_18,Dillenia ferruginea,Apis mellifera,Plant,Pollinator,12
+M_PL_061_18,Dillenia ferruginea,Lasioglossum mahense,Plant,Pollinator,2
+M_PL_061_18,Dillenia ferruginea,Ornidia obesa,Plant,Pollinator,6
+M_PL_061_18,Dillenia ferruginea,Perissoma aenescens,Plant,Pollinator,1
+M_PL_061_18,Erythroxylum sechellarum,Apis mellifera,Plant,Pollinator,7
+M_PL_061_18,Erythroxylum sechellarum,Dichaetomyia fasciculifera,Plant,Pollinator,2
+M_PL_061_18,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,2
+M_PL_061_18,Glionnetia sericea,Neavella albipectus,Plant,Pollinator,1
+M_PL_061_18,Memecylon eleagni,Apis mellifera,Plant,Pollinator,10
+M_PL_061_18,Memecylon eleagni,Lasioglossum mahense,Plant,Pollinator,2
+M_PL_061_18,Mimusops sechellarum,Coleoptera sp7 M_PL_101,Plant,Pollinator,1
+M_PL_061_18,Mimusops sechellarum,Diptera sp6 M_PL_101,Plant,Pollinator,6
+M_PL_061_18,Mimusops sechellarum,Lasioglossum mahense,Plant,Pollinator,13
+M_PL_061_18,Mimusops sechellarum,Neavella albipectus,Plant,Pollinator,2
+M_PL_061_18,Paragenipa wrightii,Apis mellifera,Plant,Pollinator,3
+M_PL_061_18,Paragenipa wrightii,Lasioglossum mahense,Plant,Pollinator,11
+M_PL_061_18,Roscheria melanochaetes,Apis mellifera,Plant,Pollinator,3
+M_PL_061_18,Roscheria melanochaetes,Diptera sp1 M_PL_101,Plant,Pollinator,2
+M_PL_061_18,Roscheria melanochaetes,Diptera sp8 M_PL_101,Plant,Pollinator,2
+M_PL_061_18,Roscheria melanochaetes,Unidentified sp2 M_PL_101,Plant,Pollinator,7
+M_PL_061_18,Roscheria melanochaetes,Unidentified sp3 M_PL_101,Plant,Pollinator,9
+M_PL_061_18,Soulamea terminaloides,Diptera sp1 M_PL_101,Plant,Pollinator,7
+M_PL_061_18,Soulamea terminaloides,Eristalinus vicarians,Plant,Pollinator,1
+M_PL_061_18,Soulamea terminaloides,Parasarcophaga hirticeps,Plant,Pollinator,1
+M_PL_061_18,Soulamea terminaloides,Scaptodrosophila sp1 M_PL_101,Plant,Pollinator,1
+M_PL_061_18,Syzygium wrightii,Apis mellifera,Plant,Pollinator,2
+M_PL_061_18,Syzygium wrightii,Parasarcophaga hirticeps,Plant,Pollinator,1
+M_PL_061_18,Syzygium wrightii,Phelsuma sp1 M_PL_101,Plant,Pollinator,1
+M_PL_061_18,Syzygium wrightii,Scaptodrosophila sp1 M_PL_101,Plant,Pollinator,1

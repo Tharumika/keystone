@@ -46,30 +46,34 @@ def build_store(destination: Path | None = None) -> dict[str, int]:
             "FOR (a:Pollinator) REQUIRE (a.network, a.name) IS UNIQUE"
         )
         conn.autocommit = False
+        study_rows = []
+        visit_rows = []
         for network, meta in NETWORKS.items():
-            conn.execute(
-                "MERGE (s:Study {id: $id}) SET s.place = $place, s.citation = $citation",
-                {"id": network, "place": meta["place"], "citation": meta["citation"]},
-            )
+            study_rows.append({"id": network, "place": meta["place"], "citation": meta["citation"]})
             for plant, pollinator, strength in read_edges(network_dir() / meta["file"]):
-                conn.execute(
-                    """
-                    MERGE (p:Plant {network: $network, name: $plant})
-                    MERGE (a:Pollinator {network: $network, name: $pollinator})
-                    MERGE (a)-[v:VISITS]->(p)
-                    SET v.records = $strength
-                    MERGE (s:Study {id: $network})
-                    MERGE (p)-[:IN_STUDY]->(s)
-                    MERGE (a)-[:IN_STUDY]->(s)
-                    """,
-                    {
-                        "network": network,
-                        "plant": plant,
-                        "pollinator": pollinator,
-                        "strength": strength,
-                    },
-                )
+                visit_rows.append({
+                    "network": network,
+                    "plant": plant,
+                    "pollinator": pollinator,
+                    "strength": strength,
+                })
                 visits += 1
+        conn.executemany(
+            "MERGE (s:Study {id: $id}) SET s.place = $place, s.citation = $citation",
+            study_rows,
+        )
+        conn.executemany(
+            """
+            MERGE (p:Plant {network: $network, name: $plant})
+            MERGE (a:Pollinator {network: $network, name: $pollinator})
+            MERGE (a)-[v:VISITS]->(p)
+            SET v.records = $strength
+            MERGE (s:Study {id: $network})
+            MERGE (p)-[:IN_STUDY]->(s)
+            MERGE (a)-[:IN_STUDY]->(s)
+            """,
+            visit_rows,
+        )
         conn.commit()
         plants = conn.execute("MATCH (p:Plant) RETURN count(p) AS n").single()["n"]
         pollinators = conn.execute("MATCH (a:Pollinator) RETURN count(a) AS n").single()["n"]

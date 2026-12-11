@@ -1,0 +1,320 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_058,Aetheorrina bulbosa,Andrena sp1 M_PL_058,Plant,Pollinator,4
+M_PL_058,Aetheorrina bulbosa,Criptocephalus sp1 M_PL_058,Plant,Pollinator,5
+M_PL_058,Aetheorrina bulbosa,Halictus gemmeus,Plant,Pollinator,1
+M_PL_058,Aetheorrina bulbosa,Lasioglossum sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Aetheorrina bulbosa,Mordella bipunctata,Plant,Pollinator,1
+M_PL_058,Aetheorrina bulbosa,Mordellistena pumila,Plant,Pollinator,1
+M_PL_058,Aetheorrina bulbosa,Nomada sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Aetheorrina bulbosa,Oedemera flavipes,Plant,Pollinator,5
+M_PL_058,Aetheorrina bulbosa,Oedemera lurida,Plant,Pollinator,3
+M_PL_058,Aetheorrina bulbosa,Psilothrix sp1 M_PL_058,Plant,Pollinator,11
+M_PL_058,Aetheorrina bulbosa,Unidentified sp41 M_PL_058,Plant,Pollinator,1
+M_PL_058,Allium ampeloprasum,Unidentified sp56 M_PL_058,Plant,Pollinator,1
+M_PL_058,Alyssum maritimum,Andrena sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Alyssum maritimum,Anthidium sticticum,Plant,Pollinator,1
+M_PL_058,Alyssum maritimum,Lasioglossum sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Alyssum maritimum,Oedemera flavipes,Plant,Pollinator,1
+M_PL_058,Alyssum maritimum,Oedemera lurida,Plant,Pollinator,1
+M_PL_058,Brassica fruticulosa,Colletes sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Carpobrotus sp1 M_PL_058,Andrena sp1 M_PL_058,Plant,Pollinator,4
+M_PL_058,Carpobrotus sp1 M_PL_058,Anthidium sticticum,Plant,Pollinator,5
+M_PL_058,Carpobrotus sp1 M_PL_058,Apis mellifera,Plant,Pollinator,7
+M_PL_058,Carpobrotus sp1 M_PL_058,Bombus terrestris,Plant,Pollinator,14
+M_PL_058,Carpobrotus sp1 M_PL_058,Criptocephalus sp1 M_PL_058,Plant,Pollinator,3
+M_PL_058,Carpobrotus sp1 M_PL_058,Eucera sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Carpobrotus sp1 M_PL_058,Halictus sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Carpobrotus sp1 M_PL_058,Halyctus sp1 M_PL_058,Plant,Pollinator,3
+M_PL_058,Carpobrotus sp1 M_PL_058,Megachile sp2 M_PL_058,Plant,Pollinator,1
+M_PL_058,Carpobrotus sp1 M_PL_058,Mordella bipunctata,Plant,Pollinator,1
+M_PL_058,Carpobrotus sp1 M_PL_058,Mordellistena pumila,Plant,Pollinator,7
+M_PL_058,Carpobrotus sp1 M_PL_058,Oedemera flavipes,Plant,Pollinator,3
+M_PL_058,Carpobrotus sp1 M_PL_058,Oedemera lurida,Plant,Pollinator,21
+M_PL_058,Carpobrotus sp1 M_PL_058,Oedemera nobilis,Plant,Pollinator,2
+M_PL_058,Carpobrotus sp1 M_PL_058,Osmia sp1 M_PL_058,Plant,Pollinator,2
+M_PL_058,Carpobrotus sp1 M_PL_058,Oxythyrea funesta ,Plant,Pollinator,20
+M_PL_058,Carpobrotus sp1 M_PL_058,Plagiolepsis pigmaea,Plant,Pollinator,2
+M_PL_058,Carpobrotus sp1 M_PL_058,Psilothrix sp1 M_PL_058,Plant,Pollinator,22
+M_PL_058,Carpobrotus sp1 M_PL_058,Unidentified sp35 M_PL_058,Plant,Pollinator,1
+M_PL_058,Carpobrotus sp1 M_PL_058,Unidentified sp38 M_PL_058,Plant,Pollinator,8
+M_PL_058,Carpobrotus sp1 M_PL_058,Unidentified sp41 M_PL_058,Plant,Pollinator,2
+M_PL_058,Carpobrotus sp1 M_PL_058,Unidentified sp54 M_PL_058,Plant,Pollinator,1
+M_PL_058,Carpobrotus sp1 M_PL_058,Unidentified sp63 M_PL_058,Plant,Pollinator,1
+M_PL_058,Cistus albidus,Andrena sp1 M_PL_058,Plant,Pollinator,15
+M_PL_058,Cistus albidus,Anthidium sticticum,Plant,Pollinator,8
+M_PL_058,Cistus albidus,Apis mellifera,Plant,Pollinator,4
+M_PL_058,Cistus albidus,Bombus terrestris,Plant,Pollinator,1
+M_PL_058,Cistus albidus,Megachile sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Cistus albidus,Megachile sp2 M_PL_058,Plant,Pollinator,1
+M_PL_058,Cistus albidus,Oedemera flavipes,Plant,Pollinator,1
+M_PL_058,Cistus albidus,Oedemera lurida,Plant,Pollinator,6
+M_PL_058,Cistus albidus,Oedemera nobilis,Plant,Pollinator,2
+M_PL_058,Cistus albidus,Osmia sp1 M_PL_058,Plant,Pollinator,2
+M_PL_058,Cistus albidus,Oxythyrea funesta ,Plant,Pollinator,6
+M_PL_058,Cistus albidus,Psilothrix sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Cistus albidus,Unidentified sp37 M_PL_058,Plant,Pollinator,1
+M_PL_058,Cistus albidus,Unidentified sp41 M_PL_058,Plant,Pollinator,1
+M_PL_058,Cistus albidus,Unidentified sp42 M_PL_058,Plant,Pollinator,1
+M_PL_058,Cistus monspeliensis,Amegilla femorata,Plant,Pollinator,1
+M_PL_058,Cistus monspeliensis,Andrena sp1 M_PL_058,Plant,Pollinator,19
+M_PL_058,Cistus monspeliensis,Anthidium sticticum,Plant,Pollinator,2
+M_PL_058,Cistus monspeliensis,Apis mellifera,Plant,Pollinator,2
+M_PL_058,Cistus monspeliensis,Halictus pyrenaicus,Plant,Pollinator,1
+M_PL_058,Cistus monspeliensis,Hylaeus sp2 M_PL_058,Plant,Pollinator,1
+M_PL_058,Cistus monspeliensis,Hylaeus variegatus,Plant,Pollinator,1
+M_PL_058,Cistus monspeliensis,Lasioglossum sp1 M_PL_058,Plant,Pollinator,5
+M_PL_058,Cistus monspeliensis,Mordellistena pumila,Plant,Pollinator,3
+M_PL_058,Cistus monspeliensis,Myrabilis quadripunctata,Plant,Pollinator,1
+M_PL_058,Cistus monspeliensis,Oedemera flavipes,Plant,Pollinator,1
+M_PL_058,Cistus monspeliensis,Oedemera lurida,Plant,Pollinator,34
+M_PL_058,Cistus monspeliensis,Oxythyrea funesta ,Plant,Pollinator,14
+M_PL_058,Cistus monspeliensis,Plagiolepsis pigmaea,Plant,Pollinator,3
+M_PL_058,Cistus monspeliensis,Psilothrix sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Cistus monspeliensis,Sphaerophoria sp1 M_PL_058,Plant,Pollinator,2
+M_PL_058,Cistus monspeliensis,Sphecodes sp1 M_PL_058,Plant,Pollinator,2
+M_PL_058,Cistus monspeliensis,Unidentified sp38 M_PL_058,Plant,Pollinator,1
+M_PL_058,Cistus monspeliensis,Unidentified sp43 M_PL_058,Plant,Pollinator,6
+M_PL_058,Cistus monspeliensis,Unidentified sp46 M_PL_058,Plant,Pollinator,2
+M_PL_058,Cistus monspeliensis,Unidentified sp53 M_PL_058,Plant,Pollinator,1
+M_PL_058,Cistus salvifolius,Amegilla femorata,Plant,Pollinator,1
+M_PL_058,Cistus salvifolius,Andrena sp1 M_PL_058,Plant,Pollinator,17
+M_PL_058,Cistus salvifolius,Apis mellifera,Plant,Pollinator,2
+M_PL_058,Cistus salvifolius,Conophorus virescens,Plant,Pollinator,1
+M_PL_058,Cistus salvifolius,Halyctus sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Cistus salvifolius,Mordellistena pumila,Plant,Pollinator,3
+M_PL_058,Cistus salvifolius,Oedemera flavipes,Plant,Pollinator,1
+M_PL_058,Cistus salvifolius,Oedemera lurida,Plant,Pollinator,3
+M_PL_058,Cistus salvifolius,Oedemera nobilis,Plant,Pollinator,4
+M_PL_058,Cistus salvifolius,Osmia sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Cistus salvifolius,Oxythyrea funesta ,Plant,Pollinator,14
+M_PL_058,Cistus salvifolius,Plagiolepsis pigmaea,Plant,Pollinator,4
+M_PL_058,Cistus salvifolius,Psilothrix sp1 M_PL_058,Plant,Pollinator,7
+M_PL_058,Cistus salvifolius,Unidentified sp35 M_PL_058,Plant,Pollinator,2
+M_PL_058,Cistus salvifolius,Unidentified sp37 M_PL_058,Plant,Pollinator,3
+M_PL_058,Cistus salvifolius,Unidentified sp38 M_PL_058,Plant,Pollinator,7
+M_PL_058,Cistus salvifolius,Unidentified sp42 M_PL_058,Plant,Pollinator,1
+M_PL_058,Cistus salvifolius,Unidentified sp43 M_PL_058,Plant,Pollinator,1
+M_PL_058,Convolvulus althaeoides,Andrena sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Convolvulus althaeoides,Halictus gemmeus,Plant,Pollinator,1
+M_PL_058,Convolvulus althaeoides,Halictus sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Convolvulus althaeoides,Lasioglossum sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Convolvulus althaeoides,Mordellistena pumila,Plant,Pollinator,10
+M_PL_058,Convolvulus althaeoides,Oedemera flavipes,Plant,Pollinator,2
+M_PL_058,Convolvulus althaeoides,Oedemera lurida,Plant,Pollinator,2
+M_PL_058,Convolvulus althaeoides,Plagiolepsis pigmaea,Plant,Pollinator,2
+M_PL_058,Convolvulus althaeoides,Unidentified sp35 M_PL_058,Plant,Pollinator,2
+M_PL_058,Convolvulus althaeoides,Unidentified sp38 M_PL_058,Plant,Pollinator,3
+M_PL_058,Convolvulus althaeoides,Unidentified sp41 M_PL_058,Plant,Pollinator,1
+M_PL_058,Daucus carota carota,Andrena sp1 M_PL_058,Plant,Pollinator,10
+M_PL_058,Daucus carota carota,Apis mellifera,Plant,Pollinator,1
+M_PL_058,Daucus carota carota,Camponotus aethiops,Plant,Pollinator,1
+M_PL_058,Daucus carota carota,Halictus gemmeus,Plant,Pollinator,10
+M_PL_058,Daucus carota carota,Hylaeus sp2 M_PL_058,Plant,Pollinator,4
+M_PL_058,Daucus carota carota,Lasioglossum sp1 M_PL_058,Plant,Pollinator,3
+M_PL_058,Daucus carota carota,Mordella bipunctata,Plant,Pollinator,19
+M_PL_058,Daucus carota carota,Mordellistena pumila,Plant,Pollinator,44
+M_PL_058,Daucus carota carota,Myrabilis quadripunctata,Plant,Pollinator,3
+M_PL_058,Daucus carota carota,Oedemera barbara,Plant,Pollinator,3
+M_PL_058,Daucus carota carota,Oedemera flavipes,Plant,Pollinator,3
+M_PL_058,Daucus carota carota,Oedemera lurida,Plant,Pollinator,3
+M_PL_058,Daucus carota carota,Psilothrix sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Daucus carota carota,Scolia sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Daucus carota carota,Stenopterus rufus,Plant,Pollinator,1
+M_PL_058,Daucus carota carota,Trichodes apiarius,Plant,Pollinator,4
+M_PL_058,Daucus carota carota,Unidentified sp35 M_PL_058,Plant,Pollinator,29
+M_PL_058,Daucus carota carota,Unidentified sp41 M_PL_058,Plant,Pollinator,2
+M_PL_058,Daucus carota carota,Unidentified sp49 M_PL_058,Plant,Pollinator,2
+M_PL_058,Daucus carota carota,Unidentified sp51 M_PL_058,Plant,Pollinator,1
+M_PL_058,Daucus carota carota,Unidentified sp55 M_PL_058,Plant,Pollinator,1
+M_PL_058,Daucus carota carota,Unidentified sp59 M_PL_058,Plant,Pollinator,1
+M_PL_058,Dianthus caryophillus,Oedemera flavipes,Plant,Pollinator,1
+M_PL_058,Dorychnium pentaphylum,Colletes sp1 M_PL_058,Plant,Pollinator,7
+M_PL_058,Dorychnium pentaphylum,Unidentified sp37 M_PL_058,Plant,Pollinator,2
+M_PL_058,Equium sabulicola,Ceratina cucurbitina,Plant,Pollinator,2
+M_PL_058,Equium sabulicola,Lasioglossum sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Eryngium campestre,Andrena sp1 M_PL_058,Plant,Pollinator,5
+M_PL_058,Eryngium campestre,Halictus gemmeus,Plant,Pollinator,3
+M_PL_058,Eryngium campestre,Hylaeus nigritus,Plant,Pollinator,1
+M_PL_058,Eryngium campestre,Lasioglossum sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Eryngium campestre,Mordellistena pumila,Plant,Pollinator,7
+M_PL_058,Eryngium campestre,Oedemera barbara,Plant,Pollinator,1
+M_PL_058,Eryngium campestre,Oedemera flavipes,Plant,Pollinator,7
+M_PL_058,Eryngium campestre,Unidentified sp36 M_PL_058,Plant,Pollinator,1
+M_PL_058,Eryngium campestre,Vanesa atlantica,Plant,Pollinator,2
+M_PL_058,Euphorbia segatalis,Nomada sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Euphorbia segatalis,Plagiolepsis pigmaea,Plant,Pollinator,1
+M_PL_058,Euphorbia segatalis,Polistes gallicum,Plant,Pollinator,1
+M_PL_058,Galactites tomentosa,Andrena sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Galactites tomentosa,Anthidium sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Galactites tomentosa,Apis mellifera,Plant,Pollinator,2
+M_PL_058,Galactites tomentosa,Bombus terrestris,Plant,Pollinator,3
+M_PL_058,Galactites tomentosa,Halictus sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Galactites tomentosa,Mordellistena pumila,Plant,Pollinator,3
+M_PL_058,Galactites tomentosa,Oedemera lurida,Plant,Pollinator,3
+M_PL_058,Galactites tomentosa,Oedemera nobilis,Plant,Pollinator,1
+M_PL_058,Galactites tomentosa,Osmia sp1 M_PL_058,Plant,Pollinator,4
+M_PL_058,Galactites tomentosa,Oxythyrea funesta ,Plant,Pollinator,5
+M_PL_058,Galactites tomentosa,Pyronia tithonus ,Plant,Pollinator,1
+M_PL_058,Galactites tomentosa,Unidentified sp39 M_PL_058,Plant,Pollinator,3
+M_PL_058,Galactites tomentosa,Zygaena sp1 M_PL_058,Plant,Pollinator,2
+M_PL_058,Helianthemum guttatum,Andrena sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Helianthemum guttatum,Mordellistena pumila,Plant,Pollinator,1
+M_PL_058,Helianthemum guttatum,Oedemera lurida,Plant,Pollinator,1
+M_PL_058,Helianthemum guttatum,Unidentified sp61 M_PL_058,Plant,Pollinator,1
+M_PL_058,Helichrysum stoechas,Mordellistena pumila,Plant,Pollinator,11
+M_PL_058,Helichrysum stoechas,Oedemera lurida,Plant,Pollinator,2
+M_PL_058,Helichrysum stoechas,Oxythyrea funesta ,Plant,Pollinator,1
+M_PL_058,Helichrysum stoechas,Unidentified sp35 M_PL_058,Plant,Pollinator,3
+M_PL_058,Hypericum perfolatum,Anthidium sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Lathyrus clymenum,Anthidium sticticum,Plant,Pollinator,4
+M_PL_058,Lavandula stoechas,Amegilla femorata,Plant,Pollinator,8
+M_PL_058,Lavandula stoechas,Andrena sp1 M_PL_058,Plant,Pollinator,3
+M_PL_058,Lavandula stoechas,Anthidium sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Lavandula stoechas,Anthidium sticticum,Plant,Pollinator,31
+M_PL_058,Lavandula stoechas,Anthophora sp1 M_PL_058,Plant,Pollinator,2
+M_PL_058,Lavandula stoechas,Apis mellifera,Plant,Pollinator,20
+M_PL_058,Lavandula stoechas,Callophrys rubi,Plant,Pollinator,2
+M_PL_058,Lavandula stoechas,Conophorus virescens,Plant,Pollinator,3
+M_PL_058,Lavandula stoechas,Halictus sp1 M_PL_058,Plant,Pollinator,3
+M_PL_058,Lavandula stoechas,Halyctus sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Lavandula stoechas,Lasioglossum sp1 M_PL_058,Plant,Pollinator,3
+M_PL_058,Lavandula stoechas,Megachile sp2 M_PL_058,Plant,Pollinator,8
+M_PL_058,Lavandula stoechas,Oxythyrea funesta ,Plant,Pollinator,1
+M_PL_058,Lavandula stoechas,Sphecodes sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Lavandula stoechas,Unidentified sp43 M_PL_058,Plant,Pollinator,3
+M_PL_058,Lavandula stoechas,Unidentified sp53 M_PL_058,Plant,Pollinator,1
+M_PL_058,Lavandula stoechas,Unidentified sp57 M_PL_058,Plant,Pollinator,1
+M_PL_058,Lavandula stoechas,Unidentified sp60 M_PL_058,Plant,Pollinator,1
+M_PL_058,Lavandula stoechas,Unidentified sp64 M_PL_058,Plant,Pollinator,3
+M_PL_058,Linum sp1 M_PL_058,Osmia sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Opuntia stricta,Andrena sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Opuntia stricta,Anthidium sp1 M_PL_058,Plant,Pollinator,5
+M_PL_058,Opuntia stricta,Anthidium sticticum,Plant,Pollinator,2
+M_PL_058,Opuntia stricta,Apis mellifera,Plant,Pollinator,33
+M_PL_058,Opuntia stricta,Bombus terrestris,Plant,Pollinator,18
+M_PL_058,Opuntia stricta,Camponotus aethiops,Plant,Pollinator,7
+M_PL_058,Opuntia stricta,Halictus pyrenaicus,Plant,Pollinator,5
+M_PL_058,Opuntia stricta,Hylaeus nigritus,Plant,Pollinator,2
+M_PL_058,Opuntia stricta,Lasioglossum sp1 M_PL_058,Plant,Pollinator,3
+M_PL_058,Opuntia stricta,Mordella bipunctata,Plant,Pollinator,2
+M_PL_058,Opuntia stricta,Mordellistena pumila,Plant,Pollinator,3
+M_PL_058,Opuntia stricta,Myrabilis quadripunctata,Plant,Pollinator,20
+M_PL_058,Opuntia stricta,Oedemera flavipes,Plant,Pollinator,2
+M_PL_058,Opuntia stricta,Oxythyrea funesta ,Plant,Pollinator,6
+M_PL_058,Opuntia stricta,Scolia sp1 M_PL_058,Plant,Pollinator,2
+M_PL_058,Opuntia stricta,Unidentified sp35 M_PL_058,Plant,Pollinator,4
+M_PL_058,Opuntia stricta,Xylocopa sp1 M_PL_058,Plant,Pollinator,15
+M_PL_058,Psoralea bituminosa,Andrena sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Psoralea bituminosa,Anthidium sp1 M_PL_058,Plant,Pollinator,2
+M_PL_058,Psoralea bituminosa,Conophorus virescens,Plant,Pollinator,1
+M_PL_058,Psoralea bituminosa,Lasioglossum sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Psoralea bituminosa,Lassiopogon sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Psoralea bituminosa,Megachile sp2 M_PL_058,Plant,Pollinator,1
+M_PL_058,Psoralea bituminosa,Myrabilis quadripunctata,Plant,Pollinator,5
+M_PL_058,Psoralea bituminosa,Unidentified sp35 M_PL_058,Plant,Pollinator,2
+M_PL_058,Rosmarinus officinalis,Amegilla femorata,Plant,Pollinator,2
+M_PL_058,Rosmarinus officinalis,Andrena sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Rosmarinus officinalis,Anthidium sticticum,Plant,Pollinator,3
+M_PL_058,Rosmarinus officinalis,Apis mellifera,Plant,Pollinator,16
+M_PL_058,Rosmarinus officinalis,Callophrys rubi,Plant,Pollinator,2
+M_PL_058,Rosmarinus officinalis,Colletes sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Rosmarinus officinalis,Lasioglossum sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Rosmarinus officinalis,Nomada sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Rosmarinus officinalis,Oxythyrea funesta ,Plant,Pollinator,1
+M_PL_058,Rosmarinus officinalis,Sphaerophoria sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Rosmarinus officinalis,Unidentified sp42 M_PL_058,Plant,Pollinator,3
+M_PL_058,Rosmarinus officinalis,Unidentified sp43 M_PL_058,Plant,Pollinator,4
+M_PL_058,Ruta chalepensis,Andrena sp1 M_PL_058,Plant,Pollinator,6
+M_PL_058,Ruta chalepensis,Cerceris sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Ruta chalepensis,Halictus gemmeus,Plant,Pollinator,2
+M_PL_058,Ruta chalepensis,Hylaeus nigritus,Plant,Pollinator,2
+M_PL_058,Ruta chalepensis,Mordellistena pumila,Plant,Pollinator,6
+M_PL_058,Ruta chalepensis,Oedemera flavipes,Plant,Pollinator,1
+M_PL_058,Ruta chalepensis,Polistes gallicum,Plant,Pollinator,2
+M_PL_058,Ruta chalepensis,Trichodes apiarius,Plant,Pollinator,1
+M_PL_058,Ruta chalepensis,Unidentified sp58 M_PL_058,Plant,Pollinator,1
+M_PL_058,Scabiosa stellata,Andrena sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Scabiosa stellata,Apis mellifera,Plant,Pollinator,11
+M_PL_058,Scabiosa stellata,Bombus terrestris,Plant,Pollinator,1
+M_PL_058,Scabiosa stellata,Ceratina cucurbitina,Plant,Pollinator,1
+M_PL_058,Scabiosa stellata,Conophorus virescens,Plant,Pollinator,1
+M_PL_058,Scabiosa stellata,Halictus sp1 M_PL_058,Plant,Pollinator,2
+M_PL_058,Scabiosa stellata,Myrabilis quadripunctata,Plant,Pollinator,3
+M_PL_058,Scabiosa stellata,Papilion machaon,Plant,Pollinator,1
+M_PL_058,Scabiosa stellata,Pieris rapae ,Plant,Pollinator,1
+M_PL_058,Scabiosa stellata,Trichodes apiarius,Plant,Pollinator,1
+M_PL_058,Scabiosa stellata,Unidentified sp43 M_PL_058,Plant,Pollinator,1
+M_PL_058,Scabiosa stellata,Unidentified sp47 M_PL_058,Plant,Pollinator,1
+M_PL_058,Scabiosa stellata,Unidentified sp52 M_PL_058,Plant,Pollinator,1
+M_PL_058,Sedum sediforme,Andrena sp1 M_PL_058,Plant,Pollinator,3
+M_PL_058,Sedum sediforme,Anthidium sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Sedum sediforme,Apis mellifera,Plant,Pollinator,1
+M_PL_058,Sedum sediforme,Bombus terrestris,Plant,Pollinator,1
+M_PL_058,Sedum sediforme,Colletes sp1 M_PL_058,Plant,Pollinator,2
+M_PL_058,Sedum sediforme,Halictus gemmeus,Plant,Pollinator,6
+M_PL_058,Sedum sediforme,Halictus pyrenaicus,Plant,Pollinator,1
+M_PL_058,Sedum sediforme,Halictus sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Sedum sediforme,Mordella bipunctata,Plant,Pollinator,1
+M_PL_058,Sedum sediforme,Mordellistena pumila,Plant,Pollinator,1
+M_PL_058,Sedum sediforme,Nomada sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Sedum sediforme,Oedemera flavipes,Plant,Pollinator,1
+M_PL_058,Sedum sediforme,Scolia sp1 M_PL_058,Plant,Pollinator,2
+M_PL_058,Sedum sediforme,Trichodes apiarius,Plant,Pollinator,1
+M_PL_058,Sedum sediforme,Unidentified sp61 M_PL_058,Plant,Pollinator,2
+M_PL_058,Sonchus tenerrinus,Andrena sp1 M_PL_058,Plant,Pollinator,51
+M_PL_058,Sonchus tenerrinus,Anthidium sticticum,Plant,Pollinator,1
+M_PL_058,Sonchus tenerrinus,Apis mellifera,Plant,Pollinator,9
+M_PL_058,Sonchus tenerrinus,Bombus terrestris,Plant,Pollinator,1
+M_PL_058,Sonchus tenerrinus,Colletes sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Sonchus tenerrinus,Criptocephalus sp1 M_PL_058,Plant,Pollinator,6
+M_PL_058,Sonchus tenerrinus,Halictus gemmeus,Plant,Pollinator,2
+M_PL_058,Sonchus tenerrinus,Halictus pyrenaicus,Plant,Pollinator,4
+M_PL_058,Sonchus tenerrinus,Hylaeus sp2 M_PL_058,Plant,Pollinator,3
+M_PL_058,Sonchus tenerrinus,Lasioglossum sp1 M_PL_058,Plant,Pollinator,7
+M_PL_058,Sonchus tenerrinus,Mordella bipunctata,Plant,Pollinator,2
+M_PL_058,Sonchus tenerrinus,Myrabilis quadripunctata,Plant,Pollinator,2
+M_PL_058,Sonchus tenerrinus,Nomada sp1 M_PL_058,Plant,Pollinator,3
+M_PL_058,Sonchus tenerrinus,Oedemera barbara,Plant,Pollinator,5
+M_PL_058,Sonchus tenerrinus,Oedemera flavipes,Plant,Pollinator,4
+M_PL_058,Sonchus tenerrinus,Oedemera lurida,Plant,Pollinator,9
+M_PL_058,Sonchus tenerrinus,Oxythyrea funesta ,Plant,Pollinator,2
+M_PL_058,Sonchus tenerrinus,Psilothrix sp1 M_PL_058,Plant,Pollinator,10
+M_PL_058,Sonchus tenerrinus,Scolia sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Sonchus tenerrinus,Sphaerophoria sp1 M_PL_058,Plant,Pollinator,2
+M_PL_058,Sonchus tenerrinus,Sphecodes sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Sonchus tenerrinus,Trichodes apiarius,Plant,Pollinator,1
+M_PL_058,Sonchus tenerrinus,Unidentified sp35 M_PL_058,Plant,Pollinator,1
+M_PL_058,Sonchus tenerrinus,Unidentified sp37 M_PL_058,Plant,Pollinator,1
+M_PL_058,Sonchus tenerrinus,Unidentified sp40 M_PL_058,Plant,Pollinator,1
+M_PL_058,Sonchus tenerrinus,Unidentified sp48 M_PL_058,Plant,Pollinator,1
+M_PL_058,Sonchus tenerrinus,Unidentified sp50 M_PL_058,Plant,Pollinator,1
+M_PL_058,Sonchus tenerrinus,Unidentified sp62 M_PL_058,Plant,Pollinator,2
+M_PL_058,Thymelaea hirusta,Andrena sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Thymelaea hirusta,Anthidium sticticum,Plant,Pollinator,1
+M_PL_058,Thymelaea hirusta,Apis mellifera,Plant,Pollinator,6
+M_PL_058,Thymelaea hirusta,Bombus terrestris,Plant,Pollinator,1
+M_PL_058,Thymelaea hirusta,Lasioglossum sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Thymelaea hirusta,Megachile sp2 M_PL_058,Plant,Pollinator,1
+M_PL_058,Thymelaea hirusta,Oxythyrea funesta ,Plant,Pollinator,1
+M_PL_058,Thymelaea hirusta,Polistes gallicum,Plant,Pollinator,4
+M_PL_058,Thymelaea hirusta,Unidentified sp40 M_PL_058,Plant,Pollinator,1
+M_PL_058,Thymelaea hirusta,Unidentified sp44 M_PL_058,Plant,Pollinator,1
+M_PL_058,Thymelaea hirusta,Unidentified sp45 M_PL_058,Plant,Pollinator,2
+M_PL_058,Thymelaea hirusta,Unidentified sp46 M_PL_058,Plant,Pollinator,4
+M_PL_058,Thymelaea hirusta,Unidentified sp53 M_PL_058,Plant,Pollinator,1
+M_PL_058,Urospermum picrioides,Andrena sp1 M_PL_058,Plant,Pollinator,13
+M_PL_058,Urospermum picrioides,Anthophora sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Urospermum picrioides,Colletes sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Urospermum picrioides,Criptocephalus sp1 M_PL_058,Plant,Pollinator,3
+M_PL_058,Urospermum picrioides,Halictus pyrenaicus,Plant,Pollinator,3
+M_PL_058,Urospermum picrioides,Halictus sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Urospermum picrioides,Helorus coruscus,Plant,Pollinator,1
+M_PL_058,Urospermum picrioides,Lasioglossum sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Urospermum picrioides,Mordellistena pumila,Plant,Pollinator,6
+M_PL_058,Urospermum picrioides,Myrabilis quadripunctata,Plant,Pollinator,1
+M_PL_058,Urospermum picrioides,Oedemera flavipes,Plant,Pollinator,3
+M_PL_058,Urospermum picrioides,Oedemera lurida,Plant,Pollinator,6
+M_PL_058,Urospermum picrioides,Oedemera nobilis,Plant,Pollinator,2
+M_PL_058,Urospermum picrioides,Oxythyrea funesta ,Plant,Pollinator,1
+M_PL_058,Urospermum picrioides,Psilothrix sp1 M_PL_058,Plant,Pollinator,1
+M_PL_058,Vicea lutea,Andrena sp1 M_PL_058,Plant,Pollinator,1

@@ -1,0 +1,66 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_032,Claytonia virginica,Andrena carlini,Plant,Pollinator,1
+M_PL_032,Claytonia virginica,Andrena cressoni,Plant,Pollinator,1
+M_PL_032,Claytonia virginica,Andrena forbesii,Plant,Pollinator,1
+M_PL_032,Claytonia virginica,Andrena irgeniae,Plant,Pollinator,1
+M_PL_032,Claytonia virginica,Andrena mansonii,Plant,Pollinator,1
+M_PL_032,Claytonia virginica,Andrena miserabilis,Plant,Pollinator,1
+M_PL_032,Claytonia virginica,Andrena rugosa,Plant,Pollinator,1
+M_PL_032,Claytonia virginica,Andrena sp1 M_PL_032,Plant,Pollinator,1
+M_PL_032,Claytonia virginica,Apis mellifera,Plant,Pollinator,1
+M_PL_032,Claytonia virginica,Bombus griseocollis,Plant,Pollinator,1
+M_PL_032,Claytonia virginica,Carposcalis obscura,Plant,Pollinator,1
+M_PL_032,Claytonia virginica,Ceratina metallica,Plant,Pollinator,1
+M_PL_032,Claytonia virginica,Dialictus coeruleus,Plant,Pollinator,1
+M_PL_032,Claytonia virginica,Dialictus obscurus,Plant,Pollinator,1
+M_PL_032,Claytonia virginica,Eristalis dimidiatus,Plant,Pollinator,1
+M_PL_032,Claytonia virginica,Helophilus fasciatus,Plant,Pollinator,1
+M_PL_032,Claytonia virginica,Lasioglossum forbesii,Plant,Pollinator,1
+M_PL_032,Claytonia virginica,Melanostoma sp1 M_PL_032,Plant,Pollinator,1
+M_PL_032,Claytonia virginica,Mesograpta marginata,Plant,Pollinator,1
+M_PL_032,Claytonia virginica,Metasyrphus americanus,Plant,Pollinator,1
+M_PL_032,Claytonia virginica,Nomada luteola,Plant,Pollinator,1
+M_PL_032,Claytonia virginica,Syrphus sp1 M_PL_032,Plant,Pollinator,1
+M_PL_032,Claytonia virginica,Syrphus torvus,Plant,Pollinator,1
+M_PL_032,Dentaria laciniata,Andrena carlini,Plant,Pollinator,1
+M_PL_032,Dentaria laciniata,Andrena irgeniae,Plant,Pollinator,1
+M_PL_032,Dentaria laciniata,Andrena rugosa,Plant,Pollinator,1
+M_PL_032,Dentaria laciniata,Apis mellifera,Plant,Pollinator,1
+M_PL_032,Dentaria laciniata,Bombus griseocollis,Plant,Pollinator,1
+M_PL_032,Dentaria laciniata,Eristalis dimidiatus,Plant,Pollinator,1
+M_PL_032,Dentaria laciniata,Halictus confusus,Plant,Pollinator,1
+M_PL_032,Dentaria laciniata,Helophilus fasciatus,Plant,Pollinator,1
+M_PL_032,Dentaria laciniata,Melanostoma sp1 M_PL_032,Plant,Pollinator,1
+M_PL_032,Dentaria laciniata,Syrphus sp1 M_PL_032,Plant,Pollinator,1
+M_PL_032,Dentaria laciniata,Syrphus torvus,Plant,Pollinator,1
+M_PL_032,Dicentra canadensis,Bombus griseocollis,Plant,Pollinator,1
+M_PL_032,Dicentra cucullaria,Apis mellifera,Plant,Pollinator,1
+M_PL_032,Dicentra cucullaria,Bombus griseocollis,Plant,Pollinator,1
+M_PL_032,Erythronium albidum,Andrena carlini,Plant,Pollinator,1
+M_PL_032,Erythronium albidum,Andrena erythronii,Plant,Pollinator,1
+M_PL_032,Erythronium albidum,Andrena forbesii,Plant,Pollinator,1
+M_PL_032,Erythronium albidum,Andrena irgeniae,Plant,Pollinator,1
+M_PL_032,Erythronium albidum,Andrena mansonii,Plant,Pollinator,1
+M_PL_032,Erythronium albidum,Apis mellifera,Plant,Pollinator,1
+M_PL_032,Isopyrum biternatum,Andrena carlini,Plant,Pollinator,1
+M_PL_032,Isopyrum biternatum,Andrena cressoni,Plant,Pollinator,1
+M_PL_032,Isopyrum biternatum,Andrena forbesii,Plant,Pollinator,1
+M_PL_032,Isopyrum biternatum,Andrena irgeniae,Plant,Pollinator,1
+M_PL_032,Isopyrum biternatum,Andrena mansonii,Plant,Pollinator,1
+M_PL_032,Isopyrum biternatum,Andrena miserabilis,Plant,Pollinator,1
+M_PL_032,Isopyrum biternatum,Andrena personata,Plant,Pollinator,1
+M_PL_032,Isopyrum biternatum,Andrena rugosa,Plant,Pollinator,1
+M_PL_032,Isopyrum biternatum,Apis mellifera,Plant,Pollinator,1
+M_PL_032,Isopyrum biternatum,Augochlora pura,Plant,Pollinator,1
+M_PL_032,Isopyrum biternatum,Augochlorella striata,Plant,Pollinator,1
+M_PL_032,Isopyrum biternatum,Dialictus imitatus,Plant,Pollinator,1
+M_PL_032,Isopyrum biternatum,Dialictus oblongus,Plant,Pollinator,1
+M_PL_032,Isopyrum biternatum,Dialictus zephyrus,Plant,Pollinator,1
+M_PL_032,Isopyrum biternatum,Erylaeus macroupinensis,Plant,Pollinator,1
+M_PL_032,Isopyrum biternatum,Helophilus fasciatus,Plant,Pollinator,1
+M_PL_032,Isopyrum biternatum,Melanostoma sp1 M_PL_032,Plant,Pollinator,1
+M_PL_032,Isopyrum biternatum,Metasyrphus americanus,Plant,Pollinator,1
+M_PL_032,Isopyrum biternatum,Syrphus torvus,Plant,Pollinator,1
+M_PL_032,Isopyrum biternatum,Xylota nemorum,Plant,Pollinator,1
+M_PL_032,Sanguinaria canadensis,Apis mellifera,Plant,Pollinator,1
+M_PL_032,Sanguinaria canadensis,Metasyrphus americanus,Plant,Pollinator,1

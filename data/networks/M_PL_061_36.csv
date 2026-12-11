@@ -1,0 +1,32 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_36,Dillenia ferruginea,Apis mellifera,Plant,Pollinator,6
+M_PL_061_36,Dillenia ferruginea,Hemipyrellia germana,Plant,Pollinator,3
+M_PL_061_36,Dillenia ferruginea,Ornidia obesa,Plant,Pollinator,1
+M_PL_061_36,Dillenia ferruginea,Rhiparida seychellensis,Plant,Pollinator,1
+M_PL_061_36,Erythroxylum sechellarum,Apis mellifera,Plant,Pollinator,4
+M_PL_061_36,Erythroxylum sechellarum,Diptera sp1 M_PL_119,Plant,Pollinator,1
+M_PL_061_36,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,8
+M_PL_061_36,Erythroxylum sechellarum,Ornidia obesa,Plant,Pollinator,1
+M_PL_061_36,Erythroxylum sechellarum,Parasarcophaga hirticeps,Plant,Pollinator,2
+M_PL_061_36,Memecylon eleagni,Apis mellifera,Plant,Pollinator,12
+M_PL_061_36,Memecylon eleagni,Hemipyrellia germana,Plant,Pollinator,1
+M_PL_061_36,Nepenthes pervillei,Dichaetomyia fasciculifera,Plant,Pollinator,1
+M_PL_061_36,Nepenthes pervillei,Hemipyrellia germana,Plant,Pollinator,4
+M_PL_061_36,Nepenthes pervillei,Hemipyrellia sp1 M_PL_119,Plant,Pollinator,1
+M_PL_061_36,Nepenthes pervillei,Parasarcophaga hirticeps,Plant,Pollinator,2
+M_PL_061_36,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,18
+M_PL_061_36,Nephrosperma vanhoutteanum,Cratopus aurostriatus,Plant,Pollinator,1
+M_PL_061_36,Nephrosperma vanhoutteanum,Diptera sp1 M_PL_119,Plant,Pollinator,1
+M_PL_061_36,Nephrosperma vanhoutteanum,Diptera sp3 M_PL_119,Plant,Pollinator,1
+M_PL_061_36,Nephrosperma vanhoutteanum,Hemipyrellia sp1 M_PL_119,Plant,Pollinator,2
+M_PL_061_36,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,27
+M_PL_061_36,Nephrosperma vanhoutteanum,Lygistorrhina sp1 M_PL_119,Plant,Pollinator,3
+M_PL_061_36,Nephrosperma vanhoutteanum,Phelsuma sp1 M_PL_119,Plant,Pollinator,4
+M_PL_061_36,Nephrosperma vanhoutteanum,Unidentified sp2 M_PL_119,Plant,Pollinator,6
+M_PL_061_36,Paragenipa wrightii,Apis mellifera,Plant,Pollinator,18
+M_PL_061_36,Paragenipa wrightii,Lasioglossum mahense,Plant,Pollinator,9
+M_PL_061_36,Paragenipa wrightii,Nectarinia dussumieri,Plant,Pollinator,1
+M_PL_061_36,Paragenipa wrightii,Unidentified sp5 M_PL_119,Plant,Pollinator,7
+M_PL_061_36,Roscheria melanochaetes,Apis mellifera,Plant,Pollinator,9
+M_PL_061_36,Roscheria melanochaetes,Diptera sp4 M_PL_119,Plant,Pollinator,2
+M_PL_061_36,Roscheria melanochaetes,Lasioglossum mahense,Plant,Pollinator,4

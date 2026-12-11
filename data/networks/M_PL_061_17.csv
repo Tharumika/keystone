@@ -1,0 +1,20 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_17,Campnosperma seychellarum,Hymenoptera sp1 M_PL_100,Plant,Pollinator,6
+M_PL_061_17,Campnosperma seychellarum,Rhiparida seychellensis,Plant,Pollinator,2
+M_PL_061_17,Cinnamomum verum,Lasioglossum mahense,Plant,Pollinator,1
+M_PL_061_17,Colea seychellarum,Nectarinia dussumieri,Plant,Pollinator,2
+M_PL_061_17,Craterispermum microdon,Apis mellifera,Plant,Pollinator,3
+M_PL_061_17,Craterispermum microdon,Scaptodrosophila sp1 M_PL_100,Plant,Pollinator,3
+M_PL_061_17,Dillenia ferruginea,Apis mellifera,Plant,Pollinator,7
+M_PL_061_17,Dillenia ferruginea,Cratopus aurostriatus,Plant,Pollinator,1
+M_PL_061_17,Dillenia ferruginea,Lasioglossum mahense,Plant,Pollinator,6
+M_PL_061_17,Dillenia ferruginea,Phelsuma sp1 M_PL_100,Plant,Pollinator,2
+M_PL_061_17,Erythroxylum sechellarum,Apis mellifera,Plant,Pollinator,3
+M_PL_061_17,Erythroxylum sechellarum,Diptera sp2 M_PL_100,Plant,Pollinator,1
+M_PL_061_17,Erythroxylum sechellarum,Diptera sp3 M_PL_100,Plant,Pollinator,1
+M_PL_061_17,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,11
+M_PL_061_17,Excoecaria benthiamiana,Lygistorrhina sp1 M_PL_100,Plant,Pollinator,3
+M_PL_061_17,Memecylon eleagni,Lasioglossum mahense,Plant,Pollinator,3
+M_PL_061_17,Soulamea terminaloides,Eristalinus vicarians,Plant,Pollinator,2
+M_PL_061_17,Soulamea terminaloides,Lygistorrhina sp1 M_PL_100,Plant,Pollinator,2
+M_PL_061_17,Soulamea terminaloides,Parasarcophaga hirticeps,Plant,Pollinator,2

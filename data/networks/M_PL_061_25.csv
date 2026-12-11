@@ -1,0 +1,22 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_25,Canthium bibracteatum,Apis mellifera,Plant,Pollinator,7
+M_PL_061_25,Canthium bibracteatum,Diptera sp1 M_PL_108,Plant,Pollinator,3
+M_PL_061_25,Canthium bibracteatum,Hemipyrellia germana,Plant,Pollinator,1
+M_PL_061_25,Canthium bibracteatum,Hemipyrellia sp1 M_PL_108,Plant,Pollinator,4
+M_PL_061_25,Canthium bibracteatum,Lasioglossum mahense,Plant,Pollinator,9
+M_PL_061_25,Canthium bibracteatum,Xylocopa caffra,Plant,Pollinator,1
+M_PL_061_25,Cinnamomum verum,Apis mellifera,Plant,Pollinator,2
+M_PL_061_25,Cinnamomum verum,Hemipyrellia sp1 M_PL_108,Plant,Pollinator,1
+M_PL_061_25,Cinnamomum verum,Lasioglossum mahense,Plant,Pollinator,1
+M_PL_061_25,Cinnamomum verum,Lygistorrhina sp1 M_PL_108,Plant,Pollinator,7
+M_PL_061_25,Cinnamomum verum,Phalanta phalantha,Plant,Pollinator,1
+M_PL_061_25,Memecylon eleagni,Apis mellifera,Plant,Pollinator,7
+M_PL_061_25,Memecylon eleagni,Chalcidoma disjunctum,Plant,Pollinator,1
+M_PL_061_25,Memecylon eleagni,Lasioglossum mahense,Plant,Pollinator,3
+M_PL_061_25,Memecylon eleagni,Scaptodrosophila sp1 M_PL_108,Plant,Pollinator,2
+M_PL_061_25,Ochna kirkii,Apis mellifera,Plant,Pollinator,3
+M_PL_061_25,Ochna kirkii,Nectarinia dussumieri,Plant,Pollinator,1
+M_PL_061_25,Ochna kirkii,Xylocopa caffra,Plant,Pollinator,7
+M_PL_061_25,Paragenipa wrightii,Apis mellifera,Plant,Pollinator,3
+M_PL_061_25,Paragenipa wrightii,Lasioglossum mahense,Plant,Pollinator,7
+M_PL_061_25,Paragenipa wrightii,Xylocopa caffra,Plant,Pollinator,1

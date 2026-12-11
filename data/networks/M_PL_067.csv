@@ -1,0 +1,60 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_067,Allamanda blanchetii,Chlorostilbon lucidus,Plant,Pollinator,6
+M_PL_067,Allamanda blanchetii,Heliomaster squamosus,Plant,Pollinator,1
+M_PL_067,Anadenanthera macrocarpa,Chlorostilbon lucidus,Plant,Pollinator,1
+M_PL_067,Bauhinia cheilantha,Chlorostilbon lucidus,Plant,Pollinator,92
+M_PL_067,Bauhinia cheilantha,Chrysolampis mosquitus,Plant,Pollinator,2
+M_PL_067,Bauhinia cheilantha,Eupetomena macroura,Plant,Pollinator,14
+M_PL_067,Bauhinia cheilantha,Heliomaster squamosus,Plant,Pollinator,6
+M_PL_067,Caesalpinia pyramidalis,Chlorostilbon lucidus,Plant,Pollinator,1
+M_PL_067,Ceiba glaziovii,Chlorostilbon lucidus,Plant,Pollinator,1
+M_PL_067,Ceiba glaziovii,Heliomaster squamosus,Plant,Pollinator,2
+M_PL_067,Cissus simsiana,Chlorostilbon lucidus,Plant,Pollinator,203
+M_PL_067,Cissus verticillata,Chlorostilbon lucidus,Plant,Pollinator,5
+M_PL_067,Cnidoscolus halteris,Calliphlox amethystina,Plant,Pollinator,66
+M_PL_067,Cnidoscolus halteris,Chlorostilbon lucidus,Plant,Pollinator,6269
+M_PL_067,Cnidoscolus halteris,Chrysolampis mosquitus,Plant,Pollinator,46
+M_PL_067,Cnidoscolus halteris,Eupetomena macroura,Plant,Pollinator,1242
+M_PL_067,Cnidoscolus halteris,Heliomaster squamosus,Plant,Pollinator,416
+M_PL_067,Cnidoscolus obtusifolius,Chlorostilbon lucidus,Plant,Pollinator,210
+M_PL_067,Conocliniopsis prasiifolia,Chlorostilbon lucidus,Plant,Pollinator,3
+M_PL_067,Croton blanchetianus,Heliomaster squamosus,Plant,Pollinator,1
+M_PL_067,Dioclea grandiflora,Chlorostilbon lucidus,Plant,Pollinator,1
+M_PL_067,Dioclea grandiflora,Heliomaster squamosus,Plant,Pollinator,1
+M_PL_067,Encholirium spectabile,Chlorostilbon lucidus,Plant,Pollinator,53
+M_PL_067,Encholirium spectabile,Eupetomena macroura,Plant,Pollinator,16
+M_PL_067,Encholirium spectabile,Heliomaster squamosus,Plant,Pollinator,11
+M_PL_067,Hyptis pectinata,Chlorostilbon lucidus,Plant,Pollinator,2
+M_PL_067,Ipomoea sp1 M_PL_067,Chlorostilbon lucidus,Plant,Pollinator,18
+M_PL_067,Ipomoea sp1 M_PL_067,Heliomaster squamosus,Plant,Pollinator,4
+M_PL_067,Jatropha mollissima,Chlorostilbon lucidus,Plant,Pollinator,80
+M_PL_067,Jatropha mollissima,Chrysolampis mosquitus,Plant,Pollinator,2
+M_PL_067,Jatropha mollissima,Eupetomena macroura,Plant,Pollinator,1
+M_PL_067,Melocactus zehntneri,Chlorostilbon lucidus,Plant,Pollinator,871
+M_PL_067,Melocactus zehntneri,Eupetomena macroura,Plant,Pollinator,14
+M_PL_067,Melochia tomentosa,Chlorostilbon lucidus,Plant,Pollinator,581
+M_PL_067,Melochia tomentosa,Chrysolampis mosquitus,Plant,Pollinator,4
+M_PL_067,Melochia tomentosa,Eupetomena macroura,Plant,Pollinator,2
+M_PL_067,Melochia tomentosa,Heliomaster squamosus,Plant,Pollinator,1
+M_PL_067,Oxalis psoraleoides,Chlorostilbon lucidus,Plant,Pollinator,937
+M_PL_067,Pilosocereus gounellei,Chlorostilbon lucidus,Plant,Pollinator,1
+M_PL_067,Pilosocereus sp1 M_PL_067,Eupetomena macroura,Plant,Pollinator,4
+M_PL_067,Pithecoseris pacourinoides,Chlorostilbon lucidus,Plant,Pollinator,5
+M_PL_067,Plumbago scandens,Chlorostilbon lucidus,Plant,Pollinator,95
+M_PL_067,Plumbago scandens,Eupetomena macroura,Plant,Pollinator,1
+M_PL_067,Psidium sp1 M_PL_067,Chlorostilbon lucidus,Plant,Pollinator,1
+M_PL_067,Ruellia asperula,Chlorostilbon lucidus,Plant,Pollinator,18
+M_PL_067,Staelia galioides,Chlorostilbon lucidus,Plant,Pollinator,1
+M_PL_067,Tabebuia impetiginosa,Chlorostilbon lucidus,Plant,Pollinator,208
+M_PL_067,Tabebuia impetiginosa,Chrysolampis mosquitus,Plant,Pollinator,18
+M_PL_067,Tabebuia impetiginosa,Eupetomena macroura,Plant,Pollinator,32
+M_PL_067,Tabebuia impetiginosa,Heliomaster squamosus,Plant,Pollinator,97
+M_PL_067,Tacinga inamoena,Chlorostilbon lucidus,Plant,Pollinator,19
+M_PL_067,Tacinga inamoena,Eupetomena macroura,Plant,Pollinator,2
+M_PL_067,Tacinga palmadora,Calliphlox amethystina,Plant,Pollinator,1
+M_PL_067,Tacinga palmadora,Chlorostilbon lucidus,Plant,Pollinator,1524
+M_PL_067,Tacinga palmadora,Chrysolampis mosquitus,Plant,Pollinator,1
+M_PL_067,Tacinga palmadora,Eupetomena macroura,Plant,Pollinator,3
+M_PL_067,Tacinga palmadora,Heliomaster squamosus,Plant,Pollinator,48
+M_PL_067,Unidentified sp1 M_PL_067,Chlorostilbon lucidus,Plant,Pollinator,318
+M_PL_067,Walteria rotundifolia,Chlorostilbon lucidus,Plant,Pollinator,1

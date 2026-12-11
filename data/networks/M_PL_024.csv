@@ -1,0 +1,39 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_024,Arnica alpina,Eupogonomyia probilofensis ,Plant,Pollinator,1
+M_PL_024,Arnica alpina,Spilogona almquistii ,Plant,Pollinator,1
+M_PL_024,Arnica alpina,Spilogona sanctipauli,Plant,Pollinator,2
+M_PL_024,Astragalus alpinus,Bombus polaris,Plant,Pollinator,15
+M_PL_024,Astragalus alpinus,Colias hecla,Plant,Pollinator,11
+M_PL_024,Astragalus alpinus,Colias nastes ,Plant,Pollinator,1
+M_PL_024,Caltha palustris ,Spilogona almquistii ,Plant,Pollinator,1
+M_PL_024,Caltha palustris ,Spilogona dorsata,Plant,Pollinator,1
+M_PL_024,Caltha palustris ,Spilogona hurdiana ,Plant,Pollinator,1
+M_PL_024,Caltha palustris ,Spilogona melanosoma,Plant,Pollinator,1
+M_PL_024,Caltha palustris ,Spilogona sanctipauli,Plant,Pollinator,3
+M_PL_024,Cerastium alpinum,Spilogona projecta ,Plant,Pollinator,2
+M_PL_024,Cerastium alpinum,Spilogona sanctipauli,Plant,Pollinator,3
+M_PL_024,Dryas integrifolia,Boloria improba ,Plant,Pollinator,8
+M_PL_024,Dryas integrifolia,Eupogonomyia probilofensis ,Plant,Pollinator,2
+M_PL_024,Dryas integrifolia,Pogonomyiodes segnis ,Plant,Pollinator,5
+M_PL_024,Dryas integrifolia,Spilogona almquistii ,Plant,Pollinator,3
+M_PL_024,Dryas integrifolia,Spilogona projecta ,Plant,Pollinator,1
+M_PL_024,Dryas integrifolia,Spilogona sanctipauli,Plant,Pollinator,15
+M_PL_024,Geum rossii ,Spilogona almquistii ,Plant,Pollinator,1
+M_PL_024,Oxytropis arctica ,Anarta richardsoni,Plant,Pollinator,1
+M_PL_024,Papaver radicatum,Pogonomyiodes segnis ,Plant,Pollinator,1
+M_PL_024,Papaver radicatum,Spilogona almquistii ,Plant,Pollinator,1
+M_PL_024,Petasites frigidus ,Bombus polaris,Plant,Pollinator,1
+M_PL_024,Potentilla vahliana ,Boreellus atriceps,Plant,Pollinator,3
+M_PL_024,Potentilla vahliana ,Eupogonomyia probilofensis ,Plant,Pollinator,7
+M_PL_024,Potentilla vahliana ,Pogonomyiodes segnis ,Plant,Pollinator,1
+M_PL_024,Potentilla vahliana ,Protocalliphora sp1 M_PL_024,Plant,Pollinator,1
+M_PL_024,Potentilla vahliana ,Spilogona almquistii ,Plant,Pollinator,5
+M_PL_024,Potentilla vahliana ,Spilogona dorsata,Plant,Pollinator,2
+M_PL_024,Potentilla vahliana ,Spilogona latilamina,Plant,Pollinator,5
+M_PL_024,Potentilla vahliana ,Spilogona melanosoma,Plant,Pollinator,1
+M_PL_024,Potentilla vahliana ,Spilogona sanctipauli,Plant,Pollinator,19
+M_PL_024,Taraxacum sp1 M_PL_024,Boreellus atriceps,Plant,Pollinator,1
+M_PL_024,Taraxacum sp1 M_PL_024,Rhamphomyia sp1 M_PL_024,Plant,Pollinator,1
+M_PL_024,Taraxacum sp1 M_PL_024,Spilogona aesturium ,Plant,Pollinator,2
+M_PL_024,Taraxacum sp1 M_PL_024,Spilogona almquistii ,Plant,Pollinator,3
+M_PL_024,Taraxacum sp1 M_PL_024,Spilogona sanctipauli,Plant,Pollinator,1

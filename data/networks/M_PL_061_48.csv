@@ -1,0 +1,33 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_48,Canthium bibracteatum,Apis mellifera,Plant,Pollinator,5
+M_PL_061_48,Canthium bibracteatum,Hemipyrellia sp1 M_PL_131,Plant,Pollinator,1
+M_PL_061_48,Canthium bibracteatum,Lygistorrhina sp1 M_PL_131,Plant,Pollinator,2
+M_PL_061_48,Canthium bibracteatum,Melanostoma annulipes,Plant,Pollinator,1
+M_PL_061_48,Canthium bibracteatum,Unidentified sp1 M_PL_131,Plant,Pollinator,1
+M_PL_061_48,Chrysobalanus icaco,Apis mellifera,Plant,Pollinator,16
+M_PL_061_48,Chrysobalanus icaco,Eagris sabadius,Plant,Pollinator,1
+M_PL_061_48,Chrysobalanus icaco,Polistes olivaceus,Plant,Pollinator,1
+M_PL_061_48,Dillenia ferruginea,Apis mellifera,Plant,Pollinator,2
+M_PL_061_48,Dillenia ferruginea,Hemipyrellia germana,Plant,Pollinator,1
+M_PL_061_48,Dillenia ferruginea,Lasioglossum mahense,Plant,Pollinator,1
+M_PL_061_48,Erythroxylum sechellarum,Apis mellifera,Plant,Pollinator,6
+M_PL_061_48,Erythroxylum sechellarum,Diptera sp2 M_PL_131,Plant,Pollinator,1
+M_PL_061_48,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,10
+M_PL_061_48,Erythroxylum sechellarum,Lygistorrhina sp1 M_PL_131,Plant,Pollinator,3
+M_PL_061_48,Gastonia crassa,Apis mellifera,Plant,Pollinator,25
+M_PL_061_48,Gastonia crassa,Neophyllomyza approximatonervis,Plant,Pollinator,1
+M_PL_061_48,Gastonia crassa,Phelsuma sp1 M_PL_131,Plant,Pollinator,1
+M_PL_061_48,Memecylon eleagni,Diptera sp2 M_PL_131,Plant,Pollinator,1
+M_PL_061_48,Memecylon eleagni,Lasioglossum mahense,Plant,Pollinator,1
+M_PL_061_48,Nepenthes pervillei,Apis mellifera,Plant,Pollinator,2
+M_PL_061_48,Nepenthes pervillei,Diptera sp2 M_PL_131,Plant,Pollinator,1
+M_PL_061_48,Nepenthes pervillei,Hemipyrellia germana,Plant,Pollinator,3
+M_PL_061_48,Nepenthes pervillei,Hemipyrellia sp1 M_PL_131,Plant,Pollinator,1
+M_PL_061_48,Nepenthes pervillei,Rhynchium brunneum,Plant,Pollinator,1
+M_PL_061_48,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,13
+M_PL_061_48,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,15
+M_PL_061_48,Nephrosperma vanhoutteanum,Neophyllomyza approximatonervis,Plant,Pollinator,1
+M_PL_061_48,Nephrosperma vanhoutteanum,Phelsuma sp1 M_PL_131,Plant,Pollinator,1
+M_PL_061_48,Paragenipa wrightii,Apis mellifera,Plant,Pollinator,9
+M_PL_061_48,Paragenipa wrightii,Eristalinus vicarians,Plant,Pollinator,2
+M_PL_061_48,Paragenipa wrightii,Lasioglossum mahense,Plant,Pollinator,8

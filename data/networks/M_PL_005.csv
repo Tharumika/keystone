@@ -1,0 +1,924 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_005,Achillea millefolium,Agathis vulgaris,Plant,Pollinator,1
+M_PL_005,Achillea millefolium,Chrysophanus helloides,Plant,Pollinator,1
+M_PL_005,Achillea millefolium,Gnophaela vermiculata,Plant,Pollinator,1
+M_PL_005,Achillea millefolium,Halicyoides mamus,Plant,Pollinator,1
+M_PL_005,Achillea millefolium,Panzeria radicum,Plant,Pollinator,1
+M_PL_005,Achillea millefolium,Synanthedon albicornis,Plant,Pollinator,1
+M_PL_005,Achillea millefolium,Trypeta occidentalis,Plant,Pollinator,1
+M_PL_005,Aconitum columbianum,Bombus appositus,Plant,Pollinator,1
+M_PL_005,Aconitum columbianum,Bombus bifarius,Plant,Pollinator,1
+M_PL_005,Aconitum columbianum,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Aconitum columbianum,Bombus flavifrons,Plant,Pollinator,1
+M_PL_005,Aconitum columbianum,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Aconitum columbianum,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Aconitum columbianum,Bombus rufocinctus,Plant,Pollinator,1
+M_PL_005,Allium recurvatum,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Allium recurvatum,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Allium recurvatum,Parnassius smintheus,Plant,Pollinator,1
+M_PL_005,Apocynum androsaemifolium,Halictus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Apocynum androsaemifolium,Monumetha albifrons,Plant,Pollinator,1
+M_PL_005,Apocynum androsaemifolium,Prosopis elliptica,Plant,Pollinator,1
+M_PL_005,Apocynum androsaemifolium,Prosopis varifrons,Plant,Pollinator,1
+M_PL_005,Aquilegia brevistyla,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Aquilegia coerulea,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Aquilegia coerulea,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Aquilegia coerulea,Clisodon terminalis,Plant,Pollinator,1
+M_PL_005,Aquilegia coerulea,Psithyrus insularis,Plant,Pollinator,1
+M_PL_005,Aragalus lamberti,Anthophora simillima,Plant,Pollinator,1
+M_PL_005,Arctostaphylus uva-ursi,Apis mellifera,Plant,Pollinator,1
+M_PL_005,Arctostaphylus uva-ursi,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Asclepias halli,Apis mellifera,Plant,Pollinator,1
+M_PL_005,Asclepias halli,Bembix spinolae,Plant,Pollinator,1
+M_PL_005,Asclepias halli,Halictus chloralictus,Plant,Pollinator,1
+M_PL_005,Asclepias halli,Pseudomelecta californica miranda,Plant,Pollinator,1
+M_PL_005,Asclepias halli,Syrphus americanus,Plant,Pollinator,1
+M_PL_005,Asclepias halli,Tetraopes sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Asclepias halli,Triepeolus helianthi grandior,Plant,Pollinator,1
+M_PL_005,Asclepias speciosa,Apis mellifera,Plant,Pollinator,1
+M_PL_005,Asclepias speciosa,Echinomyia decias,Plant,Pollinator,1
+M_PL_005,Asclepias speciosa,Halictus sp2 M_PL_005,Plant,Pollinator,1
+M_PL_005,Aster foliaceus,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Aster foliaceus,Bombus flavifrons,Plant,Pollinator,1
+M_PL_005,Astragalus drummondi,Andrena gardineri,Plant,Pollinator,1
+M_PL_005,Astragalus drummondi,Andrena imitatrix,Plant,Pollinator,1
+M_PL_005,Astragalus drummondi,Andrena vicina,Plant,Pollinator,1
+M_PL_005,Astragalus drummondi,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Astragalus drummondi,Bombus fervidus,Plant,Pollinator,1
+M_PL_005,Astragalus drummondi,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Astragalus drummondi,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Astragalus drummondi,Bombus morrisoni,Plant,Pollinator,1
+M_PL_005,Astragalus drummondi,Halictus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Astragalus drummondi,Megachile wootoni,Plant,Pollinator,1
+M_PL_005,Astragalus drummondi,Monumetha albifrons,Plant,Pollinator,1
+M_PL_005,Calochortus gunnisoni,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Calochortus gunnisoni,Bombus flavifrons,Plant,Pollinator,1
+M_PL_005,Calochortus gunnisoni,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Calochortus gunnisoni,Bombus rufocinctus,Plant,Pollinator,1
+M_PL_005,Calochortus gunnisoni,Curtipogon leucozona,Plant,Pollinator,1
+M_PL_005,Calochortus gunnisoni,Dasyllis fernaldi,Plant,Pollinator,1
+M_PL_005,Calochortus gunnisoni,Panurginus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Calochortus gunnisoni,Pseudomasaris vespoides,Plant,Pollinator,1
+M_PL_005,Calochortus gunnisoni,Trichius affinis,Plant,Pollinator,1
+M_PL_005,Caltha leptosepala,Irbisia brachycerus,Plant,Pollinator,1
+M_PL_005,Caltha leptosepala,Ophion sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Campanula rotundifolia,Anthophora smithi,Plant,Pollinator,1
+M_PL_005,Campanula rotundifolia,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Campanula rotundifolia,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Campanula rotundifolia,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Campanula rotundifolia,Chrysophanus rubidus,Plant,Pollinator,1
+M_PL_005,Campanula rotundifolia,Megachile wootoni,Plant,Pollinator,1
+M_PL_005,Campanula rotundifolia,Odynerus annulatus,Plant,Pollinator,1
+M_PL_005,Capnoides aureum,Anthophora simillima,Plant,Pollinator,1
+M_PL_005,Capnoides aureum,Atrytone taxiles,Plant,Pollinator,1
+M_PL_005,Capnoides aureum,Bombus dorsalis,Plant,Pollinator,1
+M_PL_005,Capnoides aureum,Bombus fulvida,Plant,Pollinator,1
+M_PL_005,Capnoides aureum,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Capnoides aureum,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Capnoides aureum,Colletes oromontis,Plant,Pollinator,1
+M_PL_005,Capnoides aureum,Osmia densa,Plant,Pollinator,1
+M_PL_005,Capnoides aureum,Thanaos propertius,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Acmaeops longicornis,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Andrena crataegi,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Andronicus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Bombus appositus,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Bombus bifarius,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Bombus nevadensis,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Chrysophanus rubidus,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Clisodon terminalis,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Colias edwardsi,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Colias scudderi,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Epalpus bicolor,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Epalpus rufus,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Erizoa olivalis,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Grapta hylas,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Megachile pugnata,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Megachile wootoni,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Melitaea sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Monumetha albifrons,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Parnassius clodius,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Pieris sisymbri,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Psithyrus fernaldae,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Psithyrus insularis,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Pyrameis atlanta,Plant,Pollinator,1
+M_PL_005,Carduus hookerianus,Satyrus charon,Plant,Pollinator,1
+M_PL_005,Castilleia miniata,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Castilleia miniata,Bombus kirbyellus,Plant,Pollinator,1
+M_PL_005,Castilleia miniata,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Castilleia miniata,Colias keewaydina,Plant,Pollinator,1
+M_PL_005,Castilleia miniata,Halictus chloralictus,Plant,Pollinator,1
+M_PL_005,Castilleia miniata,Halictus pulzenus,Plant,Pollinator,1
+M_PL_005,Castilleia miniata,Halictus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Castilleia miniata,Halictus sp2 M_PL_005,Plant,Pollinator,1
+M_PL_005,Castilleia miniata,Selasphorus platycercus,Plant,Pollinator,1
+M_PL_005,Castilleia miniata,Volucella rufomaculata,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Anthophora occidentalis,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Anthophora smithi,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Apis mellifera,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Argynnis atlantis,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Atrytone taxiles,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Bombus appositus,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Bombus bifarius,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Bombus centralis,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Bombus flavifrons,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Bombus nevadensis,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Bombus rufocinctus,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Clisodon terminalis,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Coelioxys moesta,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Ctenucha sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Dasyllis fernaldi,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Dejeania vexatrix,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Dolichovespula arctica,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Dolichovespula diabolica,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Echinomyia algens,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Erynnis leonardus snowi,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Halictus pulzenus,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Halictus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Halictus sp2 M_PL_005,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Megachile gemula albula,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Megachile pugnata,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Megachile relativa,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Megachile texana,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Megachile vidua,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Megachile wootoni,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Megachile wootoni calogaster,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Melissodes aurigenia,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Monumetha albifrons,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Monumetha argentifrons,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Osmia wardiana,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Prosopis basalis,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Prosopis elliptica,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Psithyrus ashtoni,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Psithyrus insularis,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Solenius sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Sphecodes sophiae,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Syrphus americanus,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Thanaos martialis,Plant,Pollinator,1
+M_PL_005,Chamaenerium angustifolium,Vespa germanica,Plant,Pollinator,1
+M_PL_005,Chrysopsis villosa,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Chrysopsis villosa,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Chrysopsis villosa,Echinomyia algens,Plant,Pollinator,1
+M_PL_005,Clementsia rhodantha,Anthomyia sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Cleome serrulata,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Cleome serrulata,Eliphilus latifrons,Plant,Pollinator,1
+M_PL_005,Dasyphora fruticosa,Bombus flavifrons,Plant,Pollinator,1
+M_PL_005,Dasyphora fruticosa,Brenthis triclaris,Plant,Pollinator,1
+M_PL_005,Dasyphora fruticosa,Coenonympha pamphiloides,Plant,Pollinator,1
+M_PL_005,Dasyphora fruticosa,Erebia epipsodea,Plant,Pollinator,1
+M_PL_005,Dasyphora fruticosa,Prosopis elliptica,Plant,Pollinator,1
+M_PL_005,Dasyphora fruticosa,Psithyrus insularis,Plant,Pollinator,1
+M_PL_005,Delphinium scopulorum,Bombus appositus,Plant,Pollinator,1
+M_PL_005,Delphinium scopulorum,Bombus bifarius,Plant,Pollinator,1
+M_PL_005,Delphinium scopulorum,Bombus centralis,Plant,Pollinator,1
+M_PL_005,Delphinium scopulorum,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Delphinium scopulorum,Bombus flavifrons,Plant,Pollinator,1
+M_PL_005,Delphinium scopulorum,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Delphinium scopulorum,Bombus morrisoni,Plant,Pollinator,1
+M_PL_005,Delphinium scopulorum,Bombus nevadensis,Plant,Pollinator,1
+M_PL_005,Delphinium scopulorum,Dolichovespula arctica,Plant,Pollinator,1
+M_PL_005,Delphinium scopulorum,Psithyrus consultus,Plant,Pollinator,1
+M_PL_005,Delphinium scopulorum,Thanaos martialis,Plant,Pollinator,1
+M_PL_005,Dodecatheon meadia,Anthophora simillima,Plant,Pollinator,1
+M_PL_005,Dodecatheon meadia,Bombus bifarius,Plant,Pollinator,1
+M_PL_005,Dodecatheon meadia,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Dodecatheon meadia,Bombus flavifrons,Plant,Pollinator,1
+M_PL_005,Draba aurea,Chionobis macouni,Plant,Pollinator,1
+M_PL_005,Drymocallis fissa,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Drymocallis fissa,Irbisia brachycerus,Plant,Pollinator,1
+M_PL_005,Drymocallis fissa,Parnassius smintheus,Plant,Pollinator,1
+M_PL_005,Elephantella groenlandica,Bombus bifarius,Plant,Pollinator,1
+M_PL_005,Elephantella groenlandica,Osmia bruneri,Plant,Pollinator,1
+M_PL_005,Erigeron macranthus,Andrena apacheorum,Plant,Pollinator,1
+M_PL_005,Erigeron macranthus,Anthrax fulviana,Plant,Pollinator,1
+M_PL_005,Erigeron macranthus,Anthrax tegminipennis,Plant,Pollinator,1
+M_PL_005,Erigeron macranthus,Argynnis atlantis,Plant,Pollinator,1
+M_PL_005,Erigeron macranthus,Bombus bifarius,Plant,Pollinator,1
+M_PL_005,Erigeron macranthus,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Erigeron macranthus,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Erigeron macranthus,Bracon helena,Plant,Pollinator,1
+M_PL_005,Erigeron macranthus,Brenthis helena,Plant,Pollinator,1
+M_PL_005,Erigeron macranthus,Chrysophanus helloides,Plant,Pollinator,1
+M_PL_005,Erigeron macranthus,Coenonympha pamphiloides,Plant,Pollinator,1
+M_PL_005,Erigeron macranthus,Megachile pugnata,Plant,Pollinator,1
+M_PL_005,Erigeron macranthus,Panurginus cressoniellus,Plant,Pollinator,1
+M_PL_005,Erigeron macranthus,Panurginus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Erigeron macranthus,Panzeria radicum,Plant,Pollinator,1
+M_PL_005,Erigeron macranthus,Parnassius clodius,Plant,Pollinator,1
+M_PL_005,Erigeron macranthus,Peleteria robusta,Plant,Pollinator,1
+M_PL_005,Erigeron macranthus,Prosopis elliptica,Plant,Pollinator,1
+M_PL_005,Erigeron macranthus,Satyrus charon,Plant,Pollinator,1
+M_PL_005,Erigeron macranthus,Tenthredella unicincta,Plant,Pollinator,1
+M_PL_005,Erigeron macranthus,Thanaos martialis,Plant,Pollinator,1
+M_PL_005,Erigeron macranthus,Vespa occidentalis,Plant,Pollinator,1
+M_PL_005,Erigeron uniflorus,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Erigeron uniflorus,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Erysimum asperum,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Fragaria vesca,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Fragaria vesca,Heriades gracilior,Plant,Pollinator,1
+M_PL_005,Fragaria vesca,Osmia fulgida,Plant,Pollinator,1
+M_PL_005,Frasera speciosa,Andrena crataegi,Plant,Pollinator,1
+M_PL_005,Frasera speciosa,Andrena madronitens,Plant,Pollinator,1
+M_PL_005,Frasera speciosa,Apis mellifera,Plant,Pollinator,1
+M_PL_005,Frasera speciosa,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Frasera speciosa,Bombus flavifrons,Plant,Pollinator,1
+M_PL_005,Frasera speciosa,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Frasera speciosa,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Frasera speciosa,Clisodon terminalis,Plant,Pollinator,1
+M_PL_005,Frasera speciosa,Halictus lerouxi,Plant,Pollinator,1
+M_PL_005,Frasera speciosa,Halictus pulzenus,Plant,Pollinator,1
+M_PL_005,Frasera speciosa,Halictus sp3 M_PL_005,Plant,Pollinator,1
+M_PL_005,Frasera speciosa,Monumetha albifrons,Plant,Pollinator,1
+M_PL_005,Frasera speciosa,Syrphus americanus,Plant,Pollinator,1
+M_PL_005,Frasera speciosa,Thyreocoris anthracina,Plant,Pollinator,1
+M_PL_005,Galium boreale,Lycaena glaucon,Plant,Pollinator,1
+M_PL_005,Galium boreale,Prosopis episcopalis,Plant,Pollinator,1
+M_PL_005,Gentiana parryi,Bombus appositus,Plant,Pollinator,1
+M_PL_005,Gentiana parryi,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Gentiana parryi,Bombus nevadensis,Plant,Pollinator,1
+M_PL_005,Gentiana parryi,Psithyrus insularis,Plant,Pollinator,1
+M_PL_005,Gentiana parryi,Syrphus opinator,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Ancistrocerus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Andrena apacheorum,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Andrena braccata,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Andrena madronitens,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Andrena vicina,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Andronicus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Apanteles sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Argynnis eurynome,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Bombus appositus,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Bombus bifarius,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Bombus rufocinctus,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Cenis uhleri,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Clisodon terminalis,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Coelioxys moesta,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Colletes kincaidi,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Colletes oromontis,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Colletes sieverti,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Epeolus helianthi,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Erebia epipsodea,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Foenus perplexus,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Glypta sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Halictus chloralictus,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Halictus medionitens,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Halictus pulzenus,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Halictus sp2 M_PL_005,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Hammerschmidtia ferruginea,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Irbisia brachycerus,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Lemonias nubigena wheeleri,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Lycaena pseudargiolus,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Megachile pugnata,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Megachile relativa,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Melitaea sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Monumetha albifrons,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Osmia bruneri,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Osmia densa,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Osmia phaceliae,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Osmia propinqua,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Osmia sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Panurginus cressoniellus,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Parnassius smintheus,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Prosopis basalis,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Prosopis elliptica,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Prosopis tridentula,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Prosopis varifrons,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Prosopis wootoni,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Protothyreopus dilectus,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Psammophila violacepennis,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Pseudomasaris vespoides,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Psithyrus insularis,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Sphex vulgaris,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Syrphus amalopis,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Syrphus americanus,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Syrphus opinator,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Tabanus rhombicus,Plant,Pollinator,1
+M_PL_005,Geranium caespitosum,Thanaos martialis,Plant,Pollinator,1
+M_PL_005,Geranium richardsoni,Ancistrocerus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Geranium richardsoni,Andrena madronitens,Plant,Pollinator,1
+M_PL_005,Geranium richardsoni,Apis mellifera,Plant,Pollinator,1
+M_PL_005,Geranium richardsoni,Bombus bifarius,Plant,Pollinator,1
+M_PL_005,Geranium richardsoni,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Geranium richardsoni,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Geranium richardsoni,Ectemius montanus,Plant,Pollinator,1
+M_PL_005,Geranium richardsoni,Halictus pulzenus,Plant,Pollinator,1
+M_PL_005,Geranium richardsoni,Megachile relativa,Plant,Pollinator,1
+M_PL_005,Geranium richardsoni,Osmia fulgida,Plant,Pollinator,1
+M_PL_005,Geranium richardsoni,Prosopis elliptica,Plant,Pollinator,1
+M_PL_005,Geranium richardsoni,Prosopis varifrons,Plant,Pollinator,1
+M_PL_005,Geranium richardsoni,Thanaos martialis,Plant,Pollinator,1
+M_PL_005,Geum rivale,Archytas sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Gilia aggregata,Halictus chloralictus,Plant,Pollinator,1
+M_PL_005,Gilia aggregata,Halictus pulzenus,Plant,Pollinator,1
+M_PL_005,Helianthus petiolaris,Argynnis eurynome,Plant,Pollinator,1
+M_PL_005,Helianthus petiolaris,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Helianthus petiolaris,Lemonias nubigena wheeleri,Plant,Pollinator,1
+M_PL_005,Heracleum lanatum,Anthrax hypomelas,Plant,Pollinator,1
+M_PL_005,Heracleum lanatum,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Heracleum lanatum,Echinomyia algens,Plant,Pollinator,1
+M_PL_005,Heracleum lanatum,Ectemius muricatus,Plant,Pollinator,1
+M_PL_005,Heracleum lanatum,Hammerschmidtia ferruginea,Plant,Pollinator,1
+M_PL_005,Heracleum lanatum,Tenthredella flavomarginis,Plant,Pollinator,1
+M_PL_005,Heracleum lanatum,Xylota angustiventris,Plant,Pollinator,1
+M_PL_005,Holodiscus dumosus,Andrena crataegi,Plant,Pollinator,1
+M_PL_005,Holodiscus dumosus,Andrena madronitens,Plant,Pollinator,1
+M_PL_005,Holodiscus dumosus,Anthrax alternata,Plant,Pollinator,1
+M_PL_005,Holodiscus dumosus,Apis mellifera,Plant,Pollinator,1
+M_PL_005,Holodiscus dumosus,Bombus bifarius,Plant,Pollinator,1
+M_PL_005,Holodiscus dumosus,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Holodiscus dumosus,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Holodiscus dumosus,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Holodiscus dumosus,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Holodiscus dumosus,Chrysotoxum integrum,Plant,Pollinator,1
+M_PL_005,Holodiscus dumosus,Clisodon terminalis,Plant,Pollinator,1
+M_PL_005,Holodiscus dumosus,Colletes oromontis,Plant,Pollinator,1
+M_PL_005,Holodiscus dumosus,Halictus medionitens,Plant,Pollinator,1
+M_PL_005,Holodiscus dumosus,Hammerschmidtia ferruginea,Plant,Pollinator,1
+M_PL_005,Holodiscus dumosus,Phorbia fusciceps,Plant,Pollinator,1
+M_PL_005,Holodiscus dumosus,Prosopis varifrons,Plant,Pollinator,1
+M_PL_005,Holodiscus dumosus,Xylota flavitibia,Plant,Pollinator,1
+M_PL_005,Ibidium strictum,Bombus appositus,Plant,Pollinator,1
+M_PL_005,Ibidium strictum,Bombus morrisoni,Plant,Pollinator,1
+M_PL_005,Ibidium strictum,Halictus sp3 M_PL_005,Plant,Pollinator,1
+M_PL_005,Ibidium strictum,Lygus pratensis,Plant,Pollinator,1
+M_PL_005,Ibidium strictum,Panurginus cressoniellus,Plant,Pollinator,1
+M_PL_005,Iris missouriensis,Chionobis macouni,Plant,Pollinator,1
+M_PL_005,Iris missouriensis,Osmia abnormis,Plant,Pollinator,1
+M_PL_005,Iris missouriensis,Osmia bella,Plant,Pollinator,1
+M_PL_005,Iris missouriensis,Parnassius smintheus,Plant,Pollinator,1
+M_PL_005,Iris missouriensis,Selasphorus platycercus,Plant,Pollinator,1
+M_PL_005,Jamesia americana,Ancistrocerus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Jamesia americana,Andrena edwiniae,Plant,Pollinator,1
+M_PL_005,Jamesia americana,Apis mellifera,Plant,Pollinator,1
+M_PL_005,Jamesia americana,Bombus bifarius,Plant,Pollinator,1
+M_PL_005,Jamesia americana,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Jamesia americana,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Jamesia americana,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Jamesia americana,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Jamesia americana,Eristalis tenax,Plant,Pollinator,1
+M_PL_005,Jamesia americana,Irbisia brachycerus,Plant,Pollinator,1
+M_PL_005,Jamesia americana,Vespa germanica,Plant,Pollinator,1
+M_PL_005,Lappula floribunda,Sphecodes sophiae,Plant,Pollinator,1
+M_PL_005,Lathyrus ornatus,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Linaria vulgaris,Apis mellifera,Plant,Pollinator,1
+M_PL_005,Linaria vulgaris,Basilarchia weidemeyeri,Plant,Pollinator,1
+M_PL_005,Linaria vulgaris,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Linaria vulgaris,Pyrameis atlanta,Plant,Pollinator,1
+M_PL_005,Linaria vulgaris,Vespa occidentalis,Plant,Pollinator,1
+M_PL_005,Lithospermum canescens,Anthophora simillima,Plant,Pollinator,1
+M_PL_005,Malvastrum coccineum,Agapostemon splendens,Plant,Pollinator,1
+M_PL_005,Malvastrum coccineum,Irbisia brachycerus,Plant,Pollinator,1
+M_PL_005,Mentzelia multiflora,Apis mellifera,Plant,Pollinator,1
+M_PL_005,Mentzelia multiflora,Bombus bifarius,Plant,Pollinator,1
+M_PL_005,Mentzelia multiflora,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Mentzelia multiflora,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Mertensia pratensis,Clisodon terminalis,Plant,Pollinator,1
+M_PL_005,Mertensia pratensis,Colletes oromontis,Plant,Pollinator,1
+M_PL_005,Mertensia pratensis,Osmia albolateralis,Plant,Pollinator,1
+M_PL_005,Mertensia pratensis,Osmia brevis,Plant,Pollinator,1
+M_PL_005,Mertensia pratensis,Osmia densa,Plant,Pollinator,1
+M_PL_005,Mertensia pratensis,Osmia hypoleuca,Plant,Pollinator,1
+M_PL_005,Mertensia pratensis,Osmia melanotricha,Plant,Pollinator,1
+M_PL_005,Mertensia pratensis,Osmia nigrifrons,Plant,Pollinator,1
+M_PL_005,Mertensia pratensis,Osmia pentstemonis,Plant,Pollinator,1
+M_PL_005,Mertensia pratensis,Osmia pusilla,Plant,Pollinator,1
+M_PL_005,Mertensia pratensis,Osmia rohweri,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Acmaeops longicornis,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Ancistrocerus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Andrena madronitens,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Bombomelecta fulvida,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Bombus bifarius,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Bombus flavifrons,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Bombus fulvida,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Ceratina sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Clisodon sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Colletes oromontis,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Colletes sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Dejeania vexatrix,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Halictus chloralictus,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Halictus pulzenus,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Halictus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Monumetha albifrons,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Osmia coloradella,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Osmia densa,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Osmia nigrifrons,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Osmia pentstemonis,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Osmia phaceliae,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Pseudomasaris vespoides,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Scaba opinator,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Selasphorus platycercus,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Thanaos martialis,Plant,Pollinator,1
+M_PL_005,Mertensia sibirica,Vespa germanica,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Andrena crataegi,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Anthophora smithi,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Argynnis atlantis,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Atrytone taxiles,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Bombus appositus,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Bombus bifarius,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Bombus centralis,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Bombus fervidus,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Bombus flavifrons,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Bombus morrisoni,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Bombus pennsylvanicus,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Chrysophanus sirius,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Clisodon terminalis,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Colletes oromontis,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Ctenucha sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Erynnis leonardus snowi,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Halictus chloralictus,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Halictus manitonellus,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Halictus pulzenus,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Halictus sp2 M_PL_005,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Megachile wootoni,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Melissodes fremonti,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Osmia sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Prosopis elliptica,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Pseudomasaris vespoides,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Psithyrus consultus,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Selasphorus platycercus,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Thanaos martialis,Plant,Pollinator,1
+M_PL_005,Monarda fistulosa,Vespa germanica,Plant,Pollinator,1
+M_PL_005,Onagra biennis,Andrena madronitens,Plant,Pollinator,1
+M_PL_005,Onagra biennis,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Onagra biennis,Megachile sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Opulaster opulifolius,Andrena crataegi,Plant,Pollinator,1
+M_PL_005,Opulaster opulifolius,Andrena madronitens,Plant,Pollinator,1
+M_PL_005,Opulaster opulifolius,Apis mellifera,Plant,Pollinator,1
+M_PL_005,Opulaster opulifolius,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Opulaster opulifolius,Bombus nevadensis,Plant,Pollinator,1
+M_PL_005,Opulaster opulifolius,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Opulaster opulifolius,Dejeania vexatrix,Plant,Pollinator,1
+M_PL_005,Opulaster opulifolius,Eristalis latifrons,Plant,Pollinator,1
+M_PL_005,Opulaster opulifolius,Halictus chloralictus,Plant,Pollinator,1
+M_PL_005,Opulaster opulifolius,Halictus pulzenus,Plant,Pollinator,1
+M_PL_005,Opulaster opulifolius,Halictus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Opulaster opulifolius,Halictus sp3 M_PL_005,Plant,Pollinator,1
+M_PL_005,Opulaster opulifolius,Megachile wootoni,Plant,Pollinator,1
+M_PL_005,Opulaster opulifolius,Osmia bruneri,Plant,Pollinator,1
+M_PL_005,Opulaster opulifolius,Osmia densa,Plant,Pollinator,1
+M_PL_005,Opulaster opulifolius,Prosopis varifrons,Plant,Pollinator,1
+M_PL_005,Opulaster opulifolius,Pseudomasaris vespoides,Plant,Pollinator,1
+M_PL_005,Opulaster opulifolius,Vespa germanica,Plant,Pollinator,1
+M_PL_005,Oreochrysum parryi,Chrysophanus helloides,Plant,Pollinator,1
+M_PL_005,Pachylophus caespitosus,Celerio lineata,Plant,Pollinator,1
+M_PL_005,Pachylophus caespitosus,Hyloicus separatus,Plant,Pollinator,1
+M_PL_005,Pachylophus caespitosus,Protoparce quinquemaculatus,Plant,Pollinator,1
+M_PL_005,Pedicularis parryi,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Pedicularis parryi,Bombus kirbyellus,Plant,Pollinator,1
+M_PL_005,Pedicularis racemosa,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Pedicularis racemosa,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Penstemon halli,Anthophora simillima,Plant,Pollinator,1
+M_PL_005,Penstemon halli,Halictus pulzenus,Plant,Pollinator,1
+M_PL_005,Penstemon halli,Monumetha albifrons,Plant,Pollinator,1
+M_PL_005,Penstemon halli,Osmia densa,Plant,Pollinator,1
+M_PL_005,Penstemon halli,Osmia melanotricha,Plant,Pollinator,1
+M_PL_005,Penstemon halli,Osmia phaceliae,Plant,Pollinator,1
+M_PL_005,Penstemon halli,Prosopis basalis,Plant,Pollinator,1
+M_PL_005,Penstemon secundiflorus,Andrena madronitens,Plant,Pollinator,1
+M_PL_005,Penstemon secundiflorus,Anthophora simillima,Plant,Pollinator,1
+M_PL_005,Penstemon secundiflorus,Argynnis atlantis,Plant,Pollinator,1
+M_PL_005,Penstemon secundiflorus,Bombus bifarius,Plant,Pollinator,1
+M_PL_005,Penstemon secundiflorus,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Penstemon secundiflorus,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Penstemon secundiflorus,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Penstemon secundiflorus,Clisodon terminalis,Plant,Pollinator,1
+M_PL_005,Penstemon secundiflorus,Halictus pulzenus,Plant,Pollinator,1
+M_PL_005,Penstemon secundiflorus,Osmia bruneri,Plant,Pollinator,1
+M_PL_005,Penstemon secundiflorus,Osmia pentstemonis,Plant,Pollinator,1
+M_PL_005,Penstemon secundiflorus,Parnassius smintheus,Plant,Pollinator,1
+M_PL_005,Penstemon secundiflorus,Prosopis basalis,Plant,Pollinator,1
+M_PL_005,Penstemon secundiflorus,Prosopis elliptica,Plant,Pollinator,1
+M_PL_005,Penstemon secundiflorus,Selasphorus platycercus,Plant,Pollinator,1
+M_PL_005,Penstemon secundiflorus,Syrphus opinator,Plant,Pollinator,1
+M_PL_005,Penstemon unilateralis,Anthophora simillima,Plant,Pollinator,1
+M_PL_005,Penstemon unilateralis,Apis mellifera,Plant,Pollinator,1
+M_PL_005,Penstemon unilateralis,Bombus americanorum,Plant,Pollinator,1
+M_PL_005,Penstemon unilateralis,Bombus fervidus,Plant,Pollinator,1
+M_PL_005,Penstemon unilateralis,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Penstemon unilateralis,Prosopis varifrons,Plant,Pollinator,1
+M_PL_005,Penstemon unilateralis,Vespa germanica,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Agapostemon splendens,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Andrena madronitens,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Andrena prunorum,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Andrena vicina,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Anthophora bomboides,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Anthophora simillima,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Atrytone taxiles,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Bombomelecta fulvida,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Bombus appositus,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Bombus bifarius,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Bombus centralis,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Bombus kirbyellus,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Bombus morrisoni,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Bombus rufocinctus,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Celerio lineata,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Clisodon terminalis,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Gonochrysis densa,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Halictus chloralictus,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Halictus pulzenus,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Heriades gracilior,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Megachile wootoni,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Megachile wootoni calogaster,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Melissodes fremonti,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Monumetha albifrons,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Omalus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Osmia bruneri,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Osmia coloradella,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Osmia densa,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Osmia melanotricha,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Osmia phaceliae,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Oxybelus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Panurginus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Papilio rutulus,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Pompiloides sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Prosopis elliptica,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Prosopis episcopalis,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Prosopis varifrons,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Prosopis wootoni,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Pseudomasaris vespoides,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Tenthredella unicincta,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Tetrachrysis lauta,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Thanaos martialis,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Titusella pronitens,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Vespa germanica,Plant,Pollinator,1
+M_PL_005,Pentstemon glaber,Xylota angustiventris,Plant,Pollinator,1
+M_PL_005,Pentstemon glaucus,Bombus bifarius,Plant,Pollinator,1
+M_PL_005,Pentstemon glaucus,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Pentstemon glaucus,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Pentstemon glaucus,Bombus morrisoni,Plant,Pollinator,1
+M_PL_005,Pentstemon glaucus,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Pentstemon glaucus,Clisodon terminalis,Plant,Pollinator,1
+M_PL_005,Pentstemon glaucus,Megachile wootoni,Plant,Pollinator,1
+M_PL_005,Pentstemon glaucus,Monumetha albifrons,Plant,Pollinator,1
+M_PL_005,Pentstemon glaucus,Osmia melanotricha,Plant,Pollinator,1
+M_PL_005,Pentstemon glaucus,Osmia pentstemonis,Plant,Pollinator,1
+M_PL_005,Pentstemon glaucus,Prosopis elliptica,Plant,Pollinator,1
+M_PL_005,Pentstemon glaucus,Pseudomasaris vespoides,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Andrena washingtoni,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Andronicus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Anthophora neomexicana,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Anthophora simillima,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Bombomelecta fulvida,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Bombus appositus,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Bombus bifarius,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Bombus centralis,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Bombus morrisoni,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Bombus rufocinctus,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Cerastomia lignaria,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Ceratina sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Clisodon terminalis,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Colletes kincaidi,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Halictus chloralictus,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Halictus pulzenus,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Halictus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Heriades gracilior,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Megachile wootoni calogaster,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Monumetha albifrons,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Osmia bruneri,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Osmia densa,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Osmia hypoleuca,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Osmia melanotricha,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Osmia pentstemonis,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Osmia phaceliae,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Phormia regina,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Prosopis basalis,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Prosopis elliptica,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Prosopis varifrons,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Pseudomasaris vespoides,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Selasphorus platycercus,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Syrphus americanus,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Syrphus opinator,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Systoechus vulgaris,Plant,Pollinator,1
+M_PL_005,Pentstemon gracilis,Titusella pronitens,Plant,Pollinator,1
+M_PL_005,Petalostemon candidus,Apis mellifera,Plant,Pollinator,1
+M_PL_005,Petalostemon candidus,Bombus appositus,Plant,Pollinator,1
+M_PL_005,Petalostemon candidus,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Petalostemon candidus,Bombus fervidus,Plant,Pollinator,1
+M_PL_005,Petalostemon candidus,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Petalostemon candidus,Bombus rufocinctus,Plant,Pollinator,1
+M_PL_005,Petalostemon candidus,Sterictophora sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Petalostemon purpureus,Apis mellifera,Plant,Pollinator,1
+M_PL_005,Petalostemon purpureus,Bombus appositus,Plant,Pollinator,1
+M_PL_005,Petalostemon purpureus,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Petalostemon purpureus,Bombus fervidus,Plant,Pollinator,1
+M_PL_005,Petalostemon purpureus,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Petalostemon purpureus,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Petalostemon purpureus,Bombus rufocinctus,Plant,Pollinator,1
+M_PL_005,Petalostemon purpureus,Clisodon terminalis,Plant,Pollinator,1
+M_PL_005,Petalostemon purpureus,Colletes kincaidi,Plant,Pollinator,1
+M_PL_005,Petalostemon purpureus,Megachile pugnata,Plant,Pollinator,1
+M_PL_005,Petalostemon purpureus,Megachile sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Phacelia heterophylla,Chrysophanus rubidus,Plant,Pollinator,1
+M_PL_005,Physaria didymocarpa,Halictus sp3 M_PL_005,Plant,Pollinator,1
+M_PL_005,Physaria didymocarpa,Thyreocoris anthracina,Plant,Pollinator,1
+M_PL_005,Polygonum bistorta,Chrysotoxum upsilon,Plant,Pollinator,1
+M_PL_005,Polygonum bistorta,Epalpus bicolor,Plant,Pollinator,1
+M_PL_005,Polygonum bistorta,Gnophaela vermiculata,Plant,Pollinator,1
+M_PL_005,Potentilla arguta,Andrena vicina,Plant,Pollinator,1
+M_PL_005,Potentilla arguta,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Potentilla arguta,Bombus kirbyellus,Plant,Pollinator,1
+M_PL_005,Potentilla arguta,Sphecodes sophiae,Plant,Pollinator,1
+M_PL_005,Potentilla gracilis,Anthrax hypomelas,Plant,Pollinator,1
+M_PL_005,Potentilla gracilis,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Potentilla gracilis,Bombus kirbyellus,Plant,Pollinator,1
+M_PL_005,Potentilla gracilis,Sphecodes sophiae,Plant,Pollinator,1
+M_PL_005,Potentilla pulcherrima,Bombus kirbyellus,Plant,Pollinator,1
+M_PL_005,Potentilla pulcherrima,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Potentilla pulcherrima,Chionobis macouni,Plant,Pollinator,1
+M_PL_005,Potentilla pulcherrima,Chrysotoxum ventricosum,Plant,Pollinator,1
+M_PL_005,Potentilla pulcherrima,Colias alexandra,Plant,Pollinator,1
+M_PL_005,Potentilla pulcherrima,Erebia epipsodea,Plant,Pollinator,1
+M_PL_005,Potentilla pulcherrima,Geocoris bullatus,Plant,Pollinator,1
+M_PL_005,Potentilla pulcherrima,Gnophaela vermiculata,Plant,Pollinator,1
+M_PL_005,Potentilla pulcherrima,Halictus medionitens,Plant,Pollinator,1
+M_PL_005,Potentilla pulcherrima,Halictus sp3 M_PL_005,Plant,Pollinator,1
+M_PL_005,Potentilla pulcherrima,Mesogramma marginata,Plant,Pollinator,1
+M_PL_005,Potentilla pulcherrima,Nathalis iole,Plant,Pollinator,1
+M_PL_005,Potentilla pulcherrima,Parnassius smintheus,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Acmaeops longicornis,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Acmaeops pratensis,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Agapostemon sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Andrena canadensis,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Andrena crataegi,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Andrena edwiniae,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Andrena madronitens,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Andrena prunorum,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Andrena sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Andrena vicina,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Bombus flavifrons,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Brachyopa notata,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Brenthis triclaris,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Calliphora vomitoria,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Chilosia petulca,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Chilosia tristis,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Coenonympha pamphiloides,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Colletes kincaidi,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Colletes oromontis,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Erebia epipsodea,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Eristalis arbustorum,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Eristalis dimidiatus,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Eristalis meigeni,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Eristalis temporalis,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Halictus chloralictus,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Halictus pulzenus,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Halictus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Halictus sp2 M_PL_005,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Halictus sp3 M_PL_005,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Microdon cothurnatus,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Pseudomasaris vespoides,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Ptilodexia harpasa,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Specomyia vittata,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Spegina infuscata,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Syritta pipiens,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Syrphus disgregus,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Theventimtia muricatus,Plant,Pollinator,1
+M_PL_005,Prunus demissa,Zodion pygmaeum,Plant,Pollinator,1
+M_PL_005,Prunus pennsylvanica,Sphecodes sophiae,Plant,Pollinator,1
+M_PL_005,Prunus virginiana,Andrena crataegi,Plant,Pollinator,1
+M_PL_005,Prunus virginiana,Andrena prunorum,Plant,Pollinator,1
+M_PL_005,Prunus virginiana,Andrena sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Prunus virginiana,Andrena vicina,Plant,Pollinator,1
+M_PL_005,Prunus virginiana,Nomada sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Prunus virginiana,Sphecodes sophiae,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Acmaeops longicornis,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Acmaeops pratensis,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Agapostemon splendens,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Andrena crataegi,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Andrena madronitens,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Andrena sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Andrena vicina,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Andrena washingtoni,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Anthophora simillima,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Apis mellifera,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Bombus appositus,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Bombus flavifrons,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Bombus morrisoni,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Bombus rufocinctus,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Bombylius atriceps,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Chrysotoxum integrum,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Clisodon terminalis,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Colletes americanus,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Eristalis latifrons,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Halictus manitonellus,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Halictus medionitens,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Halictus pulzenus,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Halictus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Mallota flavoterminata,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Megachile relativa,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Megachile texana,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Megachile wootoni,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Megachile wootoni calogaster,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Monumetha albifrons,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Osmia bruneri,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Osmia densa,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Osmia fulgida,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Osmia melanotricha,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Osmia propinqua,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Panurginus cressoniellus,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Pipiza sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Prosopis basalis,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Prosopis coloradensis,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Prosopis elliptica,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Prosopis varifrons,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Prosopis wootoni,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Sphaerophoria cylindrica,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Syrphus americanus,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Syrphus opinator,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Systoechus vulgaris,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Xylota flavitibia,Plant,Pollinator,1
+M_PL_005,Rosa acicularis,Xylota nigra,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Acmaeops longicornis,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Acmaeops pratensis,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Andrena canadensis,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Andrena madronitens,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Andrena placida,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Andrena prunorum,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Andrena vicina,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Andronicus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Anthrax lateralis,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Anthrax nigra,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Apis mellifera,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Arctophila flagrans,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Bombus americanorum,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Bombus appositus,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Bombus bifarius,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Bombus fervidus,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Bombus flavifrons,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Bombus kirbyellus,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Bombus morrisoni,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Bombus rufocinctus,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Brachyopa notata,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Chrysogsater parva,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Colletes oromontis,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Eristalis flavipes,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Eristalis latifrons,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Eristalis temporalis,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Exoprosopa caliptera,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Halictus medionitens,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Halictus pulzenus,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Halictus sp2 M_PL_005,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Halictus sp3 M_PL_005,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Heringia salix,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Megachile wootoni,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Megachile wootoni calogaster,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Melissodes sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Monumetha albifrons,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Myopa clausa,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Nomada sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Osmia fulgida,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Osmia propinqua,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Panurginus cressoniellus,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Panurginus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Phormia camillus,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Pipiza vanduzeei,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Prosopis basalis,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Prosopis cressoni,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Prosopis elliptica,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Prosopis varifrons,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Prosopis wootoni,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Pseudomasaris vespoides,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Syrphus americanus,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Syrphus nitens,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Systoechus vulgaris,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Temnostoma aequale,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Trichodes ornatus,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Trichopticus septentrionalis,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Volucella rufomaculata,Plant,Pollinator,1
+M_PL_005,Rubus deliciosus,Xylota flavitibia,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Ancistrocerus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Andrena crataegi,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Andrena lewisi,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Andrena madronitens,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Andrena vicina,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Anthophora simillima,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Apis mellifera,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Bombus bifarius,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Bombus flavifrons,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Bombus morrisoni,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Clisodon terminalis,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Colletes oromontis,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Eristalis arbustorum,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Gnophaela vermiculata,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Halictus pulzenus,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Halictus sp2 M_PL_005,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Halictus sp3 M_PL_005,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Megachile wootoni,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Osmia propinqua,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Prosopis episcopalis,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Prosopis varifrons,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Pseudomasaris vespoides,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Syrphus americanus,Plant,Pollinator,1
+M_PL_005,Rubus strigosus,Volucella rufomaculata,Plant,Pollinator,1
+M_PL_005,Rydbergia grandilfora,Argynnis eurynome,Plant,Pollinator,1
+M_PL_005,Rydbergia grandilfora,Bombus appositus,Plant,Pollinator,1
+M_PL_005,Rydbergia grandilfora,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Rydbergia grandilfora,Bombus flavifrons,Plant,Pollinator,1
+M_PL_005,Rydbergia grandilfora,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Rydbergia grandilfora,Eristalis temporalis,Plant,Pollinator,1
+M_PL_005,Rydbergia grandilfora,Lemonias nubigena wheeleri,Plant,Pollinator,1
+M_PL_005,Rydbergia grandilfora,Melitaea whitneyi,Plant,Pollinator,1
+M_PL_005,Rydbergia grandilfora,Osmia megacephala,Plant,Pollinator,1
+M_PL_005,Sambucus racemosa,Leptura chrysocoma,Plant,Pollinator,1
+M_PL_005,Scutellaria resinosa,Bombus morrisoni,Plant,Pollinator,1
+M_PL_005,Sedum stenopetalum,Andrena madronitens,Plant,Pollinator,1
+M_PL_005,Sedum stenopetalum,Anthidium tenuiflorae,Plant,Pollinator,1
+M_PL_005,Sedum stenopetalum,Anthrax sinuosa,Plant,Pollinator,1
+M_PL_005,Sedum stenopetalum,Argynnis eurynome,Plant,Pollinator,1
+M_PL_005,Sedum stenopetalum,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Sedum stenopetalum,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Sedum stenopetalum,Exoprosopa divisa,Plant,Pollinator,1
+M_PL_005,Sedum stenopetalum,Phormia camillus,Plant,Pollinator,1
+M_PL_005,Sedum stenopetalum,Pieris protodice,Plant,Pollinator,1
+M_PL_005,Sedum stenopetalum,Satyrus charon,Plant,Pollinator,1
+M_PL_005,Sieversia ciliata,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Sieversia ciliata,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Sieversia ciliata,Halictus sp3 M_PL_005,Plant,Pollinator,1
+M_PL_005,Sieversia turbinata,Paragus bicolor,Plant,Pollinator,1
+M_PL_005,Silene acaulis,Exoprosopa volucris,Plant,Pollinator,1
+M_PL_005,Silene halli,Osmia hypoleuca,Plant,Pollinator,1
+M_PL_005,Solidago missouriensis,Anthrax halycon,Plant,Pollinator,1
+M_PL_005,Solidago missouriensis,Apis mellifera,Plant,Pollinator,1
+M_PL_005,Solidago missouriensis,Bombus edwardsi,Plant,Pollinator,1
+M_PL_005,Solidago missouriensis,Bombus flavifrons,Plant,Pollinator,1
+M_PL_005,Solidago missouriensis,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Solidago missouriensis,Bombus occidentalis,Plant,Pollinator,1
+M_PL_005,Solidago missouriensis,Bombus rufocinctus,Plant,Pollinator,1
+M_PL_005,Solidago missouriensis,Colletes americanus,Plant,Pollinator,1
+M_PL_005,Solidago missouriensis,Colletes oromontis,Plant,Pollinator,1
+M_PL_005,Solidago missouriensis,Epalpus bicolor,Plant,Pollinator,1
+M_PL_005,Solidago missouriensis,Gnophaela vermiculata,Plant,Pollinator,1
+M_PL_005,Solidago missouriensis,Halictus sp3 M_PL_005,Plant,Pollinator,1
+M_PL_005,Solidago missouriensis,Mordella melaena,Plant,Pollinator,1
+M_PL_005,Solidago missouriensis,Prosopis sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Solidago missouriensis,Psithyrus consultus,Plant,Pollinator,1
+M_PL_005,Stanleya pinnatifida,Agapostemon coloradensis,Plant,Pollinator,1
+M_PL_005,Stanleya pinnatifida,Agapostemon sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Stanleya pinnatifida,Andrena vicina,Plant,Pollinator,1
+M_PL_005,Stanleya pinnatifida,Apis mellifera,Plant,Pollinator,1
+M_PL_005,Stanleya pinnatifida,Bombus bifarius,Plant,Pollinator,1
+M_PL_005,Stanleya pinnatifida,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Stanleya pinnatifida,Bombus morrisoni,Plant,Pollinator,1
+M_PL_005,Stanleya pinnatifida,Bombus rufocinctus,Plant,Pollinator,1
+M_PL_005,Stanleya pinnatifida,Bracon vulgaris,Plant,Pollinator,1
+M_PL_005,Stanleya pinnatifida,Ceratina sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Stanleya pinnatifida,Lithargus apicalis opuntiae,Plant,Pollinator,1
+M_PL_005,Stanleya pinnatifida,Odynerus annulatus,Plant,Pollinator,1
+M_PL_005,Stanleya pinnatifida,Pompiloides sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Stanleya pinnatifida,Volucella satur,Plant,Pollinator,1
+M_PL_005,Taraxacum officinale,Agapostemon coloradensis,Plant,Pollinator,1
+M_PL_005,Taraxacum officinale,Agapostemon splendens,Plant,Pollinator,1
+M_PL_005,Taraxacum officinale,Apis mellifera,Plant,Pollinator,1
+M_PL_005,Taraxacum officinale,Osmia propinqua,Plant,Pollinator,1
+M_PL_005,Thalictrum fendleri,Apis mellifera,Plant,Pollinator,1
+M_PL_005,Thalictrum fendleri,Halictus fendleri,Plant,Pollinator,1
+M_PL_005,Thalictrum fendleri,Halictus sp3 M_PL_005,Plant,Pollinator,1
+M_PL_005,Thermopsis montana,Bombus americanorum,Plant,Pollinator,1
+M_PL_005,Thermopsis montana,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Thermopsis montana,Bombus juxtus,Plant,Pollinator,1
+M_PL_005,Thermopsis montana,Megachile wootoni,Plant,Pollinator,1
+M_PL_005,Thermopsis montana,Osmia sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Tradescantia virginiana,Anthrax sinuosa,Plant,Pollinator,1
+M_PL_005,Tradescantia virginiana,Apis mellifera,Plant,Pollinator,1
+M_PL_005,Tradescantia virginiana,Halictus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Tradescantia virginiana,Panurginus sp1 M_PL_005,Plant,Pollinator,1
+M_PL_005,Tradescantia virginiana,Phormia regina,Plant,Pollinator,1
+M_PL_005,Tradescantia virginiana,Syrphus americanus,Plant,Pollinator,1
+M_PL_005,Trifolium dasyphyllum,Bombus hunti,Plant,Pollinator,1
+M_PL_005,Trifolium dasyphyllum,Bombus kirbyellus,Plant,Pollinator,1
+M_PL_005,Valeriana edulis,Epalpus rufus,Plant,Pollinator,1
+M_PL_005,Valeriana edulis,Sphecodes sophiae,Plant,Pollinator,1

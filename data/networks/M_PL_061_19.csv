@@ -1,0 +1,45 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_19,Aphloia theiformis,Ornidia obesa,Plant,Pollinator,4
+M_PL_061_19,Campnosperma seychellarum,Diptera sp1 M_PL_102,Plant,Pollinator,1
+M_PL_061_19,Campnosperma seychellarum,Parasarcophaga hirticeps,Plant,Pollinator,2
+M_PL_061_19,Cinnamomum verum,Apis mellifera,Plant,Pollinator,1
+M_PL_061_19,Cinnamomum verum,Lasioglossum mahense,Plant,Pollinator,2
+M_PL_061_19,Dillenia ferruginea,Apis mellifera,Plant,Pollinator,16
+M_PL_061_19,Dillenia ferruginea,Cratopus aurostriatus,Plant,Pollinator,1
+M_PL_061_19,Dillenia ferruginea,Lasioglossum mahense,Plant,Pollinator,19
+M_PL_061_19,Dillenia ferruginea,Ornidia obesa,Plant,Pollinator,5
+M_PL_061_19,Erythroxylum sechellarum,Apis mellifera,Plant,Pollinator,7
+M_PL_061_19,Erythroxylum sechellarum,Dichaetomyia fasciculifera,Plant,Pollinator,1
+M_PL_061_19,Erythroxylum sechellarum,Diptera sp1 M_PL_102,Plant,Pollinator,5
+M_PL_061_19,Erythroxylum sechellarum,Diptera sp5 M_PL_102,Plant,Pollinator,1
+M_PL_061_19,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,5
+M_PL_061_19,Erythroxylum sechellarum,Neavella albipectus,Plant,Pollinator,3
+M_PL_061_19,Erythroxylum sechellarum,Pachycerina seychellensis,Plant,Pollinator,2
+M_PL_061_19,Erythroxylum sechellarum,Plagiostenopterina cyanosoma,Plant,Pollinator,1
+M_PL_061_19,Gastonia crassa,Apis mellifera,Plant,Pollinator,1
+M_PL_061_19,Gastonia crassa,Foudia madagascariensis,Plant,Pollinator,1
+M_PL_061_19,Gastonia crassa,Lasioglossum mahense,Plant,Pollinator,5
+M_PL_061_19,Gastonia crassa,Mabuya sechellensis,Plant,Pollinator,5
+M_PL_061_19,Gastonia crassa,Nectarinia dussumieri,Plant,Pollinator,11
+M_PL_061_19,Gastonia crassa,Phelsuma sp1 M_PL_102,Plant,Pollinator,9
+M_PL_061_19,Gastonia crassa,Polistes olivaceus,Plant,Pollinator,2
+M_PL_061_19,Memecylon eleagni,Apis mellifera,Plant,Pollinator,8
+M_PL_061_19,Memecylon eleagni,Lasioglossum mahense,Plant,Pollinator,1
+M_PL_061_19,Memecylon eleagni,Ornidia obesa,Plant,Pollinator,2
+M_PL_061_19,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,1
+M_PL_061_19,Nephrosperma vanhoutteanum,Cratopus aurostriatus,Plant,Pollinator,1
+M_PL_061_19,Nephrosperma vanhoutteanum,Diptera sp1 M_PL_102,Plant,Pollinator,2
+M_PL_061_19,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,9
+M_PL_061_19,Nephrosperma vanhoutteanum,Lygistorrhina sp1 M_PL_102,Plant,Pollinator,2
+M_PL_061_19,Nephrosperma vanhoutteanum,Phelsuma sp1 M_PL_102,Plant,Pollinator,4
+M_PL_061_19,Paragenipa wrightii,Apis mellifera,Plant,Pollinator,1
+M_PL_061_19,Psychotria pervillei,Diptera sp1 M_PL_102,Plant,Pollinator,2
+M_PL_061_19,Psychotria pervillei,Lasioglossum mahense,Plant,Pollinator,5
+M_PL_061_19,Psychotria pervillei,Nectarinia dussumieri,Plant,Pollinator,9
+M_PL_061_19,Psychotria pervillei,Ornidia obesa,Plant,Pollinator,1
+M_PL_061_19,Psychotria pervillei,Scaptodrosophila sp1 M_PL_102,Plant,Pollinator,1
+M_PL_061_19,Roscheria melanochaetes,Diptera sp1 M_PL_102,Plant,Pollinator,2
+M_PL_061_19,Roscheria melanochaetes,Diptera sp2 M_PL_102,Plant,Pollinator,2
+M_PL_061_19,Roscheria melanochaetes,Lygistorrhina sp1 M_PL_102,Plant,Pollinator,11
+M_PL_061_19,Roscheria melanochaetes,Unidentified sp3 M_PL_102,Plant,Pollinator,1
+M_PL_061_19,Roscheria melanochaetes,Unidentified sp4 M_PL_102,Plant,Pollinator,1

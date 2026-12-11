@@ -1,0 +1,31 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_036,Azorina vidalii,Apis mellifera,Plant,Pollinator,1
+M_PL_036,Azorina vidalii,Bombus sp1 M_PL_036,Plant,Pollinator,1
+M_PL_036,Azorina vidalii,Calliphora sp1 M_PL_036,Plant,Pollinator,1
+M_PL_036,Azorina vidalii,Hymenoptera sp1 M_PL_036,Plant,Pollinator,1
+M_PL_036,Azorina vidalii,Lepidoptera sp4 M_PL_036,Plant,Pollinator,1
+M_PL_036,Azorina vidalii,Unidentified sp2 M_PL_036,Plant,Pollinator,1
+M_PL_036,Azorina vidalii,Unidentified sp3 M_PL_036,Plant,Pollinator,1
+M_PL_036,Azorina vidalii,Unidentified sp7 M_PL_036,Plant,Pollinator,1
+M_PL_036,Beta maritima,Unidentified sp3 M_PL_036,Plant,Pollinator,1
+M_PL_036,Crithmum maritimum,Lucilia sp1 M_PL_036,Plant,Pollinator,1
+M_PL_036,Crithmum maritimum,Unidentified sp2 M_PL_036,Plant,Pollinator,1
+M_PL_036,Crithmum maritimum,Unidentified sp3 M_PL_036,Plant,Pollinator,1
+M_PL_036,Crithmum maritimum,Unidentified sp6 M_PL_036,Plant,Pollinator,1
+M_PL_036,Daucus carota,Hymenoptera sp1 M_PL_036,Plant,Pollinator,1
+M_PL_036,Daucus carota,Lucilia sp1 M_PL_036,Plant,Pollinator,1
+M_PL_036,Daucus carota,Unidentified sp2 M_PL_036,Plant,Pollinator,1
+M_PL_036,Freesia sp1 M_PL_036,Bombus sp1 M_PL_036,Plant,Pollinator,1
+M_PL_036,Freesia sp1 M_PL_036,Lepidoptera sp4 M_PL_036,Plant,Pollinator,1
+M_PL_036,Leucanthemum vulgare,Hymenoptera sp1 M_PL_036,Plant,Pollinator,1
+M_PL_036,Leucanthemum vulgare,Unidentified sp2 M_PL_036,Plant,Pollinator,1
+M_PL_036,Leucanthemum vulgare,Unidentified sp5 M_PL_036,Plant,Pollinator,1
+M_PL_036,Lotus corniculatus,Apis mellifera,Plant,Pollinator,1
+M_PL_036,Lotus corniculatus,Bombus sp1 M_PL_036,Plant,Pollinator,1
+M_PL_036,Lotus corniculatus,Lepidoptera sp4 M_PL_036,Plant,Pollinator,1
+M_PL_036,Reseada luteola,Apis mellifera,Plant,Pollinator,1
+M_PL_036,Reseada luteola,Hymenoptera sp1 M_PL_036,Plant,Pollinator,1
+M_PL_036,Silene vulgaris,Hymenoptera sp1 M_PL_036,Plant,Pollinator,1
+M_PL_036,Silene vulgaris,Unidentified sp3 M_PL_036,Plant,Pollinator,1
+M_PL_036,Solidago sempervirens,Hymenoptera sp1 M_PL_036,Plant,Pollinator,1
+M_PL_036,Solidago sempervirens,Moth sp1 M_PL_036,Plant,Pollinator,1

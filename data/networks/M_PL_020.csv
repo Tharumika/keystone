@@ -1,0 +1,191 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_020,Arnica alpina,Boreellus atriceps,Plant,Pollinator,1
+M_PL_020,Arnica alpina,Crymodes exulis,Plant,Pollinator,1
+M_PL_020,Arnica alpina,Dictyna borealis,Plant,Pollinator,1
+M_PL_020,Arnica alpina,Lasiestra leucocycla,Plant,Pollinator,1
+M_PL_020,Arnica alpina,Peleteria aenea,Plant,Pollinator,1
+M_PL_020,Arnica alpina,Rhamphomyia filicauda,Plant,Pollinator,1
+M_PL_020,Arnica alpina,Sciari sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Cassiope tetragona,Bombus sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Cerastium alpinum,Spilogona dorsata,Plant,Pollinator,1
+M_PL_020,Draba sp1 M_PL_020,Eupogonomyia groenlandica,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Aedes impiger,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Aedes nigripes,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Aedes sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Allopiophila fulviceps,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Anarta richardsoni,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Apanteles sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Boloria chariclea,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Boloria polaris,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Bombus sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Boreellus atriceps,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Bryobia praetiosa,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Carposcalis carinata,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Ceratopogon sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Ceratopogon sp2 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Colias hecla,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Cricotopus sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Crymodes exulis,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Culicoides sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Diptera sp5 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Erigone pyschrophila,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Eupogonomyia groenlandica,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Forcipomyia sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Helophilus borealis,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Ichneumonidae sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Lasiestra leucocycla,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Lasiopiophila pilosa,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Limnophyes sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Metasyrphus chillcotti,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Microspectra sp2 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Orthocladiinae sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Pegomyia sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Peleteria aenea,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Periscepsia sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Pogonomyoides segnis,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Procladius sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Psectrocladius sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Rhamphomyia filicauda,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Rhamphomyia hoeli,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Rhamphomyia sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Rhamphomyia sp2 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Rhamphomyia ursinella,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Saotis sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Scatophaga apicaulis,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Sciari sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Smittia sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Smittia velutina,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Spilogona denudata,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Spilogona dorsata,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Spilogona extensa,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Spilogona melanosoma,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Spilogona obsoleta,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Spilogona sanctipauli,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Spilogona tornensis,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Spilogona tundrae,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Stenomacrus sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Tachinidae sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Unidentified sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Unidentified sp2 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Unidentified sp3 M_PL_020,Plant,Pollinator,1
+M_PL_020,Dryas integrifolia,Xysticus deichmanni,Plant,Pollinator,1
+M_PL_020,Erigeron compositus,Phytomyza erigerontophaga,Plant,Pollinator,1
+M_PL_020,Erigeron eriocephalus,Limnophyes sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Erysimum pallasii,Carposcalis carinata,Plant,Pollinator,1
+M_PL_020,Erysimum pallasii,Xysticus deichmanni,Plant,Pollinator,1
+M_PL_020,Lesquerella arctica,Bryobia praetiosa,Plant,Pollinator,1
+M_PL_020,Lesquerella arctica,Carposcalis carinata,Plant,Pollinator,1
+M_PL_020,Lesquerella arctica,Dictyna borealis,Plant,Pollinator,1
+M_PL_020,Lesquerella arctica,Entomobrya comparata,Plant,Pollinator,1
+M_PL_020,Lesquerella arctica,Peleteria aenea,Plant,Pollinator,1
+M_PL_020,Lesquerella arctica,Rhamphomyia filicauda,Plant,Pollinator,1
+M_PL_020,Lesquerella arctica,Rhamphomyia sp2 M_PL_020,Plant,Pollinator,1
+M_PL_020,Lesquerella arctica,Sciari sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Lesquerella arctica,Smittia sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Papaver radicatum,Carposcalis carinata,Plant,Pollinator,1
+M_PL_020,Papaver radicatum,Colias hecla,Plant,Pollinator,1
+M_PL_020,Papaver radicatum,Limnophyes sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Papaver radicatum,Lycaena feildeni,Plant,Pollinator,1
+M_PL_020,Papaver radicatum,Plebius aquilo,Plant,Pollinator,1
+M_PL_020,Papaver radicatum,Rhamphomyia filicauda,Plant,Pollinator,1
+M_PL_020,Papaver radicatum,Smittia sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Papaver radicatum,Sympistris labradoris,Plant,Pollinator,1
+M_PL_020,Papaver radicatum,Tridymus sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Papaver radicatum,Unidentified sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Papaver radicatum,Unidentified sp3 M_PL_020,Plant,Pollinator,1
+M_PL_020,Pedicularis arctica,Aedes sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Pedicularis arctica,Bombus sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Pedicularis arctica,Ceratopogon sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Pedicularis arctica,Corynoneura scutellata,Plant,Pollinator,1
+M_PL_020,Pedicularis arctica,Limnophyes sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Pedicularis arctica,Paraphaenocladius despectus,Plant,Pollinator,1
+M_PL_020,Pedicularis arctica,Rhamphomyia hoeli,Plant,Pollinator,1
+M_PL_020,Pedicularis arctica,Sciari sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Pedicularis arctica,Smittia sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Pedicularis arctica,Smittia velutina,Plant,Pollinator,1
+M_PL_020,Pedicularis capitata,Bombus sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Polygonum viviparum,Anarta richardsoni,Plant,Pollinator,1
+M_PL_020,Polygonum viviparum,Boloria chariclea,Plant,Pollinator,1
+M_PL_020,Polygonum viviparum,Crymodes exulis,Plant,Pollinator,1
+M_PL_020,Polygonum viviparum,Dolichopus dasyops,Plant,Pollinator,1
+M_PL_020,Polygonum viviparum,Lasiestra leucocycla,Plant,Pollinator,1
+M_PL_020,Polygonum viviparum,Peleteria aenea,Plant,Pollinator,1
+M_PL_020,Polygonum viviparum,Rhamphomyia filicauda,Plant,Pollinator,1
+M_PL_020,Polygonum viviparum,Rhamphomyia sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Polygonum viviparum,Spilogona sanctipauli,Plant,Pollinator,1
+M_PL_020,Potentilla nivea,Bombus sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Potentilla nivea,Bryobia praetiosa,Plant,Pollinator,1
+M_PL_020,Potentilla nivea,Carposcalis carinata,Plant,Pollinator,1
+M_PL_020,Potentilla nivea,Dictyna borealis,Plant,Pollinator,1
+M_PL_020,Potentilla nivea,Olethreutes inquietana,Plant,Pollinator,1
+M_PL_020,Potentilla nivea,Plebius aquilo,Plant,Pollinator,1
+M_PL_020,Potentilla nivea,Pogonomyoides segnis,Plant,Pollinator,1
+M_PL_020,Potentilla nivea,Rhamphomyia filicauda,Plant,Pollinator,1
+M_PL_020,Potentilla nivea,Rhamphomyia sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Potentilla nivea,Smittia velutina,Plant,Pollinator,1
+M_PL_020,Potentilla nivea,Tachinidae sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Potentilla nivea,Unidentified sp2 M_PL_020,Plant,Pollinator,1
+M_PL_020,Ranumculus sulphureus,Limnophyes sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Salix arctica,Acarina sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Salix arctica,Anarta richardsoni,Plant,Pollinator,1
+M_PL_020,Salix arctica,Boloria polaris,Plant,Pollinator,1
+M_PL_020,Salix arctica,Bombus sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Salix arctica,Boreellus atriceps,Plant,Pollinator,1
+M_PL_020,Salix arctica,Calliphoridae sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Salix arctica,Carposcalis carinata,Plant,Pollinator,1
+M_PL_020,Salix arctica,Cryptus arcticus,Plant,Pollinator,1
+M_PL_020,Salix arctica,Eupogonomyia groenlandica,Plant,Pollinator,1
+M_PL_020,Salix arctica,Fucellia pictipennis,Plant,Pollinator,1
+M_PL_020,Salix arctica,Limnophyes sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Salix arctica,Metasyrphus chillcotti,Plant,Pollinator,1
+M_PL_020,Salix arctica,Microspectra sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Salix arctica,Nematus sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Salix arctica,Oresbius sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Salix arctica,Paraphaenocladius despectus,Plant,Pollinator,1
+M_PL_020,Salix arctica,Pardosa glacialis,Plant,Pollinator,1
+M_PL_020,Salix arctica,Pectinarctica stylata,Plant,Pollinator,1
+M_PL_020,Salix arctica,Periscepsia sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Salix arctica,Phalacrodira nigropilosa,Plant,Pollinator,1
+M_PL_020,Salix arctica,Phormia terraenovae,Plant,Pollinator,1
+M_PL_020,Salix arctica,Scatophaga apicaulis,Plant,Pollinator,1
+M_PL_020,Salix arctica,Scatophaga multisetosa,Plant,Pollinator,1
+M_PL_020,Salix arctica,Smittia sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Salix arctica,Smittia velutina,Plant,Pollinator,1
+M_PL_020,Salix arctica,Tipula arctica,Plant,Pollinator,1
+M_PL_020,Salix arctica,Xysticus deichmanni,Plant,Pollinator,1
+M_PL_020,Saxifraga hirculus,Chalcidae sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Saxifraga hirculus,Stenomacrus sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Saxifraga oppositifolia,Acarina sp4 M_PL_020,Plant,Pollinator,1
+M_PL_020,Saxifraga oppositifolia,Arctoseius cetratus,Plant,Pollinator,1
+M_PL_020,Saxifraga oppositifolia,Boloria polaris,Plant,Pollinator,1
+M_PL_020,Saxifraga oppositifolia,Bombus sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Saxifraga oppositifolia,Boreellus atriceps,Plant,Pollinator,1
+M_PL_020,Saxifraga oppositifolia,Calliphoridae sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Saxifraga oppositifolia,Carposcalis carinata,Plant,Pollinator,1
+M_PL_020,Saxifraga oppositifolia,Cecidophyes sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Saxifraga oppositifolia,Dictyna borealis,Plant,Pollinator,1
+M_PL_020,Saxifraga oppositifolia,Eupogonomyia groenlandica,Plant,Pollinator,1
+M_PL_020,Saxifraga oppositifolia,Fucellia pictipennis,Plant,Pollinator,1
+M_PL_020,Saxifraga oppositifolia,Limnophyes sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Saxifraga oppositifolia,Metasyrphus chillcotti,Plant,Pollinator,1
+M_PL_020,Saxifraga oppositifolia,Nematus sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Saxifraga oppositifolia,Paraphaenocladius despectus,Plant,Pollinator,1
+M_PL_020,Saxifraga oppositifolia,Periscepsia sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Saxifraga oppositifolia,Phalacrodira nigropilosa,Plant,Pollinator,1
+M_PL_020,Saxifraga oppositifolia,Scatophaga apicaulis,Plant,Pollinator,1
+M_PL_020,Saxifraga oppositifolia,Scatophaga sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Saxifraga oppositifolia,Sciari sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Saxifraga oppositifolia,Smittia sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Saxifraga oppositifolia,Smittia velutina,Plant,Pollinator,1
+M_PL_020,Saxifraga oppositifolia,Tarentula exasperans,Plant,Pollinator,1
+M_PL_020,Saxifraga oppositifolia,Xysticus deichmanni,Plant,Pollinator,1
+M_PL_020,Stellaria longipes,Atractodes sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Stellaria longipes,Peleteria aenea,Plant,Pollinator,1
+M_PL_020,Stellaria longipes,Sciari sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Stellaria longipes,Stenomacrus sp1 M_PL_020,Plant,Pollinator,1
+M_PL_020,Taraxacum arctogenum,Boloria chariclea,Plant,Pollinator,1
+M_PL_020,Taraxacum arctogenum,Boreellus atriceps,Plant,Pollinator,1
+M_PL_020,Taraxacum arctogenum,Colias hecla,Plant,Pollinator,1
+M_PL_020,Taraxacum arctogenum,Lycaena feildeni,Plant,Pollinator,1
+M_PL_020,Taraxacum arctogenum,Olethreutes inquietana,Plant,Pollinator,1
+M_PL_020,Taraxacum arctogenum,Tachinidae sp1 M_PL_020,Plant,Pollinator,1

@@ -1,0 +1,313 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_034,Amomyrtus luma,Apis mellifera,Plant,Pollinator,1
+M_PL_034,Amomyrtus luma,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_034,Amomyrtus luma,Cadeguala albopilosa,Plant,Pollinator,1
+M_PL_034,Amomyrtus luma,Cadeguala occipitalis,Plant,Pollinator,1
+M_PL_034,Amomyrtus luma,Clamirius apicarius,Plant,Pollinator,1
+M_PL_034,Amomyrtus luma,Corynura patagonica,Plant,Pollinator,1
+M_PL_034,Amomyrtus luma,Dasydema hirtella,Plant,Pollinator,1
+M_PL_034,Amomyrtus luma,Eristalis elegans,Plant,Pollinator,1
+M_PL_034,Amomyrtus luma,Eurymetopun prasinum,Plant,Pollinator,1
+M_PL_034,Amomyrtus luma,Eurymetopun proteus,Plant,Pollinator,1
+M_PL_034,Amomyrtus luma,Hylodanacea elegans,Plant,Pollinator,1
+M_PL_034,Amomyrtus luma,Melanostoma sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Amomyrtus luma,Mesograpta philippi,Plant,Pollinator,1
+M_PL_034,Amomyrtus luma,Platynocera gracilis,Plant,Pollinator,1
+M_PL_034,Amomyrtus luma,Schizochelus serratus,Plant,Pollinator,1
+M_PL_034,Amomyrtus luma,Unidentified sp32 M_PL_034,Plant,Pollinator,1
+M_PL_034,Amomyrtus luma,Unidentified sp9 M_PL_034,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Adalia deficiens,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Allograpta pulchra,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Apis mellifera,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Cadeguala albopilosa,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Callideriphus laetus,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Cheilosia nitescens,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Chenoderus testaceus,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Corynura corynogastra,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Corynura patagonica,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Craspedochaeta linbinervis,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Diphaglossa gayi,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Eurymetopun obscurum,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Fannia sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Hylodanacea binotus,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Hyponotum kraussei,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Melanostoma fenestratus,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Melanostoma lundbladi,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Melanostoma sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Mesograpta philippi,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Mordella erythrura,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Platynocera gracilipes,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Protosialis chilensis,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Rhopalomerus tenuirostris,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Stilbosona cyanea,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Unidentified sp11 M_PL_034,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Unidentified sp12 M_PL_034,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Unidentified sp32 M_PL_034,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Unidentified sp33 M_PL_034,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Unidentified sp35 M_PL_034,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Unidentified sp39 M_PL_034,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Unidentified sp4 M_PL_034,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Unidentified sp48 M_PL_034,Plant,Pollinator,1
+M_PL_034,Amomyrtus meli,Unidentified sp9 M_PL_034,Plant,Pollinator,1
+M_PL_034,Anagallis alternifolia,Dysmorphocellus sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Anagallis alternifolia,Eristalis elegans,Plant,Pollinator,1
+M_PL_034,Anagallis alternifolia,Mesograpta calceolatus,Plant,Pollinator,1
+M_PL_034,Anagallis alternifolia,Unidentified sp21 M_PL_034,Plant,Pollinator,1
+M_PL_034,Anagallis alternifolia,Unidentified sp3 M_PL_034,Plant,Pollinator,1
+M_PL_034,Asteranthera ovata,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_034,Asteranthera ovata,Sephanoides sephaniodes,Plant,Pollinator,1
+M_PL_034,Berberis buxifolia,Apis mellifera,Plant,Pollinator,1
+M_PL_034,Berberis buxifolia,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_034,Berberis buxifolia,Cadeguala albopilosa,Plant,Pollinator,1
+M_PL_034,Berberis buxifolia,Melanostoma sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Berberis darwinii,Apis mellifera,Plant,Pollinator,1
+M_PL_034,Berberis darwinii,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_034,Berberis darwinii,Cadeguala albopilosa,Plant,Pollinator,1
+M_PL_034,Berberis darwinii,Caenohalictus movilicornis,Plant,Pollinator,1
+M_PL_034,Berberis darwinii,Corynura patagonica,Plant,Pollinator,1
+M_PL_034,Berberis darwinii,Melanostoma sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Berberis darwinii,Sephanoides sephaniodes,Plant,Pollinator,1
+M_PL_034,Caldcluvia paniculata,Apis mellifera,Plant,Pollinator,1
+M_PL_034,Caldcluvia paniculata,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_034,Caldcluvia paniculata,Melanostoma chalconotus,Plant,Pollinator,1
+M_PL_034,Caldcluvia paniculata,Melanostoma sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Caldcluvia paniculata,Mordella erythrura,Plant,Pollinator,1
+M_PL_034,Caldcluvia paniculata,Morphodexia sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Caldcluvia paniculata,Peleteria filipalpis,Plant,Pollinator,1
+M_PL_034,Caldcluvia paniculata,Unidentified sp2 M_PL_034,Plant,Pollinator,1
+M_PL_034,Caldcluvia paniculata,Unidentified sp21 M_PL_034,Plant,Pollinator,1
+M_PL_034,Caldcluvia paniculata,Unidentified sp31 M_PL_034,Plant,Pollinator,1
+M_PL_034,Caldcluvia paniculata,Unidentified sp32 M_PL_034,Plant,Pollinator,1
+M_PL_034,Caldcluvia paniculata,Unidentified sp39 M_PL_034,Plant,Pollinator,1
+M_PL_034,Caldcluvia paniculata,Unidentified sp4 M_PL_034,Plant,Pollinator,1
+M_PL_034,Caldcluvia paniculata,Unidentified sp46 M_PL_034,Plant,Pollinator,1
+M_PL_034,Caldcluvia paniculata,Unidentified sp49 M_PL_034,Plant,Pollinator,1
+M_PL_034,Embothrium coccineum,Apis mellifera,Plant,Pollinator,1
+M_PL_034,Embothrium coccineum,Carduelis barbatus,Plant,Pollinator,1
+M_PL_034,Embothrium coccineum,Diphaglossa gayi,Plant,Pollinator,1
+M_PL_034,Embothrium coccineum,Elaenia albiceps,Plant,Pollinator,1
+M_PL_034,Embothrium coccineum,Phrygilus patagonicus,Plant,Pollinator,1
+M_PL_034,Embothrium coccineum,Sephanoides sephaniodes,Plant,Pollinator,1
+M_PL_034,Embothrium coccineum,Unidentified sp42 M_PL_034,Plant,Pollinator,1
+M_PL_034,Embothrium coccineum,Unidentified sp43 M_PL_034,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Apis mellifera,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Chauliognathus sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Eristalis assimilis,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Eristalis elegans,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Eroessa chilensis,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Fannia sp2 M_PL_034,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Fannia sp4 M_PL_034,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Fannia sp6 M_PL_034,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Hypodynerus sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Hyponotum kraussei,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Lypha erigonopsidis,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Macrometopia atra,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Mecopselaphus maculicollis,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Megalybus crassus,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Melanostoma chalconotus,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Melanostoma fenestratus,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Mesograpta calceolatus,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Mordella erythrura,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Rhopalomerus tenuirostris,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Sephanoides sephaniodes,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Trichophthalma commutata,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Trichophthalma herbsti,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Tropidia sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Unidentified sp17 M_PL_034,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Unidentified sp18 M_PL_034,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Unidentified sp27 M_PL_034,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Unidentified sp29 M_PL_034,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Unidentified sp30 M_PL_034,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Unidentified sp32 M_PL_034,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Unidentified sp33 M_PL_034,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Unidentified sp4 M_PL_034,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Unidentified sp44 M_PL_034,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Unidentified sp47 M_PL_034,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Unidentified sp48 M_PL_034,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Unidentified sp49 M_PL_034,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Unidentified sp51 M_PL_034,Plant,Pollinator,1
+M_PL_034,Eucryphia cordifolia,Unidentified sp7 M_PL_034,Plant,Pollinator,1
+M_PL_034,Gaultheria mucronata,Scaptia horrens,Plant,Pollinator,1
+M_PL_034,Gaultheria mucronata,Unidentified sp40 M_PL_034,Plant,Pollinator,1
+M_PL_034,Gaultheria phillyreifolia,Apis mellifera,Plant,Pollinator,1
+M_PL_034,Gaultheria phillyreifolia,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_034,Gaultheria phillyreifolia,Cadeguala albopilosa,Plant,Pollinator,1
+M_PL_034,Gaultheria phillyreifolia,Corynura patagonica,Plant,Pollinator,1
+M_PL_034,Gevuina avellana,Allograpta pulchra,Plant,Pollinator,1
+M_PL_034,Gevuina avellana,Apis mellifera,Plant,Pollinator,1
+M_PL_034,Gevuina avellana,Cadeguala albopilosa,Plant,Pollinator,1
+M_PL_034,Gevuina avellana,Cadeguala occipitalis,Plant,Pollinator,1
+M_PL_034,Gevuina avellana,Caenohalictus movilicornis,Plant,Pollinator,1
+M_PL_034,Gevuina avellana,Corynura aff. atrovirens,Plant,Pollinator,1
+M_PL_034,Gevuina avellana,Eristalis tenax,Plant,Pollinator,1
+M_PL_034,Gevuina avellana,Fannia sp4 M_PL_034,Plant,Pollinator,1
+M_PL_034,Gevuina avellana,Fannia sp5 M_PL_034,Plant,Pollinator,1
+M_PL_034,Gevuina avellana,Fannia sp7 M_PL_034,Plant,Pollinator,1
+M_PL_034,Gevuina avellana,Melanostoma sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Gevuina avellana,Unidentified sp16 M_PL_034,Plant,Pollinator,1
+M_PL_034,Gevuina avellana,Unidentified sp18 M_PL_034,Plant,Pollinator,1
+M_PL_034,Gevuina avellana,Unidentified sp22 M_PL_034,Plant,Pollinator,1
+M_PL_034,Gevuina avellana,Unidentified sp28 M_PL_034,Plant,Pollinator,1
+M_PL_034,Gevuina avellana,Unidentified sp37 M_PL_034,Plant,Pollinator,1
+M_PL_034,Hydrangea serratifolia,Apis mellifera,Plant,Pollinator,1
+M_PL_034,Hydrangea serratifolia,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_034,Hydrangea serratifolia,Corynura patagonica,Plant,Pollinator,1
+M_PL_034,Hydrangea serratifolia,Corynura rubella,Plant,Pollinator,1
+M_PL_034,Hydrangea serratifolia,Stilbosona cyanea,Plant,Pollinator,1
+M_PL_034,Hydrangea serratifolia,Unidentified sp39 M_PL_034,Plant,Pollinator,1
+M_PL_034,Hydrangea serratifolia,Unidentified sp49 M_PL_034,Plant,Pollinator,1
+M_PL_034,Luma apiculata,Allograpta pulchra,Plant,Pollinator,1
+M_PL_034,Luma apiculata,Apis mellifera,Plant,Pollinator,1
+M_PL_034,Luma apiculata,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_034,Luma apiculata,Chauliognathus sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Luma apiculata,Corynura patagonica,Plant,Pollinator,1
+M_PL_034,Luma apiculata,Corynura rubella,Plant,Pollinator,1
+M_PL_034,Luma apiculata,Dasydema hirtella,Plant,Pollinator,1
+M_PL_034,Luma apiculata,Eristalis assimilis,Plant,Pollinator,1
+M_PL_034,Luma apiculata,Fazia bullaephora,Plant,Pollinator,1
+M_PL_034,Luma apiculata,Fazia macquarti,Plant,Pollinator,1
+M_PL_034,Luma apiculata,Hyponotum kraussei,Plant,Pollinator,1
+M_PL_034,Luma apiculata,Megalybus crassus,Plant,Pollinator,1
+M_PL_034,Luma apiculata,Melanostoma sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Luma apiculata,Mordella erythrura,Plant,Pollinator,1
+M_PL_034,Luma apiculata,Stilbosona cyanea,Plant,Pollinator,1
+M_PL_034,Luma apiculata,Thrypticus sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Luma apiculata,Unidentified sp16 M_PL_034,Plant,Pollinator,1
+M_PL_034,Luma apiculata,Unidentified sp20 M_PL_034,Plant,Pollinator,1
+M_PL_034,Luma apiculata,Unidentified sp22 M_PL_034,Plant,Pollinator,1
+M_PL_034,Luma apiculata,Unidentified sp32 M_PL_034,Plant,Pollinator,1
+M_PL_034,Luma apiculata,Unidentified sp37 M_PL_034,Plant,Pollinator,1
+M_PL_034,Luma apiculata,Unidentified sp4 M_PL_034,Plant,Pollinator,1
+M_PL_034,Luzuriaga polyphylla,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_034,Luzuriaga polyphylla,Diphaglossa gayi,Plant,Pollinator,1
+M_PL_034,Luzuriaga radicans,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_034,Luzuriaga radicans,Diphaglossa gayi,Plant,Pollinator,1
+M_PL_034,Mitraria coccinea,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_034,Mitraria coccinea,Sephanoides sephaniodes,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Allograpta pulchra,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Apis mellifera,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Cadeguala occipitalis,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Caenohalictus movilicornis,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Chauliognathus sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Cheilosia nitescens,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Corynura aff. lepida,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Corynura patagonica,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Corynura rubella,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Craspedochaeta linbinervis,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Eristalis elegans,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Fannia sp3 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Fazia bullaephora,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Fazia macquarti,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Hyponotum kraussei,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Melanostoma lundbladi,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Melanostoma sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Mordella erythrura,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Platynocera gracilis,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Stilbosona cyanea,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Unidentified sp18 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Unidentified sp21 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Unidentified sp26 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Unidentified sp3 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Unidentified sp32 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Unidentified sp35 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Unidentified sp4 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrceugenia ovata var. ovata,Unidentified sp8 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrceugenia parvifolia,Allograpta pulchra,Plant,Pollinator,1
+M_PL_034,Myrceugenia parvifolia,Apis mellifera,Plant,Pollinator,1
+M_PL_034,Myrceugenia parvifolia,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_034,Myrceugenia parvifolia,Corynura patagonica,Plant,Pollinator,1
+M_PL_034,Myrceugenia parvifolia,Melanostoma sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrceugenia parvifolia,Thrypticus sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrceugenia parvifolia,Unidentified sp16 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrceugenia parvifolia,Unidentified sp18 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrceugenia parvifolia,Unidentified sp32 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrceugenia parvifolia,Unidentified sp4 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrceugenia parvifolia,Unidentified sp42 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrceugenia planipes,Adalia deficiens,Plant,Pollinator,1
+M_PL_034,Myrceugenia planipes,Apis mellifera,Plant,Pollinator,1
+M_PL_034,Myrceugenia planipes,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_034,Myrceugenia planipes,Caenohalictus movilicornis,Plant,Pollinator,1
+M_PL_034,Myrceugenia planipes,Chauliognathus sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrceugenia planipes,Chlamysus sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrceugenia planipes,Corynura corynogastra,Plant,Pollinator,1
+M_PL_034,Myrceugenia planipes,Corynura patagonica,Plant,Pollinator,1
+M_PL_034,Myrceugenia planipes,Dolichogyna nigripes,Plant,Pollinator,1
+M_PL_034,Myrceugenia planipes,Dysmorphocellus sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrceugenia planipes,Eristalis elegans,Plant,Pollinator,1
+M_PL_034,Myrceugenia planipes,Hyponotum kraussei,Plant,Pollinator,1
+M_PL_034,Myrceugenia planipes,Melanostoma sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrceugenia planipes,Syrphus octomaculatus,Plant,Pollinator,1
+M_PL_034,Myrceugenia planipes,Thrypticus sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrceugenia planipes,Unidentified sp14 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrceugenia planipes,Unidentified sp20 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrceugenia planipes,Unidentified sp8 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrteola nummularia,Melanostoma sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Myrteola nummularia,Mesograpta philippi,Plant,Pollinator,1
+M_PL_034,Ovidia pillopillo,Apis mellifera,Plant,Pollinator,1
+M_PL_034,Ovidia pillopillo,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_034,Ovidia pillopillo,Cadeguala albopilosa,Plant,Pollinator,1
+M_PL_034,Ovidia pillopillo,Caenohalictus movilicornis,Plant,Pollinator,1
+M_PL_034,Ovidia pillopillo,Melanostoma sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Rhaphithamnus spinosus,Apis mellifera,Plant,Pollinator,1
+M_PL_034,Rhaphithamnus spinosus,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_034,Rhaphithamnus spinosus,Cadeguala albopilosa,Plant,Pollinator,1
+M_PL_034,Rhaphithamnus spinosus,Callideriphus laetus,Plant,Pollinator,1
+M_PL_034,Rhaphithamnus spinosus,Corynura patagonica,Plant,Pollinator,1
+M_PL_034,Rhaphithamnus spinosus,Eristalis elegans,Plant,Pollinator,1
+M_PL_034,Rhaphithamnus spinosus,Sephanoides sephaniodes,Plant,Pollinator,1
+M_PL_034,Rhaphithamnus spinosus,Vanessa sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Allograpta hortensis,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Allograpta pulchra,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Apis mellifera,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Cadeguala albopilosa,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Chauliognathus sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Dolichogyna chilensis,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Eristalis elegans,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Fannia sp3 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Fazia macquarti,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Mecopselaphus maculicollis,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Melanophthalma aff. seminigra,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Melanostoma chalconotus,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Melanostoma lundbladi,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Mesograpta philippi,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Mordella erythrura,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Mordella luctuosa,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Rhopalomerus tenuirostris,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Stilbosona cyanea,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Syrphus octomaculatus,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Thrypticus sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Unidentified sp1 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Unidentified sp10 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Unidentified sp12 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Unidentified sp13 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Unidentified sp14 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Unidentified sp15 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Unidentified sp17 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Unidentified sp19 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Unidentified sp20 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Unidentified sp21 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Unidentified sp22 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Unidentified sp23 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Unidentified sp24 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Unidentified sp25 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Unidentified sp34 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Unidentified sp36 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Unidentified sp38 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Unidentified sp41 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Unidentified sp46 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Unidentified sp48 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Unidentified sp49 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Unidentified sp5 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Unidentified sp50 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Unidentified sp51 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Unidentified sp6 M_PL_034,Plant,Pollinator,1
+M_PL_034,Tepualia stipularis,Vespula germanica,Plant,Pollinator,1
+M_PL_034,Ugni candollei,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_034,Ugni candollei,Mesograpta philippi,Plant,Pollinator,1
+M_PL_034,Ugni molinae,Apis mellifera,Plant,Pollinator,1
+M_PL_034,Ugni molinae,Bombus dahlbomii,Plant,Pollinator,1
+M_PL_034,Ugni molinae,Melanostoma sp1 M_PL_034,Plant,Pollinator,1

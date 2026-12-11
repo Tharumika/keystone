@@ -1,0 +1,100 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_060_14,Antirhea borbonica,Nacoleia sp1 M_PL_073,Plant,Pollinator,3
+M_PL_060_14,Antirhea borbonica,Nacoleia sp2 M_PL_073,Plant,Pollinator,12
+M_PL_060_14,Aphloia theiformis,Allograpta nasuta,Plant,Pollinator,1
+M_PL_060_14,Aphloia theiformis,Apis mellifera,Plant,Pollinator,8
+M_PL_060_14,Aphloia theiformis,Chaetocnema sp1 M_PL_073,Plant,Pollinator,7
+M_PL_060_14,Aphloia theiformis,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_14,Aphloia theiformis,Melanostoma annulipes,Plant,Pollinator,7
+M_PL_060_14,Aphloia theiformis,Musca domestica,Plant,Pollinator,3
+M_PL_060_14,Aphloia theiformis,Pachycerina crinicornis ,Plant,Pollinator,2
+M_PL_060_14,Aphloia theiformis,Panara naso,Plant,Pollinator,1
+M_PL_060_14,Aphloia theiformis,Polistes hebraeus,Plant,Pollinator,1
+M_PL_060_14,Aphloia theiformis,Sapromyza sp1 M_PL_073,Plant,Pollinator,1
+M_PL_060_14,Aphloia theiformis,Stomorhina lunata,Plant,Pollinator,1
+M_PL_060_14,Aphloia theiformis,Stomoxys calcitrans,Plant,Pollinator,4
+M_PL_060_14,Aphloia theiformis,Technomyrmex albipes ,Plant,Pollinator,3
+M_PL_060_14,Croton fothergillifolius,Allograpta nasuta,Plant,Pollinator,2
+M_PL_060_14,Croton fothergillifolius,Apis mellifera,Plant,Pollinator,1
+M_PL_060_14,Croton fothergillifolius,Chaetocnema sp1 M_PL_073,Plant,Pollinator,23
+M_PL_060_14,Croton fothergillifolius,Chrysomya megacephala ,Plant,Pollinator,2
+M_PL_060_14,Croton fothergillifolius,Gelechioidea sp1 M_PL_073,Plant,Pollinator,5
+M_PL_060_14,Croton fothergillifolius,Melanostoma annulipes,Plant,Pollinator,1
+M_PL_060_14,Croton fothergillifolius,Musca domestica,Plant,Pollinator,1
+M_PL_060_14,Croton fothergillifolius,Nacoleia sp1 M_PL_073,Plant,Pollinator,1
+M_PL_060_14,Croton fothergillifolius,Pachycerina crinicornis ,Plant,Pollinator,2
+M_PL_060_14,Croton fothergillifolius,Panara naso,Plant,Pollinator,1
+M_PL_060_14,Croton fothergillifolius,Scirtidae sp1 M_PL_073,Plant,Pollinator,1
+M_PL_060_14,Croton fothergillifolius,Scopariinae sp1 M_PL_073,Plant,Pollinator,1
+M_PL_060_14,Croton fothergillifolius,Stomorhina lunata,Plant,Pollinator,2
+M_PL_060_14,Croton fothergillifolius,Stomoxys calcitrans,Plant,Pollinator,6
+M_PL_060_14,Croton fothergillifolius,Thelairodrino sp1 M_PL_073,Plant,Pollinator,1
+M_PL_060_14,Dodonaea viscosa,Cheloninae sp1 M_PL_073,Plant,Pollinator,2
+M_PL_060_14,Dodonaea viscosa,Cixiidae sp1 M_PL_073,Plant,Pollinator,1
+M_PL_060_14,Dodonaea viscosa,Melanostoma annulipes,Plant,Pollinator,1
+M_PL_060_14,Dodonaea viscosa,Musca domestica,Plant,Pollinator,2
+M_PL_060_14,Dodonaea viscosa,Stomoxys niger,Plant,Pollinator,1
+M_PL_060_14,Doratoxylon apetalum,Episyrphus sp1 M_PL_073,Plant,Pollinator,3
+M_PL_060_14,Doratoxylon apetalum,Stomorhina lunata,Plant,Pollinator,5
+M_PL_060_14,Erythroxylum macrocarpum,Chaetocnema sp1 M_PL_073,Plant,Pollinator,11
+M_PL_060_14,Erythroxylum macrocarpum,Dysauxes florida,Plant,Pollinator,2
+M_PL_060_14,Erythroxylum macrocarpum,Episyrphus sp1 M_PL_073,Plant,Pollinator,2
+M_PL_060_14,Erythroxylum macrocarpum,Gelechioidea sp1 M_PL_073,Plant,Pollinator,3
+M_PL_060_14,Erythroxylum macrocarpum,Lygistorrhina sp1 M_PL_073,Plant,Pollinator,2
+M_PL_060_14,Erythroxylum macrocarpum,Mauritiborium undulatus ,Plant,Pollinator,4
+M_PL_060_14,Erythroxylum macrocarpum,Melanostoma annulipes,Plant,Pollinator,2
+M_PL_060_14,Erythroxylum macrocarpum,Melanostoma bituberculatum ,Plant,Pollinator,2
+M_PL_060_14,Erythroxylum macrocarpum,Psyllidae sp1 M_PL_073,Plant,Pollinator,1
+M_PL_060_14,Erythroxylum macrocarpum,Stomorhina lunata,Plant,Pollinator,1
+M_PL_060_14,Erythroxylum macrocarpum,Stomoxys calcitrans,Plant,Pollinator,1
+M_PL_060_14,Erythroxylum macrocarpum,Stomoxys niger,Plant,Pollinator,1
+M_PL_060_14,Erythroxylum macrocarpum,Technomyrmex albipes ,Plant,Pollinator,5
+M_PL_060_14,Homalanthus populifolius,Chaetocnema sp1 M_PL_073,Plant,Pollinator,30
+M_PL_060_14,Homalanthus populifolius,Cotesia sp1 M_PL_073,Plant,Pollinator,3
+M_PL_060_14,Homalanthus populifolius,Episyrphus sp1 M_PL_073,Plant,Pollinator,3
+M_PL_060_14,Homalanthus populifolius,Fannia pusio ,Plant,Pollinator,26
+M_PL_060_14,Homalanthus populifolius,Hydrotaea fuliginosa,Plant,Pollinator,2
+M_PL_060_14,Homalanthus populifolius,Mauritiborium undulatus ,Plant,Pollinator,3
+M_PL_060_14,Homalanthus populifolius,Melanostoma annulipes,Plant,Pollinator,3
+M_PL_060_14,Homalanthus populifolius,Nacoleia sp1 M_PL_073,Plant,Pollinator,1
+M_PL_060_14,Homalanthus populifolius,Stomorhina lunata,Plant,Pollinator,5
+M_PL_060_14,Homalanthus populifolius,Stomoxys niger,Plant,Pollinator,2
+M_PL_060_14,Psiadia terebinthina,Apis mellifera,Plant,Pollinator,1
+M_PL_060_14,Psiadia terebinthina,Chaetocnema sp1 M_PL_073,Plant,Pollinator,1
+M_PL_060_14,Psiadia terebinthina,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_14,Psiadia terebinthina,Dysauxes florida,Plant,Pollinator,8
+M_PL_060_14,Psiadia terebinthina,Episyrphus sp1 M_PL_073,Plant,Pollinator,1
+M_PL_060_14,Psiadia terebinthina,Mauritiborium undulatus ,Plant,Pollinator,1
+M_PL_060_14,Psiadia terebinthina,Melanostoma annulipes,Plant,Pollinator,3
+M_PL_060_14,Psiadia terebinthina,Nacoleia sp2 M_PL_073,Plant,Pollinator,2
+M_PL_060_14,Psiadia terebinthina,Stomorhina lunata,Plant,Pollinator,8
+M_PL_060_14,Psiadia terebinthina,Stomoxys calcitrans,Plant,Pollinator,1
+M_PL_060_14,Psiadia terebinthina,Stomoxys niger,Plant,Pollinator,3
+M_PL_060_14,Sideroxylon cinereum,Allograpta nasuta,Plant,Pollinator,3
+M_PL_060_14,Sideroxylon cinereum,Apis mellifera,Plant,Pollinator,24
+M_PL_060_14,Sideroxylon cinereum,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_14,Sideroxylon cinereum,Fannia pusio ,Plant,Pollinator,11
+M_PL_060_14,Sideroxylon cinereum,Gelechioidea sp1 M_PL_073,Plant,Pollinator,1
+M_PL_060_14,Sideroxylon cinereum,Henotesia narcissus,Plant,Pollinator,2
+M_PL_060_14,Sideroxylon cinereum,Lecithoceridae sp1 M_PL_073,Plant,Pollinator,1
+M_PL_060_14,Sideroxylon cinereum,Melanagromyza sojae ,Plant,Pollinator,1
+M_PL_060_14,Sideroxylon cinereum,Melanostoma annulipes,Plant,Pollinator,5
+M_PL_060_14,Sideroxylon cinereum,Musca domestica,Plant,Pollinator,11
+M_PL_060_14,Sideroxylon cinereum,Orthellia albigena ,Plant,Pollinator,3
+M_PL_060_14,Sideroxylon cinereum,Pachycerina crinicornis ,Plant,Pollinator,1
+M_PL_060_14,Sideroxylon cinereum,Scopariinae sp1 M_PL_073,Plant,Pollinator,1
+M_PL_060_14,Sideroxylon cinereum,Stomorhina lunata,Plant,Pollinator,8
+M_PL_060_14,Sideroxylon cinereum,Stomoxys calcitrans,Plant,Pollinator,4
+M_PL_060_14,Sideroxylon cinereum,Zosterops mauritianus,Plant,Pollinator,2
+M_PL_060_14,Toddalia asiatica,Allograpta nasuta,Plant,Pollinator,1
+M_PL_060_14,Toddalia asiatica,Brachymyrmex sp1 M_PL_073,Plant,Pollinator,1
+M_PL_060_14,Toddalia asiatica,Chaetocnema sp1 M_PL_073,Plant,Pollinator,10
+M_PL_060_14,Toddalia asiatica,Chrysomya megacephala ,Plant,Pollinator,2
+M_PL_060_14,Toddalia asiatica,Dysauxes florida,Plant,Pollinator,5
+M_PL_060_14,Toddalia asiatica,Fannia pusio ,Plant,Pollinator,3
+M_PL_060_14,Toddalia asiatica,Melanostoma annulipes,Plant,Pollinator,4
+M_PL_060_14,Toddalia asiatica,Nacoleia sp1 M_PL_073,Plant,Pollinator,2
+M_PL_060_14,Toddalia asiatica,Pachycerina crinicornis ,Plant,Pollinator,5
+M_PL_060_14,Toddalia asiatica,Sapromyza sp1 M_PL_073,Plant,Pollinator,1
+M_PL_060_14,Toddalia asiatica,Stomorhina lunata,Plant,Pollinator,7
+M_PL_060_14,Trochetia blackburniana,Apis mellifera,Plant,Pollinator,4

@@ -1,0 +1,74 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_066,Abutilon bedfordianum,Clytolaema rubricauda,Plant,Pollinator,12.5
+M_PL_066,Abutilon bedfordianum,Phaethornis eurynome,Plant,Pollinator,8.3
+M_PL_066,Abutilon bedfordianum,Thalurania glaucopis,Plant,Pollinator,79.2
+M_PL_066,Aechmea nudicaulis,Clytolaema rubricauda,Plant,Pollinator,13.2
+M_PL_066,Aechmea nudicaulis,Phaethornis eurynome,Plant,Pollinator,18.4
+M_PL_066,Aechmea nudicaulis,Phaethornis squalidus,Plant,Pollinator,5.3
+M_PL_066,Aechmea nudicaulis,Thalurania glaucopis,Plant,Pollinator,63.1
+M_PL_066,Aechmea vanhoutteana,Clytolaema rubricauda,Plant,Pollinator,1.8
+M_PL_066,Aechmea vanhoutteana,Phaethornis eurynome,Plant,Pollinator,22.6
+M_PL_066,Aechmea vanhoutteana,Phaethornis squalidus,Plant,Pollinator,6.7
+M_PL_066,Aechmea vanhoutteana,Thalurania glaucopis,Plant,Pollinator,68.9
+M_PL_066,Billbergia distachya,Phaethornis eurynome,Plant,Pollinator,61.1
+M_PL_066,Billbergia distachya,Phaethornis squalidus,Plant,Pollinator,27.8
+M_PL_066,Billbergia distachya,Thalurania glaucopis,Plant,Pollinator,11.1
+M_PL_066,Billbergia vitata,Clytolaema rubricauda,Plant,Pollinator,30.8
+M_PL_066,Billbergia vitata,Phaethornis eurynome,Plant,Pollinator,65.4
+M_PL_066,Billbergia vitata,Phaethornis squalidus,Plant,Pollinator,3.8
+M_PL_066,Bomarea edulis,Phaethornis eurynome,Plant,Pollinator,36
+M_PL_066,Bomarea edulis,Phaethornis squalidus,Plant,Pollinator,52
+M_PL_066,Bomarea edulis,Thalurania glaucopis,Plant,Pollinator,12
+M_PL_066,Fuchsia regia,Phaethornis eurynome,Plant,Pollinator,20
+M_PL_066,Fuchsia regia,Phaethornis squalidus,Plant,Pollinator,60
+M_PL_066,Fuchsia regia,Thalurania glaucopis,Plant,Pollinator,20
+M_PL_066,Hippeastrum aulicum,Phaethornis eurynome,Plant,Pollinator,50
+M_PL_066,Hippeastrum aulicum,Phaethornis squalidus,Plant,Pollinator,21
+M_PL_066,Hippeastrum aulicum,Thalurania glaucopis,Plant,Pollinator,29
+M_PL_066,Justicia sebastianopolitanae,Phaethornis eurynome,Plant,Pollinator,100
+M_PL_066,Manettia mirtis,Phaethornis eurynome,Plant,Pollinator,14.8
+M_PL_066,Manettia mirtis,Phaethornis squalidus,Plant,Pollinator,70.4
+M_PL_066,Manettia mirtis,Thalurania glaucopis,Plant,Pollinator,14.8
+M_PL_066,Mendoncia sp1 M_PL_066,Leucochloris albicollis,Plant,Pollinator,41.5
+M_PL_066,Mendoncia sp1 M_PL_066,Phaethornis eurynome,Plant,Pollinator,9.7
+M_PL_066,Mendoncia sp1 M_PL_066,Thalurania glaucopis,Plant,Pollinator,48.8
+M_PL_066,Nematanthus crassifolius,Phaethornis eurynome,Plant,Pollinator,100
+M_PL_066,Nematanthus fornix,Phaethornis eurynome,Plant,Pollinator,25
+M_PL_066,Nematanthus fornix,Phaethornis squalidus,Plant,Pollinator,6.3
+M_PL_066,Nematanthus fornix,Thalurania glaucopis,Plant,Pollinator,68.7
+M_PL_066,Nematanthus lanceolatus,Phaethornis eurynome,Plant,Pollinator,31.6
+M_PL_066,Nematanthus lanceolatus,Phaethornis squalidus,Plant,Pollinator,68.4
+M_PL_066,Nidularium itatiaiae,Phaethornis eurynome,Plant,Pollinator,100
+M_PL_066,Odontonema barlerioides,Phaethornis eurynome,Plant,Pollinator,30
+M_PL_066,Odontonema barlerioides,Phaethornis squalidus,Plant,Pollinator,70
+M_PL_066,Pitcaimia flammea,Phaethornis eurynome,Plant,Pollinator,65
+M_PL_066,Pitcaimia flammea,Phaethornis squalidus,Plant,Pollinator,5
+M_PL_066,Pitcaimia flammea,Thalurania glaucopis,Plant,Pollinator,30
+M_PL_066,Psittacanthus flavo viridis,Clytolaema rubricauda,Plant,Pollinator,33.3
+M_PL_066,Psittacanthus flavo viridis,Thalurania glaucopis,Plant,Pollinator,66.7
+M_PL_066,Pyrostegia venusta,Leucochloris albicollis,Plant,Pollinator,7.7
+M_PL_066,Pyrostegia venusta,Phaethornis eurynome,Plant,Pollinator,61.5
+M_PL_066,Pyrostegia venusta,Phaethornis squalidus,Plant,Pollinator,23.1
+M_PL_066,Pyrostegia venusta,Thalurania glaucopis,Plant,Pollinator,7.7
+M_PL_066,Quesnelia augusto-coburgii,Phaethornis eurynome,Plant,Pollinator,100
+M_PL_066,Salvia sellowiana,Phaethornis eurynome,Plant,Pollinator,88.2
+M_PL_066,Salvia sellowiana,Phaethornis squalidus,Plant,Pollinator,11.8
+M_PL_066,Sinningia cooperi,Phaethornis eurynome,Plant,Pollinator,63.6
+M_PL_066,Sinningia cooperi,Phaethornis squalidus,Plant,Pollinator,13.7
+M_PL_066,Sinningia cooperi,Thalurania glaucopis,Plant,Pollinator,22.7
+M_PL_066,Sinningia gigantifolia,Phaethornis eurynome,Plant,Pollinator,71.4
+M_PL_066,Sinningia gigantifolia,Phaethornis squalidus,Plant,Pollinator,28.6
+M_PL_066,Siphocampylus longepedunculatus,Phaethornis eurynome,Plant,Pollinator,100
+M_PL_066,Staurogyne itatiaiae,Phaethornis eurynome,Plant,Pollinator,28.6
+M_PL_066,Staurogyne itatiaiae,Phaethornis squalidus,Plant,Pollinator,71.4
+M_PL_066,Stromanthe thalia,Clytolaema rubricauda,Plant,Pollinator,33.3
+M_PL_066,Stromanthe thalia,Phaethornis eurynome,Plant,Pollinator,33.4
+M_PL_066,Stromanthe thalia,Phaethornis squalidus,Plant,Pollinator,33.3
+M_PL_066,Tillandsia gardneri,Phaethornis squalidus,Plant,Pollinator,50
+M_PL_066,Tillandsia gardneri,Thalurania glaucopis,Plant,Pollinator,50
+M_PL_066,Velloziela dracocephaloides,Phaethornis eurynome,Plant,Pollinator,100
+M_PL_066,Vriesea carinata,Phaethornis eurynome,Plant,Pollinator,90
+M_PL_066,Vriesea carinata,Thalurania glaucopis,Plant,Pollinator,10
+M_PL_066,Vriesea longicaulis,Phaethornis eurynome,Plant,Pollinator,50
+M_PL_066,Vriesea longicaulis,Thalurania glaucopis,Plant,Pollinator,50
+M_PL_066,Vriesea sp1 M_PL_066,Clytolaema rubricauda,Plant,Pollinator,100

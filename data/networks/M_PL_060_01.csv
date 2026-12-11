@@ -1,0 +1,96 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_060_01,Antirhea borbonica,Melanostoma annulipes,Plant,Pollinator,1
+M_PL_060_01,Antirhea borbonica,Nacoleia sp1 M_PL_060,Plant,Pollinator,1
+M_PL_060_01,Aphloia theiformis,Chrysomya megacephala ,Plant,Pollinator,2
+M_PL_060_01,Aphloia theiformis,Fannia pusio ,Plant,Pollinator,1
+M_PL_060_01,Aphloia theiformis,Limnophora quaterna ,Plant,Pollinator,1
+M_PL_060_01,Aphloia theiformis,Melanostoma annulipes,Plant,Pollinator,9
+M_PL_060_01,Aphloia theiformis,Musca domestica,Plant,Pollinator,8
+M_PL_060_01,Aphloia theiformis,Nacoleia sp1 M_PL_060,Plant,Pollinator,1
+M_PL_060_01,Aphloia theiformis,Nyctemera insulare,Plant,Pollinator,1
+M_PL_060_01,Aphloia theiformis,Pachycerina crinicornis ,Plant,Pollinator,2
+M_PL_060_01,Aphloia theiformis,Pelecophora intemipta,Plant,Pollinator,1
+M_PL_060_01,Aphloia theiformis,Stomorhina lunata,Plant,Pollinator,1
+M_PL_060_01,Aphloia theiformis,Stomoxys calcitrans,Plant,Pollinator,3
+M_PL_060_01,Aphloia theiformis,Stomoxys niger,Plant,Pollinator,5
+M_PL_060_01,Aphloia theiformis,Technomyrmex albipes ,Plant,Pollinator,3
+M_PL_060_01,Aphloia theiformis,Zosterops mauritianus,Plant,Pollinator,2
+M_PL_060_01,Claoxylon linostachys,Lygistorrhina sp1 M_PL_060,Plant,Pollinator,2
+M_PL_060_01,Claoxylon linostachys,Melanostoma annulipes,Plant,Pollinator,7
+M_PL_060_01,Claoxylon linostachys,Miridae sp1 M_PL_060,Plant,Pollinator,1
+M_PL_060_01,Claoxylon linostachys,Pachycerina crinicornis ,Plant,Pollinator,1
+M_PL_060_01,Claoxylon linostachys,Stomoxys niger,Plant,Pollinator,1
+M_PL_060_01,Claoxylon linostachys,Technomyrmex albipes ,Plant,Pollinator,1
+M_PL_060_01,Croton fothergillifolius,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_01,Croton fothergillifolius,Dysauxes florida,Plant,Pollinator,1
+M_PL_060_01,Croton fothergillifolius,Ischiodon aegyptius ,Plant,Pollinator,1
+M_PL_060_01,Croton fothergillifolius,Melanostoma annulipes,Plant,Pollinator,1
+M_PL_060_01,Croton fothergillifolius,Musca domestica,Plant,Pollinator,9
+M_PL_060_01,Croton fothergillifolius,Nacoleia sp1 M_PL_060,Plant,Pollinator,1
+M_PL_060_01,Croton fothergillifolius,Ornidia obesa,Plant,Pollinator,1
+M_PL_060_01,Croton fothergillifolius,Pachycerina crinicornis ,Plant,Pollinator,15
+M_PL_060_01,Croton fothergillifolius,Psyllidae sp1 M_PL_060,Plant,Pollinator,1
+M_PL_060_01,Croton fothergillifolius,Stomorhina lunata,Plant,Pollinator,7
+M_PL_060_01,Croton fothergillifolius,Stomoxys calcitrans,Plant,Pollinator,2
+M_PL_060_01,Croton fothergillifolius,Syritta nigrofemorata,Plant,Pollinator,1
+M_PL_060_01,Erythroxylum macrocarpum,Ceratitis roas,Plant,Pollinator,1
+M_PL_060_01,Erythroxylum macrocarpum,Melanostoma annulipes,Plant,Pollinator,4
+M_PL_060_01,Erythroxylum macrocarpum,Miridae sp1 M_PL_060,Plant,Pollinator,1
+M_PL_060_01,Erythroxylum macrocarpum,Musca domestica,Plant,Pollinator,2
+M_PL_060_01,Erythroxylum macrocarpum,Ophyra capensis ,Plant,Pollinator,1
+M_PL_060_01,Erythroxylum macrocarpum,Stomorhina lunata,Plant,Pollinator,2
+M_PL_060_01,Erythroxylum macrocarpum,Stomoxys calcitrans,Plant,Pollinator,6
+M_PL_060_01,Erythroxylum macrocarpum,Stomoxys niger,Plant,Pollinator,1
+M_PL_060_01,Erythroxylum macrocarpum,Zosterops mauritianus,Plant,Pollinator,2
+M_PL_060_01,Geniostoma borbonicum,Ceratitis roas,Plant,Pollinator,1
+M_PL_060_01,Geniostoma borbonicum,Eristalinus flaveolus,Plant,Pollinator,1
+M_PL_060_01,Geniostoma borbonicum,Fannia pusio ,Plant,Pollinator,3
+M_PL_060_01,Geniostoma borbonicum,Homoneura quadrivittata ,Plant,Pollinator,2
+M_PL_060_01,Geniostoma borbonicum,Melanostoma annulipes,Plant,Pollinator,1
+M_PL_060_01,Geniostoma borbonicum,Musca domestica,Plant,Pollinator,2
+M_PL_060_01,Geniostoma borbonicum,Nacoleia sp1 M_PL_060,Plant,Pollinator,4
+M_PL_060_01,Geniostoma borbonicum,Nyctemera insulare,Plant,Pollinator,2
+M_PL_060_01,Geniostoma borbonicum,Orchisia costata ,Plant,Pollinator,1
+M_PL_060_01,Geniostoma borbonicum,Orthellia albigena ,Plant,Pollinator,2
+M_PL_060_01,Geniostoma borbonicum,Pachycerina crinicornis ,Plant,Pollinator,15
+M_PL_060_01,Geniostoma borbonicum,Scirtidae sp2 M_PL_060,Plant,Pollinator,1
+M_PL_060_01,Geniostoma borbonicum,Stomoxys niger,Plant,Pollinator,8
+M_PL_060_01,Geniostoma borbonicum,Tarundia servillei,Plant,Pollinator,1
+M_PL_060_01,Molinaea alternifolia,Brachymyrmex sp1 M_PL_060,Plant,Pollinator,10
+M_PL_060_01,Molinaea alternifolia,Henotesia narcissus,Plant,Pollinator,1
+M_PL_060_01,Molinaea alternifolia,Melanostoma annulipes,Plant,Pollinator,1
+M_PL_060_01,Molinaea alternifolia,Technomyrmex albipes ,Plant,Pollinator,2
+M_PL_060_01,Molinaea alternifolia,Tettigoniidae sp1 M_PL_060,Plant,Pollinator,1
+M_PL_060_01,Psiadia terebinthina,Chaetocnema sp1 M_PL_060,Plant,Pollinator,1
+M_PL_060_01,Psiadia terebinthina,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_01,Psiadia terebinthina,Cicadellidae sp1 M_PL_060,Plant,Pollinator,1
+M_PL_060_01,Psiadia terebinthina,Fannia pusio ,Plant,Pollinator,1
+M_PL_060_01,Psiadia terebinthina,Melanostoma annulipes,Plant,Pollinator,5
+M_PL_060_01,Psiadia terebinthina,Musca domestica,Plant,Pollinator,1
+M_PL_060_01,Psiadia terebinthina,Ophyra capensis ,Plant,Pollinator,1
+M_PL_060_01,Psiadia terebinthina,Orthellia albigena ,Plant,Pollinator,1
+M_PL_060_01,Psiadia terebinthina,Pachycerina crinicornis ,Plant,Pollinator,1
+M_PL_060_01,Psiadia terebinthina,Stomorhina lunata,Plant,Pollinator,11
+M_PL_060_01,Psiadia terebinthina,Stomoxys calcitrans,Plant,Pollinator,1
+M_PL_060_01,Roussea simplex ,Henotesia narcissus,Plant,Pollinator,1
+M_PL_060_01,Sideroxylon cinereum,Apis mellifera,Plant,Pollinator,31
+M_PL_060_01,Sideroxylon cinereum,Chironomidae sp1 M_PL_060,Plant,Pollinator,1
+M_PL_060_01,Sideroxylon cinereum,Fannia pusio ,Plant,Pollinator,9
+M_PL_060_01,Sideroxylon cinereum,Melanostoma annulipes,Plant,Pollinator,2
+M_PL_060_01,Sideroxylon cinereum,Musca domestica,Plant,Pollinator,2
+M_PL_060_01,Sideroxylon cinereum,Pachycerina crinicornis ,Plant,Pollinator,7
+M_PL_060_01,Sideroxylon cinereum,Sapromyza sp1 M_PL_060,Plant,Pollinator,1
+M_PL_060_01,Sideroxylon cinereum,Stomorhina lunata,Plant,Pollinator,1
+M_PL_060_01,Sideroxylon cinereum,Stomoxys calcitrans,Plant,Pollinator,1
+M_PL_060_01,Sideroxylon cinereum,Stomoxys niger,Plant,Pollinator,3
+M_PL_060_01,Sideroxylon cinereum,Zosterops mauritianus,Plant,Pollinator,2
+M_PL_060_01,Toddalia asiatica,Chaetocnema sp1 M_PL_060,Plant,Pollinator,1
+M_PL_060_01,Toddalia asiatica,Episyrphus sp1 M_PL_060,Plant,Pollinator,1
+M_PL_060_01,Toddalia asiatica,Henotesia narcissus,Plant,Pollinator,1
+M_PL_060_01,Toddalia asiatica,Melanostoma annulipes,Plant,Pollinator,2
+M_PL_060_01,Toddalia asiatica,Miridae sp1 M_PL_060,Plant,Pollinator,1
+M_PL_060_01,Toddalia asiatica,Orchisia costata ,Plant,Pollinator,1
+M_PL_060_01,Toddalia asiatica,Pachycerina crinicornis ,Plant,Pollinator,4
+M_PL_060_01,Toddalia asiatica,Scirtidae sp1 M_PL_060,Plant,Pollinator,1
+M_PL_060_01,Toddalia asiatica,Stomorhina lunata,Plant,Pollinator,5
+M_PL_060_01,Toddalia asiatica,Stomoxys calcitrans,Plant,Pollinator,1

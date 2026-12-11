@@ -1,0 +1,33 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_060_21,Aphloia theiformis,Brachymyrmex sp1 M_PL_080,Plant,Pollinator,3
+M_PL_060_21,Aphloia theiformis,Melanostoma bituberculatum ,Plant,Pollinator,1
+M_PL_060_21,Aphloia theiformis,Stomorhina lunata,Plant,Pollinator,2
+M_PL_060_21,Aphloia theiformis,Villa unifasciata,Plant,Pollinator,1
+M_PL_060_21,Euodia chapelieri,Chaetocnema sp1 M_PL_080,Plant,Pollinator,4
+M_PL_060_21,Gaertnera sp1 M_PL_080,Allograpta nasuta,Plant,Pollinator,1
+M_PL_060_21,Gaertnera sp1 M_PL_080,Apis mellifera,Plant,Pollinator,4
+M_PL_060_21,Gaertnera sp1 M_PL_080,Chaetocnema sp1 M_PL_080,Plant,Pollinator,1
+M_PL_060_21,Gaertnera sp1 M_PL_080,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_21,Gaertnera sp1 M_PL_080,Episyrphus sp1 M_PL_080,Plant,Pollinator,1
+M_PL_060_21,Gaertnera sp1 M_PL_080,Lecithoceridae sp1 M_PL_080,Plant,Pollinator,1
+M_PL_060_21,Gaertnera sp1 M_PL_080,Nacoleia sp1 M_PL_080,Plant,Pollinator,7
+M_PL_060_21,Gaertnera sp1 M_PL_080,Polistes hebraeus,Plant,Pollinator,1
+M_PL_060_21,Stillingia lineata,Ahasverus advena ,Plant,Pollinator,2
+M_PL_060_21,Stillingia lineata,Allograpta nasuta,Plant,Pollinator,1
+M_PL_060_21,Stillingia lineata,Chaetocnema sp1 M_PL_080,Plant,Pollinator,2
+M_PL_060_21,Stillingia lineata,Chrysomya megacephala ,Plant,Pollinator,4
+M_PL_060_21,Stillingia lineata,Mauritiborium undulatus ,Plant,Pollinator,1
+M_PL_060_21,Stillingia lineata,Mordellidae sp1 M_PL_080,Plant,Pollinator,1
+M_PL_060_21,Stillingia lineata,Musca domestica,Plant,Pollinator,1
+M_PL_060_21,Stillingia lineata,Pachycerina crinicornis ,Plant,Pollinator,1
+M_PL_060_21,Stillingia lineata,Pelecophora intemipta,Plant,Pollinator,1
+M_PL_060_21,Stillingia lineata,Phorinia sp1 M_PL_080,Plant,Pollinator,3
+M_PL_060_21,Stillingia lineata,Sarcophaga arno ,Plant,Pollinator,1
+M_PL_060_21,Stillingia lineata,Syritta nigrofemorata,Plant,Pollinator,2
+M_PL_060_21,Stillingia lineata,Technomyrmex albipes ,Plant,Pollinator,1
+M_PL_060_21,Stillingia lineata,Villa unifasciata,Plant,Pollinator,2
+M_PL_060_21,Syzygium coriaceum,Chaetocnema sp1 M_PL_080,Plant,Pollinator,2
+M_PL_060_21,Syzygium coriaceum,Nacoleia sp1 M_PL_080,Plant,Pollinator,2
+M_PL_060_21,Syzygium coriaceum,Stomorhina lunata,Plant,Pollinator,1
+M_PL_060_21,Syzygium coriaceum,Villa unifasciata,Plant,Pollinator,1
+M_PL_060_21,Warneckea trinervis,Nacoleia sp1 M_PL_080,Plant,Pollinator,1

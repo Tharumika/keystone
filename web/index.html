@@ -84,7 +84,7 @@
 <body>
   <main>
     <h1>Keystone</h1>
-    <p class="lede">The flower with the most visitors is not always the one insects depend on. These counts come from the Relate store for one published study.</p>
+    <p class="lede" id="headline">Counting every pollination network in the Web of Life catalog.</p>
     <div class="studies" id="studies"></div>
     <div class="pair">
       <article class="specimen" id="visitors-card">
@@ -180,9 +180,13 @@
       });
     }
 
-    fetch("/api/studies").then((response) => response.json()).then(async (studies) => {
-      studies.forEach((study) => studiesEl.appendChild(plantButton(study)));
-      await loadStudy(studies[0].id);
+    fetch("/api/census").then((response) => response.json()).then(async (report) => {
+      document.getElementById("headline").textContent =
+        report.disagree + " of " + report.studies +
+        " pollination networks: the busiest flower is not the plant that strands the most insects.";
+      const shown = report.findings.filter((item) => item.gap >= 4);
+      shown.forEach((study) => studiesEl.appendChild(plantButton(study)));
+      await loadStudy(shown[0].id);
     });
   </script>
 </body>

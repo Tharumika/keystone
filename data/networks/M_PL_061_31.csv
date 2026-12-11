@@ -1,0 +1,36 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_31,Canthium bibracteatum,Apis mellifera,Plant,Pollinator,44
+M_PL_061_31,Canthium bibracteatum,Ceratina tabescens,Plant,Pollinator,4
+M_PL_061_31,Canthium bibracteatum,Hemipyrellia germana,Plant,Pollinator,9
+M_PL_061_31,Canthium bibracteatum,Hemipyrellia sp1 M_PL_114,Plant,Pollinator,5
+M_PL_061_31,Canthium bibracteatum,Lasioglossum mahense,Plant,Pollinator,16
+M_PL_061_31,Canthium bibracteatum,Megachile seychellensis,Plant,Pollinator,10
+M_PL_061_31,Canthium bibracteatum,Ornidia obesa,Plant,Pollinator,4
+M_PL_061_31,Canthium bibracteatum,Rhynchium brunneum,Plant,Pollinator,1
+M_PL_061_31,Chrysobalanus icaco,Apis mellifera,Plant,Pollinator,16
+M_PL_061_31,Chrysobalanus icaco,Lasioglossum mahense,Plant,Pollinator,2
+M_PL_061_31,Chrysobalanus icaco,Polistes olivaceus,Plant,Pollinator,1
+M_PL_061_31,Chrysobalanus icaco,Rhynchium brunneum,Plant,Pollinator,1
+M_PL_061_31,Deckenia nobilis,Apis mellifera,Plant,Pollinator,25
+M_PL_061_31,Deckenia nobilis,Hemipyrellia germana,Plant,Pollinator,4
+M_PL_061_31,Deckenia nobilis,Lasioglossum mahense,Plant,Pollinator,11
+M_PL_061_31,Deckenia nobilis,Neophyllomyza approximatonervis,Plant,Pollinator,2
+M_PL_061_31,Deckenia nobilis,Phelsuma sp1 M_PL_114,Plant,Pollinator,3
+M_PL_061_31,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,2
+M_PL_061_31,Nephrosperma vanhoutteanum,Diptera sp1 M_PL_114,Plant,Pollinator,2
+M_PL_061_31,Nephrosperma vanhoutteanum,Hemipyrellia germana,Plant,Pollinator,4
+M_PL_061_31,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,14
+M_PL_061_31,Nephrosperma vanhoutteanum,Lygistorrhina sp1 M_PL_114,Plant,Pollinator,1
+M_PL_061_31,Nephrosperma vanhoutteanum,Neophyllomyza approximatonervis,Plant,Pollinator,4
+M_PL_061_31,Nephrosperma vanhoutteanum,Rhiparida seychellensis,Plant,Pollinator,1
+M_PL_061_31,Nephrosperma vanhoutteanum,Unidentified sp2 M_PL_114,Plant,Pollinator,11
+M_PL_061_31,Nephrosperma vanhoutteanum,Unidentified sp5 M_PL_114,Plant,Pollinator,1
+M_PL_061_31,Phoenicophorium borsigianum,Apis mellifera,Plant,Pollinator,4
+M_PL_061_31,Phoenicophorium borsigianum,Diptera sp1 M_PL_114,Plant,Pollinator,2
+M_PL_061_31,Phoenicophorium borsigianum,Hemipyrellia germana,Plant,Pollinator,11
+M_PL_061_31,Phoenicophorium borsigianum,Lasioglossum mahense,Plant,Pollinator,22
+M_PL_061_31,Phoenicophorium borsigianum,Melanostoma annulipes,Plant,Pollinator,2
+M_PL_061_31,Phoenicophorium borsigianum,Phelsuma sp1 M_PL_114,Plant,Pollinator,1
+M_PL_061_31,Phoenicophorium borsigianum,Rhiparida seychellensis,Plant,Pollinator,26
+M_PL_061_31,Phoenicophorium borsigianum,Unidentified sp3 M_PL_114,Plant,Pollinator,1
+M_PL_061_31,Phoenicophorium borsigianum,Unidentified sp4 M_PL_114,Plant,Pollinator,1

@@ -8,6 +8,7 @@ import sys
 from keystone.networks import NETWORKS
 from keystone.paths import store_dir
 from keystone.queries import (
+    census,
     connect_read,
     exclusive_names,
     rank,
@@ -80,28 +81,26 @@ def cmd_remove(args: argparse.Namespace) -> int:
 def cmd_compare(_args: argparse.Namespace) -> int:
     conn = connect_read(_require_store())
     try:
-        for network, meta in NETWORKS.items():
-            rows = rank(conn, network)
-            by_visitors = max(rows, key=lambda row: (row["visitors"], row["plant"]))
-            by_stranded = rows[0]
-            print(f"{meta['place']} ({network})")
-            print(
-                f"  Most visitors: {by_visitors['plant']} — "
-                f"{by_visitors['visitors']} visitors, "
-                f"{by_visitors['stranded']} with no other plant"
-            )
-            print(
-                f"  Most stranded: {by_stranded['plant']} — "
-                f"{by_stranded['visitors']} visitors, "
-                f"{by_stranded['stranded']} with no other plant"
-            )
-            if by_visitors["plant"] == by_stranded["plant"]:
-                print("  The visitor count and the graph agree.")
-            else:
-                print("  The visitor count and the graph disagree.")
-            print()
+        report = census(conn)
     finally:
         conn.close()
+    print(
+        f"{report['disagree']} of {report['studies']} pollination networks: "
+        "the plant with the most visitors is not the plant that strands the most insects."
+    )
+    print("Largest gaps:")
+    for item in report["findings"]:
+        if item["agree"]:
+            continue
+        busy = item["mostVisitors"]
+        key = item["mostStranded"]
+        print(
+            f"  {item['place']} ({item['id']}): "
+            f"{busy['plant']} {busy['visitors']} visitors/{busy['stranded']} stranded, "
+            f"{key['plant']} {key['visitors']} visitors/{key['stranded']} stranded"
+        )
+        if item["gap"] < 4:
+            break
     return 0
 
 
@@ -114,6 +113,8 @@ def cmd_selftest(_args: argparse.Namespace) -> int:
         arctic = {row["plant"]: row for row in rank(conn, "M_PL_014")}
         norfolk = rank(conn, "M_PL_006")
         denmark = {row["plant"]: row for row in rank(conn, "M_PL_047")}
+        heath = {row["plant"]: row for row in rank(conn, "M_PL_048")}
+        report = census(conn)
     finally:
         conn.close()
 
@@ -126,6 +127,12 @@ def cmd_selftest(_args: argparse.Namespace) -> int:
     expect(arctic["Saxifraga oppositifolia"], 24, 12, "Saxifraga oppositifolia")
     expect(arctic["Dryas sp1 M_PL_014"], 40, 8, "Ellesmere Dryas")
     expect(denmark["Salix repens"], 75, 31, "Salix repens")
+    expect(heath["Potentilla erecta"], 75, 16, "Potentilla erecta")
+    expect(heath["Salix repens"], 74, 31, "Isenbjerg Salix")
+    if (report["studies"], report["disagree"]) != (174, 47):
+        raise SystemExit(
+            f"Census changed: {report['studies']} studies, {report['disagree']} disagree"
+        )
     if norfolk[0]["plant"] != "Leucanthemum vulgare":
         raise SystemExit("Hickling keystone is no longer the oxeye daisy")
     if max(norfolk, key=lambda row: row["visitors"])["plant"] != "Leucanthemum vulgare":

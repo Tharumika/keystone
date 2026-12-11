@@ -1,0 +1,12 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_41,Excoecaria benthiamiana,Diptera sp3 M_PL_124,Plant,Pollinator,1
+M_PL_061_41,Excoecaria benthiamiana,Diptera sp4 M_PL_124,Plant,Pollinator,2
+M_PL_061_41,Memecylon eleagni,Apis mellifera,Plant,Pollinator,18
+M_PL_061_41,Memecylon eleagni,Lasioglossum mahense,Plant,Pollinator,1
+M_PL_061_41,Memecylon eleagni,Simosyrphus aegyptius,Plant,Pollinator,1
+M_PL_061_41,Mimusops sechellarum,Apis mellifera,Plant,Pollinator,1
+M_PL_061_41,Mimusops sechellarum,Cratopus aurostriatus,Plant,Pollinator,1
+M_PL_061_41,Mimusops sechellarum,Diptera sp1 M_PL_124,Plant,Pollinator,1
+M_PL_061_41,Mimusops sechellarum,Lygistorrhina sp1 M_PL_124,Plant,Pollinator,1
+M_PL_061_41,Roscheria melanochaetes,Diptera sp1 M_PL_124,Plant,Pollinator,2
+M_PL_061_41,Roscheria melanochaetes,Unidentified sp2 M_PL_124,Plant,Pollinator,2

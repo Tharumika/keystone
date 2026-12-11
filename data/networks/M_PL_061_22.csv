@@ -1,0 +1,29 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_22,Aphloia theiformis,Ornidia obesa,Plant,Pollinator,2
+M_PL_061_22,Dillenia ferruginea,Apis mellifera,Plant,Pollinator,16
+M_PL_061_22,Dillenia ferruginea,Cratopus aurostriatus,Plant,Pollinator,2
+M_PL_061_22,Dillenia ferruginea,Lasioglossum mahense,Plant,Pollinator,3
+M_PL_061_22,Dillenia ferruginea,Ornidia obesa,Plant,Pollinator,2
+M_PL_061_22,Dillenia ferruginea,Rhiparida seychellensis,Plant,Pollinator,1
+M_PL_061_22,Dillenia ferruginea,Xylocopa caffra,Plant,Pollinator,1
+M_PL_061_22,Erythroxylum sechellarum,Apis mellifera,Plant,Pollinator,14
+M_PL_061_22,Erythroxylum sechellarum,Diptera sp1 M_PL_105,Plant,Pollinator,1
+M_PL_061_22,Erythroxylum sechellarum,Hemipyrellia germana,Plant,Pollinator,2
+M_PL_061_22,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,7
+M_PL_061_22,Excoecaria benthiamiana,Forcipomyia sp1 M_PL_105,Plant,Pollinator,1
+M_PL_061_22,Excoecaria benthiamiana,Hymenoptera sp4 M_PL_105,Plant,Pollinator,5
+M_PL_061_22,Excoecaria benthiamiana,Lygistorrhina sp1 M_PL_105,Plant,Pollinator,11
+M_PL_061_22,Excoecaria benthiamiana,Simosyrphus aegyptius,Plant,Pollinator,1
+M_PL_061_22,Memecylon eleagni,Apis mellifera,Plant,Pollinator,3
+M_PL_061_22,Memecylon eleagni,Eristalinus vicarians,Plant,Pollinator,3
+M_PL_061_22,Memecylon eleagni,Lasioglossum mahense,Plant,Pollinator,3
+M_PL_061_22,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,2
+M_PL_061_22,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,16
+M_PL_061_22,Nephrosperma vanhoutteanum,Phelsuma sp1 M_PL_105,Plant,Pollinator,1
+M_PL_061_22,Psychotria pervillei,Apis mellifera,Plant,Pollinator,18
+M_PL_061_22,Roscheria melanochaetes,Forcipomyia sp1 M_PL_105,Plant,Pollinator,2
+M_PL_061_22,Roscheria melanochaetes,Neophyllomyza approximatonervis,Plant,Pollinator,2
+M_PL_061_22,Roscheria melanochaetes,Unidentified sp2 M_PL_105,Plant,Pollinator,12
+M_PL_061_22,Roscheria melanochaetes,Unidentified sp3 M_PL_105,Plant,Pollinator,2
+M_PL_061_22,Soulamea terminaloides,Lygistorrhina sp1 M_PL_105,Plant,Pollinator,2
+M_PL_061_22,Syzygium wrightii,Nectarinia dussumieri,Plant,Pollinator,1

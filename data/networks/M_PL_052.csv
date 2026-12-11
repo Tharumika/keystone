@@ -1,0 +1,93 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_052,Campanula gieseckiana,Delia platura ,Plant,Pollinator,1
+M_PL_052,Campanula gieseckiana,Eupeodes curtus,Plant,Pollinator,1
+M_PL_052,Campanula gieseckiana,Nysius groenlandicus,Plant,Pollinator,1
+M_PL_052,Cerastium alpinum,Eupeodes curtus,Plant,Pollinator,1
+M_PL_052,Cerastium alpinum,Eupeodes luniger,Plant,Pollinator,1
+M_PL_052,Cerastium alpinum,Helophilus groenlandicus,Plant,Pollinator,1
+M_PL_052,Cerastium alpinum,Paregle audacula,Plant,Pollinator,1
+M_PL_052,Cerastium alpinum,Periscepsia stylata,Plant,Pollinator,1
+M_PL_052,Cerastium alpinum,Platycheirus varipes,Plant,Pollinator,1
+M_PL_052,Cerastium alpinum,Ramphomyia nigrita,Plant,Pollinator,1
+M_PL_052,Cerastium alpinum,Smittia sp1 M_PL_052,Plant,Pollinator,1
+M_PL_052,Cerastium alpinum,Sphaerophoria scripta,Plant,Pollinator,1
+M_PL_052,Cerastium alpinum,Spilogona sanctpauli,Plant,Pollinator,1
+M_PL_052,Dryas integrifolia,Oedemagena tarandi,Plant,Pollinator,1
+M_PL_052,Dryas integrifolia,Phaonia pallidisquama,Plant,Pollinator,1
+M_PL_052,Dryas integrifolia,Smittia sp1 M_PL_052,Plant,Pollinator,1
+M_PL_052,Dryas integrifolia,Sphaerophoria scripta,Plant,Pollinator,1
+M_PL_052,Dryas integrifolia,Spilogona sanctpauli,Plant,Pollinator,1
+M_PL_052,Dryas integrifolia,Thysanoptera sp1 M_PL_052,Plant,Pollinator,1
+M_PL_052,Epilobium latifolium,Colias hecla,Plant,Pollinator,1
+M_PL_052,Epilobium latifolium,Eupeodes curtus,Plant,Pollinator,1
+M_PL_052,Epilobium latifolium,Eupeodes luniger,Plant,Pollinator,1
+M_PL_052,Epilobium latifolium,Eurois occulta,Plant,Pollinator,1
+M_PL_052,Epilobium latifolium,Helophilus borealis,Plant,Pollinator,1
+M_PL_052,Epilobium latifolium,Helophilus groenlandicus,Plant,Pollinator,1
+M_PL_052,Epilobium latifolium,Lasiestra leucocycla,Plant,Pollinator,1
+M_PL_052,Epilobium latifolium,Nowickia sp1 M_PL_052,Plant,Pollinator,1
+M_PL_052,Epilobium latifolium,Nysius groenlandicus,Plant,Pollinator,1
+M_PL_052,Epilobium latifolium,Spilogona sanctpauli,Plant,Pollinator,1
+M_PL_052,Epilobium latifolium,Syngrapha borea,Plant,Pollinator,1
+M_PL_052,Epilobium latifolium,Syngrapha u-aureum,Plant,Pollinator,1
+M_PL_052,Ledum palustre,Aedes nigripes,Plant,Pollinator,1
+M_PL_052,Ledum palustre,Dasyhelea sp1 M_PL_052,Plant,Pollinator,1
+M_PL_052,Ledum palustre,Delia platura ,Plant,Pollinator,1
+M_PL_052,Ledum palustre,Eupithesia sobrinata,Plant,Pollinator,1
+M_PL_052,Ledum palustre,Hymenoptera sp1 M_PL_052,Plant,Pollinator,1
+M_PL_052,Ledum palustre,Nysius groenlandicus,Plant,Pollinator,1
+M_PL_052,Ledum palustre,Spilogona sanctpauli,Plant,Pollinator,1
+M_PL_052,Ledum palustre,Thysanoptera sp1 M_PL_052,Plant,Pollinator,1
+M_PL_052,Papaver radicatum,Dolichopus groenlandicus,Plant,Pollinator,1
+M_PL_052,Papaver radicatum,Nysius groenlandicus,Plant,Pollinator,1
+M_PL_052,Papaver radicatum,Pegoplata tundrica,Plant,Pollinator,1
+M_PL_052,Papaver radicatum,Spilogona sanctpauli,Plant,Pollinator,1
+M_PL_052,Pedicularis lapponica,Eupeodes luniger,Plant,Pollinator,1
+M_PL_052,Pedicularis lapponica,Nysius groenlandicus,Plant,Pollinator,1
+M_PL_052,Pedicularis lapponica,Smittia sp1 M_PL_052,Plant,Pollinator,1
+M_PL_052,Pedicularis lapponica,Spilogona sanctpauli,Plant,Pollinator,1
+M_PL_052,Polygonum viviparum,Delia platura ,Plant,Pollinator,1
+M_PL_052,Polygonum viviparum,Eupeodes luniger,Plant,Pollinator,1
+M_PL_052,Polygonum viviparum,Eupithesia sobrinata,Plant,Pollinator,1
+M_PL_052,Polygonum viviparum,Helophilus borealis,Plant,Pollinator,1
+M_PL_052,Polygonum viviparum,Sphaerophoria scripta,Plant,Pollinator,1
+M_PL_052,Pyrola grandiflora,Aedes impiger,Plant,Pollinator,1
+M_PL_052,Pyrola grandiflora,Eupeodes curtus,Plant,Pollinator,1
+M_PL_052,Pyrola grandiflora,Nysius groenlandicus,Plant,Pollinator,1
+M_PL_052,Pyrola grandiflora,Phaonia pallidisquama,Plant,Pollinator,1
+M_PL_052,Pyrola grandiflora,Spilogona sanctpauli,Plant,Pollinator,1
+M_PL_052,Rhododendron lapponicum,Botanophila profuga,Plant,Pollinator,1
+M_PL_052,Rhododendron lapponicum,Nysius groenlandicus,Plant,Pollinator,1
+M_PL_052,Rhododendron lapponicum,Smittia sp1 M_PL_052,Plant,Pollinator,1
+M_PL_052,Salix glauca,Aedes nigripes,Plant,Pollinator,1
+M_PL_052,Salix glauca,Bradysia sp1 M_PL_052,Plant,Pollinator,1
+M_PL_052,Salix glauca,Delia fabricii,Plant,Pollinator,1
+M_PL_052,Salix glauca,Dolichopus groenlandicus,Plant,Pollinator,1
+M_PL_052,Salix glauca,Drymeia groenlandica,Plant,Pollinator,1
+M_PL_052,Salix glauca,Eupeodes curtus,Plant,Pollinator,1
+M_PL_052,Salix glauca,Eupeodes luniger,Plant,Pollinator,1
+M_PL_052,Salix glauca,Eupithesia sobrinata,Plant,Pollinator,1
+M_PL_052,Salix glauca,Hymenoptera sp2 M_PL_052,Plant,Pollinator,1
+M_PL_052,Salix glauca,Lasiestra leucocycla,Plant,Pollinator,1
+M_PL_052,Salix glauca,Nowickia sp1 M_PL_052,Plant,Pollinator,1
+M_PL_052,Salix glauca,Nysius groenlandicus,Plant,Pollinator,1
+M_PL_052,Salix glauca,Phaonia pallidisquama,Plant,Pollinator,1
+M_PL_052,Salix glauca,Platycheirus hyperboreus,Plant,Pollinator,1
+M_PL_052,Salix glauca,Platycheirus lundbecki,Plant,Pollinator,1
+M_PL_052,Salix glauca,Ramphomyia nigrita,Plant,Pollinator,1
+M_PL_052,Salix glauca,Smittia sp1 M_PL_052,Plant,Pollinator,1
+M_PL_052,Salix glauca,Sphaerophoria scripta,Plant,Pollinator,1
+M_PL_052,Salix glauca,Spilogona sanctpauli,Plant,Pollinator,1
+M_PL_052,Salix glauca,Syngrapha borea,Plant,Pollinator,1
+M_PL_052,Saxifraga triscupidata,Delia fabricii,Plant,Pollinator,1
+M_PL_052,Saxifraga triscupidata,Eupeodes luniger,Plant,Pollinator,1
+M_PL_052,Saxifraga triscupidata,Nysius groenlandicus,Plant,Pollinator,1
+M_PL_052,Saxifraga triscupidata,Smittia sp1 M_PL_052,Plant,Pollinator,1
+M_PL_052,Saxifraga triscupidata,Spilogona sanctpauli,Plant,Pollinator,1
+M_PL_052,Saxifraga triscupidata,Stenomacrus sp1 M_PL_052,Plant,Pollinator,1
+M_PL_052,Stellaria longiceps,Clossiana chariclea,Plant,Pollinator,1
+M_PL_052,Stellaria longiceps,Eupeodes curtus,Plant,Pollinator,1
+M_PL_052,Stellaria longiceps,Sphaerophoria scripta,Plant,Pollinator,1
+M_PL_052,Tofieldia pusilla,Sphaerophoria scripta,Plant,Pollinator,1
+M_PL_052,Tofieldia pusilla,Syngrapha borea,Plant,Pollinator,1
+M_PL_052,Vaccinium uliginosum,Forcipomyia sp1 M_PL_052,Plant,Pollinator,1

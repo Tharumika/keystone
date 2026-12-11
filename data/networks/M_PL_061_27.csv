@@ -1,0 +1,22 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_27,Cinnamomum verum,Apis mellifera,Plant,Pollinator,12
+M_PL_061_27,Cinnamomum verum,Cratopus aurostriatus,Plant,Pollinator,1
+M_PL_061_27,Cinnamomum verum,Dichaetomyia fasciculifera,Plant,Pollinator,1
+M_PL_061_27,Cinnamomum verum,Eristalinus vicarians,Plant,Pollinator,2
+M_PL_061_27,Cinnamomum verum,Ornidia obesa,Plant,Pollinator,12
+M_PL_061_27,Cinnamomum verum,Parasarcophaga hirticeps,Plant,Pollinator,3
+M_PL_061_27,Cinnamomum verum,Polistes olivaceus,Plant,Pollinator,3
+M_PL_061_27,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,1
+M_PL_061_27,Memecylon eleagni,Apis mellifera,Plant,Pollinator,30
+M_PL_061_27,Memecylon eleagni,Chalcidoma disjunctum,Plant,Pollinator,1
+M_PL_061_27,Memecylon eleagni,Lasioglossum mahense,Plant,Pollinator,7
+M_PL_061_27,Memecylon eleagni,Neavella albipectus,Plant,Pollinator,3
+M_PL_061_27,Ochna kirkii,Xylocopa caffra,Plant,Pollinator,10
+M_PL_061_27,Premna serratifolia,Hemipyrellia sp1 M_PL_110,Plant,Pollinator,1
+M_PL_061_27,Premna serratifolia,Megachile seychellensis,Plant,Pollinator,4
+M_PL_061_27,Premna serratifolia,Neavella albipectus,Plant,Pollinator,3
+M_PL_061_27,Psidium cattleianum,Apis mellifera,Plant,Pollinator,53
+M_PL_061_27,Psidium cattleianum,Chalcidoma disjunctum,Plant,Pollinator,1
+M_PL_061_27,Psidium cattleianum,Hemipyrellia sp1 M_PL_110,Plant,Pollinator,1
+M_PL_061_27,Psidium cattleianum,Ornidia obesa,Plant,Pollinator,4
+M_PL_061_27,Psidium cattleianum,Xylocopa caffra,Plant,Pollinator,2

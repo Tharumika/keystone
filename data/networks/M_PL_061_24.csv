@@ -1,0 +1,47 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_24,Craterispermum microdon,Apis mellifera,Plant,Pollinator,15
+M_PL_061_24,Craterispermum microdon,Diptera sp4 M_PL_107,Plant,Pollinator,1
+M_PL_061_24,Craterispermum microdon,Lasioglossum mahense,Plant,Pollinator,5
+M_PL_061_24,Dillenia ferruginea,Apis mellifera,Plant,Pollinator,11
+M_PL_061_24,Dillenia ferruginea,Hemipyrellia germana,Plant,Pollinator,3
+M_PL_061_24,Dillenia ferruginea,Hemipyrellia sp1 M_PL_107,Plant,Pollinator,2
+M_PL_061_24,Dillenia ferruginea,Lasioglossum mahense,Plant,Pollinator,6
+M_PL_061_24,Dillenia ferruginea,Rhiparida seychellensis,Plant,Pollinator,2
+M_PL_061_24,Dillenia ferruginea,Unidentified sp2 M_PL_107,Plant,Pollinator,1
+M_PL_061_24,Diospyros seychellarum,Apis mellifera,Plant,Pollinator,1
+M_PL_061_24,Diospyros seychellarum,Lasioglossum mahense,Plant,Pollinator,7
+M_PL_061_24,Diospyros seychellarum,Lygistorrhina sp1 M_PL_107,Plant,Pollinator,3
+M_PL_061_24,Diospyros seychellarum,Rhiparida seychellensis,Plant,Pollinator,3
+M_PL_061_24,Diospyros seychellarum,Tricimba seychellensis,Plant,Pollinator,1
+M_PL_061_24,Diospyros seychellarum,Unidentified sp3 M_PL_107,Plant,Pollinator,1
+M_PL_061_24,Erythroxylum sechellarum,Apis mellifera,Plant,Pollinator,3
+M_PL_061_24,Erythroxylum sechellarum,Diptera sp1 M_PL_107,Plant,Pollinator,8
+M_PL_061_24,Erythroxylum sechellarum,Lasioglossum mahense,Plant,Pollinator,7
+M_PL_061_24,Excoecaria benthiamiana,Apis mellifera,Plant,Pollinator,4
+M_PL_061_24,Memecylon eleagni,Apis mellifera,Plant,Pollinator,5
+M_PL_061_24,Memecylon eleagni,Lasioglossum mahense,Plant,Pollinator,6
+M_PL_061_24,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,29
+M_PL_061_24,Nephrosperma vanhoutteanum,Hemipyrellia germana,Plant,Pollinator,1
+M_PL_061_24,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,30
+M_PL_061_24,Nephrosperma vanhoutteanum,Neophyllomyza approximatonervis,Plant,Pollinator,6
+M_PL_061_24,Nephrosperma vanhoutteanum,Tricimba seychellensis,Plant,Pollinator,4
+M_PL_061_24,Nephrosperma vanhoutteanum,Unidentified sp3 M_PL_107,Plant,Pollinator,2
+M_PL_061_24,Northea hornei,Apis mellifera,Plant,Pollinator,19
+M_PL_061_24,Northea hornei,Dichaetomyia fasciculifera,Plant,Pollinator,1
+M_PL_061_24,Northea hornei,Hemipyrellia germana,Plant,Pollinator,2
+M_PL_061_24,Northea hornei,Mabuya sechellensis,Plant,Pollinator,2
+M_PL_061_24,Northea hornei,Melanostoma annulipes,Plant,Pollinator,1
+M_PL_061_24,Northea hornei,Nectarinia dussumieri,Plant,Pollinator,3
+M_PL_061_24,Northea hornei,Phelsuma sp1 M_PL_107,Plant,Pollinator,2
+M_PL_061_24,Northea hornei,Rhiparida seychellensis,Plant,Pollinator,1
+M_PL_061_24,Northea hornei,Scaptodrosophila sp1 M_PL_107,Plant,Pollinator,2
+M_PL_061_24,Paragenipa wrightii,Apis mellifera,Plant,Pollinator,5
+M_PL_061_24,Paragenipa wrightii,Diptera sp1 M_PL_107,Plant,Pollinator,1
+M_PL_061_24,Paragenipa wrightii,Lasioglossum mahense,Plant,Pollinator,11
+M_PL_061_24,Soulamea terminaloides,Rhiparida seychellensis,Plant,Pollinator,3
+M_PL_061_24,Soulamea terminaloides,Tricimba seychellensis,Plant,Pollinator,1
+M_PL_061_24,Soulamea terminaloides,Unidentified sp3 M_PL_107,Plant,Pollinator,1
+M_PL_061_24,Syzygium wrightii,Hemipyrellia germana,Plant,Pollinator,1
+M_PL_061_24,Syzygium wrightii,Lasioglossum mahense,Plant,Pollinator,1
+M_PL_061_24,Syzygium wrightii,Nectarinia dussumieri,Plant,Pollinator,13
+M_PL_061_24,Syzygium wrightii,Phelsuma sp1 M_PL_107,Plant,Pollinator,3

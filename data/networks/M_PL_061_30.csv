@@ -1,0 +1,31 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_30,Canthium bibracteatum,Ceratina tabescens,Plant,Pollinator,12
+M_PL_061_30,Canthium bibracteatum,Lasioglossum mahense,Plant,Pollinator,8
+M_PL_061_30,Canthium bibracteatum,Megachile seychellensis,Plant,Pollinator,3
+M_PL_061_30,Chrysobalanus icaco,Apis mellifera,Plant,Pollinator,13
+M_PL_061_30,Chrysobalanus icaco,Lasioglossum mahense,Plant,Pollinator,4
+M_PL_061_30,Deckenia nobilis,Apis mellifera,Plant,Pollinator,17
+M_PL_061_30,Deckenia nobilis,Hemipyrellia germana,Plant,Pollinator,6
+M_PL_061_30,Deckenia nobilis,Lasioglossum mahense,Plant,Pollinator,3
+M_PL_061_30,Deckenia nobilis,Neophyllomyza approximatonervis,Plant,Pollinator,1
+M_PL_061_30,Deckenia nobilis,Ornidia obesa,Plant,Pollinator,4
+M_PL_061_30,Deckenia nobilis,Pachycerina seychellensis,Plant,Pollinator,2
+M_PL_061_30,Deckenia nobilis,Phelsuma sp1 M_PL_113,Plant,Pollinator,2
+M_PL_061_30,Euphorbia pyrifolia,Apis mellifera,Plant,Pollinator,1
+M_PL_061_30,Euphorbia pyrifolia,Lasioglossum mahense,Plant,Pollinator,16
+M_PL_061_30,Euphorbia pyrifolia,Simosyrphus aegyptius,Plant,Pollinator,1
+M_PL_061_30,Memecylon eleagni,Lasioglossum mahense,Plant,Pollinator,1
+M_PL_061_30,Memecylon eleagni,Megachile seychellensis,Plant,Pollinator,2
+M_PL_061_30,Memecylon eleagni,Simosyrphus aegyptius,Plant,Pollinator,1
+M_PL_061_30,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,10
+M_PL_061_30,Nephrosperma vanhoutteanum,Ceratina tabescens,Plant,Pollinator,1
+M_PL_061_30,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,13
+M_PL_061_30,Nephrosperma vanhoutteanum,Megachile seychellensis,Plant,Pollinator,1
+M_PL_061_30,Nephrosperma vanhoutteanum,Phelsuma sp1 M_PL_113,Plant,Pollinator,1
+M_PL_061_30,Nephrosperma vanhoutteanum,Rhiparida seychellensis,Plant,Pollinator,24
+M_PL_061_30,Nephrosperma vanhoutteanum,Unidentified sp1 M_PL_113,Plant,Pollinator,13
+M_PL_061_30,Phoenicophorium borsigianum,Apis mellifera,Plant,Pollinator,4
+M_PL_061_30,Phoenicophorium borsigianum,Cratopus aurostriatus,Plant,Pollinator,4
+M_PL_061_30,Phoenicophorium borsigianum,Lasioglossum mahense,Plant,Pollinator,10
+M_PL_061_30,Phoenicophorium borsigianum,Neophyllomyza approximatonervis,Plant,Pollinator,2
+M_PL_061_30,Phoenicophorium borsigianum,Rhiparida seychellensis,Plant,Pollinator,29

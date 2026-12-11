@@ -1,0 +1,265 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_019,Achillea millefolium,Alophera sp1 M_PL_019,Plant,Pollinator,4
+M_PL_019,Achillea millefolium,Euryglossa sp3 M_PL_019,Plant,Pollinator,1
+M_PL_019,Achillea millefolium,Lasioglossum sp10 M_PL_019,Plant,Pollinator,1
+M_PL_019,Achillea millefolium,Lasioglossum sp2 M_PL_019,Plant,Pollinator,6
+M_PL_019,Achillea millefolium,Lasioglossum sp6 M_PL_019,Plant,Pollinator,3
+M_PL_019,Achillea millefolium,Lasioglossum sp9 M_PL_019,Plant,Pollinator,4
+M_PL_019,Achillea millefolium,Prosena sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Aciphylla glacialis,Comptosia sylvana,Plant,Pollinator,16
+M_PL_019,Aciphylla glacialis,Hydrellia sp1 M_PL_019,Plant,Pollinator,2
+M_PL_019,Aciphylla glacialis,Incurviseta sp1 M_PL_019,Plant,Pollinator,28
+M_PL_019,Aciphylla glacialis,Musca vetustissima,Plant,Pollinator,3
+M_PL_019,Aciphylla glacialis,Pergidae sp1 M_PL_019,Plant,Pollinator,83
+M_PL_019,Aciphylla glacialis,Pergidae sp3 M_PL_019,Plant,Pollinator,2
+M_PL_019,Aciphylla glacialis,Poecilohetaerus sp1 M_PL_019,Plant,Pollinator,8
+M_PL_019,Aciphylla glacialis,Scaptomyza australis,Plant,Pollinator,1
+M_PL_019,Aciphylla glacialis,Sciaridae sp1 M_PL_019,Plant,Pollinator,2
+M_PL_019,Aciphylla glacialis,Tephritis sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Aciphylla glacialis,Therevidae sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Aciphylla simplicifolia,Sphenella marginata,Plant,Pollinator,1
+M_PL_019,Asperula gunnii,Coenosia sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Asperula gunnii,Poecilohetaerus sp1 M_PL_019,Plant,Pollinator,6
+M_PL_019,Baeckia gunniana,Calliphora sp2 M_PL_019,Plant,Pollinator,5
+M_PL_019,Baeckia gunniana,Coenosia sp2 M_PL_019,Plant,Pollinator,7
+M_PL_019,Baeckia gunniana,Dilophus sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Baeckia gunniana,Empis sp3 M_PL_019,Plant,Pollinator,1
+M_PL_019,Baeckia gunniana,Helina sp2 M_PL_019,Plant,Pollinator,1
+M_PL_019,Baeckia gunniana,Hylaeus sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Baeckia gunniana,Incurviseta sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Baeckia gunniana,Musca vetustissima,Plant,Pollinator,10
+M_PL_019,Baeckia gunniana,Poecilohetaerus sp1 M_PL_019,Plant,Pollinator,3
+M_PL_019,Baeckia gunniana,Rivellia sp1 M_PL_019,Plant,Pollinator,2
+M_PL_019,Baeckia gunniana,Sciaridae sp1 M_PL_019,Plant,Pollinator,2
+M_PL_019,Baeckia gunniana,Tabanus froggatti,Plant,Pollinator,1
+M_PL_019,Baeckia gunniana,Tachinidae sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Baeckia gunniana,Tachinidae sp2 M_PL_019,Plant,Pollinator,1
+M_PL_019,Baeckia gunniana,Tachinidae sp4 M_PL_019,Plant,Pollinator,2
+M_PL_019,Baeckia gunniana,Tapeigaster nigricornis,Plant,Pollinator,1
+M_PL_019,Brachycome scapiformis,Empis sp3 M_PL_019,Plant,Pollinator,1
+M_PL_019,Brachycome scapigera,Calliphora sp2 M_PL_019,Plant,Pollinator,1
+M_PL_019,Brachycome scapigera,Empis sp4 M_PL_019,Plant,Pollinator,1
+M_PL_019,Brachycome scapigera,Incurviseta sp1 M_PL_019,Plant,Pollinator,5
+M_PL_019,Brachycome scapigera,Melangyna sp1 M_PL_019,Plant,Pollinator,3
+M_PL_019,Brachycome scapigera,Tachinidae sp3 M_PL_019,Plant,Pollinator,1
+M_PL_019,Brachycome sp1 M_PL_019,Prosena sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Brachycome stolonifera,Calliphora sp2 M_PL_019,Plant,Pollinator,1
+M_PL_019,Brachycome stolonifera,Incurviseta sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Celmisia longifolia,Exonera sp1 M_PL_019,Plant,Pollinator,2
+M_PL_019,Celmisia longifolia,Incurviseta sp1 M_PL_019,Plant,Pollinator,23
+M_PL_019,Celmisia longifolia,Lasioglossum sp6 M_PL_019,Plant,Pollinator,4
+M_PL_019,Celmisia longifolia,Lasioglossum sp8 M_PL_019,Plant,Pollinator,1
+M_PL_019,Celmisia longifolia,Musca vetustissima,Plant,Pollinator,6
+M_PL_019,Celmisia longifolia,Pergidae sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Celmisia longifolia,Prosena sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Craspedia sp1 M_PL_019,Alophera sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Craspedia sp1 M_PL_019,Empis sp2 M_PL_019,Plant,Pollinator,1
+M_PL_019,Craspedia sp1 M_PL_019,Eristalis tenax,Plant,Pollinator,2
+M_PL_019,Craspedia sp1 M_PL_019,Incurviseta sp1 M_PL_019,Plant,Pollinator,41
+M_PL_019,Craspedia sp1 M_PL_019,Lasioglossum sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Craspedia sp1 M_PL_019,Lasioglossum sp5 M_PL_019,Plant,Pollinator,1
+M_PL_019,Craspedia sp1 M_PL_019,Lasioglossum sp6 M_PL_019,Plant,Pollinator,6
+M_PL_019,Craspedia sp1 M_PL_019,Lasioglossum sp8 M_PL_019,Plant,Pollinator,1
+M_PL_019,Craspedia sp1 M_PL_019,Leioproctus sp1 M_PL_019,Plant,Pollinator,3
+M_PL_019,Craspedia sp1 M_PL_019,Leioproctus sp2 M_PL_019,Plant,Pollinator,1
+M_PL_019,Craspedia sp1 M_PL_019,Limnophora sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Craspedia sp1 M_PL_019,Pergidae sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Craspedia sp1 M_PL_019,Prosena sp1 M_PL_019,Plant,Pollinator,3
+M_PL_019,Craspedia sp1 M_PL_019,Sapromyza sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Craspedia sp1 M_PL_019,Senostoma sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Craspedia sp1 M_PL_019,Senostoma sp2 M_PL_019,Plant,Pollinator,1
+M_PL_019,Craspedia sp1 M_PL_019,Tachinidae sp3 M_PL_019,Plant,Pollinator,1
+M_PL_019,Craspedia sp1 M_PL_019,Tephritis sp1 M_PL_019,Plant,Pollinator,6
+M_PL_019,Craspedia sp1 M_PL_019,Tephritis sp2 M_PL_019,Plant,Pollinator,4
+M_PL_019,Epacris microphylla,Senostoma sp3 M_PL_019,Plant,Pollinator,1
+M_PL_019,Epacris microphylla,Tachinidae sp4 M_PL_019,Plant,Pollinator,1
+M_PL_019,Epacris petrophila,Calliphora sp2 M_PL_019,Plant,Pollinator,17
+M_PL_019,Epacris petrophila,Empis sp5 M_PL_019,Plant,Pollinator,1
+M_PL_019,Epacris petrophila,Helina sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Epacris petrophila,Incurviseta sp2 M_PL_019,Plant,Pollinator,1
+M_PL_019,Epacris petrophila,Lasioglossum sp6 M_PL_019,Plant,Pollinator,4
+M_PL_019,Epacris petrophila,Leioproctus sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Epacris petrophila,Musca vetustissima,Plant,Pollinator,6
+M_PL_019,Epacris petrophila,Pelecorhychus rubidus,Plant,Pollinator,2
+M_PL_019,Epacris petrophila,Pergidae sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Epacris petrophila,Sciaridae sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Epacris petrophila,Stratiomyidae sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Epacris petrophila,Tabanus froggatti,Plant,Pollinator,1
+M_PL_019,Epilobium gunnianum,Exonera sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Epilobium gunnianum,Musca vetustissima,Plant,Pollinator,2
+M_PL_019,Euphrasia collina,Empis sp3 M_PL_019,Plant,Pollinator,3
+M_PL_019,Euphrasia collina,Incurviseta sp1 M_PL_019,Plant,Pollinator,2
+M_PL_019,Euphrasia collina,Lasioglossum sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Euphrasia collina,Lasioglossum sp6 M_PL_019,Plant,Pollinator,6
+M_PL_019,Euphrasia collina,Pergidae sp1 M_PL_019,Plant,Pollinator,6
+M_PL_019,Euphrasia collina,Pergidae sp2 M_PL_019,Plant,Pollinator,3
+M_PL_019,Euphrasia collina,Pergidae sp3 M_PL_019,Plant,Pollinator,1
+M_PL_019,Euphrasia collina,Poecilohetaerus sp1 M_PL_019,Plant,Pollinator,6
+M_PL_019,Gentianella diemensis,Calliphora sp2 M_PL_019,Plant,Pollinator,1
+M_PL_019,Gentianella diemensis,Dilophus sp1 M_PL_019,Plant,Pollinator,47
+M_PL_019,Gentianella diemensis,Incurviseta sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Gentianella diemensis,Lasioglossum sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Gentianella diemensis,Lasioglossum sp3 M_PL_019,Plant,Pollinator,1
+M_PL_019,Gentianella diemensis,Lasioglossum sp9 M_PL_019,Plant,Pollinator,1
+M_PL_019,Gentianella diemensis,Musca vetustissima,Plant,Pollinator,2
+M_PL_019,Gentianella diemensis,Poecilohetaerus sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Helichrysum alpinum,Incurviseta sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Helichrysum alpinum,Musca vetustissima,Plant,Pollinator,8
+M_PL_019,Helichrysum alpinum,Phytoliriomyza sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Helichrysum alpinum,Poecilohetaerus sp1 M_PL_019,Plant,Pollinator,2
+M_PL_019,Helichrysum scorpioides,Incurviseta sp1 M_PL_019,Plant,Pollinator,39
+M_PL_019,Helichrysum scorpioides,Tephritis sp2 M_PL_019,Plant,Pollinator,3
+M_PL_019,Helipterum albicans,Calliphora sp2 M_PL_019,Plant,Pollinator,1
+M_PL_019,Helipterum albicans,Empis sp4 M_PL_019,Plant,Pollinator,1
+M_PL_019,Helipterum albicans,Empis sp5 M_PL_019,Plant,Pollinator,1
+M_PL_019,Helipterum albicans,Melangyna sp1 M_PL_019,Plant,Pollinator,8
+M_PL_019,Helipterum albicans,Musca vetustissima,Plant,Pollinator,1
+M_PL_019,Helipterum albicans,Prosena sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Helipterum albicans,Scaptia alpina,Plant,Pollinator,1
+M_PL_019,Helipterum albicans,Senostoma sp2 M_PL_019,Plant,Pollinator,1
+M_PL_019,Helipterum albicans,Tachinidae sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Helipterum albicans,Tephritis sp1 M_PL_019,Plant,Pollinator,2
+M_PL_019,Helipterum albicans,Tiphiidae sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Helipterum albicans,Villa sp1 M_PL_019,Plant,Pollinator,5
+M_PL_019,Hypochoeris radicata,Dilophus sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Hypochoeris radicata,Incurviseta sp1 M_PL_019,Plant,Pollinator,2
+M_PL_019,Hypochoeris radicata,Lasioglossum sp1 M_PL_019,Plant,Pollinator,2
+M_PL_019,Hypochoeris radicata,Lasioglossum sp6 M_PL_019,Plant,Pollinator,51
+M_PL_019,Hypochoeris radicata,Lasioglossum sp8 M_PL_019,Plant,Pollinator,4
+M_PL_019,Hypochoeris radicata,Leioproctus sp1 M_PL_019,Plant,Pollinator,12
+M_PL_019,Hypochoeris radicata,Musca vetustissima,Plant,Pollinator,1
+M_PL_019,Hypochoeris radicata,Pergidae sp1 M_PL_019,Plant,Pollinator,49
+M_PL_019,Hypochoeris radicata,Scaptomyza australis,Plant,Pollinator,2
+M_PL_019,Hypochoeris radicata,Tephritis sp2 M_PL_019,Plant,Pollinator,1
+M_PL_019,Kunzea muelleri,Lasioglossum sp6 M_PL_019,Plant,Pollinator,1
+M_PL_019,Kunzea muelleri,Leioproctus sp1 M_PL_019,Plant,Pollinator,185
+M_PL_019,Leptorhynchos squamatus,Incurviseta sp1 M_PL_019,Plant,Pollinator,2
+M_PL_019,Leptorhynchos squamatus,Tephritis sp2 M_PL_019,Plant,Pollinator,4
+M_PL_019,Leucopogon montanus,Calliphora sp2 M_PL_019,Plant,Pollinator,8
+M_PL_019,Leucopogon montanus,Incurviseta sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Leucopogon montanus,Lasioglossum sp6 M_PL_019,Plant,Pollinator,1
+M_PL_019,Leucopogon montanus,Musca vetustissima,Plant,Pollinator,1
+M_PL_019,Leucopogon montanus,Pergidae sp1 M_PL_019,Plant,Pollinator,2
+M_PL_019,Leucopogon montanus,Poecilohetaerus sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Microseris lanceolata,Hylaeus semipersonatus,Plant,Pollinator,1
+M_PL_019,Microseris lanceolata,Incurviseta sp1 M_PL_019,Plant,Pollinator,39
+M_PL_019,Microseris lanceolata,Lasioglossum sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Microseris lanceolata,Lasioglossum sp6 M_PL_019,Plant,Pollinator,2
+M_PL_019,Microseris lanceolata,Leioproctus sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Microseris lanceolata,Leioproctus sp2 M_PL_019,Plant,Pollinator,1
+M_PL_019,Microseris lanceolata,Leioproctus sp3 M_PL_019,Plant,Pollinator,1
+M_PL_019,Neopaxia australasica,Coenosia sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Neopaxia australasica,Poecilohetaerus sp1 M_PL_019,Plant,Pollinator,3
+M_PL_019,Olearia phlogopappa,Poecilohetaerus sp1 M_PL_019,Plant,Pollinator,3
+M_PL_019,Olearia phlogopappa,Prosena sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Orites lancifolia,Calliphora sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Orites lancifolia,Calliphora sp2 M_PL_019,Plant,Pollinator,4
+M_PL_019,Orites lancifolia,Calliphora sp3 M_PL_019,Plant,Pollinator,2
+M_PL_019,Orites lancifolia,Calliphora stygia,Plant,Pollinator,2
+M_PL_019,Orites lancifolia,Comptosia sylvana,Plant,Pollinator,1
+M_PL_019,Orites lancifolia,Empididae sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Orites lancifolia,Euryglossa sp2 M_PL_019,Plant,Pollinator,1
+M_PL_019,Orites lancifolia,Exonera sp1 M_PL_019,Plant,Pollinator,7
+M_PL_019,Orites lancifolia,Helina sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Orites lancifolia,Incurviseta sp1 M_PL_019,Plant,Pollinator,3
+M_PL_019,Orites lancifolia,Lasioglossum sp4 M_PL_019,Plant,Pollinator,1
+M_PL_019,Orites lancifolia,Lasioglossum sp6 M_PL_019,Plant,Pollinator,2
+M_PL_019,Orites lancifolia,Leioproctus sp1 M_PL_019,Plant,Pollinator,43
+M_PL_019,Orites lancifolia,Leioproctus sp4 M_PL_019,Plant,Pollinator,2
+M_PL_019,Orites lancifolia,Leioproctus sp5 M_PL_019,Plant,Pollinator,1
+M_PL_019,Orites lancifolia,Melangyna sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Orites lancifolia,Musca vetustissima,Plant,Pollinator,2
+M_PL_019,Orites lancifolia,Pelecorhychus rubidus,Plant,Pollinator,7
+M_PL_019,Orites lancifolia,Pergidae sp1 M_PL_019,Plant,Pollinator,6
+M_PL_019,Orites lancifolia,Poecilohetaerus sp1 M_PL_019,Plant,Pollinator,2
+M_PL_019,Orites lancifolia,Prohardya carinata,Plant,Pollinator,1
+M_PL_019,Orites lancifolia,Rutilia sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Orites lancifolia,Sciaridae sp1 M_PL_019,Plant,Pollinator,2
+M_PL_019,Orites lancifolia,Syrphus sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Orites lancifolia,Tachinidae sp2 M_PL_019,Plant,Pollinator,1
+M_PL_019,Oxylobium ellipticum,Euryglossa sp1 M_PL_019,Plant,Pollinator,2
+M_PL_019,Oxylobium ellipticum,Euryglossa sp2 M_PL_019,Plant,Pollinator,1
+M_PL_019,Oxylobium ellipticum,Exonera sp1 M_PL_019,Plant,Pollinator,2
+M_PL_019,Oxylobium ellipticum,Hyphesma sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Oxylobium ellipticum,Lasioglossum sp3 M_PL_019,Plant,Pollinator,2
+M_PL_019,Oxylobium ellipticum,Lasioglossum sp6 M_PL_019,Plant,Pollinator,12
+M_PL_019,Oxylobium ellipticum,Lasioglossum sp7 M_PL_019,Plant,Pollinator,1
+M_PL_019,Oxylobium ellipticum,Lasioglossum sp8 M_PL_019,Plant,Pollinator,1
+M_PL_019,Oxylobium ellipticum,Leioproctus sp1 M_PL_019,Plant,Pollinator,3
+M_PL_019,Oxylobium ellipticum,Pelecorhychus rubidus,Plant,Pollinator,1
+M_PL_019,Oxylobium ellipticum,Pergidae sp1 M_PL_019,Plant,Pollinator,11
+M_PL_019,Pentachondra pumila,Helina sp2 M_PL_019,Plant,Pollinator,1
+M_PL_019,Pentachondra pumila,Senostoma sp2 M_PL_019,Plant,Pollinator,4
+M_PL_019,Pentachondra pumila,Tabanus froggatti,Plant,Pollinator,1
+M_PL_019,Pentachondra pumila,Tachinidae sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Pentachondra pumila,Villa sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Phebalium ovatifolium,Calliphora fulvicoxa,Plant,Pollinator,1
+M_PL_019,Phebalium ovatifolium,Calliphora hilli,Plant,Pollinator,1
+M_PL_019,Phebalium ovatifolium,Calliphora sp2 M_PL_019,Plant,Pollinator,2
+M_PL_019,Phebalium ovatifolium,Calliphora sp3 M_PL_019,Plant,Pollinator,2
+M_PL_019,Phebalium ovatifolium,Empis sp6 M_PL_019,Plant,Pollinator,1
+M_PL_019,Phebalium ovatifolium,Incurviseta sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Phebalium ovatifolium,Leioproctus sp4 M_PL_019,Plant,Pollinator,1
+M_PL_019,Phebalium ovatifolium,Melangyna sp1 M_PL_019,Plant,Pollinator,2
+M_PL_019,Phebalium ovatifolium,Pergidae sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Phebalium ovatifolium,Senostoma sp3 M_PL_019,Plant,Pollinator,1
+M_PL_019,Pimelea ligustrina,Apis mellifera,Plant,Pollinator,3
+M_PL_019,Pimelea ligustrina,Eristalis tenax,Plant,Pollinator,3
+M_PL_019,Pimelea ligustrina,Incurviseta sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Pimelea ligustrina,Pelecorhychus rubidus,Plant,Pollinator,1
+M_PL_019,Prasophyllum alpinum,Calliphora sp2 M_PL_019,Plant,Pollinator,2
+M_PL_019,Prasophyllum alpinum,Diostracus sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Prasophyllum alpinum,Incurviseta sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Prasophyllum alpinum,Poecilohetaerus sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Prasophyllum alpinum,Prosena sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Prasophyllum alpinum,Sapromyza sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Prasophyllum alpinum,Senostoma sp3 M_PL_019,Plant,Pollinator,1
+M_PL_019,Prostanthera cuneata,Calliphora sp3 M_PL_019,Plant,Pollinator,1
+M_PL_019,Prostanthera cuneata,Chaetophthalamus dorsalis,Plant,Pollinator,1
+M_PL_019,Prostanthera cuneata,Empis sp5 M_PL_019,Plant,Pollinator,1
+M_PL_019,Prostanthera cuneata,Euryglossa sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Prostanthera cuneata,Exonera sp1 M_PL_019,Plant,Pollinator,38
+M_PL_019,Prostanthera cuneata,Lasioglossum sp4 M_PL_019,Plant,Pollinator,1
+M_PL_019,Prostanthera cuneata,Lasioglossum sp6 M_PL_019,Plant,Pollinator,12
+M_PL_019,Prostanthera cuneata,Lasioglossum sp8 M_PL_019,Plant,Pollinator,2
+M_PL_019,Prostanthera cuneata,Leioproctus sp1 M_PL_019,Plant,Pollinator,12
+M_PL_019,Prostanthera cuneata,Leioproctus sp2 M_PL_019,Plant,Pollinator,1
+M_PL_019,Prostanthera cuneata,Melangyna sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Prostanthera cuneata,Pergidae sp1 M_PL_019,Plant,Pollinator,7
+M_PL_019,Prostanthera cuneata,Prosena sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Prostanthera cuneata,Sapromyza sp1 M_PL_019,Plant,Pollinator,2
+M_PL_019,Richea continentis,Calliphora sp2 M_PL_019,Plant,Pollinator,3
+M_PL_019,Richea continentis,Lasioglossum sp11 M_PL_019,Plant,Pollinator,1
+M_PL_019,Richea continentis,Leioproctus sp1 M_PL_019,Plant,Pollinator,12
+M_PL_019,Richea continentis,Pelecorhychus rubidus,Plant,Pollinator,3
+M_PL_019,Senecio gunnii,Chloromerus sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Senecio gunnii,Incurviseta sp1 M_PL_019,Plant,Pollinator,19
+M_PL_019,Senecio gunnii,Poecilohetaerus sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Senecio lautus,Calliphora sp2 M_PL_019,Plant,Pollinator,1
+M_PL_019,Senecio lautus,Exonera sp1 M_PL_019,Plant,Pollinator,2
+M_PL_019,Senecio lautus,Incurviseta sp1 M_PL_019,Plant,Pollinator,17
+M_PL_019,Senecio lautus,Lasioglossum sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Senecio lautus,Lasioglossum sp8 M_PL_019,Plant,Pollinator,1
+M_PL_019,Senecio lautus,Leioproctus sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Senecio lautus,Leioproctus sp2 M_PL_019,Plant,Pollinator,1
+M_PL_019,Senecio lautus,Melangyna sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Senecio lautus,Poecilohetaerus sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Senecio lautus,Prosena sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Senecio lautus,Senostoma sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Senecio lautus,Tachinidae sp1 M_PL_019,Plant,Pollinator,2
+M_PL_019,Senecio pectinatus,Incurviseta sp1 M_PL_019,Plant,Pollinator,2
+M_PL_019,Stackhousia pulvinaris,Poecilohetaerus sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Stylidium graminifolium,Lasioglossum sp5 M_PL_019,Plant,Pollinator,1
+M_PL_019,Stylidium graminifolium,Megachile sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Wahlenbergia ceracea,Dilophus sp1 M_PL_019,Plant,Pollinator,3
+M_PL_019,Wahlenbergia ceracea,Empis sp3 M_PL_019,Plant,Pollinator,1
+M_PL_019,Wahlenbergia ceracea,Empis sp5 M_PL_019,Plant,Pollinator,1
+M_PL_019,Wahlenbergia ceracea,Incurviseta sp1 M_PL_019,Plant,Pollinator,2
+M_PL_019,Wahlenbergia ceracea,Lasioglossum sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Wahlenbergia ceracea,Lasioglossum sp5 M_PL_019,Plant,Pollinator,1
+M_PL_019,Wahlenbergia ceracea,Lasioglossum sp6 M_PL_019,Plant,Pollinator,8
+M_PL_019,Wahlenbergia ceracea,Leioproctus sp1 M_PL_019,Plant,Pollinator,28
+M_PL_019,Wahlenbergia ceracea,Leioproctus sp2 M_PL_019,Plant,Pollinator,1
+M_PL_019,Wahlenbergia ceracea,Melangyna sp1 M_PL_019,Plant,Pollinator,1
+M_PL_019,Wahlenbergia ceracea,Pergidae sp1 M_PL_019,Plant,Pollinator,7
+M_PL_019,Wahlenbergia ceracea,Rivellia sp1 M_PL_019,Plant,Pollinator,1

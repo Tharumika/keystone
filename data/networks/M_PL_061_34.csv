@@ -1,0 +1,10 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_34,Chrysobalanus icaco,Apis mellifera,Plant,Pollinator,28
+M_PL_061_34,Chrysobalanus icaco,Eristalinus vicarians,Plant,Pollinator,1
+M_PL_061_34,Dillenia ferruginea,Apis mellifera,Plant,Pollinator,8
+M_PL_061_34,Dillenia ferruginea,Hemipyrellia germana,Plant,Pollinator,1
+M_PL_061_34,Dillenia ferruginea,Lasioglossum mahense,Plant,Pollinator,2
+M_PL_061_34,Dillenia ferruginea,Ornidia obesa,Plant,Pollinator,1
+M_PL_061_34,Dillenia ferruginea,Rhiparida seychellensis,Plant,Pollinator,1
+M_PL_061_34,Nepenthes pervillei,Apis mellifera,Plant,Pollinator,2
+M_PL_061_34,Nepenthes pervillei,Hemipyrellia sp1 M_PL_117,Plant,Pollinator,2

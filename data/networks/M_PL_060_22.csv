@@ -1,0 +1,65 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_060_22,Aphloia theiformis,Apis mellifera,Plant,Pollinator,3
+M_PL_060_22,Aphloia theiformis,Brachymyrmex sp1 M_PL_081,Plant,Pollinator,9
+M_PL_060_22,Aphloia theiformis,Melanostoma bituberculatum ,Plant,Pollinator,1
+M_PL_060_22,Aphloia theiformis,Musca domestica,Plant,Pollinator,4
+M_PL_060_22,Aphloia theiformis,Stomorhina lunata,Plant,Pollinator,6
+M_PL_060_22,Aphloia theiformis,Stomoxys calcitrans,Plant,Pollinator,1
+M_PL_060_22,Aphloia theiformis,Technomyrmex albipes ,Plant,Pollinator,1
+M_PL_060_22,Aphloia theiformis,Villa unifasciata,Plant,Pollinator,1
+M_PL_060_22,Cordemoya integrifolia,Chaetocnema sp1 M_PL_081,Plant,Pollinator,2
+M_PL_060_22,Croton fothergillifolius,Chaetocnema sp1 M_PL_081,Plant,Pollinator,4
+M_PL_060_22,Croton grangeroides,Chaetocnema sp1 M_PL_081,Plant,Pollinator,17
+M_PL_060_22,Croton grangeroides,Dysauxes florida,Plant,Pollinator,2
+M_PL_060_22,Croton grangeroides,Musca domestica,Plant,Pollinator,2
+M_PL_060_22,Euodia chapelieri,Chaetocnema sp1 M_PL_081,Plant,Pollinator,4
+M_PL_060_22,Gaertnera sp1 M_PL_081,Allograpta nasuta,Plant,Pollinator,1
+M_PL_060_22,Gaertnera sp1 M_PL_081,Apis mellifera,Plant,Pollinator,5
+M_PL_060_22,Gaertnera sp1 M_PL_081,Chaetocnema sp1 M_PL_081,Plant,Pollinator,1
+M_PL_060_22,Gaertnera sp1 M_PL_081,Chrysomya megacephala ,Plant,Pollinator,3
+M_PL_060_22,Gaertnera sp1 M_PL_081,Episyrphus sp1 M_PL_081,Plant,Pollinator,2
+M_PL_060_22,Gaertnera sp1 M_PL_081,Lecithoceridae sp1 M_PL_081,Plant,Pollinator,1
+M_PL_060_22,Gaertnera sp1 M_PL_081,Nacoleia sp1 M_PL_081,Plant,Pollinator,11
+M_PL_060_22,Gaertnera sp1 M_PL_081,Polistes hebraeus,Plant,Pollinator,1
+M_PL_060_22,Gaertnera sp1 M_PL_081,Thysanoplusia orichalcea,Plant,Pollinator,1
+M_PL_060_22,Grangeria borbonica,Ahasverus advena ,Plant,Pollinator,1
+M_PL_060_22,Grangeria borbonica,Allograpta nasuta,Plant,Pollinator,1
+M_PL_060_22,Grangeria borbonica,Apis mellifera,Plant,Pollinator,7
+M_PL_060_22,Grangeria borbonica,Chaetocnema sp1 M_PL_081,Plant,Pollinator,4
+M_PL_060_22,Grangeria borbonica,Dysauxes florida,Plant,Pollinator,2
+M_PL_060_22,Grangeria borbonica,Nacoleia sp2 M_PL_081,Plant,Pollinator,1
+M_PL_060_22,Labourdonnaisia callophylloides,Apis mellifera,Plant,Pollinator,29
+M_PL_060_22,Ochna mauritiana,Allograpta nasuta,Plant,Pollinator,1
+M_PL_060_22,Ochna mauritiana,Chaetocnema sp1 M_PL_081,Plant,Pollinator,14
+M_PL_060_22,Ochna mauritiana,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_22,Ochna mauritiana,Melanostoma annulipes,Plant,Pollinator,1
+M_PL_060_22,Ochna mauritiana,Musca domestica,Plant,Pollinator,1
+M_PL_060_22,Ochna mauritiana,Nacoleia sp1 M_PL_081,Plant,Pollinator,2
+M_PL_060_22,Ochna mauritiana,Pachycerina crinicornis ,Plant,Pollinator,1
+M_PL_060_22,Ochna mauritiana,Stomorhina lunata,Plant,Pollinator,2
+M_PL_060_22,Phyllanthus phillyreifolius,Cheloninae sp1 M_PL_081,Plant,Pollinator,1
+M_PL_060_22,Phyllanthus phillyreifolius,Dysauxes florida,Plant,Pollinator,1
+M_PL_060_22,Phyllanthus phillyreifolius,Technomyrmex albipes ,Plant,Pollinator,7
+M_PL_060_22,Smilax anceps,Chrysomya megacephala ,Plant,Pollinator,1
+M_PL_060_22,Stillingia lineata,Ahasverus advena ,Plant,Pollinator,2
+M_PL_060_22,Stillingia lineata,Allograpta nasuta,Plant,Pollinator,1
+M_PL_060_22,Stillingia lineata,Chaetocnema sp1 M_PL_081,Plant,Pollinator,24
+M_PL_060_22,Stillingia lineata,Chrysomya megacephala ,Plant,Pollinator,13
+M_PL_060_22,Stillingia lineata,Fannia pusio ,Plant,Pollinator,1
+M_PL_060_22,Stillingia lineata,Mauritiborium undulatus ,Plant,Pollinator,1
+M_PL_060_22,Stillingia lineata,Mordellidae sp1 M_PL_081,Plant,Pollinator,1
+M_PL_060_22,Stillingia lineata,Musca domestica,Plant,Pollinator,17
+M_PL_060_22,Stillingia lineata,Pachycerina crinicornis ,Plant,Pollinator,1
+M_PL_060_22,Stillingia lineata,Paragus borbonicus,Plant,Pollinator,1
+M_PL_060_22,Stillingia lineata,Pelecophora intemipta,Plant,Pollinator,1
+M_PL_060_22,Stillingia lineata,Phorinia sp1 M_PL_081,Plant,Pollinator,5
+M_PL_060_22,Stillingia lineata,Sarcophaga arno ,Plant,Pollinator,1
+M_PL_060_22,Stillingia lineata,Syritta nigrofemorata,Plant,Pollinator,2
+M_PL_060_22,Stillingia lineata,Syritta sp1 M_PL_081,Plant,Pollinator,1
+M_PL_060_22,Stillingia lineata,Technomyrmex albipes ,Plant,Pollinator,4
+M_PL_060_22,Stillingia lineata,Villa unifasciata,Plant,Pollinator,2
+M_PL_060_22,Syzygium coriaceum,Chaetocnema sp1 M_PL_081,Plant,Pollinator,11
+M_PL_060_22,Syzygium coriaceum,Musca domestica,Plant,Pollinator,3
+M_PL_060_22,Syzygium coriaceum,Nacoleia sp1 M_PL_081,Plant,Pollinator,2
+M_PL_060_22,Syzygium coriaceum,Stomorhina lunata,Plant,Pollinator,1
+M_PL_060_22,Syzygium coriaceum,Villa unifasciata,Plant,Pollinator,1

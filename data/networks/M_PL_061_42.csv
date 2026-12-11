@@ -1,0 +1,17 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_061_42,Chrysobalanus icaco,Apis mellifera,Plant,Pollinator,27
+M_PL_061_42,Chrysobalanus icaco,Diptera sp1 M_PL_125,Plant,Pollinator,2
+M_PL_061_42,Chrysobalanus icaco,Ornidia obesa,Plant,Pollinator,2
+M_PL_061_42,Chrysobalanus icaco,Rhynchium brunneum,Plant,Pollinator,1
+M_PL_061_42,Dillenia suffruticosa,Xylocopa caffra,Plant,Pollinator,2
+M_PL_061_42,Excoecaria benthiamiana,Unidentified sp4 M_PL_125,Plant,Pollinator,1
+M_PL_061_42,Memecylon eleagni,Apis mellifera,Plant,Pollinator,3
+M_PL_061_42,Mimusops sechellarum,Apis mellifera,Plant,Pollinator,1
+M_PL_061_42,Mimusops sechellarum,Lasioglossum mahense,Plant,Pollinator,1
+M_PL_061_42,Mimusops sechellarum,Lygistorrhina sp1 M_PL_125,Plant,Pollinator,5
+M_PL_061_42,Mimusops sechellarum,Nectarinia dussumieri,Plant,Pollinator,1
+M_PL_061_42,Nephrosperma vanhoutteanum,Apis mellifera,Plant,Pollinator,27
+M_PL_061_42,Nephrosperma vanhoutteanum,Diptera sp1 M_PL_125,Plant,Pollinator,8
+M_PL_061_42,Nephrosperma vanhoutteanum,Diptera sp3 M_PL_125,Plant,Pollinator,1
+M_PL_061_42,Nephrosperma vanhoutteanum,Lasioglossum mahense,Plant,Pollinator,38
+M_PL_061_42,Nephrosperma vanhoutteanum,Unidentified sp2 M_PL_125,Plant,Pollinator,1
