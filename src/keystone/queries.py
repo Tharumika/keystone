@@ -49,6 +49,27 @@ def exclusive_names(conn, network: str, plant: str) -> list[str]:
     ]
 
 
+LINKS = """
+MATCH (p:Plant {network: $network, name: $plant})<-[:VISITS]-(a:Pollinator)
+MATCH (a)-[:VISITS]->(other:Plant {network: $network})
+WITH a, collect(DISTINCT other.name) AS plants
+RETURN a.name AS insect, plants
+ORDER BY size(plants), a.name
+"""
+
+
+def plant_links(conn, network: str, plant: str) -> dict:
+    stranded = []
+    kept = []
+    for row in conn.execute(LINKS, {"network": network, "plant": plant}):
+        others = [name for name in row["plants"] if name != plant]
+        if not others:
+            stranded.append(row["insect"])
+        else:
+            kept.append({"insect": row["insect"], "also": others})
+    return {"plant": plant, "stranded": stranded, "kept": kept}
+
+
 def visitor_count(conn, network: str, plant: str) -> int | None:
     row = conn.execute(VISITORS, {"network": network, "plant": plant}).single()
     if row is None:

@@ -9,7 +9,7 @@ from urllib.parse import unquote, urlparse
 
 from keystone.networks import NETWORKS
 from keystone.paths import store_dir
-from keystone.queries import census, connect_read, exclusive_names, rank
+from keystone.queries import busiest, census, connect_read, exclusive_names, plant_links, rank
 
 _CENSUS = None
 
@@ -29,7 +29,7 @@ PAGE = Path(__file__).resolve().parents[2] / "web" / "index.html"
 
 def study_summary(conn, network: str) -> dict:
     rows = rank(conn, network)
-    by_visitors = max(rows, key=lambda row: (row["visitors"], row["plant"]))
+    by_visitors = busiest(rows)
     by_stranded = rows[0]
     meta = NETWORKS[network]
     return {
@@ -83,8 +83,7 @@ class Handler(BaseHTTPRequestHandler):
                     body = json.dumps(study_summary(conn, network)).encode()
                 elif len(parts) == 3 and parts[1] == "plants":
                     plant = parts[2]
-                    names = exclusive_names(conn, network, plant)
-                    body = json.dumps({"plant": plant, "pollinators": names}).encode()
+                    body = json.dumps(plant_links(conn, network, plant)).encode()
                 else:
                     self._send(404, b'{"error":"not found"}', "application/json")
                     return
