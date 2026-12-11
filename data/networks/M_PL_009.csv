@@ -1,0 +1,243 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_009,Antennaria alpina,Empis lucida,Plant,Pollinator,1
+M_PL_009,Antennaria alpina,Megaselia digitalis,Plant,Pollinator,1
+M_PL_009,Antennaria alpina,Micropsectra radialis,Plant,Pollinator,1
+M_PL_009,Antennaria alpina,Smittia sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Arabis alpina,Bradysia sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Arabis alpina,Limnophyes ninae ,Plant,Pollinator,1
+M_PL_009,Arabis alpina,Megaselia diversa ,Plant,Pollinator,1
+M_PL_009,Arabis alpina,Phaonia subfuscinervis,Plant,Pollinator,1
+M_PL_009,Astragalus alpinus,Aclastus sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Astragalus alpinus,Aclastus sp2 M_PL_009,Plant,Pollinator,1
+M_PL_009,Astragalus alpinus,Noctuidae sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Astragalus alpinus,Spilogona alpica,Plant,Pollinator,1
+M_PL_009,Bartsia alpina,Aclastus sp2 M_PL_009,Plant,Pollinator,1
+M_PL_009,Cassiope hypnoides,Megaselia sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Cassiope hypnoides,Mycomya fuscata,Plant,Pollinator,1
+M_PL_009,Cassiope tetragona,Delia piliventris,Plant,Pollinator,1
+M_PL_009,Cassiope tetragona,Egle sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Cassiope tetragona,Empis lucida,Plant,Pollinator,1
+M_PL_009,Cassiope tetragona,Smittia sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Cerastium alpinum,Botanophila bidens,Plant,Pollinator,1
+M_PL_009,Cerastium alpinum,Chloropinae sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Cerastium alpinum,Corynoptera sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Cerastium alpinum,Cotesia sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Cerastium alpinum,Ichneumonidae sp3 M_PL_009,Plant,Pollinator,1
+M_PL_009,Cerastium alpinum,Limnophyes ninae ,Plant,Pollinator,1
+M_PL_009,Cerastium alpinum,Lycoriella sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Cerastium alpinum,Megaselia diversa ,Plant,Pollinator,1
+M_PL_009,Cerastium alpinum,Megaselia sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Cerastium alpinum,Parapiophila vulgaris,Plant,Pollinator,1
+M_PL_009,Cerastium alpinum,Phaonia alpicola,Plant,Pollinator,1
+M_PL_009,Cerastium alpinum,Podabrus sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Cerastium alpinum,Pteromalidae sp2 M_PL_009,Plant,Pollinator,1
+M_PL_009,Cerastium alpinum,Rhamphomyia reflexa,Plant,Pollinator,1
+M_PL_009,Diapensia lapponica,Bradysia sp2 M_PL_009,Plant,Pollinator,1
+M_PL_009,Diapensia lapponica,Chloropinae sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Diapensia lapponica,Cotesia sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Diapensia lapponica,Dasineura sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Diapensia lapponica,Gimnomera dorsala,Plant,Pollinator,1
+M_PL_009,Diapensia lapponica,Limnophilus sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Diapensia lapponica,Limnophyes brachytomus,Plant,Pollinator,1
+M_PL_009,Diapensia lapponica,Limnophyes natalensis,Plant,Pollinator,1
+M_PL_009,Diapensia lapponica,Limnophyes ninae ,Plant,Pollinator,1
+M_PL_009,Diapensia lapponica,Megaselia digitalis,Plant,Pollinator,1
+M_PL_009,Diapensia lapponica,Noctuidae sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Diapensia lapponica,Orthocentrinae sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Diapensia lapponica,Paradelia sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Diapensia lapponica,Pegomya haemorrhoum,Plant,Pollinator,1
+M_PL_009,Diapensia lapponica,Platygaster sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Diapensia lapponica,Podabrus sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Diapensia lapponica,Porizontini sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Diapensia lapponica,Rhamphomyia aethiops,Plant,Pollinator,1
+M_PL_009,Diapensia lapponica,Rhamphomyia obscuripennis,Plant,Pollinator,1
+M_PL_009,Diapensia lapponica,Rhamphomyia reflexa,Plant,Pollinator,1
+M_PL_009,Diapensia lapponica,Thricops hirtulus,Plant,Pollinator,1
+M_PL_009,Diapensia lapponica,Thricops nigritellus,Plant,Pollinator,1
+M_PL_009,Diapensia lapponica,Thricops rostratus,Plant,Pollinator,1
+M_PL_009,Diapensia lapponica,Xestommaster sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Diapensia lapponica,Zaphne barbiventris,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Allophorocera lapponica ,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Alysiinae sp2 M_PL_009,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Arpedium sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Chloropinae sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Empis lucida,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Ichneumonidae sp4 M_PL_009,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Limnophyes brachytomus,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Limnophyes ninae ,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Lycoriella freyi,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Megaselia cirriventris,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Megaselia digitalis,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Megaselia diversa ,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Megaselia giraudii,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Micropsectra sp2 M_PL_009,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Mycomya fuscata,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Noctuidae sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Oliveridia tricornis ,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Paradelia sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Parapiophila vulgaris,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Phaonia alpicola,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Phaonia subfuscinervis,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Phygadeuon sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Pseudosmittia oxoniana ,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Rhamphomyia aethiops,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Rhamphomyia morio,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Smittia betuletorum ,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Thricops cunctans,Plant,Pollinator,1
+M_PL_009,Dryas octopetala,Urbicola sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Parnassia palustris,Anthomyiidae sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Parnassia palustris,Corynoptera sp2 M_PL_009,Plant,Pollinator,1
+M_PL_009,Parnassia palustris,Dolichopus plumipes,Plant,Pollinator,1
+M_PL_009,Parnassia palustris,Heterotrissocladius subpilosus,Plant,Pollinator,1
+M_PL_009,Parnassia palustris,Limnophyes ninae ,Plant,Pollinator,1
+M_PL_009,Parnassia palustris,Megaselia sordida,Plant,Pollinator,1
+M_PL_009,Parnassia palustris,Oliveridia tricornis ,Plant,Pollinator,1
+M_PL_009,Parnassia palustris,Parapiophila vulgaris,Plant,Pollinator,1
+M_PL_009,Parnassia palustris,Phaonia subfuscinervis,Plant,Pollinator,1
+M_PL_009,Parnassia palustris,Phyllolabis macroura,Plant,Pollinator,1
+M_PL_009,Parnassia palustris,Rhamphomyia aethiops,Plant,Pollinator,1
+M_PL_009,Parnassia palustris,Rhamphomyia reflexa,Plant,Pollinator,1
+M_PL_009,Parnassia palustris,Rhaphium crassipes,Plant,Pollinator,1
+M_PL_009,Pinguicula alpina,Megaselia coei ,Plant,Pollinator,1
+M_PL_009,Pinguicula alpina,Megaselia digitalis,Plant,Pollinator,1
+M_PL_009,Pinguicula alpina,Megaselia diversa ,Plant,Pollinator,1
+M_PL_009,Pinguicula alpina,Megaselia sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Pinguicula alpina,Phaonia alpicola,Plant,Pollinator,1
+M_PL_009,Pinguicula alpina,Smittia sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Polygonum viviparum,Limnophyes ninae ,Plant,Pollinator,1
+M_PL_009,Polygonum viviparum,Limnophyes schnelli ,Plant,Pollinator,1
+M_PL_009,Polygonum viviparum,Megaselia digitalis,Plant,Pollinator,1
+M_PL_009,Polygonum viviparum,Megaselia diversa ,Plant,Pollinator,1
+M_PL_009,Polygonum viviparum,Megaselia giraudii,Plant,Pollinator,1
+M_PL_009,Polygonum viviparum,Megaselia sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Polygonum viviparum,Micropsectra sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Polygonum viviparum,Parapiophila vulgaris,Plant,Pollinator,1
+M_PL_009,Polygonum viviparum,Pegoplata aestiva,Plant,Pollinator,1
+M_PL_009,Polygonum viviparum,Phaonia alpicola,Plant,Pollinator,1
+M_PL_009,Polygonum viviparum,Podabrus sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Polygonum viviparum,Pteromalidae sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Polygonum viviparum,Urbicola sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Potentilla crantzii,Acamptocladius submontanus,Plant,Pollinator,1
+M_PL_009,Potentilla crantzii,Aclastus sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Potentilla crantzii,Bombus alpinus,Plant,Pollinator,1
+M_PL_009,Potentilla crantzii,Bombus hyperboreus,Plant,Pollinator,1
+M_PL_009,Potentilla crantzii,Chloropinae sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Potentilla crantzii,Coenosia octopunctata,Plant,Pollinator,1
+M_PL_009,Potentilla crantzii,Egle sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Potentilla crantzii,Limnophyes ninae ,Plant,Pollinator,1
+M_PL_009,Potentilla crantzii,Megaselia digitalis,Plant,Pollinator,1
+M_PL_009,Potentilla crantzii,Megaselia diversa ,Plant,Pollinator,1
+M_PL_009,Potentilla crantzii,Megaselia sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Potentilla crantzii,Mycomya fuscata,Plant,Pollinator,1
+M_PL_009,Potentilla crantzii,Noctuidae sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Potentilla crantzii,Oliveridia tricornis ,Plant,Pollinator,1
+M_PL_009,Potentilla crantzii,Parapiophila vulgaris,Plant,Pollinator,1
+M_PL_009,Potentilla crantzii,Pegomya sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Potentilla crantzii,Pegoplata aestiva,Plant,Pollinator,1
+M_PL_009,Potentilla crantzii,Phaonia alpicola,Plant,Pollinator,1
+M_PL_009,Potentilla crantzii,Phaonia subfuscinervis,Plant,Pollinator,1
+M_PL_009,Potentilla crantzii,Podabrus sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Potentilla crantzii,Rhamphomyia morio,Plant,Pollinator,1
+M_PL_009,Potentilla crantzii,Smittia sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Potentilla crantzii,Smittia sp2 M_PL_009,Plant,Pollinator,1
+M_PL_009,Potentilla crantzii,Zaphne sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Rhodiola rosea,Cidaria sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Rhodiola rosea,Egle parva,Plant,Pollinator,1
+M_PL_009,Rhodiola rosea,Limnophyes natalensis,Plant,Pollinator,1
+M_PL_009,Rhodiola rosea,Phaonia alpicola,Plant,Pollinator,1
+M_PL_009,Rhodiola rosea,Spilagona nitidicauda,Plant,Pollinator,1
+M_PL_009,Rhodiola rosea,Xestommaster sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Rhododendron lapponicum,Aclastus sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Rhododendron lapponicum,Arpedium sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Rhododendron lapponicum,Corynoptera refrigerata,Plant,Pollinator,1
+M_PL_009,Rhododendron lapponicum,Limnophilus sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Rhododendron lapponicum,Phaonia alpicola,Plant,Pollinator,1
+M_PL_009,Salix lanata,Aclastus sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Salix lanata,Anthomyiidae sp3 M_PL_009,Plant,Pollinator,1
+M_PL_009,Salix lanata,Bellardia pubicornis,Plant,Pollinator,1
+M_PL_009,Salix lanata,Bradysia sp3 M_PL_009,Plant,Pollinator,1
+M_PL_009,Salix lanata,Corynoptera refrigerata,Plant,Pollinator,1
+M_PL_009,Salix lanata,Orthocentrinae sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Salix lanata,Smittia sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Salix lanata,Thricops furcatus,Plant,Pollinator,1
+M_PL_009,Salix lanata,Zaphne frontata,Plant,Pollinator,1
+M_PL_009,Salix polaris,Micropsectra radialis,Plant,Pollinator,1
+M_PL_009,Salix polaris,Smittia sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Salix polaris,Thricops furcatus,Plant,Pollinator,1
+M_PL_009,Salix reticulata,Arpedium sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Salix reticulata,Chloropinae sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Salix reticulata,Limnophilus sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Salix reticulata,Megaselia digitalis,Plant,Pollinator,1
+M_PL_009,Salix reticulata,Megaselia sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Salix reticulata,Micropsectra radialis,Plant,Pollinator,1
+M_PL_009,Salix reticulata,Phygadeuon sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Salix reticulata,Smittia sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Saxifraga aizoides,Alliopsis glacialis,Plant,Pollinator,1
+M_PL_009,Saxifraga aizoides,Alysiinae sp3 M_PL_009,Plant,Pollinator,1
+M_PL_009,Saxifraga aizoides,Boletina sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Saxifraga aizoides,Botanophila bidens,Plant,Pollinator,1
+M_PL_009,Saxifraga aizoides,Bradysia giraudi,Plant,Pollinator,1
+M_PL_009,Saxifraga aizoides,Coenosia atritibia,Plant,Pollinator,1
+M_PL_009,Saxifraga aizoides,Cotesia sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Saxifraga aizoides,Egle minuta,Plant,Pollinator,1
+M_PL_009,Saxifraga aizoides,Egle parva,Plant,Pollinator,1
+M_PL_009,Saxifraga aizoides,Ichneumonidae sp2 M_PL_009,Plant,Pollinator,1
+M_PL_009,Saxifraga aizoides,Limnophyes ninae ,Plant,Pollinator,1
+M_PL_009,Saxifraga aizoides,Lycoriella curvispina ,Plant,Pollinator,1
+M_PL_009,Saxifraga aizoides,Lycoriella sp2 M_PL_009,Plant,Pollinator,1
+M_PL_009,Saxifraga aizoides,Megaselia pleuralis,Plant,Pollinator,1
+M_PL_009,Saxifraga aizoides,Megaselia sordida,Plant,Pollinator,1
+M_PL_009,Saxifraga aizoides,Megaselia sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Saxifraga aizoides,Mycomya fuscata,Plant,Pollinator,1
+M_PL_009,Saxifraga aizoides,Noctuidae sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Saxifraga aizoides,Oliveridia tricornis ,Plant,Pollinator,1
+M_PL_009,Saxifraga aizoides,Pegoplata aestiva,Plant,Pollinator,1
+M_PL_009,Saxifraga aizoides,Phytomyza aquilonia,Plant,Pollinator,1
+M_PL_009,Saxifraga aizoides,Platypalpus nigritarsis,Plant,Pollinator,1
+M_PL_009,Saxifraga aizoides,Rhamphomyia reflexa,Plant,Pollinator,1
+M_PL_009,Saxifraga aizoides,Xestommaster sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Saxifraga aizoides,Zaphne sp2 M_PL_009,Plant,Pollinator,1
+M_PL_009,Saxifraga oppositifolia,Aclastus sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Saxifraga oppositifolia,Chamaepsila morio,Plant,Pollinator,1
+M_PL_009,Saxifraga oppositifolia,Chloropinae sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Saxifraga oppositifolia,Corynoneura scutellata,Plant,Pollinator,1
+M_PL_009,Saxifraga oppositifolia,Megaselia digitalis,Plant,Pollinator,1
+M_PL_009,Saxifraga oppositifolia,Micropsectra radialis,Plant,Pollinator,1
+M_PL_009,Saxifraga oppositifolia,Phaonia alpicola,Plant,Pollinator,1
+M_PL_009,Saxifraga oppositifolia,Tetrastichinae sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Silene acaulis,Alysiinae sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Silene acaulis,Alysiinae sp4 M_PL_009,Plant,Pollinator,1
+M_PL_009,Silene acaulis,Anarta sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Silene acaulis,Cidaria sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Silene acaulis,Corynoptera refrigerata,Plant,Pollinator,1
+M_PL_009,Silene acaulis,Ichneumonidae sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Silene acaulis,Megaselia diversa ,Plant,Pollinator,1
+M_PL_009,Silene acaulis,Megaselia sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Silene acaulis,Paradelia sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Silene acaulis,Phaonia alpicola,Plant,Pollinator,1
+M_PL_009,Silene acaulis,Pteromalidae sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Silene acaulis,Rhamphomyia aethiops,Plant,Pollinator,1
+M_PL_009,Silene acaulis,Smittia sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Silene acaulis,Spilogona megastoma,Plant,Pollinator,1
+M_PL_009,Silene acaulis,Urbicola sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Taraxacum officinale,Alysiinae sp5 M_PL_009,Plant,Pollinator,1
+M_PL_009,Taraxacum officinale,Fannia mollissima,Plant,Pollinator,1
+M_PL_009,Taraxacum officinale,Megaselia diversa ,Plant,Pollinator,1
+M_PL_009,Taraxacum officinale,Micropsectra sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Taraxacum officinale,Stenomacrus sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Trollius europaeus,Anthomyiidae sp2 M_PL_009,Plant,Pollinator,1
+M_PL_009,Trollius europaeus,Arpedium sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Trollius europaeus,Limnophyes ninae ,Plant,Pollinator,1
+M_PL_009,Trollius europaeus,Megaselia groenlandica ,Plant,Pollinator,1
+M_PL_009,Trollius europaeus,Phaonia alpicola,Plant,Pollinator,1
+M_PL_009,Trollius europaeus,Phaonia lugubris,Plant,Pollinator,1
+M_PL_009,Trollius europaeus,Spilagona nitidicauda,Plant,Pollinator,1
+M_PL_009,Trollius europaeus,Trichosia truncata ,Plant,Pollinator,1
+M_PL_009,Viola biflora,Megaselia diversa ,Plant,Pollinator,1
+M_PL_009,Viola biflora,Megaselia sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Viola biflora,Micropsectra radialis,Plant,Pollinator,1
+M_PL_009,Viola biflora,Parapiophila vulgaris,Plant,Pollinator,1
+M_PL_009,Viola biflora,Pteromalidae sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Viola biflora,Smittia cf. aterrima,Plant,Pollinator,1
+M_PL_009,Viola biflora,Smittia sp1 M_PL_009,Plant,Pollinator,1
+M_PL_009,Viola biflora,Spilogona triangulifera,Plant,Pollinator,1

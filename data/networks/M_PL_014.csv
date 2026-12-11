@@ -1,0 +1,180 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_014,Arnica sp1 M_PL_014,Aedes nigripes,Plant,Pollinator,1
+M_PL_014,Arnica sp1 M_PL_014,Diptera sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Arnica sp1 M_PL_014,Spilogona sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Braya sp1 M_PL_014,Cryptus arcticus,Plant,Pollinator,1
+M_PL_014,Braya sp1 M_PL_014,Hyposoter luctus,Plant,Pollinator,1
+M_PL_014,Cassiope tetragona,Apis mellifera,Plant,Pollinator,1
+M_PL_014,Cassiope tetragona,Bombus polaris,Plant,Pollinator,1
+M_PL_014,Cassiope tetragona,Corynoneura scutellata,Plant,Pollinator,1
+M_PL_014,Cassiope tetragona,Protophormia terraenovae,Plant,Pollinator,1
+M_PL_014,Cerastium alpinum,Orthocladiinae sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Cerastium alpinum,Ramphomyia lamelliseta,Plant,Pollinator,1
+M_PL_014,Cerastium alpinum,Smittia extrema,Plant,Pollinator,1
+M_PL_014,Cerastium alpinum,Smittia sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Cerastium arcticum,Collembola sp5 M_PL_014,Plant,Pollinator,1
+M_PL_014,Draba bellii,Orthocladiinae sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Draba bellii,Smittia extrema,Plant,Pollinator,1
+M_PL_014,Draba bellii,Smittia sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Draba cinerea,Smittia extrema,Plant,Pollinator,1
+M_PL_014,Draba oblongata,Smittia extrema,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Aedes impiger,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Aedes nigripes,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Aedes sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Allopiophila arctica,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Amauronematus amentorum,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Anarta richardsoni,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Boloria sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Bombus polaris,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Boreellus atriceps,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Carposcalis carinata,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Chironomus sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Colias hecla,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Corynoneura scutellata,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Eupogonomyia groenlandica,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Helophilus borealis,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Lasiestra leucocycla,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Limnophyes sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Olethreutes inquietana,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Olethreutes mengelana,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Petinarctia stylata,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Phaladrodira nigropilosa,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Plebeius aquilo,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Pogonomyoides segnis,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Prosmittia nanseni,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Protophormia terraenovae,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Pseudodiamesa arctica,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Ramphomyia filicauda,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Ramphomyia lamelliseta,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Ramphomyia nigrita,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Smittia polaris,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Smittia sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Spilogona almquisti,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Spilogona deflorata,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Spilogona dorsata,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Spilogona latilamina,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Spilogona melanosoma,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Spilogona sanctipauli,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Spilogona tundrae,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Sympistris labradoris,Plant,Pollinator,1
+M_PL_014,Dryas sp1 M_PL_014,Tipula arctica,Plant,Pollinator,1
+M_PL_014,Epilobium sp1 M_PL_014,Aedes sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Epilobium sp1 M_PL_014,Boloria sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Epilobium sp1 M_PL_014,Bombus hyperboreus,Plant,Pollinator,1
+M_PL_014,Epilobium sp1 M_PL_014,Bombus polaris,Plant,Pollinator,1
+M_PL_014,Epilobium sp1 M_PL_014,Petinarctia stylata,Plant,Pollinator,1
+M_PL_014,Erigeron sp1 M_PL_014,Ramphomyia nigrita,Plant,Pollinator,1
+M_PL_014,Erysimum sp1 M_PL_014,Crymodes exulis,Plant,Pollinator,1
+M_PL_014,Erysimum sp1 M_PL_014,Paraphaenocladius despectus,Plant,Pollinator,1
+M_PL_014,Erysimum sp1 M_PL_014,Smittia extrema,Plant,Pollinator,1
+M_PL_014,Erysimum sp1 M_PL_014,Spilogona sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Lesquerella arctica,Brevicoryne arctica,Plant,Pollinator,1
+M_PL_014,Lesquerella arctica,Hymenoptera sp2 M_PL_014,Plant,Pollinator,1
+M_PL_014,Lesquerella arctica,Lasiestra leucocycla,Plant,Pollinator,1
+M_PL_014,Lesquerella arctica,Orthocladiinae sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Lesquerella arctica,Peleteriopsis aenea,Plant,Pollinator,1
+M_PL_014,Lychnis triflora,Corynoneura scutellata,Plant,Pollinator,1
+M_PL_014,Lychnis triflora,Cricotopus sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Lychnis triflora,Diptera sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Lychnis triflora,Heterotrissocladius subpilosus,Plant,Pollinator,1
+M_PL_014,Lychnis triflora,Hymenoptera sp3 M_PL_014,Plant,Pollinator,1
+M_PL_014,Lychnis triflora,Limnophyes sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Lychnis triflora,Orthocladiinae sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Lychnis triflora,Smittia extrema,Plant,Pollinator,1
+M_PL_014,Papaver sp1 M_PL_014,Bombus polaris,Plant,Pollinator,1
+M_PL_014,Papaver sp1 M_PL_014,Carposcalis carinata,Plant,Pollinator,1
+M_PL_014,Papaver sp1 M_PL_014,Limnophyes sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Papaver sp1 M_PL_014,Pogonomyoides segnis,Plant,Pollinator,1
+M_PL_014,Papaver sp1 M_PL_014,Smittia sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Papaver sp1 M_PL_014,Spilogona dorsata,Plant,Pollinator,1
+M_PL_014,Papaver sp1 M_PL_014,Spilogona sanctipauli,Plant,Pollinator,1
+M_PL_014,Pedicularis capitata,Bombus polaris,Plant,Pollinator,1
+M_PL_014,Pedicularis sp1 M_PL_014,Bombus polaris,Plant,Pollinator,1
+M_PL_014,Polygonum viviparum,Heterotrissocladius subpilosus,Plant,Pollinator,1
+M_PL_014,Potentilla sp1 M_PL_014,Aedes impiger,Plant,Pollinator,1
+M_PL_014,Potentilla sp1 M_PL_014,Aedes nigripes,Plant,Pollinator,1
+M_PL_014,Potentilla sp1 M_PL_014,Aedes sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Potentilla sp1 M_PL_014,Boloria sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Potentilla sp1 M_PL_014,Carposcalis carinata,Plant,Pollinator,1
+M_PL_014,Potentilla sp1 M_PL_014,Hymenoptera sp3 M_PL_014,Plant,Pollinator,1
+M_PL_014,Potentilla sp1 M_PL_014,Hymenoptera sp4 M_PL_014,Plant,Pollinator,1
+M_PL_014,Potentilla sp1 M_PL_014,Olethreutes mengelana,Plant,Pollinator,1
+M_PL_014,Potentilla sp1 M_PL_014,Orthocladius consobrinus,Plant,Pollinator,1
+M_PL_014,Potentilla sp1 M_PL_014,Pegomyia sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Potentilla sp1 M_PL_014,Ramphomyia filicauda,Plant,Pollinator,1
+M_PL_014,Potentilla sp1 M_PL_014,Ramphomyia nigrita,Plant,Pollinator,1
+M_PL_014,Potentilla sp1 M_PL_014,Ramphomyia sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Potentilla sp1 M_PL_014,Spilogona melanosoma,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Aedes impiger,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Aedes nigripes,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Aedes sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Allopiophila arctica,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Amauronematus sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Apis mellifera,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Boloria sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Bombus polaris,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Bradysia sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Carposcalis carinata,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Corynoneura scutellata,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Cryptus arcticus,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Diptera sp6 M_PL_014,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Eupogonomyia groenlandica,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Gynometriocnemus sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Helophilus borealis,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Hyposoter luctus,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Limnophyes sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Paraphaenocladius despectus,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Plebeius aquilo,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Pogonomyoides segnis,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Protophormia terraenovae,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Rhyncaenus sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Smittia extrema,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Smittia polaris,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Smittia polymorpha,Plant,Pollinator,1
+M_PL_014,Salix sp1 M_PL_014,Spilogona sanctipauli,Plant,Pollinator,1
+M_PL_014,Saxifraga cernua,Smittia extrema,Plant,Pollinator,1
+M_PL_014,Saxifraga flagellaris,Spilogona sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Saxifraga hirculus,Isotoma viridis,Plant,Pollinator,1
+M_PL_014,Saxifraga hirculus,Spilogona latilamina,Plant,Pollinator,1
+M_PL_014,Saxifraga hirculus,Spilogona melanosoma,Plant,Pollinator,1
+M_PL_014,Saxifraga oppositifolia,Amauronematus amentorum,Plant,Pollinator,1
+M_PL_014,Saxifraga oppositifolia,Apis mellifera,Plant,Pollinator,1
+M_PL_014,Saxifraga oppositifolia,Bombus polaris,Plant,Pollinator,1
+M_PL_014,Saxifraga oppositifolia,Boreellus atriceps,Plant,Pollinator,1
+M_PL_014,Saxifraga oppositifolia,Carposcalis carinata,Plant,Pollinator,1
+M_PL_014,Saxifraga oppositifolia,Chironomus sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Saxifraga oppositifolia,Chironomus sp2 M_PL_014,Plant,Pollinator,1
+M_PL_014,Saxifraga oppositifolia,Cricotopus lestralis,Plant,Pollinator,1
+M_PL_014,Saxifraga oppositifolia,Diptera sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Saxifraga oppositifolia,Einfieldia sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Saxifraga oppositifolia,Fucellia pictipennis,Plant,Pollinator,1
+M_PL_014,Saxifraga oppositifolia,Limnophyes globifer,Plant,Pollinator,1
+M_PL_014,Saxifraga oppositifolia,Limnophyes sp2 M_PL_014,Plant,Pollinator,1
+M_PL_014,Saxifraga oppositifolia,Metriocnemus obscuripes,Plant,Pollinator,1
+M_PL_014,Saxifraga oppositifolia,Orthocladus sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Saxifraga oppositifolia,Procladius sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Saxifraga oppositifolia,Prosmittia nanseni,Plant,Pollinator,1
+M_PL_014,Saxifraga oppositifolia,Psectrocladius barbatimanus,Plant,Pollinator,1
+M_PL_014,Saxifraga oppositifolia,Ramphomyia lamelliseta,Plant,Pollinator,1
+M_PL_014,Saxifraga oppositifolia,Scatophaga nigripalpis,Plant,Pollinator,1
+M_PL_014,Saxifraga oppositifolia,Smittia extrema,Plant,Pollinator,1
+M_PL_014,Saxifraga oppositifolia,Smittia polymorpha,Plant,Pollinator,1
+M_PL_014,Saxifraga oppositifolia,Smittia sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Saxifraga oppositifolia,Tanytarsus niger,Plant,Pollinator,1
+M_PL_014,Saxifraga sp1 M_PL_014,Cryptus arcticus,Plant,Pollinator,1
+M_PL_014,Saxifraga tricuspidata,Anarta richardsoni,Plant,Pollinator,1
+M_PL_014,Saxifraga tricuspidata,Carposcalis carinata,Plant,Pollinator,1
+M_PL_014,Saxifraga tricuspidata,Hymenoptera sp2 M_PL_014,Plant,Pollinator,1
+M_PL_014,Saxifraga tricuspidata,Ramphomyia sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Silene sp1 M_PL_014,Bombus polaris,Plant,Pollinator,1
+M_PL_014,Stellaria sp1 M_PL_014,Aedes impiger,Plant,Pollinator,1
+M_PL_014,Stellaria sp1 M_PL_014,Aedes nigripes,Plant,Pollinator,1
+M_PL_014,Stellaria sp1 M_PL_014,Bombus polaris,Plant,Pollinator,1
+M_PL_014,Stellaria sp1 M_PL_014,Cryptus arcticus,Plant,Pollinator,1
+M_PL_014,Stellaria sp1 M_PL_014,Dolichopus dasyops,Plant,Pollinator,1
+M_PL_014,Stellaria sp1 M_PL_014,Hymenoptera sp4 M_PL_014,Plant,Pollinator,1
+M_PL_014,Stellaria sp1 M_PL_014,Peleteriopsis aenea,Plant,Pollinator,1
+M_PL_014,Taraxacum sp1 M_PL_014,Colias hecla,Plant,Pollinator,1
+M_PL_014,Taraxacum sp1 M_PL_014,Diptera sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Taraxacum sp1 M_PL_014,Pegomyia sp1 M_PL_014,Plant,Pollinator,1
+M_PL_014,Taraxacum sp1 M_PL_014,Ramphomyia sp1 M_PL_014,Plant,Pollinator,1

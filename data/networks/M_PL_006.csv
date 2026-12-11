@@ -1,0 +1,147 @@
+network,row_species,column_species,row_role,column_role,strength
+M_PL_006,Achillea millefolium,Eristalinus sepulcharius,Plant,Pollinator,2
+M_PL_006,Achillea millefolium,Eristalis intricarius,Plant,Pollinator,1
+M_PL_006,Achillea millefolium,Helophilus sp1 M_PL_006,Plant,Pollinator,1
+M_PL_006,Achillea millefolium,Maniola jurtina,Plant,Pollinator,3
+M_PL_006,Achillea millefolium,Odontomyia viridula,Plant,Pollinator,1
+M_PL_006,Achillea millefolium,Phaonia incarna,Plant,Pollinator,1
+M_PL_006,Centaurea nigra,Maniola jurtina,Plant,Pollinator,5
+M_PL_006,Centaurea nigra,Phaonia incarna,Plant,Pollinator,1
+M_PL_006,Centaurea nigra,Zygaena filipendulae ,Plant,Pollinator,1
+M_PL_006,Cirsium arvense,Maniola jurtina,Plant,Pollinator,1
+M_PL_006,Hypochoeris radicata,Andrena haemorrhoa,Plant,Pollinator,1
+M_PL_006,Hypochoeris radicata,Anthomyidae sp1 M_PL_006,Plant,Pollinator,3
+M_PL_006,Hypochoeris radicata,Bombus pascuorum,Plant,Pollinator,2
+M_PL_006,Hypochoeris radicata,Bombus terrestris/lucorum,Plant,Pollinator,15
+M_PL_006,Hypochoeris radicata,Eristalinus sepulcharius,Plant,Pollinator,6
+M_PL_006,Hypochoeris radicata,Eristalis intricarius,Plant,Pollinator,1
+M_PL_006,Hypochoeris radicata,Eristalis nemorum,Plant,Pollinator,1
+M_PL_006,Hypochoeris radicata,Helophilus sp1 M_PL_006,Plant,Pollinator,4
+M_PL_006,Hypochoeris radicata,Lasioglossum leucozonium,Plant,Pollinator,1
+M_PL_006,Hypochoeris radicata,Phaonia incarna,Plant,Pollinator,12
+M_PL_006,Hypochoeris radicata,Sphaerophoria sp1 M_PL_006,Plant,Pollinator,1
+M_PL_006,Hypochoeris radicata,Syritta pipiens,Plant,Pollinator,1
+M_PL_006,Hypochoeris radicata,Syrphus sp1 M_PL_006,Plant,Pollinator,1
+M_PL_006,Hypochoeris radicata,Thymelicus sp1 M_PL_006,Plant,Pollinator,1
+M_PL_006,Hypochoeris radicata,Tropidia scitta,Plant,Pollinator,3
+M_PL_006,Lathyrus pratensis,Andrena wilkella,Plant,Pollinator,1
+M_PL_006,Lathyrus pratensis,Bombus hortorum,Plant,Pollinator,5
+M_PL_006,Lathyrus pratensis,Bombus pascuorum,Plant,Pollinator,18
+M_PL_006,Lathyrus pratensis,Bombus terrestris/lucorum,Plant,Pollinator,175
+M_PL_006,Lathyrus pratensis,Phaonia incarna,Plant,Pollinator,1
+M_PL_006,Lathyrus pratensis,Sphaerophoria sp1 M_PL_006,Plant,Pollinator,1
+M_PL_006,Leucanthemum vulgare,Adela rufimatrella,Plant,Pollinator,1
+M_PL_006,Leucanthemum vulgare,Andrena haemorrhoa,Plant,Pollinator,2
+M_PL_006,Leucanthemum vulgare,Andrena pubescens,Plant,Pollinator,1
+M_PL_006,Leucanthemum vulgare,Andrena wilkella,Plant,Pollinator,5
+M_PL_006,Leucanthemum vulgare,Anosymia sp1 M_PL_006,Plant,Pollinator,1
+M_PL_006,Leucanthemum vulgare,Anthomyidae sp1 M_PL_006,Plant,Pollinator,17
+M_PL_006,Leucanthemum vulgare,Bombus hortorum,Plant,Pollinator,2
+M_PL_006,Leucanthemum vulgare,Bombus pascuorum,Plant,Pollinator,3
+M_PL_006,Leucanthemum vulgare,Bombus pratorum,Plant,Pollinator,2
+M_PL_006,Leucanthemum vulgare,Bombus terrestris/lucorum,Plant,Pollinator,33
+M_PL_006,Leucanthemum vulgare,Bombus vestalis,Plant,Pollinator,10
+M_PL_006,Leucanthemum vulgare,Cheilosia albitarsis,Plant,Pollinator,5
+M_PL_006,Leucanthemum vulgare,Chrysogaster sp1 M_PL_006,Plant,Pollinator,30
+M_PL_006,Leucanthemum vulgare,Empis livida,Plant,Pollinator,15
+M_PL_006,Leucanthemum vulgare,Eriothrix rufomaculatus,Plant,Pollinator,2
+M_PL_006,Leucanthemum vulgare,Eristalinus sepulcharius,Plant,Pollinator,192
+M_PL_006,Leucanthemum vulgare,Eristalis intricarius,Plant,Pollinator,26
+M_PL_006,Leucanthemum vulgare,Eristalis nemorum,Plant,Pollinator,35
+M_PL_006,Leucanthemum vulgare,Eristalis pertinax,Plant,Pollinator,2
+M_PL_006,Leucanthemum vulgare,Eristalis tenax,Plant,Pollinator,19
+M_PL_006,Leucanthemum vulgare,Helophilus sp1 M_PL_006,Plant,Pollinator,225
+M_PL_006,Leucanthemum vulgare,Helophilus trivittatus,Plant,Pollinator,5
+M_PL_006,Leucanthemum vulgare,Lasiommata megera ,Plant,Pollinator,5
+M_PL_006,Leucanthemum vulgare,Lejogaster splendida,Plant,Pollinator,26
+M_PL_006,Leucanthemum vulgare,Lucillia sp1 M_PL_006,Plant,Pollinator,68
+M_PL_006,Leucanthemum vulgare,Lycaena phlaeas ,Plant,Pollinator,8
+M_PL_006,Leucanthemum vulgare,Malachius viridus ,Plant,Pollinator,1
+M_PL_006,Leucanthemum vulgare,Maniola jurtina,Plant,Pollinator,19
+M_PL_006,Leucanthemum vulgare,Melanostoma sp1 M_PL_006,Plant,Pollinator,3
+M_PL_006,Leucanthemum vulgare,Micromoth sp1 M_PL_006,Plant,Pollinator,6
+M_PL_006,Leucanthemum vulgare,Nemotelus pantherinus,Plant,Pollinator,1
+M_PL_006,Leucanthemum vulgare,Odontomyia tigrina,Plant,Pollinator,7
+M_PL_006,Leucanthemum vulgare,Odontomyia viridula,Plant,Pollinator,4
+M_PL_006,Leucanthemum vulgare,Oligia sp1 M_PL_006,Plant,Pollinator,1
+M_PL_006,Leucanthemum vulgare,Parhelophilus sp1 M_PL_006,Plant,Pollinator,1
+M_PL_006,Leucanthemum vulgare,Phaonia incarna,Plant,Pollinator,426
+M_PL_006,Leucanthemum vulgare,Platycheirus sp1 M_PL_006,Plant,Pollinator,5
+M_PL_006,Leucanthemum vulgare,Pollenia sp1 M_PL_006,Plant,Pollinator,55
+M_PL_006,Leucanthemum vulgare,Polyommatus icarus ,Plant,Pollinator,2
+M_PL_006,Leucanthemum vulgare,Rhagio tringarius,Plant,Pollinator,5
+M_PL_006,Leucanthemum vulgare,Rhagonycha fulva,Plant,Pollinator,1
+M_PL_006,Leucanthemum vulgare,Sarcophagus sp1 M_PL_006,Plant,Pollinator,2
+M_PL_006,Leucanthemum vulgare,Scathophaga stercoraria,Plant,Pollinator,14
+M_PL_006,Leucanthemum vulgare,Sphaerophoria sp1 M_PL_006,Plant,Pollinator,4
+M_PL_006,Leucanthemum vulgare,Syritta pipiens,Plant,Pollinator,29
+M_PL_006,Leucanthemum vulgare,Syrphus sp1 M_PL_006,Plant,Pollinator,6
+M_PL_006,Leucanthemum vulgare,Tetanocera ferruginea ,Plant,Pollinator,1
+M_PL_006,Leucanthemum vulgare,Thymelicus sp1 M_PL_006,Plant,Pollinator,1
+M_PL_006,Leucanthemum vulgare,Tropidia scitta,Plant,Pollinator,252
+M_PL_006,Lotus corniculatus,Andrena pubescens,Plant,Pollinator,1
+M_PL_006,Lotus corniculatus,Andrena wilkella,Plant,Pollinator,7
+M_PL_006,Lotus corniculatus,Autographa sp1 M_PL_006,Plant,Pollinator,2
+M_PL_006,Lotus corniculatus,Bombus hortorum,Plant,Pollinator,13
+M_PL_006,Lotus corniculatus,Bombus lapidarius,Plant,Pollinator,1
+M_PL_006,Lotus corniculatus,Bombus pascuorum,Plant,Pollinator,47
+M_PL_006,Lotus corniculatus,Bombus pratorum,Plant,Pollinator,1
+M_PL_006,Lotus corniculatus,Bombus terrestris/lucorum,Plant,Pollinator,965
+M_PL_006,Lotus corniculatus,Bombus vestalis,Plant,Pollinator,1
+M_PL_006,Lotus corniculatus,Eristalis tenax,Plant,Pollinator,1
+M_PL_006,Lotus corniculatus,Helophilus sp1 M_PL_006,Plant,Pollinator,8
+M_PL_006,Lotus corniculatus,Lasiommata megera ,Plant,Pollinator,4
+M_PL_006,Lotus corniculatus,Lucillia sp1 M_PL_006,Plant,Pollinator,1
+M_PL_006,Lotus corniculatus,Maniola jurtina,Plant,Pollinator,19
+M_PL_006,Lotus corniculatus,Megachile willughbiella,Plant,Pollinator,9
+M_PL_006,Lotus corniculatus,Ochlodes venata ,Plant,Pollinator,2
+M_PL_006,Lotus corniculatus,Odontomyia tigrina,Plant,Pollinator,1
+M_PL_006,Lotus corniculatus,Phaonia incarna,Plant,Pollinator,3
+M_PL_006,Lotus corniculatus,Platycheirus sp1 M_PL_006,Plant,Pollinator,1
+M_PL_006,Lotus corniculatus,Polyommatus icarus ,Plant,Pollinator,3
+M_PL_006,Lotus corniculatus,Pyronia tithonus ,Plant,Pollinator,1
+M_PL_006,Lotus corniculatus,Scathophaga stercoraria,Plant,Pollinator,1
+M_PL_006,Lotus corniculatus,Thymelicus sp1 M_PL_006,Plant,Pollinator,7
+M_PL_006,Lotus corniculatus,Zygaena filipendulae ,Plant,Pollinator,2
+M_PL_006,Lychnis flos-cuculi,Bombus pascuorum,Plant,Pollinator,3
+M_PL_006,Plantago lanceolata,Meliscaeva sp1 M_PL_006,Plant,Pollinator,1
+M_PL_006,Plantago lanceolata,Syrphus sp1 M_PL_006,Plant,Pollinator,2
+M_PL_006,Prunella vulgaris,Bombus pascuorum,Plant,Pollinator,2
+M_PL_006,Prunella vulgaris,Bombus terrestris/lucorum,Plant,Pollinator,1
+M_PL_006,Prunella vulgaris,Maniola jurtina,Plant,Pollinator,9
+M_PL_006,Prunella vulgaris,Zygaena filipendulae ,Plant,Pollinator,1
+M_PL_006,Ranunculus acris,Anthomyidae sp1 M_PL_006,Plant,Pollinator,16
+M_PL_006,Ranunculus acris,Bombus terrestris/lucorum,Plant,Pollinator,1
+M_PL_006,Ranunculus acris,Cheilosia albitarsis,Plant,Pollinator,11
+M_PL_006,Ranunculus acris,Eristalinus sepulcharius,Plant,Pollinator,2
+M_PL_006,Ranunculus acris,Eristalis intricarius,Plant,Pollinator,1
+M_PL_006,Ranunculus acris,Helophilus sp1 M_PL_006,Plant,Pollinator,1
+M_PL_006,Ranunculus acris,Lasioglossum calceatum,Plant,Pollinator,1
+M_PL_006,Ranunculus acris,Lasioglossum villosulum,Plant,Pollinator,1
+M_PL_006,Ranunculus acris,Lasiommata megera ,Plant,Pollinator,1
+M_PL_006,Ranunculus acris,Neoascia tenur,Plant,Pollinator,5
+M_PL_006,Ranunculus acris,Phaonia incarna,Plant,Pollinator,3
+M_PL_006,Ranunculus acris,Tropidia scitta,Plant,Pollinator,1
+M_PL_006,Taraxacum officinale,Helophilus sp1 M_PL_006,Plant,Pollinator,1
+M_PL_006,Trifolium dubium,Andrena haemorrhoa,Plant,Pollinator,1
+M_PL_006,Trifolium dubium,Andrena wilkella,Plant,Pollinator,8
+M_PL_006,Trifolium dubium,Bombus pascuorum,Plant,Pollinator,1
+M_PL_006,Trifolium dubium,Bombus terrestris/lucorum,Plant,Pollinator,7
+M_PL_006,Trifolium dubium,Chloromyia formosa ,Plant,Pollinator,1
+M_PL_006,Trifolium dubium,Helophilus sp1 M_PL_006,Plant,Pollinator,1
+M_PL_006,Trifolium pratense,Bombus pascuorum,Plant,Pollinator,2
+M_PL_006,Trifolium pratense,Bombus pratorum,Plant,Pollinator,1
+M_PL_006,Trifolium repens,Bombus terrestris/lucorum,Plant,Pollinator,7
+M_PL_006,Vicia cracca,Andrena wilkella,Plant,Pollinator,4
+M_PL_006,Vicia cracca,Bombus hortorum,Plant,Pollinator,4
+M_PL_006,Vicia cracca,Bombus pascuorum,Plant,Pollinator,4
+M_PL_006,Vicia cracca,Bombus terrestris/lucorum,Plant,Pollinator,69
+M_PL_006,Vicia cracca,Helophilus sp1 M_PL_006,Plant,Pollinator,1
+M_PL_006,Vicia cracca,Maniola jurtina,Plant,Pollinator,7
+M_PL_006,Vicia cracca,Ochlodes venata ,Plant,Pollinator,1
+M_PL_006,Vicia cracca,Phaonia incarna,Plant,Pollinator,1
+M_PL_006,Vicia cracca,Zygaena filipendulae ,Plant,Pollinator,1
+M_PL_006,Vicia sativa,Bombus hortorum,Plant,Pollinator,1
+M_PL_006,Vicia sativa,Bombus pascuorum,Plant,Pollinator,2
+M_PL_006,Vicia sativa,Bombus terrestris/lucorum,Plant,Pollinator,3
+M_PL_006,Vicia sativa,Pollenia sp1 M_PL_006,Plant,Pollinator,1
