@@ -138,6 +138,14 @@ def cmd_selftest(_args: argparse.Namespace) -> int:
     return 0
 
 
+
+def cmd_web(args: argparse.Namespace) -> int:
+    from keystone.web import serve
+
+    serve(args.port)
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="keystone")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -151,5 +159,8 @@ def main(argv: list[str] | None = None) -> int:
     remove_parser.set_defaults(func=cmd_remove)
     sub.add_parser("compare").set_defaults(func=cmd_compare)
     sub.add_parser("selftest").set_defaults(func=cmd_selftest)
+    web_parser = sub.add_parser("web")
+    web_parser.add_argument("--port", type=int, default=8765)
+    web_parser.set_defaults(func=cmd_web)
     args = parser.parse_args(argv)
     return args.func(args)

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keystone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #1c241c;
+      --quiet: #4d5e54;
+      --paper: #e4eee6;
+      --sheet: #f4f8f4;
+      --moss: #1f4a3a;
+      --mark: #8f3d32;
+      --line: #b7c9bb;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Figtree, "Segoe UI", sans-serif;
+      font-size: 18px;
+      line-height: 1.45;
+    }
+    main { max-width: 980px; margin: 0 auto; padding: 36px 22px 64px; }
+    h1 {
+      font-family: Newsreader, Georgia, serif;
+      font-weight: 500;
+      font-size: 3rem;
+      line-height: 1;
+      letter-spacing: -0.03em;
+      margin: 0 0 10px;
+    }
+    .lede { max-width: 38rem; margin: 0 0 22px; color: var(--quiet); }
+    .studies { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+    button {
+      font: inherit;
+      color: var(--ink);
+      background: transparent;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 8px 14px;
+      cursor: pointer;
+    }
+    button[aria-pressed="true"] { background: var(--moss); color: var(--sheet); border-color: var(--moss); }
+    button:focus-visible, tr:focus-visible { outline: 2px solid var(--moss); outline-offset: 3px; }
+    .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .specimen {
+      background: var(--sheet);
+      border-top: 4px solid var(--moss);
+      padding: 16px 18px 18px;
+      min-height: 150px;
+    }
+    .specimen.split { border-top-color: var(--mark); }
+    .role { margin: 0 0 8px; color: var(--quiet); }
+    .name {
+      font-family: Newsreader, Georgia, serif;
+      font-style: italic;
+      font-weight: 500;
+      font-size: 1.7rem;
+      line-height: 1.15;
+      margin: 0 0 8px;
+    }
+    .verdict { margin: 16px 0; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); }
+    th:nth-child(n+2), td:nth-child(n+2) { text-align: right; }
+    tr { cursor: pointer; }
+    tr.chosen { background: #d5e4d8; }
+    .insects { margin-top: 16px; }
+    .insects p { margin: 0 0 8px; }
+    ul { margin: 0; padding-left: 1.1rem; }
+    .note { color: var(--quiet); max-width: 40rem; margin-top: 28px; }
+    @media (max-width: 720px) {
+      h1 { font-size: 2.3rem; }
+      .pair { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Keystone</h1>
+    <p class="lede">The flower with the most visitors is not always the one insects depend on. These counts come from the Relate store for one published study.</p>
+    <div class="studies" id="studies"></div>
+    <div class="pair">
+      <article class="specimen" id="visitors-card">
+        <p class="role">Most visitors</p>
+        <p class="name" id="visitors-name"></p>
+        <p id="visitors-count"></p>
+      </article>
+      <article class="specimen" id="stranded-card">
+        <p class="role">Most insects with no other plant</p>
+        <p class="name" id="stranded-name"></p>
+        <p id="stranded-count"></p>
+      </article>
+    </div>
+    <p class="verdict" id="verdict"></p>
+    <table>
+      <thead>
+        <tr><th>Plant</th><th>Visitors</th><th>No other plant</th></tr>
+      </thead>
+      <tbody id="plants"></tbody>
+    </table>
+    <section class="insects" id="insects" hidden>
+      <p id="insects-title"></p>
+      <ul id="insects-list"></ul>
+    </section>
+    <p class="note" id="citation"></p>
+  </main>
+  <script>
+    const studiesEl = document.getElementById("studies");
+    const plantsEl = document.getElementById("plants");
+    let current = null;
+
+    function plantButton(study) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = study.place;
+      button.dataset.id = study.id;
+      button.addEventListener("click", () => loadStudy(study.id));
+      return button;
+    }
+
+    function renderStudy(data) {
+      current = data.id;
+      document.querySelectorAll(".studies button").forEach((button) => {
+        button.setAttribute("aria-pressed", button.dataset.id === data.id ? "true" : "false");
+      });
+      document.getElementById("visitors-name").textContent = data.mostVisitors.plant;
+      document.getElementById("visitors-count").textContent =
+        data.mostVisitors.visitors + " visitors, " + data.mostVisitors.stranded + " with no other plant";
+      document.getElementById("stranded-name").textContent = data.mostStranded.plant;
+      document.getElementById("stranded-count").textContent =
+        data.mostStranded.visitors + " visitors, " + data.mostStranded.stranded + " with no other plant";
+      document.getElementById("stranded-card").classList.toggle("split", !data.agree);
+      document.getElementById("verdict").textContent = data.agree
+        ? "The visitor count and the graph agree."
+        : "The visitor count and the graph disagree.";
+      document.getElementById("citation").textContent = data.place + ". " + data.citation;
+      plantsEl.replaceChildren();
+      data.plants.forEach((row) => {
+        const tr = document.createElement("tr");
+        tr.tabIndex = 0;
+        tr.innerHTML = "<td></td><td></td><td></td>";
+        tr.children[0].textContent = row.plant;
+        tr.children[1].textContent = row.visitors;
+        tr.children[2].textContent = row.stranded;
+        tr.addEventListener("click", () => showInsects(data.id, row.plant, tr));
+        tr.addEventListener("keydown", (event) => {
+          if (event.key === "Enter") showInsects(data.id, row.plant, tr);
+        });
+        plantsEl.appendChild(tr);
+      });
+      document.getElementById("insects").hidden = true;
+    }
+
+    async function loadStudy(id) {
+      const response = await fetch("/api/studies/" + encodeURIComponent(id));
+      renderStudy(await response.json());
+    }
+
+    async function showInsects(network, plant, row) {
+      document.querySelectorAll("tbody tr").forEach((tr) => tr.classList.remove("chosen"));
+      row.classList.add("chosen");
+      const response = await fetch("/api/studies/" + encodeURIComponent(network) + "/plants/" + encodeURIComponent(plant));
+      const data = await response.json();
+      document.getElementById("insects").hidden = false;
+      document.getElementById("insects-title").textContent =
+        data.pollinators.length + " insects have no other plant than " + plant + " in this study.";
+      const list = document.getElementById("insects-list");
+      list.replaceChildren();
+      data.pollinators.forEach((name) => {
+        const item = document.createElement("li");
+        item.textContent = name;
+        list.appendChild(item);
+      });
+    }
+
+    fetch("/api/studies").then((response) => response.json()).then(async (studies) => {
+      studies.forEach((study) => studiesEl.appendChild(plantButton(study)));
+      await loadStudy(studies[0].id);
+    });
+  </script>
+</body>
+</html>

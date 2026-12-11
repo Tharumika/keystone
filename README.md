@@ -26,6 +26,12 @@ python3 -m venv .venv
 ```
 
 ```bash
+.venv/bin/keystone web
+```
+
+Open http://127.0.0.1:8765. The page reads the same store. Sweden is selected first.
+
+```bash
 .venv/bin/keystone remove M_PL_009 "Saxifraga aizoides"
 .venv/bin/keystone rank M_PL_047
 ```
