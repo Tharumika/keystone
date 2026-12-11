@@ -4,125 +4,127 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Keystone</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c3a2c'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23f0c14b'/%3E%3Cpath d='M16 4c2 4 2 6 0 8-2-2-2-4 0-8zm0 24c-2-4-2-6 0-8 2 2 2 4 0 8zM4 16c4-2 6-2 8 0-2 2-4 2-8 0zm24 0c-4 2-6 2-8 0 2-2 4-2 8 0z' fill='%237dcea0'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,560;1,9..144,560&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
   <style>
     :root {
-      --ink: #e7efe4;
-      --quiet: #a9bdb0;
-      --bg: #121a16;
-      --panel: #1a2620;
-      --line: #2c3d34;
-      --pollen: #e4c16a;
-      --petal: #e07a5f;
-      --sage: #8fb9a8;
+      --night: #102018;
+      --canopy: #1c3a2c;
+      --leaf: #2f6b4f;
+      --pollen: #f0c14b;
+      --bloom: #e15d4c;
+      --sage: #2f6b4f;
+      --paper: #eef3ea;
+      --card: #f7faf6;
+      --ink: #1a241c;
+      --quiet: #4e6256;
+      --line: #d5e0d6;
     }
     * { box-sizing: border-box; }
-    html, body { margin: 0; }
-    body {
-      background: var(--bg);
-      color: var(--ink);
-      font-family: "Source Sans 3", "Segoe UI", sans-serif;
-      font-size: 17px;
-      line-height: 1.45;
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: "Source Sans 3", "Segoe UI", sans-serif; font-size: 17px; line-height: 1.45; }
+    a { color: inherit; }
+    nav {
+      position: sticky; top: 0; z-index: 2;
+      display: flex; align-items: center; gap: 22px;
+      background: var(--night); color: #f3f7f2;
+      padding: 12px 28px;
     }
-    header, main { max-width: 1120px; margin: 0 auto; padding: 28px 22px 0; }
-    h1 {
-      font-family: Fraunces, Georgia, serif;
-      font-weight: 560;
-      font-size: 2.6rem;
-      line-height: 1;
-      margin: 0;
-    }
-    .count {
-      font-family: Fraunces, Georgia, serif;
-      font-size: 4.4rem;
-      line-height: 0.9;
-      margin: 18px 0 6px;
-    }
-    .headline { max-width: 36rem; color: var(--quiet); margin: 0 0 18px; }
-    .layout { display: grid; grid-template-columns: 300px 1fr; gap: 22px; align-items: start; padding-bottom: 48px; }
-    .finder { background: var(--panel); padding: 12px; position: sticky; top: 12px; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: Fraunces, Georgia, serif; font-size: 1.35rem; }
+    .brand svg { display: block; }
+    nav .links { display: flex; gap: 18px; margin-left: auto; }
+    nav .links a { text-decoration: none; color: #d7e6db; }
+    nav .links a:hover { color: var(--pollen); }
+    .swatches { display: flex; gap: 8px; align-items: center; }
+    .swatch { width: 14px; height: 14px; border-radius: 50%; }
+    .swatch.pollen { background: var(--pollen); }
+    .swatch.bloom { background: var(--bloom); }
+    .swatch.leaf { background: var(--leaf); }
+    header.hero { max-width: 1120px; margin: 0 auto; padding: 36px 28px 8px; }
+    .count { font-family: Fraunces, Georgia, serif; font-size: 5rem; line-height: 0.85; margin: 0; color: var(--canopy); }
+    .headline { max-width: 36rem; color: var(--quiet); margin: 8px 0 0; }
+    main { max-width: 1120px; margin: 0 auto; padding: 18px 28px 56px; }
+    .layout { display: grid; grid-template-columns: 320px 1fr; gap: 22px; align-items: start; }
+    .finder { background: var(--card); border: 1px solid var(--line); padding: 14px; position: sticky; top: 72px; }
     label { display: block; color: var(--quiet); margin-bottom: 6px; }
-    input[type="search"] {
-      width: 100%;
-      font: inherit;
-      color: var(--ink);
-      background: var(--bg);
-      border: 1px solid var(--line);
-      padding: 8px 10px;
-    }
-    .filters { display: flex; gap: 8px; margin: 10px 0; }
+    input[type="search"] { width: 100%; font: inherit; color: var(--ink); background: white; border: 1px solid var(--line); padding: 8px 10px; }
+    .filters { margin: 10px 0; }
     .filters button, .plant-tools button {
-      font: inherit;
-      color: var(--ink);
-      background: transparent;
-      border: 1px solid var(--line);
-      padding: 6px 10px;
-      cursor: pointer;
+      font: inherit; color: var(--ink); background: white; border: 1px solid var(--line); padding: 6px 10px; cursor: pointer;
     }
-    button[aria-pressed="true"] { background: var(--sage); color: #122018; border-color: var(--sage); }
-    button:focus-visible, .study:focus-visible, tr:focus-visible { outline: 2px solid var(--pollen); outline-offset: 2px; }
-    .list { max-height: 70vh; overflow: auto; }
+    button[aria-pressed="true"] { background: var(--canopy); color: white; border-color: var(--canopy); }
+    button:focus-visible, .study:focus-visible, tr:focus-visible, nav a:focus-visible { outline: 2px solid var(--leaf); outline-offset: 2px; }
+    .list { max-height: 62vh; overflow: auto; }
     .study {
-      display: block;
-      width: 100%;
-      text-align: left;
-      font: inherit;
-      color: inherit;
-      background: transparent;
-      border: 0;
-      border-top: 1px solid var(--line);
-      padding: 10px 4px;
-      cursor: pointer;
+      display: grid; grid-template-columns: 1fr auto; gap: 4px 8px;
+      width: 100%; text-align: left; font: inherit; color: inherit;
+      background: transparent; border: 0; border-top: 1px solid var(--line);
+      padding: 10px 2px; cursor: pointer;
     }
-    .study small { display: block; color: var(--quiet); }
-    .study .gap { color: var(--petal); }
-    .study.same .gap { color: var(--sage); }
-    .study.selected { background: #24352c; }
-    .latin {
-      font-family: Fraunces, Georgia, serif;
-      font-style: italic;
-      font-weight: 560;
-      font-size: 1.8rem;
-      line-height: 1.15;
-      margin: 0 0 6px;
-    }
+    .study small { grid-column: 1; color: var(--quiet); }
+    .study .gap { grid-column: 2; grid-row: 1 / span 2; align-self: center; color: var(--bloom); font-weight: 600; }
+    .study.same .gap { color: var(--leaf); }
+    .study.selected { background: #e5f0e6; }
+    .latin { font-family: Fraunces, Georgia, serif; font-style: italic; font-weight: 560; font-size: 1.7rem; line-height: 1.15; margin: 0 0 6px; }
     .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-    .plate { background: var(--panel); padding: 16px; min-height: 168px; }
-    .plate.busy { border-top: 3px solid var(--pollen); }
-    .plate.key { border-top: 3px solid var(--petal); }
+    .plate { background: var(--card); border: 1px solid var(--line); padding: 16px; min-height: 160px; }
+    .plate.busy { border-top: 4px solid var(--pollen); }
+    .plate.key { border-top: 4px solid var(--bloom); }
     .role { margin: 0 0 8px; color: var(--quiet); }
-    .bar { height: 8px; background: #2a3a32; margin: 10px 0 6px; }
+    .bar { height: 8px; background: #e3ebe4; margin: 10px 0 6px; }
     .bar span { display: block; height: 100%; }
     .busy .bar span { background: var(--pollen); }
-    .key .bar span { background: var(--petal); }
+    .key .bar span { background: var(--bloom); }
     .verdict { margin: 14px 0; }
-    .plant-tools { display: flex; gap: 8px; align-items: center; margin-bottom: 8px; }
-    .plant-tools input { flex: 1; font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); padding: 8px 10px; }
-    table { width: 100%; border-collapse: collapse; }
-    th, td { text-align: left; padding: 8px 4px; border-bottom: 1px solid var(--line); }
+    .plant-tools { display: flex; gap: 10px; align-items: end; margin: 8px 0; }
+    .plant-tools label { margin: 0; }
+    .plant-tools input { flex: 1; }
+    table { width: 100%; border-collapse: collapse; background: var(--card); }
+    th, td { text-align: left; padding: 8px 8px; border-bottom: 1px solid var(--line); }
     td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
     tr { cursor: pointer; }
-    tr.chosen td { background: #24352c; }
+    tr.chosen td { background: #e5f0e6; }
     .split { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
-    h2 { font-family: Fraunces, Georgia, serif; font-size: 1.25rem; font-weight: 560; margin: 0 0 8px; }
+    h2 { font-family: Fraunces, Georgia, serif; font-size: 1.2rem; font-weight: 560; margin: 0 0 8px; }
     ul { margin: 0; padding-left: 1.1rem; }
     li { margin: 4px 0; }
     .also { color: var(--quiet); }
-    .limit { color: var(--quiet); max-width: 40rem; }
-    @media (max-width: 800px) {
+    #about { color: var(--quiet); max-width: 42rem; }
+    @media (max-width: 860px) {
+      nav { flex-wrap: wrap; }
+      nav .links { margin-left: 0; width: 100%; }
       .layout, .pair, .split { grid-template-columns: 1fr; }
       .finder { position: static; }
-      .list { max-height: 280px; }
-      .count { font-size: 3.2rem; }
+      .list { max-height: 240px; }
+      .count { font-size: 3.4rem; }
     }
   </style>
 </head>
 <body>
-  <header>
-    <h1>Keystone</h1>
+  <nav>
+    <a class="brand" href="#catalog">
+      <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="6" fill="#1c3a2c"/>
+        <circle cx="16" cy="16" r="4" fill="#f0c14b"/>
+        <path d="M16 4c2 4 2 6 0 8-2-2-2-4 0-8zm0 24c-2-4-2-6 0-8 2 2 2 4 0 8zM4 16c4-2 6-2 8 0-2 2-4 2-8 0zm24 0c-4 2-6 2-8 0 2-2 4-2 8 0z" fill="#7dcea0"/>
+      </svg>
+      Keystone
+    </a>
+    <div class="links">
+      <a href="#catalog">Catalog</a>
+      <a href="#study">This study</a>
+      <a href="#plants">Plants</a>
+      <a href="#about">About</a>
+    </div>
+    <div class="swatches" title="Pollen marks the busiest flower. Bloom marks insects with no other plant. Leaf marks a study where those are the same plant.">
+      <span class="swatch pollen"></span>
+      <span class="swatch bloom"></span>
+      <span class="swatch leaf"></span>
+    </div>
+  </nav>
+  <header class="hero" id="catalog">
     <p class="count" id="count">…</p>
     <p class="headline" id="headline">Reading 174 networks from the Relate store.</p>
   </header>
@@ -136,15 +138,15 @@
         </div>
         <div class="list" id="list"></div>
       </aside>
-      <section>
+      <section id="study">
         <div class="pair">
-          <article class="plate busy" id="visitors-card">
+          <article class="plate busy">
             <p class="role">Most visitors</p>
             <p class="latin" id="visitors-name"></p>
             <div class="bar"><span id="visitors-bar"></span></div>
             <p id="visitors-count"></p>
           </article>
-          <article class="plate key" id="stranded-card">
+          <article class="plate key">
             <p class="role">Most insects with no other plant</p>
             <p class="latin" id="stranded-name"></p>
             <div class="bar"><span id="stranded-bar"></span></div>
@@ -152,16 +154,18 @@
           </article>
         </div>
         <p class="verdict" id="verdict"></p>
-        <div class="plant-tools">
-          <label for="plant-q" class="role">Plants in this study</label>
-          <input id="plant-q" type="search" placeholder="Filter plants">
+        <div id="plants">
+          <div class="plant-tools">
+            <label for="plant-q">Plants in this study</label>
+            <input id="plant-q" type="search" placeholder="Filter plants">
+          </div>
+          <table>
+            <thead>
+              <tr><th>Plant</th><th class="num">Visitors</th><th class="num">No other plant</th></tr>
+            </thead>
+            <tbody id="plant-rows"></tbody>
+          </table>
         </div>
-        <table>
-          <thead>
-            <tr><th>Plant</th><th class="num">Visitors</th><th class="num">No other plant</th></tr>
-          </thead>
-          <tbody id="plants"></tbody>
-        </table>
         <div class="split" id="detail" hidden>
           <div>
             <h2 id="stranded-title"></h2>
@@ -172,13 +176,13 @@
             <ul id="kept-list"></ul>
           </div>
         </div>
-        <p class="limit" id="citation"></p>
+        <p id="about"></p>
       </section>
     </div>
   </main>
   <script>
     const listEl = document.getElementById("list");
-    const plantsEl = document.getElementById("plants");
+    const plantsEl = document.getElementById("plant-rows");
     const onlySplit = document.getElementById("only-split");
     const query = document.getElementById("q");
     const plantQuery = document.getElementById("plant-q");
@@ -203,9 +207,9 @@
         place.textContent = item.place;
         const meta = document.createElement("small");
         meta.textContent = item.id;
-        const gap = document.createElement("small");
+        const gap = document.createElement("span");
         gap.className = "gap";
-        gap.textContent = item.agree ? "Same plant" : "+" + item.gap + " insects";
+        gap.textContent = item.agree ? "Same" : "+" + item.gap;
         button.append(place, meta, gap);
         button.addEventListener("click", () => loadStudy(item.id));
         listEl.appendChild(button);
@@ -226,8 +230,8 @@
       document.getElementById("verdict").textContent = data.agree
         ? "In this study the busiest flower is also the one insects depend on."
         : "A visitor count would save the wrong flower.";
-      document.getElementById("citation").textContent =
-        data.place + ". " + data.citation + " Counts are inside this recorded web, not the insect's whole diet.";
+      document.getElementById("about").textContent =
+        data.place + ". " + data.citation + " Counts are inside this recorded web, not the insect's whole diet. This work has used the Web of Life database (www.web-of-life.es).";
       plantQuery.value = "";
       drawPlants(data.plants);
       document.getElementById("detail").hidden = true;
@@ -262,15 +266,13 @@
     }
 
     async function showPlant(network, plant, row) {
-      document.querySelectorAll("tbody tr").forEach((tr) => tr.classList.remove("chosen"));
+      document.querySelectorAll("#plant-rows tr").forEach((tr) => tr.classList.remove("chosen"));
       row.classList.add("chosen");
       const response = await fetch("/api/studies/" + encodeURIComponent(network) + "/plants/" + encodeURIComponent(plant));
       const data = await response.json();
       document.getElementById("detail").hidden = false;
-      document.getElementById("stranded-title").textContent =
-        data.stranded.length + " have no other plant";
-      document.getElementById("kept-title").textContent =
-        data.kept.length + " still have another plant";
+      document.getElementById("stranded-title").textContent = data.stranded.length + " have no other plant";
+      document.getElementById("kept-title").textContent = data.kept.length + " still have another plant";
       const stranded = document.getElementById("stranded-list");
       const kept = document.getElementById("kept-list");
       stranded.replaceChildren();
