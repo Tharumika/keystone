@@ -311,9 +311,10 @@
 
     fetch("/api/census").then((response) => response.json()).then(async (data) => {
       report = data;
-      document.getElementById("count").textContent = data.disagree;
+      document.getElementById("count").textContent = data.onePlant.toLocaleString("en-US");
       document.getElementById("headline").textContent =
-        "of " + data.studies + " pollination networks, the busiest flower is not the plant that strands the most insects.";
+        "of " + data.pollinators.toLocaleString("en-US") + " insects visit only one plant in their study. In " +
+        data.disagree + " of " + data.studies + " studies, the busiest flower is not the plant those insects depend on.";
       renderList();
       const first = data.findings.find((item) => !item.agree);
       await loadStudy(first.id);

@@ -85,6 +85,9 @@ def cmd_compare(_args: argparse.Namespace) -> int:
     finally:
         conn.close()
     print(
+        f"{report['onePlant']} of {report['pollinators']} insects visit only one plant in their study."
+    )
+    print(
         f"{report['disagree']} of {report['studies']} pollination networks: "
         "the plant with the most visitors is not the plant that strands the most insects."
     )
@@ -129,9 +132,10 @@ def cmd_selftest(_args: argparse.Namespace) -> int:
     expect(denmark["Salix repens"], 75, 31, "Salix repens")
     expect(heath["Potentilla erecta"], 75, 16, "Potentilla erecta")
     expect(heath["Salix repens"], 74, 31, "Isenbjerg Salix")
-    if (report["studies"], report["disagree"]) != (174, 47):
+    if (report["studies"], report["disagree"], report["pollinators"], report["onePlant"]) != (174, 47, 11568, 5806):
         raise SystemExit(
-            f"Census changed: {report['studies']} studies, {report['disagree']} disagree"
+            f"Census changed: {report['studies']} studies, {report['disagree']} disagree, "
+            f"{report['onePlant']} of {report['pollinators']} insects on one plant"
         )
     if norfolk[0]["plant"] != "Leucanthemum vulgare":
         raise SystemExit("Hickling keystone is no longer the oxeye daisy")

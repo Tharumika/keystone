@@ -100,9 +100,19 @@ def census(conn) -> dict:
             "gap": stranded_leader["stranded"] - visitor_leader["stranded"],
         })
     findings.sort(key=lambda item: (-item["gap"], item["id"]))
+    totals = conn.execute(
+        """
+        MATCH (a:Pollinator)-[:VISITS]->(p:Plant)
+        WITH a, count(p) AS plants
+        RETURN count(a) AS pollinators,
+               sum(CASE WHEN plants = 1 THEN 1 ELSE 0 END) AS onePlant
+        """
+    ).single()
     return {
         "studies": len(findings),
         "disagree": sum(1 for item in findings if not item["agree"]),
+        "pollinators": totals["pollinators"],
+        "onePlant": totals["onePlant"],
         "findings": findings,
     }
 

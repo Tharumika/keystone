@@ -48,7 +48,7 @@ This work has used the Web of Life database (www.web-of-life.es).
 
 ## What the studies show
 
-Across the 174 pollination networks in the Web of Life catalog, the plant with the most visitors is a different plant from the one that strands the most insects in 47 networks. When the two answers differ, the extra insects are usually few. The largest gap is at Isenbjerg, Denmark, 2009: Potentilla erecta has 75 visitors and strands 16 insects. Salix repens has 74 visitors and strands 31.
+Across 174 pollination networks, 5,806 of 11,568 insects visit only one plant in their study. That is the graph fact a flower's visitor count never shows. In 47 of those 174 studies, the plant with the most visitors is not the plant that strands the most of those insects. The largest gap is at Isenbjerg, Denmark, 2009: Potentilla erecta has 75 visitors and strands 16 insects. Salix repens has 74 visitors and strands 31.
 
 Sweden, 1999, is the same kind of split with fewer insects. Dryas octopetala has 28 visitors and strands 9. Saxifraga aizoides has 25 visitors and strands 13.
 
