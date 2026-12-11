@@ -157,6 +157,14 @@ def cmd_web(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_export(_args: argparse.Namespace) -> int:
+    from keystone.export_site import export_site
+
+    docs = export_site()
+    print(f"Wrote {docs}")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="keystone")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -173,5 +181,6 @@ def main(argv: list[str] | None = None) -> int:
     web_parser = sub.add_parser("web")
     web_parser.add_argument("--port", type=int, default=8765)
     web_parser.set_defaults(func=cmd_web)
+    sub.add_parser("export").set_defaults(func=cmd_export)
     args = parser.parse_args(argv)
     return args.func(args)

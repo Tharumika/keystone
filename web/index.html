@@ -181,6 +181,18 @@
     </div>
   </main>
   <script>
+
+    async function getJson(apiPath, staticPath) {
+      try {
+        const response = await fetch(apiPath);
+        const type = response.headers.get("content-type") || "";
+        if (response.ok && type.includes("json")) return response.json();
+      } catch (err) {}
+      const response = await fetch(staticPath);
+      if (!response.ok) throw new Error(staticPath);
+      return response.json();
+    }
+
     const listEl = document.getElementById("list");
     const plantsEl = document.getElementById("plant-rows");
     const onlySplit = document.getElementById("only-split");
@@ -261,15 +273,21 @@
     }
 
     async function loadStudy(id) {
-      const response = await fetch("/api/studies/" + encodeURIComponent(id));
-      renderStudy(await response.json());
+      const data = await getJson("/api/studies/" + encodeURIComponent(id), "data/studies/" + id + ".json");
+      renderStudy(data);
     }
 
     async function showPlant(network, plant, row) {
       document.querySelectorAll("#plant-rows tr").forEach((tr) => tr.classList.remove("chosen"));
       row.classList.add("chosen");
-      const response = await fetch("/api/studies/" + encodeURIComponent(network) + "/plants/" + encodeURIComponent(plant));
-      const data = await response.json();
+      let data = study.links && study.links[plant];
+      if (!data) {
+        data = await getJson(
+          "/api/studies/" + encodeURIComponent(network) + "/plants/" + encodeURIComponent(plant),
+          "data/studies/" + network + ".json"
+        );
+        data = data.links ? data.links[plant] : data;
+      }
       document.getElementById("detail").hidden = false;
       document.getElementById("stranded-title").textContent = data.stranded.length + " have no other plant";
       document.getElementById("kept-title").textContent = data.kept.length + " still have another plant";
@@ -309,7 +327,7 @@
     query.addEventListener("input", renderList);
     plantQuery.addEventListener("input", () => { if (study) drawPlants(study.plants); });
 
-    fetch("/api/census").then((response) => response.json()).then(async (data) => {
+    getJson("/api/census", "data/census.json").then(async (data) => {
       report = data;
       document.getElementById("count").textContent = data.onePlant.toLocaleString("en-US");
       document.getElementById("headline").textContent =
